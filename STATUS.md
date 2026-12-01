@@ -1,7 +1,7 @@
 # STATUS
 
-Last generated: 2026-11-30
-Providers: 102 · Total rules: 439
+Last generated: 2026-12-01
+Providers: 102 · Total rules: 441
 
 | Provider | ID | Scope | Categories | Aliases | Rules | Sources |
 |---|---|---|---|---|---:|---|
@@ -101,7 +101,7 @@ Providers: 102 · Total rules: 439
 | v0 | `v0` | global | coding | vercel-v0 | 2 | _handwritten_ |
 | Volcengine AI | `volcengine-ai` | cn | model | ark, doubao | 2 | _handwritten_ |
 | Windsurf | `windsurf` | global | coding | codeium | 7 | v2fly, fetched 2026-11-30 |
-| xAI | `x-ai` | global | - | grok | 5 | v2fly, fetched 2026-11-30 |
+| xAI | `x-ai` | global | - | grok | 7 | v2fly, fetched 2026-12-01 |
 | Xiaomi AI | `xiaomi-ai` | cn | model | - | 3 | v2fly, fetched 2026-11-30 |
 | You.com | `you` | global | - | - | 1 | _handwritten_ |
 | YouMind | `youmind` | global | - | - | 3 | _handwritten_ |

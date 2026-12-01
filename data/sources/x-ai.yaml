@@ -11,3 +11,7 @@ sources:
 groups:
   - name: Core
     fromSource: true
+    include:
+      domainSuffix:
+        - grokusercontent.com
+        - spacexsi.com

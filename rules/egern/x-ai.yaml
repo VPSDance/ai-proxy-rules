@@ -7,4 +7,6 @@ domain_suffix_set:
   - "grok.x.com"
   - "grokbot.com"
   - "grokipedia.com"
+  - "grokusercontent.com"
+  - "spacexsi.com"
   - "x.ai"

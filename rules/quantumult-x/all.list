@@ -587,6 +587,8 @@ HOST-SUFFIX,grok.com,all
 HOST-SUFFIX,grok.x.com,all
 HOST-SUFFIX,grokbot.com,all
 HOST-SUFFIX,grokipedia.com,all
+HOST-SUFFIX,grokusercontent.com,all
+HOST-SUFFIX,spacexsi.com,all
 HOST-SUFFIX,x.ai,all
 
 # Xiaomi AI / Core

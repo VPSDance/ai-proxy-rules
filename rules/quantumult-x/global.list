@@ -504,6 +504,8 @@ HOST-SUFFIX,grok.com,global
 HOST-SUFFIX,grok.x.com,global
 HOST-SUFFIX,grokbot.com,global
 HOST-SUFFIX,grokipedia.com,global
+HOST-SUFFIX,grokusercontent.com,global
+HOST-SUFFIX,spacexsi.com,global
 HOST-SUFFIX,x.ai,global
 
 # You.com / Core
