@@ -4,8 +4,6 @@
     {
       "domain": [
         "ai.developer.meta.com",
-        "ai.meta.com",
-        "aidemos.meta.com",
         "alkalicore-pa.clients6.google.com",
         "alkalimakersuite-pa.clients6.google.com",
         "anthropic-com.ghost.io",
@@ -71,9 +69,11 @@
         "ai.cloudflare.com",
         "ai.com",
         "ai.google.dev",
+        "ai.meta.com",
         "ai.studio",
         "aicode.googleapis.com",
         "aida.googleapis.com",
+        "aidemos.meta.com",
         "aisandbox-pa.googleapis.com",
         "aistudio.google.com",
         "algolia.net",
@@ -314,6 +314,7 @@
         "udio.com",
         "v0.app",
         "v0.dev",
+        "vibes.ai",
         "windsurf.build",
         "windsurf.com",
         "x.ai",

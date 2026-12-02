@@ -1,0 +1,23 @@
+provider: youdao
+name: Youdao AI
+description: NetEase Youdao Token Plan, model API and QAnything services.
+scope: cn
+categories:
+  - model
+aliases:
+  - netease-youdao
+  - qanything
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domain:
+        - ai.youdao.com
+        - openapi.youdao.com
+        - qanything.ai
+        - qanything.youdao.com
+        - tokenplan.youdao.com
+  - name: Resources
+    rules:
+      domain:
+        - aicloud-fe.ydstatic.com

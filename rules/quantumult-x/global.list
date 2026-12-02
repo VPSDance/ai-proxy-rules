@@ -350,10 +350,10 @@ HOST-SUFFIX,manuscdn.com,global
 
 # Meta AI / Core
 HOST,ai.developer.meta.com,global
-HOST,ai.meta.com,global
-HOST,aidemos.meta.com,global
 HOST,developer.meta.com,global
 HOST,llama.developer.meta.com,global
+HOST-SUFFIX,ai.meta.com,global
+HOST-SUFFIX,aidemos.meta.com,global
 HOST-SUFFIX,atmeta.com,global
 HOST-SUFFIX,llama.com,global
 HOST-SUFFIX,llamameta.net,global
@@ -361,6 +361,7 @@ HOST-SUFFIX,meta.ai,global
 HOST-SUFFIX,metaaiusercontent.com,global
 HOST-SUFFIX,metaaivm.com,global
 HOST-SUFFIX,muse.ai,global
+HOST-SUFFIX,vibes.ai,global
 
 # Midjourney / Core
 HOST-SUFFIX,midjourney.com,global

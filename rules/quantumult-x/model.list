@@ -169,6 +169,21 @@ HOST-SUFFIX,lmarena.ai,model
 # LM Studio / Core
 HOST-SUFFIX,lmstudio.ai,model
 
+# Meta AI / Core
+HOST,ai.developer.meta.com,model
+HOST,developer.meta.com,model
+HOST,llama.developer.meta.com,model
+HOST-SUFFIX,ai.meta.com,model
+HOST-SUFFIX,aidemos.meta.com,model
+HOST-SUFFIX,atmeta.com,model
+HOST-SUFFIX,llama.com,model
+HOST-SUFFIX,llamameta.net,model
+HOST-SUFFIX,meta.ai,model
+HOST-SUFFIX,metaaiusercontent.com,model
+HOST-SUFFIX,metaaivm.com,model
+HOST-SUFFIX,muse.ai,model
+HOST-SUFFIX,vibes.ai,model
+
 # MiniMax / Core
 HOST,api.minimax.io,model
 HOST,api.minimaxi.com,model
@@ -279,6 +294,16 @@ HOST-SUFFIX,doubao.com,model
 HOST-SUFFIX,miaibox.com,model
 HOST-SUFFIX,xiaoaiassist.com,model
 HOST-SUFFIX,xiaomimimo.com,model
+
+# Youdao AI / Core
+HOST,ai.youdao.com,model
+HOST,openapi.youdao.com,model
+HOST,qanything.ai,model
+HOST,qanything.youdao.com,model
+HOST,tokenplan.youdao.com,model
+
+# Youdao AI / Resources
+HOST,aicloud-fe.ydstatic.com,model
 
 # Zhipu AI / Core
 HOST-SUFFIX,bigmodel.cn,model

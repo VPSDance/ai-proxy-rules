@@ -1,0 +1,27 @@
+provider: youdao
+name: Youdao AI
+description: NetEase Youdao Token Plan, model API and QAnything services.
+scope: cn
+categories:
+  - model
+aliases:
+  - netease-youdao
+  - qanything
+groups:
+  - name: Core
+    include:
+      domain:
+        # Official model platform and OpenAI-compatible gateway:
+        # https://ai.youdao.com/new/token and https://tokenplan.youdao.com/
+        # These hosts also serve traditional translation APIs and cloud products.
+        - ai.youdao.com
+        - openapi.youdao.com
+        - tokenplan.youdao.com
+        # Official knowledge-base QA product: https://github.com/netease-youdao/QAnything
+        - qanything.ai
+        - qanything.youdao.com
+  - name: Resources
+    include:
+      domain:
+        # Frontend assets referenced by the model subscription and AI cloud platforms.
+        - aicloud-fe.ydstatic.com

@@ -155,6 +155,21 @@ DOMAIN-SUFFIX,lmarena.ai
 # LM Studio / Core
 DOMAIN-SUFFIX,lmstudio.ai
 
+# Meta AI / Core
+DOMAIN,ai.developer.meta.com
+DOMAIN,developer.meta.com
+DOMAIN,llama.developer.meta.com
+DOMAIN-SUFFIX,ai.meta.com
+DOMAIN-SUFFIX,aidemos.meta.com
+DOMAIN-SUFFIX,atmeta.com
+DOMAIN-SUFFIX,llama.com
+DOMAIN-SUFFIX,llamameta.net
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,vibes.ai
+
 # Mistral AI / Core
 DOMAIN-SUFFIX,mistral.ai
 

@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "ai.youdao.com",
+        "aicloud-fe.ydstatic.com",
+        "openapi.youdao.com",
+        "qanything.ai",
+        "qanything.youdao.com",
+        "tokenplan.youdao.com"
+      ]
+    }
+  ]
+}

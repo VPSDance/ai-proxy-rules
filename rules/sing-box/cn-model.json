@@ -3,6 +3,8 @@
   "rules": [
     {
       "domain": [
+        "ai.youdao.com",
+        "aicloud-fe.ydstatic.com",
         "api.hunyuan.cloud.tencent.com",
         "api.minimax.io",
         "api.minimaxi.com",
@@ -11,8 +13,12 @@
         "dashscope.aliyuncs.com",
         "ernie.baidu.com",
         "hunyuan.tencentcloudapi.com",
+        "openapi.youdao.com",
+        "qanything.ai",
+        "qanything.youdao.com",
         "qianfan.baidubce.com",
         "qodercn-jb.oss-cn-hangzhou.aliyuncs.com",
+        "tokenplan.youdao.com",
         "yiyan.baidu.com"
       ]
     },

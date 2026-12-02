@@ -365,10 +365,10 @@ payload:
 
   # Meta AI / Core
   - DOMAIN,ai.developer.meta.com
-  - DOMAIN,ai.meta.com
-  - DOMAIN,aidemos.meta.com
   - DOMAIN,developer.meta.com
   - DOMAIN,llama.developer.meta.com
+  - DOMAIN-SUFFIX,ai.meta.com
+  - DOMAIN-SUFFIX,aidemos.meta.com
   - DOMAIN-SUFFIX,atmeta.com
   - DOMAIN-SUFFIX,llama.com
   - DOMAIN-SUFFIX,llamameta.net
@@ -376,6 +376,7 @@ payload:
   - DOMAIN-SUFFIX,metaaiusercontent.com
   - DOMAIN-SUFFIX,metaaivm.com
   - DOMAIN-SUFFIX,muse.ai
+  - DOMAIN-SUFFIX,vibes.ai
 
   # Midjourney / Core
   - DOMAIN-SUFFIX,midjourney.com

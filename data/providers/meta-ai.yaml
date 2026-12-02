@@ -1,20 +1,25 @@
 provider: meta-ai
 name: Meta AI
-description: Meta AI products (Meta AI chat, Llama).
-categories: []
+description: Meta AI, Llama, Muse, Muse Code and Meta Model API services.
+categories:
+  - coding
+  - model
 aliases:
   - llama
+  - muse
+  - muse-code
+  - muse-spark
 allowDangerousDomainSuffix: []
 groups:
   - name: Core
     rules:
       domain:
         - ai.developer.meta.com
-        - ai.meta.com
-        - aidemos.meta.com
         - developer.meta.com
         - llama.developer.meta.com
       domainSuffix:
+        - ai.meta.com
+        - aidemos.meta.com
         - atmeta.com
         - llama.com
         - llamameta.net
@@ -22,3 +27,4 @@ groups:
         - metaaiusercontent.com
         - metaaivm.com
         - muse.ai
+        - vibes.ai

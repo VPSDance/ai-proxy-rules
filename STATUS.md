@@ -1,7 +1,7 @@
 # STATUS
 
-Last generated: 2026-12-01
-Providers: 102 · Total rules: 441
+Last generated: 2026-12-02
+Providers: 103 · Total rules: 448
 
 | Provider | ID | Scope | Categories | Aliases | Rules | Sources |
 |---|---|---|---|---|---:|---|
@@ -64,7 +64,7 @@ Providers: 102 · Total rules: 441
 | Lovart | `lovart` | global | media | - | 1 | _handwritten_ |
 | Luma AI | `luma-ai` | global | media | dream-machine | 1 | _handwritten_ |
 | Manus | `manus` | global | coding | - | 2 | v2fly, fetched 2026-12-01 |
-| Meta AI | `meta-ai` | global | - | llama | 12 | v2fly, fetched 2026-12-01 |
+| Meta AI | `meta-ai` | global | coding, model | llama, muse, muse-code, muse-spark | 13 | v2fly, fetched 2026-12-02; v2fly-meta-ai, fetched 2026-12-02 |
 | Midjourney | `midjourney` | global | media | - | 1 | _handwritten_ |
 | MiniMax | `minimax` | cn | model, media | hailuo | 4 | _handwritten_ |
 | Mistral AI | `mistral-ai` | global | model | le-chat | 1 | _handwritten_ |
@@ -104,6 +104,7 @@ Providers: 102 · Total rules: 441
 | xAI | `x-ai` | global | - | grok | 7 | v2fly, fetched 2026-12-01 |
 | Xiaomi AI | `xiaomi-ai` | cn | model | - | 3 | v2fly, fetched 2026-12-01 |
 | You.com | `you` | global | - | - | 1 | _handwritten_ |
+| Youdao AI | `youdao` | cn | model | netease-youdao, qanything | 6 | _handwritten_ |
 | YouMind | `youmind` | global | - | - | 3 | _handwritten_ |
 | Zed | `zed` | global | coding | - | 1 | _handwritten_ |
 | Zhipu AI | `zhipu-ai` | cn | model | glm, chatglm, bigmodel | 5 | _handwritten_ |

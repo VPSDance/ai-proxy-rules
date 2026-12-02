@@ -147,6 +147,21 @@ HOST-SUFFIX,lmarena.ai,global-model
 # LM Studio / Core
 HOST-SUFFIX,lmstudio.ai,global-model
 
+# Meta AI / Core
+HOST,ai.developer.meta.com,global-model
+HOST,developer.meta.com,global-model
+HOST,llama.developer.meta.com,global-model
+HOST-SUFFIX,ai.meta.com,global-model
+HOST-SUFFIX,aidemos.meta.com,global-model
+HOST-SUFFIX,atmeta.com,global-model
+HOST-SUFFIX,llama.com,global-model
+HOST-SUFFIX,llamameta.net,global-model
+HOST-SUFFIX,meta.ai,global-model
+HOST-SUFFIX,metaaiusercontent.com,global-model
+HOST-SUFFIX,metaaivm.com,global-model
+HOST-SUFFIX,muse.ai,global-model
+HOST-SUFFIX,vibes.ai,global-model
+
 # Mistral AI / Core
 HOST-SUFFIX,mistral.ai,global-model
 

@@ -4,21 +4,22 @@
     {
       "domain": [
         "ai.developer.meta.com",
-        "ai.meta.com",
-        "aidemos.meta.com",
         "developer.meta.com",
         "llama.developer.meta.com"
       ]
     },
     {
       "domain_suffix": [
+        "ai.meta.com",
+        "aidemos.meta.com",
         "atmeta.com",
         "llama.com",
         "llamameta.net",
         "meta.ai",
         "metaaiusercontent.com",
         "metaaivm.com",
-        "muse.ai"
+        "muse.ai",
+        "vibes.ai"
       ]
     }
   ]

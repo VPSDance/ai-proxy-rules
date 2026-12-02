@@ -61,7 +61,7 @@ rules:
 - Anthropic / Claude (`anthropic`) - `coding` `model`
 - Google AI / Gemini / AI Studio / NotebookLM / Antigravity (`google-ai`) - `coding` `model`
 - xAI / Grok (`x-ai`)
-- Meta AI / Llama (`meta-ai`)
+- Meta AI / Llama / Muse (`meta-ai`) - `coding` `model`
 - Mistral AI / Le Chat (`mistral-ai`) - `model`
 - Cohere (`cohere`) - `model`
 - LMArena (`lmarena`) - `model`
@@ -161,6 +161,7 @@ rules:
 - Alibaba Cloud Model Studio / Qwen / Qoder China (`alibaba-ai`): 阿里云百炼 / 通义千问 / Qoder 国内版 - `coding` `model`
 - ModelScope (`modelscope`): 魔搭社区 - `model`
 - Baidu Qianfan / ERNIE (`baidu-ai`): 百度千帆 / 文心一言 - `model`
+- Youdao AI / Token Plan / QAnything (`youdao`): 网易有道模型服务 / 知识库问答 - `model`
 - Tencent Hunyuan / Yuanbao / Yuanqi (`tencent-ai`): 腾讯混元 / 元宝 / 元器 - `model` `media`
 - Volcengine Ark / Doubao (`volcengine-ai`): 火山引擎方舟 / 豆包 - `model`
 - ByteDance AI (China) / Trae / Coze / MarsCode (`bytedance-ai-cn`): 字节跳动 / Trae / 扣子 / MarsCode - `coding`

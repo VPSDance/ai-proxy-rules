@@ -1,0 +1,11 @@
+# AI Proxy Rules - Youdao AI
+# NetEase Youdao Token Plan, model API and QAnything services.
+# https://github.com/VPSDance/ai-proxy-rules
+
+domain_set:
+  - "ai.youdao.com"
+  - "aicloud-fe.ydstatic.com"
+  - "openapi.youdao.com"
+  - "qanything.ai"
+  - "qanything.youdao.com"
+  - "tokenplan.youdao.com"

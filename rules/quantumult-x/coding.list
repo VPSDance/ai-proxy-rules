@@ -275,6 +275,21 @@ HOST-SUFFIX,lovable.dev,coding
 HOST-SUFFIX,manus.im,coding
 HOST-SUFFIX,manuscdn.com,coding
 
+# Meta AI / Core
+HOST,ai.developer.meta.com,coding
+HOST,developer.meta.com,coding
+HOST,llama.developer.meta.com,coding
+HOST-SUFFIX,ai.meta.com,coding
+HOST-SUFFIX,aidemos.meta.com,coding
+HOST-SUFFIX,atmeta.com,coding
+HOST-SUFFIX,llama.com,coding
+HOST-SUFFIX,llamameta.net,coding
+HOST-SUFFIX,meta.ai,coding
+HOST-SUFFIX,metaaiusercontent.com,coding
+HOST-SUFFIX,metaaivm.com,coding
+HOST-SUFFIX,muse.ai,coding
+HOST-SUFFIX,vibes.ai,coding
+
 # OpenAI / Core
 HOST-SUFFIX,ai.com,coding
 HOST-SUFFIX,chat.com,coding

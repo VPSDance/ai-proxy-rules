@@ -395,10 +395,10 @@ HOST-SUFFIX,manuscdn.com,all
 
 # Meta AI / Core
 HOST,ai.developer.meta.com,all
-HOST,ai.meta.com,all
-HOST,aidemos.meta.com,all
 HOST,developer.meta.com,all
 HOST,llama.developer.meta.com,all
+HOST-SUFFIX,ai.meta.com,all
+HOST-SUFFIX,aidemos.meta.com,all
 HOST-SUFFIX,atmeta.com,all
 HOST-SUFFIX,llama.com,all
 HOST-SUFFIX,llamameta.net,all
@@ -406,6 +406,7 @@ HOST-SUFFIX,meta.ai,all
 HOST-SUFFIX,metaaiusercontent.com,all
 HOST-SUFFIX,metaaivm.com,all
 HOST-SUFFIX,muse.ai,all
+HOST-SUFFIX,vibes.ai,all
 
 # Midjourney / Core
 HOST-SUFFIX,midjourney.com,all
@@ -598,6 +599,16 @@ HOST-SUFFIX,xiaomimimo.com,all
 
 # You.com / Core
 HOST-SUFFIX,you.com,all
+
+# Youdao AI / Core
+HOST,ai.youdao.com,all
+HOST,openapi.youdao.com,all
+HOST,qanything.ai,all
+HOST,qanything.youdao.com,all
+HOST,tokenplan.youdao.com,all
+
+# Youdao AI / Resources
+HOST,aicloud-fe.ydstatic.com,all
 
 # YouMind / Core
 HOST-SUFFIX,youmind.ai,all

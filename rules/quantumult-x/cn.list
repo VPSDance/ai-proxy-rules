@@ -90,6 +90,16 @@ HOST-SUFFIX,miaibox.com,cn
 HOST-SUFFIX,xiaoaiassist.com,cn
 HOST-SUFFIX,xiaomimimo.com,cn
 
+# Youdao AI / Core
+HOST,ai.youdao.com,cn
+HOST,openapi.youdao.com,cn
+HOST,qanything.ai,cn
+HOST,qanything.youdao.com,cn
+HOST,tokenplan.youdao.com,cn
+
+# Youdao AI / Resources
+HOST,aicloud-fe.ydstatic.com,cn
+
 # Zhipu AI / Core
 HOST-SUFFIX,bigmodel.cn,cn
 HOST-SUFFIX,chatglm.cn,cn

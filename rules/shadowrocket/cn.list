@@ -90,6 +90,16 @@ DOMAIN-SUFFIX,miaibox.com
 DOMAIN-SUFFIX,xiaoaiassist.com
 DOMAIN-SUFFIX,xiaomimimo.com
 
+# Youdao AI / Core
+DOMAIN,ai.youdao.com
+DOMAIN,openapi.youdao.com
+DOMAIN,qanything.ai
+DOMAIN,qanything.youdao.com
+DOMAIN,tokenplan.youdao.com
+
+# Youdao AI / Resources
+DOMAIN,aicloud-fe.ydstatic.com
+
 # Zhipu AI / Core
 DOMAIN-SUFFIX,bigmodel.cn
 DOMAIN-SUFFIX,chatglm.cn
