@@ -288,6 +288,8 @@ HOST-SUFFIX,host.livekit.cloud,global-coding
 HOST-SUFFIX,oaistatsig.com,global-coding
 HOST-SUFFIX,openai.com.cdn.cloudflare.net,global-coding
 HOST-SUFFIX,openai.org,global-coding
+HOST-SUFFIX,openaimerge.com,global-coding
+HOST-SUFFIX,searchgpt.com,global-coding
 HOST-SUFFIX,turn.livekit.cloud,global-coding
 
 # OpenCode / Core

@@ -70,6 +70,8 @@ groups:
         - observeit.net
         - openai.com.cdn.cloudflare.net
         - openai.org
+        - openaimerge.com
+        - searchgpt.com
         - segment.io
         - sentry.io
         - statsigapi.net
