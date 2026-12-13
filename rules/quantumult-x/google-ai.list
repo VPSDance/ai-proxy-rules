@@ -19,10 +19,15 @@ HOST-SUFFIX,notebooklm.google,google-ai
 HOST-SUFFIX,notebooklm.google.com,google-ai
 
 # Third-Party
+HOST,aicode.clients.google.com,google-ai
+HOST,aicode.clients6.google.com,google-ai
+HOST,alkalicore-pa.clients.google.com,google-ai
 HOST,alkalicore-pa.clients6.google.com,google-ai
+HOST,alkalimakersuite-pa.clients.google.com,google-ai
 HOST,alkalimakersuite-pa.clients6.google.com,google-ai
 HOST,antigravity-pa.googleapis.com,google-ai
 HOST,antigravity.googleapis.com,google-ai
+HOST,antigravity.static.usercontent.goog,google-ai
 HOST,appsgenaiserver-pa.clients.google.com,google-ai
 HOST,appsgenaiserver-pa.clients6.google.com,google-ai
 HOST,appsgenaiserver-pa.googleapis.com,google-ai
@@ -33,6 +38,7 @@ HOST,geminiweb-pa.clients.google.com,google-ai
 HOST,geminiweb-pa.clients6.google.com,google-ai
 HOST,notebooklm-pa.googleapis.com,google-ai
 HOST,notebooklm.googleapis.com,google-ai
+HOST,webchannel-alkalimakersuite-pa.clients.google.com,google-ai
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,google-ai
 HOST-SUFFIX,aicode.googleapis.com,google-ai
 HOST-SUFFIX,aida.googleapis.com,google-ai

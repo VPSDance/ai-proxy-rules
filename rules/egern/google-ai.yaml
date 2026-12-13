@@ -3,10 +3,15 @@
 # https://github.com/VPSDance/ai-proxy-rules
 
 domain_set:
+  - "aicode.clients.google.com"
+  - "aicode.clients6.google.com"
+  - "alkalicore-pa.clients.google.com"
   - "alkalicore-pa.clients6.google.com"
+  - "alkalimakersuite-pa.clients.google.com"
   - "alkalimakersuite-pa.clients6.google.com"
   - "antigravity-pa.googleapis.com"
   - "antigravity.googleapis.com"
+  - "antigravity.static.usercontent.goog"
   - "appsgenaiserver-pa.clients.google.com"
   - "appsgenaiserver-pa.clients6.google.com"
   - "appsgenaiserver-pa.googleapis.com"
@@ -17,6 +22,7 @@ domain_set:
   - "geminiweb-pa.clients6.google.com"
   - "notebooklm-pa.googleapis.com"
   - "notebooklm.googleapis.com"
+  - "webchannel-alkalimakersuite-pa.clients.google.com"
   - "webchannel-alkalimakersuite-pa.clients6.google.com"
 domain_suffix_set:
   - "ai.google.dev"

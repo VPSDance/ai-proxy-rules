@@ -179,10 +179,15 @@ HOST-SUFFIX,notebooklm.google,global-coding
 HOST-SUFFIX,notebooklm.google.com,global-coding
 
 # Google AI / Third-Party
+HOST,aicode.clients.google.com,global-coding
+HOST,aicode.clients6.google.com,global-coding
+HOST,alkalicore-pa.clients.google.com,global-coding
 HOST,alkalicore-pa.clients6.google.com,global-coding
+HOST,alkalimakersuite-pa.clients.google.com,global-coding
 HOST,alkalimakersuite-pa.clients6.google.com,global-coding
 HOST,antigravity-pa.googleapis.com,global-coding
 HOST,antigravity.googleapis.com,global-coding
+HOST,antigravity.static.usercontent.goog,global-coding
 HOST,appsgenaiserver-pa.clients.google.com,global-coding
 HOST,appsgenaiserver-pa.clients6.google.com,global-coding
 HOST,appsgenaiserver-pa.googleapis.com,global-coding
@@ -193,6 +198,7 @@ HOST,geminiweb-pa.clients.google.com,global-coding
 HOST,geminiweb-pa.clients6.google.com,global-coding
 HOST,notebooklm-pa.googleapis.com,global-coding
 HOST,notebooklm.googleapis.com,global-coding
+HOST,webchannel-alkalimakersuite-pa.clients.google.com,global-coding
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,global-coding
 HOST-SUFFIX,aicode.googleapis.com,global-coding
 HOST-SUFFIX,aida.googleapis.com,global-coding

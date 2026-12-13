@@ -5,13 +5,18 @@
 no_resolve: true
 domain_set:
   - "ai.developer.meta.com"
+  - "aicode.clients.google.com"
+  - "aicode.clients6.google.com"
+  - "alkalicore-pa.clients.google.com"
   - "alkalicore-pa.clients6.google.com"
+  - "alkalimakersuite-pa.clients.google.com"
   - "alkalimakersuite-pa.clients6.google.com"
   - "anthropic-com.ghost.io"
   - "anthropic.auth0.com"
   - "anthropic.com.cdn.cloudflare.net"
   - "antigravity-pa.googleapis.com"
   - "antigravity.googleapis.com"
+  - "antigravity.static.usercontent.goog"
   - "api.cloudflare.com"
   - "api.msn.com"
   - "api.statsig.com"
@@ -61,6 +66,7 @@ domain_set:
   - "static.cloudflareinsights.com"
   - "storage.googleapis.com"
   - "sydney.bing.com"
+  - "webchannel-alkalimakersuite-pa.clients.google.com"
   - "webchannel-alkalimakersuite-pa.clients6.google.com"
 domain_suffix_set:
   - "abtestvm-sg.bytedance.com"
