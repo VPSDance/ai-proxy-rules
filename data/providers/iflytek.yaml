@@ -1,0 +1,32 @@
+provider: iflytek
+name: iFLYTEK AI
+description: iFLYTEK Spark, Astron Agent, MaaS, Coding Plan and Token Plan services.
+scope: cn
+categories:
+  - coding
+  - model
+aliases:
+  - xinghuo
+  - xingchen
+  - astron
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domain:
+        - agent.xfyun.cn
+        - maas-api.cn-huabei-1.xf-yun.com
+        - maas-coding-api.cn-huabei-1.xf-yun.com
+        - maas-token-api-lac.xf-yun.com
+        - maas-token-api.cn-huabei-1.xf-yun.com
+        - maas.xfyun.cn
+        - spark-api-open.xf-yun.com
+        - spark-api.xf-yun.com
+        - spark-openapi-n.cn-huabei-1.xf-yun.com
+        - xingchen-api.xf-yun.com
+        - xinghuo.xfyun.cn
+  - name: Authentication
+    rules:
+      domain:
+        - console.xfyun.cn
+        - sso.xfyun.cn

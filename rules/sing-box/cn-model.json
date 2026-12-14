@@ -3,6 +3,7 @@
   "rules": [
     {
       "domain": [
+        "agent.xfyun.cn",
         "ai.youdao.com",
         "aicloud-fe.ydstatic.com",
         "api.hunyuan.cloud.tencent.com",
@@ -10,15 +11,27 @@
         "api.minimaxi.com",
         "ark.cn-beijing.volces.com",
         "bailian.console.aliyun.com",
+        "console.xfyun.cn",
         "dashscope.aliyuncs.com",
         "ernie.baidu.com",
         "hunyuan.tencentcloudapi.com",
+        "maas-api.cn-huabei-1.xf-yun.com",
+        "maas-coding-api.cn-huabei-1.xf-yun.com",
+        "maas-token-api-lac.xf-yun.com",
+        "maas-token-api.cn-huabei-1.xf-yun.com",
+        "maas.xfyun.cn",
         "openapi.youdao.com",
         "qanything.ai",
         "qanything.youdao.com",
         "qianfan.baidubce.com",
         "qodercn-jb.oss-cn-hangzhou.aliyuncs.com",
+        "spark-api-open.xf-yun.com",
+        "spark-api.xf-yun.com",
+        "spark-openapi-n.cn-huabei-1.xf-yun.com",
+        "sso.xfyun.cn",
         "tokenplan.youdao.com",
+        "xingchen-api.xf-yun.com",
+        "xinghuo.xfyun.cn",
         "yiyan.baidu.com"
       ]
     },

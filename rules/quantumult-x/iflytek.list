@@ -1,0 +1,20 @@
+# AI Proxy Rules - iFLYTEK AI
+# iFLYTEK Spark, Astron Agent, MaaS, Coding Plan and Token Plan services.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST,agent.xfyun.cn,iflytek
+HOST,maas-api.cn-huabei-1.xf-yun.com,iflytek
+HOST,maas-coding-api.cn-huabei-1.xf-yun.com,iflytek
+HOST,maas-token-api-lac.xf-yun.com,iflytek
+HOST,maas-token-api.cn-huabei-1.xf-yun.com,iflytek
+HOST,maas.xfyun.cn,iflytek
+HOST,spark-api-open.xf-yun.com,iflytek
+HOST,spark-api.xf-yun.com,iflytek
+HOST,spark-openapi-n.cn-huabei-1.xf-yun.com,iflytek
+HOST,xingchen-api.xf-yun.com,iflytek
+HOST,xinghuo.xfyun.cn,iflytek
+
+# Authentication
+HOST,console.xfyun.cn,iflytek
+HOST,sso.xfyun.cn,iflytek

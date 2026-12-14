@@ -1,7 +1,7 @@
 # STATUS
 
-Last generated: 2026-12-13
-Providers: 103 · Total rules: 456
+Last generated: 2026-12-14
+Providers: 104 · Total rules: 469
 
 | Provider | ID | Scope | Categories | Aliases | Rules | Sources |
 |---|---|---|---|---|---:|---|
@@ -51,6 +51,7 @@ Providers: 103 · Total rules: 456
 | HeyGen | `heygen` | global | media | - | 1 | _handwritten_ |
 | Hugging Face | `huggingface` | global | model | hugging-face | 3 | v2fly, fetched 2026-12-13 |
 | Ideogram | `ideogram` | global | media | - | 1 | _handwritten_ |
+| iFLYTEK AI | `iflytek` | cn | coding, model | xinghuo, xingchen, astron | 13 | _handwritten_ |
 | Inflection / Pi | `inflection` | global | - | pi | 2 | _handwritten_ |
 | Jasper | `jasper` | global | - | - | 1 | _handwritten_ |
 | JetBrains AI | `jetbrains-ai` | global | coding | grazie, junie | 3 | v2fly, fetched 2026-12-13 |

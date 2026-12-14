@@ -24,6 +24,23 @@ HOST,yiyan.baidu.com,cn-model
 HOST-SUFFIX,deepseek.com,cn-model
 HOST-SUFFIX,deepseeksvc.com,cn-model
 
+# iFLYTEK AI / Core
+HOST,agent.xfyun.cn,cn-model
+HOST,maas-api.cn-huabei-1.xf-yun.com,cn-model
+HOST,maas-coding-api.cn-huabei-1.xf-yun.com,cn-model
+HOST,maas-token-api-lac.xf-yun.com,cn-model
+HOST,maas-token-api.cn-huabei-1.xf-yun.com,cn-model
+HOST,maas.xfyun.cn,cn-model
+HOST,spark-api-open.xf-yun.com,cn-model
+HOST,spark-api.xf-yun.com,cn-model
+HOST,spark-openapi-n.cn-huabei-1.xf-yun.com,cn-model
+HOST,xingchen-api.xf-yun.com,cn-model
+HOST,xinghuo.xfyun.cn,cn-model
+
+# iFLYTEK AI / Authentication
+HOST,console.xfyun.cn,cn-model
+HOST,sso.xfyun.cn,cn-model
+
 # MiniMax / Core
 HOST,api.minimax.io,cn-model
 HOST,api.minimaxi.com,cn-model

@@ -162,6 +162,7 @@ rules:
 - ModelScope (`modelscope`): 魔搭社区 - `model`
 - Baidu Qianfan / ERNIE (`baidu-ai`): 百度千帆 / 文心一言 - `model`
 - Youdao AI / Token Plan / QAnything (`youdao`): 网易有道模型服务 / 知识库问答 - `model`
+- iFLYTEK Spark / Astron (`iflytek`): 讯飞星火 / 星辰 - `coding` `model`
 - Tencent Hunyuan / Yuanbao / Yuanqi (`tencent-ai`): 腾讯混元 / 元宝 / 元器 - `model` `media`
 - Volcengine Ark / Doubao (`volcengine-ai`): 火山引擎方舟 / 豆包 - `model`
 - ByteDance AI (China) / Trae / Coze / MarsCode (`bytedance-ai-cn`): 字节跳动 / Trae / 扣子 / MarsCode - `coding`

@@ -3,6 +3,7 @@
   "rules": [
     {
       "domain": [
+        "agent.xfyun.cn",
         "ai.developer.meta.com",
         "ai.youdao.com",
         "aicloud-fe.ydstatic.com",
@@ -33,6 +34,7 @@
         "cdn.usefathom.com",
         "cloudaicompanion.googleapis.com",
         "cloudcode-pa.googleapis.com",
+        "console.xfyun.cn",
         "daily-cloudcode-pa.googleapis.com",
         "dashscope.aliyuncs.com",
         "developer.meta.com",
@@ -41,6 +43,11 @@
         "geminiweb-pa.clients6.google.com",
         "hunyuan.tencentcloudapi.com",
         "llama.developer.meta.com",
+        "maas-api.cn-huabei-1.xf-yun.com",
+        "maas-coding-api.cn-huabei-1.xf-yun.com",
+        "maas-token-api-lac.xf-yun.com",
+        "maas-token-api.cn-huabei-1.xf-yun.com",
+        "maas.xfyun.cn",
         "notebooklm-pa.googleapis.com",
         "notebooklm.googleapis.com",
         "openai-api.arkoselabs.com",
@@ -54,11 +61,17 @@
         "qianfan.baidubce.com",
         "qodercn-jb.oss-cn-hangzhou.aliyuncs.com",
         "servd-anthropic-website.b-cdn.net",
+        "spark-api-open.xf-yun.com",
+        "spark-api.xf-yun.com",
+        "spark-openapi-n.cn-huabei-1.xf-yun.com",
+        "sso.xfyun.cn",
         "static.cloudflareinsights.com",
         "storage.googleapis.com",
         "tokenplan.youdao.com",
         "webchannel-alkalimakersuite-pa.clients.google.com",
         "webchannel-alkalimakersuite-pa.clients6.google.com",
+        "xingchen-api.xf-yun.com",
+        "xinghuo.xfyun.cn",
         "yiyan.baidu.com"
       ]
     },

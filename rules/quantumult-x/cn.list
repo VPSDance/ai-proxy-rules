@@ -47,6 +47,23 @@ HOST-SUFFIX,yoma.cn,cn
 HOST-SUFFIX,deepseek.com,cn
 HOST-SUFFIX,deepseeksvc.com,cn
 
+# iFLYTEK AI / Core
+HOST,agent.xfyun.cn,cn
+HOST,maas-api.cn-huabei-1.xf-yun.com,cn
+HOST,maas-coding-api.cn-huabei-1.xf-yun.com,cn
+HOST,maas-token-api-lac.xf-yun.com,cn
+HOST,maas-token-api.cn-huabei-1.xf-yun.com,cn
+HOST,maas.xfyun.cn,cn
+HOST,spark-api-open.xf-yun.com,cn
+HOST,spark-api.xf-yun.com,cn
+HOST,spark-openapi-n.cn-huabei-1.xf-yun.com,cn
+HOST,xingchen-api.xf-yun.com,cn
+HOST,xinghuo.xfyun.cn,cn
+
+# iFLYTEK AI / Authentication
+HOST,console.xfyun.cn,cn
+HOST,sso.xfyun.cn,cn
+
 # MiniMax / Core
 HOST,api.minimax.io,cn
 HOST,api.minimaxi.com,cn

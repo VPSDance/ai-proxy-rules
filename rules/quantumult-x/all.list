@@ -355,6 +355,23 @@ HOST-SUFFIX,huggingface.co,all
 # Ideogram / Core
 HOST-SUFFIX,ideogram.ai,all
 
+# iFLYTEK AI / Core
+HOST,agent.xfyun.cn,all
+HOST,maas-api.cn-huabei-1.xf-yun.com,all
+HOST,maas-coding-api.cn-huabei-1.xf-yun.com,all
+HOST,maas-token-api-lac.xf-yun.com,all
+HOST,maas-token-api.cn-huabei-1.xf-yun.com,all
+HOST,maas.xfyun.cn,all
+HOST,spark-api-open.xf-yun.com,all
+HOST,spark-api.xf-yun.com,all
+HOST,spark-openapi-n.cn-huabei-1.xf-yun.com,all
+HOST,xingchen-api.xf-yun.com,all
+HOST,xinghuo.xfyun.cn,all
+
+# iFLYTEK AI / Authentication
+HOST,console.xfyun.cn,all
+HOST,sso.xfyun.cn,all
+
 # Inflection / Pi / Core
 HOST-SUFFIX,inflection.ai,all
 HOST-SUFFIX,pi.ai,all

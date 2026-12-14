@@ -37,3 +37,20 @@ HOST-SUFFIX,trae.cn,cn-coding
 HOST-SUFFIX,trae.com.cn,cn-coding
 HOST-SUFFIX,trae.guru,cn-coding
 HOST-SUFFIX,yoma.cn,cn-coding
+
+# iFLYTEK AI / Core
+HOST,agent.xfyun.cn,cn-coding
+HOST,maas-api.cn-huabei-1.xf-yun.com,cn-coding
+HOST,maas-coding-api.cn-huabei-1.xf-yun.com,cn-coding
+HOST,maas-token-api-lac.xf-yun.com,cn-coding
+HOST,maas-token-api.cn-huabei-1.xf-yun.com,cn-coding
+HOST,maas.xfyun.cn,cn-coding
+HOST,spark-api-open.xf-yun.com,cn-coding
+HOST,spark-api.xf-yun.com,cn-coding
+HOST,spark-openapi-n.cn-huabei-1.xf-yun.com,cn-coding
+HOST,xingchen-api.xf-yun.com,cn-coding
+HOST,xinghuo.xfyun.cn,cn-coding
+
+# iFLYTEK AI / Authentication
+HOST,console.xfyun.cn,cn-coding
+HOST,sso.xfyun.cn,cn-coding

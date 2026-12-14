@@ -259,6 +259,23 @@ HOST-SUFFIX,proactivebackend-pa.googleapis.com,coding
 HOST-SUFFIX,robinfrontend-pa.googleapis.com,coding
 HOST-SUFFIX,stitch.withgoogle.com,coding
 
+# iFLYTEK AI / Core
+HOST,agent.xfyun.cn,coding
+HOST,maas-api.cn-huabei-1.xf-yun.com,coding
+HOST,maas-coding-api.cn-huabei-1.xf-yun.com,coding
+HOST,maas-token-api-lac.xf-yun.com,coding
+HOST,maas-token-api.cn-huabei-1.xf-yun.com,coding
+HOST,maas.xfyun.cn,coding
+HOST,spark-api-open.xf-yun.com,coding
+HOST,spark-api.xf-yun.com,coding
+HOST,spark-openapi-n.cn-huabei-1.xf-yun.com,coding
+HOST,xingchen-api.xf-yun.com,coding
+HOST,xinghuo.xfyun.cn,coding
+
+# iFLYTEK AI / Authentication
+HOST,console.xfyun.cn,coding
+HOST,sso.xfyun.cn,coding
+
 # JetBrains AI / Core
 HOST-SUFFIX,grazie.ai,coding
 HOST-SUFFIX,grazie.aws.intellij.net,coding

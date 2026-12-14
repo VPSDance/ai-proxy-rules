@@ -1,0 +1,41 @@
+provider: iflytek
+name: iFLYTEK AI
+description: iFLYTEK Spark, Astron Agent, MaaS, Coding Plan and Token Plan services.
+scope: cn
+categories:
+  - coding
+  - model
+aliases:
+  - xinghuo
+  - xingchen
+  - astron
+groups:
+  - name: Core
+    include:
+      domain:
+        # Spark assistant: https://xinghuo.xfyun.cn/
+        - xinghuo.xfyun.cn
+        # Spark HTTP API: https://www.xfyun.cn/doc/spark/X1http.html
+        - spark-api-open.xf-yun.com
+        # Spark WebSocket APIs: https://www.xfyun.cn/doc/spark/Web.html
+        - spark-api.xf-yun.com
+        - spark-openapi-n.cn-huabei-1.xf-yun.com
+        # Astron Agent and MaaS platform entry points.
+        - agent.xfyun.cn
+        - maas.xfyun.cn
+        # Workflow execution: https://www.xfyun.cn/doc/spark/workflow.html
+        - xingchen-api.xf-yun.com
+        # MaaS model inference; use the endpoint shown in the platform console.
+        - maas-api.cn-huabei-1.xf-yun.com
+        # https://www.xfyun.cn/doc/spark/CodingPlan.html
+        - maas-coding-api.cn-huabei-1.xf-yun.com
+        # https://www.xfyun.cn/doc/spark/TokenPlan.html
+        - maas-token-api.cn-huabei-1.xf-yun.com
+        # International Token Plan: https://global.xfyun.cn/products/tokenplan
+        - maas-token-api-lac.xf-yun.com
+  - name: Authentication
+    include:
+      domain:
+        # Shared platform console and SSO; exact hosts avoid unrelated iFLYTEK services.
+        - console.xfyun.cn
+        - sso.xfyun.cn
