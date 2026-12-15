@@ -46,6 +46,7 @@ HOST-SUFFIX,aisandbox-pa.googleapis.com,google-ai
 HOST-SUFFIX,antigravity-unleash.goog,google-ai
 HOST-SUFFIX,flow.google,google-ai
 HOST-SUFFIX,flow.google.com,google-ai
+HOST-SUFFIX,g.ai,google-ai
 HOST-SUFFIX,geller-pa.googleapis.com,google-ai
 HOST-SUFFIX,gemini.gstatic.com,google-ai
 HOST-SUFFIX,gemma.ai,google-ai

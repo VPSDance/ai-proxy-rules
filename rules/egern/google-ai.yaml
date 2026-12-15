@@ -39,6 +39,7 @@ domain_suffix_set:
   - "deepmind.google"
   - "flow.google"
   - "flow.google.com"
+  - "g.ai"
   - "geller-pa.googleapis.com"
   - "gemini.google"
   - "gemini.google.com"

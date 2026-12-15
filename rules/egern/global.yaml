@@ -176,6 +176,7 @@ domain_suffix_set:
   - "fireworks.ai"
   - "flow.google"
   - "flow.google.com"
+  - "g.ai"
   - "gamma.app"
   - "geller-pa.googleapis.com"
   - "gemini.google"

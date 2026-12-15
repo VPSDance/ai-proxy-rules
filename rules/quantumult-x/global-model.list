@@ -119,6 +119,7 @@ HOST-SUFFIX,aisandbox-pa.googleapis.com,global-model
 HOST-SUFFIX,antigravity-unleash.goog,global-model
 HOST-SUFFIX,flow.google,global-model
 HOST-SUFFIX,flow.google.com,global-model
+HOST-SUFFIX,g.ai,global-model
 HOST-SUFFIX,geller-pa.googleapis.com,global-model
 HOST-SUFFIX,gemini.gstatic.com,global-model
 HOST-SUFFIX,gemma.ai,global-model
