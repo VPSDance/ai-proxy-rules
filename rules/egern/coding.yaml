@@ -244,6 +244,7 @@ domain_suffix_set:
   - "openai.org"
   - "openaiapi-site.azureedge.net"
   - "openaicom.imgix.net"
+  - "openaifoundation.org"
   - "openaimerge.com"
   - "opencode.ai"
   - "proactivebackend-pa.googleapis.com"

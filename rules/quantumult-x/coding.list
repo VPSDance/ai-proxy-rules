@@ -348,6 +348,7 @@ HOST-SUFFIX,host.livekit.cloud,coding
 HOST-SUFFIX,oaistatsig.com,coding
 HOST-SUFFIX,openai.com.cdn.cloudflare.net,coding
 HOST-SUFFIX,openai.org,coding
+HOST-SUFFIX,openaifoundation.org,coding
 HOST-SUFFIX,openaimerge.com,coding
 HOST-SUFFIX,searchgpt.com,coding
 HOST-SUFFIX,turn.livekit.cloud,coding

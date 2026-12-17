@@ -202,6 +202,7 @@ domain_suffix_set:
   - "openai.org"
   - "openaiapi-site.azureedge.net"
   - "openaicom.imgix.net"
+  - "openaifoundation.org"
   - "openaimerge.com"
   - "openrouter.ai"
   - "ppio.cn"
