@@ -1,0 +1,41 @@
+# AI Proxy Rules - Copilot
+# GitHub Copilot and Microsoft Copilot services.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+DOMAIN,copilot-reports.github.com
+DOMAIN,copilot-telemetry.githubusercontent.com
+DOMAIN,location.microsoft.com
+DOMAIN,odc.officeapps.live.com
+DOMAIN,sydney.bing.com
+DOMAIN-SUFFIX,copilot.cloud.microsoft
+DOMAIN-SUFFIX,copilot.com
+DOMAIN-SUFFIX,copilot.microsoft.com
+DOMAIN-SUFFIX,githubcopilot.com
+
+# Realtime
+DOMAIN,production-copilot-host-austriaeast.webpubsub.azure.com
+DOMAIN,production-copilot-host-centralus-02.webpubsub.azure.com
+DOMAIN,production-copilot-host-centralus.webpubsub.azure.com
+DOMAIN,production-copilot-host-eastasia.webpubsub.azure.com
+DOMAIN,production-copilot-host-westus.webpubsub.azure.com
+DOMAIN,production-copilot-host-westus3.webpubsub.azure.com
+DOMAIN,production-copilot-host.webpubsub.azure.com
+
+# Third-Party
+DOMAIN,api.msn.com
+DOMAIN,assets.msn.com
+DOMAIN,bing-shopping.microsoft-falcon.io
+DOMAIN,challenges.cloudflare.com
+DOMAIN,copilot-proxy.githubusercontent.com
+DOMAIN,copilot-telemetry-service.githubusercontent.com
+DOMAIN,copilot-workspace.githubnext.com
+DOMAIN,copilotprodattachments.blob.core.windows.net
+DOMAIN,default.exp-tas.com
+DOMAIN,edgeservices.bing.com
+DOMAIN,gateway.bingviz.microsoft.net
+DOMAIN,gateway.bingviz.microsoftapp.net
+DOMAIN,origin-tracker.githubusercontent.com
+
+# Discovered
+DOMAIN-SUFFIX,copilot-stg.com

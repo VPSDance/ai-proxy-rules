@@ -4,7 +4,7 @@
 [![providers](https://img.shields.io/github/directory-file-count/VPSDance/ai-proxy-rules/data/sources?type=file&extension=yaml&label=providers)](./STATUS.md)
 [![last update](https://img.shields.io/github/last-commit/VPSDance/ai-proxy-rules/main?label=last%20update)](https://github.com/VPSDance/ai-proxy-rules/commits/main)
 
-AI 服务分流规则集，每日自动更新。整合多源规则，自动比对补漏，结合官方文档纠错。可按地区、用途或单个服务订阅，适配 Clash / Mihomo、sing-box、Surge、Shadowrocket、Loon、Stash、Quantumult X 和 Egern。
+AI 服务分流规则集，每日自动更新。整合多源规则，自动比对补漏，结合官方文档纠错。可按地区、用途或单个服务订阅，适配 Clash / Mihomo、sing-box、Surge、Surfboard、Shadowrocket、Loon、Stash、Quantumult X 和 Egern。
 
 ## 规则订阅
 
@@ -15,6 +15,7 @@ AI 服务分流规则集，每日自动更新。整合多源规则，自动比�
 | Clash / Mihomo | [global.yaml](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/clash/global.yaml) | [cn.yaml](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/clash/cn.yaml) | [all.yaml](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/clash/all.yaml) |
 | sing-box | [global.json](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/sing-box/global.json) | [cn.json](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/sing-box/cn.json) | [all.json](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/sing-box/all.json) |
 | Surge | [global.list](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/surge/global.list) | [cn.list](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/surge/cn.list) | [all.list](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/surge/all.list) |
+| Surfboard | [global.list](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/surfboard/global.list) | [cn.list](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/surfboard/cn.list) | [all.list](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/surfboard/all.list) |
 | Shadowrocket | [global.list](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/shadowrocket/global.list) | [cn.list](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/shadowrocket/cn.list) | [all.list](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/shadowrocket/all.list) |
 | Loon | [global.list](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/loon/global.list) | [cn.list](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/loon/cn.list) | [all.list](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/loon/all.list) |
 | Stash | [global.list](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/stash/global.list) | [cn.list](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/stash/cn.list) | [all.list](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/stash/all.list) |

@@ -1,0 +1,35 @@
+# AI Proxy Rules - China AI Media Tools
+# Aggregated cn media AI provider rules.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Kling AI / Core
+DOMAIN-SUFFIX,kechuangai.com
+DOMAIN-SUFFIX,kling-ai.com
+DOMAIN-SUFFIX,kling.ai
+DOMAIN-SUFFIX,klingai.com
+
+# LiblibAI / LibTV / Core
+DOMAIN-SUFFIX,liblib.art
+DOMAIN-SUFFIX,liblib.tv
+DOMAIN-SUFFIX,libtv.com
+
+# LiblibAI / LibTV / Resources
+DOMAIN,liblibai-online.liblib.cloud
+DOMAIN,liblibai-web-static.liblib.cloud
+
+# MiniMax / Core
+DOMAIN,filecdn.minimax.chat
+DOMAIN-SUFFIX,hailuoai.com
+DOMAIN-SUFFIX,minimax.cn
+DOMAIN-SUFFIX,minimax.io
+DOMAIN-SUFFIX,minimaxi.com
+DOMAIN-SUFFIX,xingyeai.com
+
+# Tencent AI / Core
+DOMAIN,api.hunyuan.cloud.tencent.com
+DOMAIN,hunyuan.tencentcloudapi.com
+DOMAIN,tokenhub-intl.tencentmaas.com
+DOMAIN,tokenhub.tencentmaas.com
+DOMAIN-SUFFIX,hunyuan.tencent.com
+DOMAIN-SUFFIX,yuanbao.tencent.com
+DOMAIN-SUFFIX,yuanqi.tencent.com

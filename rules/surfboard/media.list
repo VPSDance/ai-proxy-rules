@@ -1,0 +1,104 @@
+# AI Proxy Rules - AI Media Tools
+# Aggregated media AI provider rules.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Adobe Firefly / Core
+DOMAIN-SUFFIX,firefly.adobe.com
+DOMAIN-SUFFIX,firefly.adobe.io
+
+# Black Forest Labs / Core
+DOMAIN-SUFFIX,bfl.ai
+
+# Civitai / Core
+DOMAIN-SUFFIX,civitai.com
+
+# ClipDrop / Core
+DOMAIN-SUFFIX,clipdrop.co
+
+# ComfyUI / Core
+DOMAIN-SUFFIX,comfy.org
+DOMAIN-SUFFIX,comfyregistry.org
+
+# Descript / Core
+DOMAIN-SUFFIX,descript.com
+
+# ElevenLabs / Core
+DOMAIN-SUFFIX,elevenlabs.com
+DOMAIN-SUFFIX,elevenlabs.io
+DOMAIN-SUFFIX,elevenlabsusercontent.com
+
+# HeyGen / Core
+DOMAIN-SUFFIX,heygen.com
+
+# Ideogram / Core
+DOMAIN-SUFFIX,ideogram.ai
+
+# Kling AI / Core
+DOMAIN-SUFFIX,kechuangai.com
+DOMAIN-SUFFIX,kling-ai.com
+DOMAIN-SUFFIX,kling.ai
+DOMAIN-SUFFIX,klingai.com
+
+# Leonardo AI / Core
+DOMAIN-SUFFIX,leonardo.ai
+
+# LiblibAI / LibTV / Core
+DOMAIN-SUFFIX,liblib.art
+DOMAIN-SUFFIX,liblib.tv
+DOMAIN-SUFFIX,libtv.com
+
+# LiblibAI / LibTV / Resources
+DOMAIN,liblibai-online.liblib.cloud
+DOMAIN,liblibai-web-static.liblib.cloud
+
+# Lovart / Core
+DOMAIN-SUFFIX,lovart.ai
+
+# Luma AI / Core
+DOMAIN-SUFFIX,lumalabs.ai
+
+# Midjourney / Core
+DOMAIN-SUFFIX,midjourney.com
+
+# MiniMax / Core
+DOMAIN,filecdn.minimax.chat
+DOMAIN-SUFFIX,hailuoai.com
+DOMAIN-SUFFIX,minimax.cn
+DOMAIN-SUFFIX,minimax.io
+DOMAIN-SUFFIX,minimaxi.com
+DOMAIN-SUFFIX,xingyeai.com
+
+# OpenArt / Core
+DOMAIN-SUFFIX,openart.ai
+
+# Pika / Core
+DOMAIN-SUFFIX,pika.art
+
+# Recraft / Core
+DOMAIN-SUFFIX,recraft.ai
+
+# Runway / Core
+DOMAIN-SUFFIX,runway.com
+DOMAIN-SUFFIX,runwayml.com
+
+# Stability AI / Core
+DOMAIN-SUFFIX,stability.ai
+
+# Suno / Core
+DOMAIN-SUFFIX,suno.ai
+DOMAIN-SUFFIX,suno.com
+
+# Synthesia / Core
+DOMAIN-SUFFIX,synthesia.io
+
+# Tencent AI / Core
+DOMAIN,api.hunyuan.cloud.tencent.com
+DOMAIN,hunyuan.tencentcloudapi.com
+DOMAIN,tokenhub-intl.tencentmaas.com
+DOMAIN,tokenhub.tencentmaas.com
+DOMAIN-SUFFIX,hunyuan.tencent.com
+DOMAIN-SUFFIX,yuanbao.tencent.com
+DOMAIN-SUFFIX,yuanqi.tencent.com
+
+# Udio / Core
+DOMAIN-SUFFIX,udio.com

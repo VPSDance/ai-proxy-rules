@@ -1,0 +1,7 @@
+# AI Proxy Rules - LMArena
+# Arena (formerly LMArena) model evaluation and chat services.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+DOMAIN-SUFFIX,arena.ai
+DOMAIN-SUFFIX,lmarena.ai

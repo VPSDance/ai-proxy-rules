@@ -1,5 +1,6 @@
 export const formats = [
   "surge",
+  "surfboard",
   "clash",
   "sing-box",
   "quantumult-x",

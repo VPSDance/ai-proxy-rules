@@ -1,0 +1,10 @@
+# AI Proxy Rules - Devin
+# Cognition Devin and DeepWiki code intelligence services.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+DOMAIN-SUFFIX,deepwiki.com
+DOMAIN-SUFFIX,devin.ai
+
+# Discovered
+DOMAIN-SUFFIX,deepwiki.org

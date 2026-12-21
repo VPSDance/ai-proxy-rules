@@ -5,10 +5,14 @@ const REPO_URL = "https://github.com/VPSDance/ai-proxy-rules";
 export function render(format: Format, target: RenderTarget): RenderedFile {
   switch (format) {
     case "surge":
+    case "surfboard":
+    case "loon":
+    case "shadowrocket":
+    case "stash":
       return {
         format,
         extension: "list",
-        content: renderSurge(target)
+        content: renderClassicalList(target, format)
       };
     case "clash":
       return {
@@ -28,24 +32,6 @@ export function render(format: Format, target: RenderTarget): RenderedFile {
         extension: "list",
         content: renderQuantumultX(target)
       };
-    case "loon":
-      return {
-        format,
-        extension: "list",
-        content: renderLoon(target)
-      };
-    case "shadowrocket":
-      return {
-        format,
-        extension: "list",
-        content: renderShadowrocket(target)
-      };
-    case "stash":
-      return {
-        format,
-        extension: "list",
-        content: renderStash(target)
-      };
     case "egern":
       return {
         format,
@@ -55,17 +41,21 @@ export function render(format: Format, target: RenderTarget): RenderedFile {
   }
 }
 
-function renderSurge(target: RenderTarget): string {
+function renderClassicalList(target: RenderTarget, format: Format): string {
+  // Surfboard RULE-SET uses bare CIDRs and Android package names, not desktop processes.
+  // https://getsurfboard.com/docs/profile-format/rule/ruleset/
+  const surfboard = format === "surfboard";
+  const ipOptions = surfboard ? "" : ",no-resolve";
   return withHeader(
     target,
     renderGroupedLines(target, (rules) => [
       ...rules.domain.map((value) => `DOMAIN,${value}`),
       ...rules.domainSuffix.map((value) => `DOMAIN-SUFFIX,${value}`),
       ...rules.domainKeyword.map((value) => `DOMAIN-KEYWORD,${value}`),
-      ...rules.processName.map((value) => `PROCESS-NAME,${value}`),
-      ...rules.ipCidr.map((value) => `IP-CIDR,${value},no-resolve`),
-      ...rules.ipCidr6.map((value) => `IP-CIDR6,${value},no-resolve`),
-      ...rules.asn.map((value) => `IP-ASN,${value},no-resolve`)
+      ...(surfboard ? [] : rules.processName.map((value) => `PROCESS-NAME,${value}`)),
+      ...rules.ipCidr.map((value) => `IP-CIDR,${value}${ipOptions}`),
+      ...rules.ipCidr6.map((value) => `IP-CIDR6,${value}${ipOptions}`),
+      ...(surfboard ? [] : rules.asn.map((value) => `IP-ASN,${value},no-resolve`))
     ])
   );
 }
@@ -118,51 +108,6 @@ function renderQuantumultX(target: RenderTarget): string {
       ...rules.ipCidr.map((value) => `IP-CIDR,${value},${target.id},no-resolve`),
       ...rules.ipCidr6.map((value) => `IP6-CIDR,${value},${target.id},no-resolve`),
       ...rules.asn.map((value) => `IP-ASN,${value},${target.id},no-resolve`)
-    ])
-  );
-}
-
-function renderLoon(target: RenderTarget): string {
-  return withHeader(
-    target,
-    renderGroupedLines(target, (rules) => [
-      ...rules.domain.map((value) => `DOMAIN,${value}`),
-      ...rules.domainSuffix.map((value) => `DOMAIN-SUFFIX,${value}`),
-      ...rules.domainKeyword.map((value) => `DOMAIN-KEYWORD,${value}`),
-      ...rules.processName.map((value) => `PROCESS-NAME,${value}`),
-      ...rules.ipCidr.map((value) => `IP-CIDR,${value},no-resolve`),
-      ...rules.ipCidr6.map((value) => `IP-CIDR6,${value},no-resolve`),
-      ...rules.asn.map((value) => `IP-ASN,${value},no-resolve`)
-    ])
-  );
-}
-
-function renderShadowrocket(target: RenderTarget): string {
-  return withHeader(
-    target,
-    renderGroupedLines(target, (rules) => [
-      ...rules.domain.map((value) => `DOMAIN,${value}`),
-      ...rules.domainSuffix.map((value) => `DOMAIN-SUFFIX,${value}`),
-      ...rules.domainKeyword.map((value) => `DOMAIN-KEYWORD,${value}`),
-      ...rules.processName.map((value) => `PROCESS-NAME,${value}`),
-      ...rules.ipCidr.map((value) => `IP-CIDR,${value},no-resolve`),
-      ...rules.ipCidr6.map((value) => `IP-CIDR6,${value},no-resolve`),
-      ...rules.asn.map((value) => `IP-ASN,${value},no-resolve`)
-    ])
-  );
-}
-
-function renderStash(target: RenderTarget): string {
-  return withHeader(
-    target,
-    renderGroupedLines(target, (rules) => [
-      ...rules.domain.map((value) => `DOMAIN,${value}`),
-      ...rules.domainSuffix.map((value) => `DOMAIN-SUFFIX,${value}`),
-      ...rules.domainKeyword.map((value) => `DOMAIN-KEYWORD,${value}`),
-      ...rules.processName.map((value) => `PROCESS-NAME,${value}`),
-      ...rules.ipCidr.map((value) => `IP-CIDR,${value},no-resolve`),
-      ...rules.ipCidr6.map((value) => `IP-CIDR6,${value},no-resolve`),
-      ...rules.asn.map((value) => `IP-ASN,${value},no-resolve`)
     ])
   );
 }

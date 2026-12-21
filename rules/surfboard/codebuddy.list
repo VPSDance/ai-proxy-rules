@@ -1,0 +1,12 @@
+# AI Proxy Rules - CodeBuddy / WorkBuddy
+# Tencent CodeBuddy and WorkBuddy coding and office agents.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+DOMAIN-SUFFIX,codebuddy.ai
+DOMAIN-SUFFIX,codebuddy.cn
+DOMAIN-SUFFIX,workbuddy.ai
+DOMAIN-SUFFIX,workbuddy.cn
+
+# Discovered
+DOMAIN-SUFFIX,workbuddy.host

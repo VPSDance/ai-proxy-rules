@@ -1,0 +1,139 @@
+# AI Proxy Rules - China AI Model Services
+# Aggregated cn model AI provider rules.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Alibaba AI / Core
+DOMAIN,bailian.console.aliyun.com
+DOMAIN,dashscope-intl.aliyuncs.com
+DOMAIN,dashscope.aliyuncs.com
+DOMAIN,qodercn-jb.oss-cn-hangzhou.aliyuncs.com
+DOMAIN,token-plan.ap-southeast-1.maas.aliyuncs.com
+DOMAIN,token-plan.cn-beijing.maas.aliyuncs.com
+DOMAIN,token-plan.maas.qianwenaiapi.com
+DOMAIN,token-plan.maas.qwencloudapi.com
+DOMAIN-SUFFIX,qianwen.aliyun.com
+DOMAIN-SUFFIX,qianwen.com
+DOMAIN-SUFFIX,qianwenai.com
+DOMAIN-SUFFIX,qoder.cn
+DOMAIN-SUFFIX,qoder.com.cn
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwen.com
+DOMAIN-SUFFIX,qwenlm.ai
+DOMAIN-SUFFIX,tongyi.aliyun.com
+DOMAIN-SUFFIX,tongyi.com
+
+# Baichuan AI / Core
+DOMAIN-SUFFIX,baichuan-ai.com
+
+# Baidu AI / Core
+DOMAIN,ernie.baidu.com
+DOMAIN,qianfan.baidubce.com
+DOMAIN,wenxin.baidu.com
+DOMAIN,yiyan.baidu.com
+
+# DeepSeek / Core
+DOMAIN-SUFFIX,deepseek.com
+DOMAIN-SUFFIX,deepseeksvc.com
+
+# Huawei Cloud MaaS / Core
+DOMAIN,api.modelarts-maas.com
+
+# iFLYTEK AI / Core
+DOMAIN,agent.xfyun.cn
+DOMAIN,maas-api.cn-huabei-1.xf-yun.com
+DOMAIN,maas-coding-api.cn-huabei-1.xf-yun.com
+DOMAIN,maas-token-api-lac.xf-yun.com
+DOMAIN,maas-token-api.cn-huabei-1.xf-yun.com
+DOMAIN,maas.xfyun.cn
+DOMAIN,spark-api-open.xf-yun.com
+DOMAIN,spark-api.xf-yun.com
+DOMAIN,spark-openapi-n.cn-huabei-1.xf-yun.com
+DOMAIN,xingchen-api.xf-yun.com
+DOMAIN,xinghuo.xfyun.cn
+
+# iFLYTEK AI / Authentication
+DOMAIN,console.xfyun.cn
+DOMAIN,sso.xfyun.cn
+
+# LongCat / Core
+DOMAIN-SUFFIX,longcat.ai
+DOMAIN-SUFFIX,longcat.chat
+DOMAIN-SUFFIX,longcat.com
+
+# MiniMax / Core
+DOMAIN,filecdn.minimax.chat
+DOMAIN-SUFFIX,hailuoai.com
+DOMAIN-SUFFIX,minimax.cn
+DOMAIN-SUFFIX,minimax.io
+DOMAIN-SUFFIX,minimaxi.com
+DOMAIN-SUFFIX,xingyeai.com
+
+# ModelScope / Core
+DOMAIN,api-inference.modelscope.ai
+DOMAIN-SUFFIX,modelscope.cn
+DOMAIN-SUFFIX,modelscope.com
+
+# Moonshot AI / Core
+DOMAIN-SUFFIX,kimi.ai
+DOMAIN-SUFFIX,kimi.com
+DOMAIN-SUFFIX,moonshot.ai
+DOMAIN-SUFFIX,moonshot.cn
+
+# PPIO / Core
+DOMAIN-SUFFIX,ppio.cn
+DOMAIN-SUFFIX,ppio.com
+
+# RWKV / Core
+DOMAIN-SUFFIX,rwkv.cn
+DOMAIN-SUFFIX,rwkv.com
+
+# SenseNova / Core
+DOMAIN-SUFFIX,sensenova.cn
+
+# SiliconFlow / Core
+DOMAIN-SUFFIX,siliconflow.cn
+DOMAIN-SUFFIX,siliconflow.com
+
+# StepFun / Core
+DOMAIN-SUFFIX,stepfun.ai
+DOMAIN-SUFFIX,stepfun.com
+
+# Tencent AI / Core
+DOMAIN,api.hunyuan.cloud.tencent.com
+DOMAIN,hunyuan.tencentcloudapi.com
+DOMAIN,tokenhub-intl.tencentmaas.com
+DOMAIN,tokenhub.tencentmaas.com
+DOMAIN-SUFFIX,hunyuan.tencent.com
+DOMAIN-SUFFIX,yuanbao.tencent.com
+DOMAIN-SUFFIX,yuanqi.tencent.com
+
+# Volcengine AI / Core
+DOMAIN,ark.cn-beijing.volces.com
+DOMAIN-SUFFIX,doubao.com
+
+# Volcengine AI / Discovered
+DOMAIN-SUFFIX,doubao-dev.com
+
+# Xiaomi AI / Core
+DOMAIN-SUFFIX,miaibox.com
+DOMAIN-SUFFIX,mimo.mi.com
+DOMAIN-SUFFIX,mimo.xiaomi.com
+DOMAIN-SUFFIX,xiaoaiassist.com
+DOMAIN-SUFFIX,xiaomimimo.com
+
+# Youdao AI / Core
+DOMAIN,ai.youdao.com
+DOMAIN,openapi.youdao.com
+DOMAIN,qanything.ai
+DOMAIN,qanything.youdao.com
+DOMAIN,tokenplan.youdao.com
+
+# Youdao AI / Resources
+DOMAIN,aicloud-fe.ydstatic.com
+
+# Zhipu AI / Core
+DOMAIN-SUFFIX,bigmodel.cn
+DOMAIN-SUFFIX,chatglm.cn
+DOMAIN-SUFFIX,z.ai
+DOMAIN-SUFFIX,zhipuai.cn
+DOMAIN-SUFFIX,zhipucn.com

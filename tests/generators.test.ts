@@ -172,6 +172,20 @@ describe("generators", () => {
     }
   });
 
+  it("renders Surfboard remote rules with bare CIDRs and no target or ASN", () => {
+    const rendered = render("surfboard", providerToTarget(anthropic));
+    const rules = rendered.content.split("\n").filter((line) => line && !line.startsWith("#"));
+
+    expect(rendered.extension).toBe("list");
+    expect(rules).toEqual([
+      "DOMAIN,api.anthropic.com",
+      "DOMAIN-SUFFIX,anthropic.com",
+      "DOMAIN-KEYWORD,claude",
+      "IP-CIDR,203.0.113.0/24",
+      "IP-CIDR6,2001:db8::/32"
+    ]);
+  });
+
   it("renders shadowrocket without per-line policy", () => {
     const rendered = render("shadowrocket", providerToTarget(anthropic));
 
@@ -253,7 +267,7 @@ describe("generators", () => {
     const egern = render("egern", target).content;
     expect(egern).toContain("domain_regex_set:\n  - \"^example-\\\\d+\\\\.foo\\\\.com$\"");
 
-    for (const format of ["surge", "loon", "shadowrocket", "stash", "quantumult-x"] as const) {
+    for (const format of ["surge", "surfboard", "loon", "shadowrocket", "stash", "quantumult-x"] as const) {
       expect(render(format, target).content).not.toContain("REGEX");
     }
   });
@@ -298,6 +312,8 @@ describe("generators", () => {
       { domain_suffix: ["claude.ai"] },
       { process_name: ["Claude.exe", "Claude", "claude"] }
     ]);
+    // Surfboard matches Android packages rather than desktop processes.
+    expect(render("surfboard", target).content).not.toContain("PROCESS-NAME");
     // These clients currently have no process-name rule-set syntax.
     expect(render("egern", target).content).not.toContain("process_name");
     expect(render("quantumult-x", target).content).not.toContain("PROCESS-NAME");
