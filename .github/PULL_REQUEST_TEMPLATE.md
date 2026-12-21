@@ -4,8 +4,6 @@
 
 ## Checklist
 
-- [ ] 已跑必要检查：`pnpm sync && pnpm guard && pnpm check && pnpm check:metadata && pnpm check:readme && pnpm test && pnpm generate`
+- [ ] 已完成[本地检查](https://github.com/VPSDance/ai-proxy-rules/blob/main/CONTRIBUTING.md#本地检查)
 - [ ] 新增 provider 已更新 README
 - [ ] 对非显而易见的 `include` / `patch.remove` 添加了注释
-
-参考：[CONTRIBUTING.md](../CONTRIBUTING.md)

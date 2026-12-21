@@ -4,51 +4,60 @@
 [![providers](https://img.shields.io/github/directory-file-count/VPSDance/ai-proxy-rules/data/sources?type=file&extension=yaml&label=providers)](./STATUS.md)
 [![last update](https://img.shields.io/github/last-commit/VPSDance/ai-proxy-rules/main?label=last%20update)](https://github.com/VPSDance/ai-proxy-rules/commits/main)
 
-AI 服务分流规则, 每日自动更新. 整合 v2fly 等多源规则, 结合官方文档补漏纠错. 海外与中国 AI 服务分别汇总, 支持 Clash / Mihomo, sing-box, Surge, Shadowrocket, Loon, Stash, Quantumult X 和 Egern.
+AI 服务分流规则集，每日自动更新。整合多源规则，自动比对补漏，结合官方文档纠错。可按地区、用途或单个服务订阅，适配 Clash / Mihomo、sing-box、Surge、Shadowrocket、Loon、Stash、Quantumult X 和 Egern。
 
 ## 规则订阅
 
-| 选择方式 | 规则集名称 |
+复制下表中对应的链接地址，添加到客户端的规则集订阅中。只需分流海外 AI 服务时，选择 `global` 即可。
+
+| 客户端 | 海外（`global`） | 中国（`cn`） | 全部（`all`） |
+| --- | --- | --- | --- |
+| Clash / Mihomo | [global.yaml](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/clash/global.yaml) | [cn.yaml](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/clash/cn.yaml) | [all.yaml](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/clash/all.yaml) |
+| sing-box | [global.json](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/sing-box/global.json) | [cn.json](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/sing-box/cn.json) | [all.json](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/sing-box/all.json) |
+| Surge | [global.list](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/surge/global.list) | [cn.list](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/surge/cn.list) | [all.list](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/surge/all.list) |
+| Shadowrocket | [global.list](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/shadowrocket/global.list) | [cn.list](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/shadowrocket/cn.list) | [all.list](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/shadowrocket/all.list) |
+| Loon | [global.list](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/loon/global.list) | [cn.list](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/loon/cn.list) | [all.list](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/loon/all.list) |
+| Stash | [global.list](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/stash/global.list) | [cn.list](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/stash/cn.list) | [all.list](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/stash/all.list) |
+| Quantumult X | [global.list](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/quantumult-x/global.list) | [cn.list](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/quantumult-x/cn.list) | [all.list](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/quantumult-x/all.list) |
+| Egern | [global.yaml](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/egern/global.yaml) | [cn.yaml](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/egern/cn.yaml) | [all.yaml](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/egern/all.yaml) |
+
+按用途或单个服务订阅时，只需替换文件名中的 `global`，保留目录和扩展名。例如，订阅 Claude 的 Clash / Mihomo 规则，把 `global.yaml` 改为 [anthropic.yaml](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/clash/anthropic.yaml)。
+
+| 订阅范围 | 规则集名称 |
 | --- | --- |
-| 按范围 | `all`: 全部; `global`: 海外; `cn`: 中国 |
-| 按用途 | `coding`: 编程工具; `model`: 模型与 API; `media`: 图片, 视频和音频生成. 均含中国及海外服务 |
-| 按地区和用途 | 用途名称前加 `global-` 或 `cn-`, 如 `global-coding`: 海外编程工具; `cn-coding`: 中国编程工具 |
-| 按单个服务 | 如 `openai`, `anthropic`, 完整列表见[支持的服务](#支持的服务) |
+| 按用途（含海外和中国） | `coding` 编程工具、`model` 模型与 API、`media` 音视频与图片生成 |
+| 按地区和用途 | 在用途前加 `global-` 或 `cn-`，如 `global-coding`（海外编程工具）、`cn-model`（中国模型与 API） |
+| 按单个服务 | 使用[支持的服务](#支持的服务)中括号内的名称，如 `openai`、`anthropic`、`deepseek` |
 
-以下是 `global` 规则集在各客户端中的订阅地址:
+用途按服务划分，同一服务的完整规则可能出现在多个合集中。例如，`coding` 和 `model` 都包含 OpenAI 的规则，两者都会匹配 ChatGPT。
 
-```text
-https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/clash/global.yaml
-https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/sing-box/global.json
-https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/surge/global.list
-https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/shadowrocket/global.list
-https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/loon/global.list
-https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/stash/global.list
-https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/quantumult-x/global.list
-https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/egern/global.yaml
-```
-
-订阅其他规则集时, 只需将地址中的 `global` 替换为表中的规则集名称, 保留文件后缀. 例如, Anthropic / Claude 的 Clash 订阅地址是:
-
-```text
-https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/clash/anthropic.yaml
-```
-
-把地址添加到客户端的规则订阅, rule-set 或 rule-provider 中. Clash / Mihomo 通过 rule-provider 引用时, 请设置 `behavior: classical`.
-
-> 国内 jsDelivr 偶尔不稳定时, 可把 `cdn.jsdelivr.net` 替换为 `testingcf.jsdelivr.net`, `fastly.jsdelivr.net` 或 `cdn.jsdmirror.com` 等镜像.
+> 如果访问 jsDelivr 不稳定，可将地址中的 `cdn.jsdelivr.net` 替换为 `testingcf.jsdelivr.net`、`fastly.jsdelivr.net` 或 `cdn.jsdmirror.com`。
 
 ## 分流顺序
 
-规则从上往下匹配, 排在前面的规则优先. Clash / Mihomo 示例:
+规则从上往下匹配。要让 OpenAI 单独走一个策略组，请把 `openai` 放在 `global` 前面，否则 OpenAI 会先匹配海外合集。
+
+以 Clash / Mihomo 为例，将下面的条目合并到现有配置中，把 `AI-US` 和 `AI-OVERSEAS` 换成自己的节点或策略组名称。两条分流规则都要放在兜底规则（`MATCH`）之前。
 
 ```yaml
-rules:
-  - RULE-SET,openai,AI-US        # OpenAI 使用 AI-US
-  - RULE-SET,global,AI-OVERSEAS  # 其余海外 AI 服务使用 AI-OVERSEAS
-```
+rule-providers:
+  openai:
+    type: http
+    behavior: classical
+    url: https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/clash/openai.yaml
+    path: ./ruleset/openai.yaml
+    interval: 86400
+  global:
+    type: http
+    behavior: classical
+    url: https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/clash/global.yaml
+    path: ./ruleset/global.yaml
+    interval: 86400
 
-`openai` / `global` 是已添加的规则集名称, `AI-US` / `AI-OVERSEAS` 替换为自己的节点或策略组名称.
+rules:
+  - RULE-SET,openai,AI-US        # OpenAI
+  - RULE-SET,global,AI-OVERSEAS  # 其余海外 AI 服务
+```
 
 ## 支持的服务
 
@@ -192,52 +201,15 @@ rules:
 
 <!-- provider-list:end -->
 
-## 目录结构
+## 更新与维护
 
-```text
-data/sources/   人工维护的来源配置
-data/providers/ 由 data/sources/ 生成的 Provider 数据
-data/cache/     上游响应缓存, 上游故障时作为兜底
-scripts/        同步与生成脚本
-rules/          自动生成的规则文件
-```
+GitHub Actions 每日同步上游规则，比对 v2fly 和 MetaCubeX 的 AI 分类，[自动补充双方都收录的域名](data/providers/_discovery.json)。各服务的规则数量和上游抓取时间见[同步状态](STATUS.md)，超过 30 天未成功抓取的来源会标为 `stale`。
 
-## 维护
+新增服务、修正规则或适配客户端，请参阅[贡献指南](CONTRIBUTING.md)。
 
-安装依赖:
+## 参考来源
 
-```bash
-pnpm install
-```
-
-生成规则:
-
-```bash
-pnpm sync
-pnpm guard
-pnpm generate
-pnpm status
-```
-
-验证:
-
-```bash
-pnpm check
-pnpm test
-```
-
-GitHub Actions 每日自动同步，也会在影响规则生成的文件变更时运行检查和生成。规则未变化时，仍会记录每日同步状态。
-
-全量同步还会从 v2fly 和 MetaCubeX 的 AI 分类中[自动补充域名](data/providers/_discovery.json)。通过校验的规则进入 `all` 和对应的 `global` 或 `cn`；能匹配现有服务的规则也进入该服务及其用途合集。两个来源都收录才新增；两者在原地区连续两个不同日期的有效同步中都未收录，才会自动撤回。
-
-[同步状态](STATUS.md) 中的 `fetched` 表示最近一次成功抓取的日期。上游内容不变也会刷新日期；抓取失败时沿用缓存并保留原日期，超过 30 天未成功抓取的来源会标记为 `stale`。
-
-## References
-
-- https://github.com/xiaolai/anthropic-claude-surge-rules-set
-- https://ip.net.coffee/claude/site.html
-- https://docs.anthropic.com/en/api/ip-addresses
-- https://bgp.he.net/net/160.79.104.0/23#_dnsrecords
-- https://bgp.he.net/net/2607:6bc0::/48#_dnsrecords
-- https://github.com/v2fly/domain-list-community
-- https://github.com/SkywalkerJi/Clash-Rules
+- AI 分类与服务规则：[v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)、[MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat)
+- Trae 规则：[SkywalkerJi/Clash-Rules](https://github.com/SkywalkerJi/Clash-Rules)
+- Claude 规则：[xiaolai/anthropic-claude-surge-rules-set](https://github.com/xiaolai/anthropic-claude-surge-rules-set)、[Net Coffee](https://ip.net.coffee/claude/site.html)
+- Anthropic IP 地址：[官方文档](https://platform.claude.com/docs/en/api/ip-addresses)、[IPv4 网段](https://bgp.he.net/net/160.79.104.0/23#_dnsrecords)、[IPv6 网段](https://bgp.he.net/net/2607:6bc0::/48#_dnsrecords)
