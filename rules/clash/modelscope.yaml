@@ -4,5 +4,6 @@
 
 payload:
   # Core
+  - DOMAIN,api-inference.modelscope.ai
   - DOMAIN-SUFFIX,modelscope.cn
   - DOMAIN-SUFFIX,modelscope.com

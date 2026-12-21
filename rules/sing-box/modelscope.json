@@ -2,6 +2,11 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "api-inference.modelscope.ai"
+      ]
+    },
+    {
       "domain_suffix": [
         "modelscope.cn",
         "modelscope.com"

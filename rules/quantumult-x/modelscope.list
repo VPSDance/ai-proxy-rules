@@ -3,5 +3,6 @@
 # https://github.com/VPSDance/ai-proxy-rules
 
 # Core
+HOST,api-inference.modelscope.ai,modelscope
 HOST-SUFFIX,modelscope.cn,modelscope
 HOST-SUFFIX,modelscope.com,modelscope

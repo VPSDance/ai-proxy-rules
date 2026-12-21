@@ -11,6 +11,8 @@ HOST-SUFFIX,xingyeai.com,cn-media
 # Tencent AI / Core
 HOST,api.hunyuan.cloud.tencent.com,cn-media
 HOST,hunyuan.tencentcloudapi.com,cn-media
+HOST,tokenhub-intl.tencentmaas.com,cn-media
+HOST,tokenhub.tencentmaas.com,cn-media
 HOST-SUFFIX,hunyuan.tencent.com,cn-media
 HOST-SUFFIX,yuanbao.tencent.com,cn-media
 HOST-SUFFIX,yuanqi.tencent.com,cn-media

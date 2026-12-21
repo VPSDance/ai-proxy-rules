@@ -11,6 +11,8 @@ DOMAIN-SUFFIX,xingyeai.com
 # Tencent AI / Core
 DOMAIN,api.hunyuan.cloud.tencent.com
 DOMAIN,hunyuan.tencentcloudapi.com
+DOMAIN,tokenhub-intl.tencentmaas.com
+DOMAIN,tokenhub.tencentmaas.com
 DOMAIN-SUFFIX,hunyuan.tencent.com
 DOMAIN-SUFFIX,yuanbao.tencent.com
 DOMAIN-SUFFIX,yuanqi.tencent.com

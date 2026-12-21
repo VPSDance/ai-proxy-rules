@@ -77,6 +77,8 @@ HOST-SUFFIX,synthesia.io,media
 # Tencent AI / Core
 HOST,api.hunyuan.cloud.tencent.com,media
 HOST,hunyuan.tencentcloudapi.com,media
+HOST,tokenhub-intl.tencentmaas.com,media
+HOST,tokenhub.tencentmaas.com,media
 HOST-SUFFIX,hunyuan.tencent.com,media
 HOST-SUFFIX,yuanbao.tencent.com,media
 HOST-SUFFIX,yuanqi.tencent.com,media

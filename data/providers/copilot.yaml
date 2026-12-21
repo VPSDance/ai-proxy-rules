@@ -1,6 +1,6 @@
 provider: copilot
 name: Copilot
-description: Microsoft Copilot and related services.
+description: GitHub Copilot and Microsoft Copilot services.
 categories:
   - coding
 aliases:
@@ -11,47 +11,37 @@ groups:
   - name: Core
     rules:
       domain:
+        - copilot-reports.github.com
         - location.microsoft.com
         - odc.officeapps.live.com
+        - sydney.bing.com
       domainSuffix:
+        - copilot.cloud.microsoft
+        - copilot.com
         - copilot.microsoft.com
         - githubcopilot.com
-  - name: Network
-    rules: {}
+  - name: Realtime
+    rules:
+      domain:
+        - production-copilot-host-austriaeast.webpubsub.azure.com
+        - production-copilot-host-centralus-02.webpubsub.azure.com
+        - production-copilot-host-centralus.webpubsub.azure.com
+        - production-copilot-host-eastasia.webpubsub.azure.com
+        - production-copilot-host-westus.webpubsub.azure.com
+        - production-copilot-host-westus3.webpubsub.azure.com
+        - production-copilot-host.webpubsub.azure.com
   - name: Third-Party
     rules:
       domain:
         - api.msn.com
-        - api.statsig.com
         - assets.msn.com
-        - browser-intake-datadoghq.com
+        - bing-shopping.microsoft-falcon.io
+        - challenges.cloudflare.com
         - copilot-proxy.githubusercontent.com
         - copilot-workspace.githubnext.com
         - copilotprodattachments.blob.core.windows.net
+        - default.exp-tas.com
+        - edgeservices.bing.com
         - gateway.bingviz.microsoft.net
         - gateway.bingviz.microsoftapp.net
-        - in.appcenter.ms
-        - production-copilot-host-westus.webpubsub.azure.com
-        - self.events.data.microsoft.com
-        - static.cloudflareinsights.com
-        - sydney.bing.com
-      domainSuffix:
-        - algolia.net
-        - api.microsoftapp.net
-        - auth0.com
-        - bing-shopping.microsoft-falcon.io
-        - challenges.cloudflare.com
-        - client-api.arkoselabs.com
-        - edgeservices.bing.com
-        - events.statsigapi.net
-        - featuregates.org
-        - identrust.com
-        - intercom.io
-        - intercomcdn.com
-        - launchdarkly.com
-        - observeit.net
-        - segment.io
-        - sentry.io
-        - stripe.com
-      asn:
-        - 14061
+        - origin-tracker.githubusercontent.com

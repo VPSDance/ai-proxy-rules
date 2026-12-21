@@ -3,14 +3,18 @@ name: Moonshot AI
 description: Moonshot AI and Kimi web and API services.
 scope: cn
 categories:
+  - coding
   - model
 aliases:
   - kimi
+  - kimi-code
   - moonshot
 allowDangerousDomainSuffix: []
 groups:
   - name: Core
     rules:
+      domain:
+        - api.kimi.ai
       domainSuffix:
         - kimi.com
         - moonshot.ai

@@ -5,8 +5,13 @@
 payload:
   # Alibaba AI / Core
   - DOMAIN,bailian.console.aliyun.com
+  - DOMAIN,dashscope-intl.aliyuncs.com
   - DOMAIN,dashscope.aliyuncs.com
   - DOMAIN,qodercn-jb.oss-cn-hangzhou.aliyuncs.com
+  - DOMAIN,token-plan.ap-southeast-1.maas.aliyuncs.com
+  - DOMAIN,token-plan.cn-beijing.maas.aliyuncs.com
+  - DOMAIN,token-plan.maas.qianwenaiapi.com
+  - DOMAIN,token-plan.maas.qwencloudapi.com
   - DOMAIN-SUFFIX,qianwen.aliyun.com
   - DOMAIN-SUFFIX,qianwen.com
   - DOMAIN-SUFFIX,qoder.cn
@@ -49,10 +54,12 @@ payload:
   - DOMAIN-SUFFIX,xingyeai.com
 
   # ModelScope / Core
+  - DOMAIN,api-inference.modelscope.ai
   - DOMAIN-SUFFIX,modelscope.cn
   - DOMAIN-SUFFIX,modelscope.com
 
   # Moonshot AI / Core
+  - DOMAIN,api.kimi.ai
   - DOMAIN-SUFFIX,kimi.com
   - DOMAIN-SUFFIX,moonshot.ai
   - DOMAIN-SUFFIX,moonshot.cn
@@ -72,6 +79,8 @@ payload:
   # Tencent AI / Core
   - DOMAIN,api.hunyuan.cloud.tencent.com
   - DOMAIN,hunyuan.tencentcloudapi.com
+  - DOMAIN,tokenhub-intl.tencentmaas.com
+  - DOMAIN,tokenhub.tencentmaas.com
   - DOMAIN-SUFFIX,hunyuan.tencent.com
   - DOMAIN-SUFFIX,yuanbao.tencent.com
   - DOMAIN-SUFFIX,yuanqi.tencent.com

@@ -4,8 +4,13 @@
 
 # Alibaba AI / Core
 DOMAIN,bailian.console.aliyun.com
+DOMAIN,dashscope-intl.aliyuncs.com
 DOMAIN,dashscope.aliyuncs.com
 DOMAIN,qodercn-jb.oss-cn-hangzhou.aliyuncs.com
+DOMAIN,token-plan.ap-southeast-1.maas.aliyuncs.com
+DOMAIN,token-plan.cn-beijing.maas.aliyuncs.com
+DOMAIN,token-plan.maas.qianwenaiapi.com
+DOMAIN,token-plan.maas.qwencloudapi.com
 DOMAIN-SUFFIX,qianwen.aliyun.com
 DOMAIN-SUFFIX,qianwen.com
 DOMAIN-SUFFIX,qoder.cn
@@ -151,41 +156,37 @@ DOMAIN-SUFFIX,commandcode.ai
 DOMAIN-SUFFIX,continue.dev
 
 # Copilot / Core
+DOMAIN,copilot-reports.github.com
 DOMAIN,location.microsoft.com
 DOMAIN,odc.officeapps.live.com
+DOMAIN,sydney.bing.com
+DOMAIN-SUFFIX,copilot.cloud.microsoft
+DOMAIN-SUFFIX,copilot.com
 DOMAIN-SUFFIX,copilot.microsoft.com
 DOMAIN-SUFFIX,githubcopilot.com
 
+# Copilot / Realtime
+DOMAIN,production-copilot-host-austriaeast.webpubsub.azure.com
+DOMAIN,production-copilot-host-centralus-02.webpubsub.azure.com
+DOMAIN,production-copilot-host-centralus.webpubsub.azure.com
+DOMAIN,production-copilot-host-eastasia.webpubsub.azure.com
+DOMAIN,production-copilot-host-westus.webpubsub.azure.com
+DOMAIN,production-copilot-host-westus3.webpubsub.azure.com
+DOMAIN,production-copilot-host.webpubsub.azure.com
+
 # Copilot / Third-Party
 DOMAIN,api.msn.com
-DOMAIN,api.statsig.com
 DOMAIN,assets.msn.com
-DOMAIN,browser-intake-datadoghq.com
+DOMAIN,bing-shopping.microsoft-falcon.io
+DOMAIN,challenges.cloudflare.com
 DOMAIN,copilot-proxy.githubusercontent.com
 DOMAIN,copilot-workspace.githubnext.com
 DOMAIN,copilotprodattachments.blob.core.windows.net
+DOMAIN,default.exp-tas.com
+DOMAIN,edgeservices.bing.com
 DOMAIN,gateway.bingviz.microsoft.net
 DOMAIN,gateway.bingviz.microsoftapp.net
-DOMAIN,in.appcenter.ms
-DOMAIN,production-copilot-host-westus.webpubsub.azure.com
-DOMAIN,self.events.data.microsoft.com
-DOMAIN,static.cloudflareinsights.com
-DOMAIN,sydney.bing.com
-DOMAIN-SUFFIX,algolia.net
-DOMAIN-SUFFIX,api.microsoftapp.net
-DOMAIN-SUFFIX,auth0.com
-DOMAIN-SUFFIX,bing-shopping.microsoft-falcon.io
-DOMAIN-SUFFIX,challenges.cloudflare.com
-DOMAIN-SUFFIX,client-api.arkoselabs.com
-DOMAIN-SUFFIX,edgeservices.bing.com
-DOMAIN-SUFFIX,events.statsigapi.net
-DOMAIN-SUFFIX,featuregates.org
-DOMAIN-SUFFIX,identrust.com
-DOMAIN-SUFFIX,launchdarkly.com
-DOMAIN-SUFFIX,observeit.net
-DOMAIN-SUFFIX,segment.io
-DOMAIN-SUFFIX,stripe.com
-IP-ASN,14061,no-resolve
+DOMAIN,origin-tracker.githubusercontent.com
 
 # CrewAI / Core
 DOMAIN-SUFFIX,crewai.com
@@ -328,6 +329,12 @@ DOMAIN-SUFFIX,metaaivm.com
 DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,vibes.ai
 
+# Moonshot AI / Core
+DOMAIN,api.kimi.ai
+DOMAIN-SUFFIX,kimi.com
+DOMAIN-SUFFIX,moonshot.ai
+DOMAIN-SUFFIX,moonshot.cn
+
 # OpenAI / Core
 DOMAIN-SUFFIX,ai.com
 DOMAIN-SUFFIX,chat.com
@@ -351,18 +358,26 @@ PROCESS-NAME,codex
 
 # OpenAI / Network
 IP-CIDR,199.47.142.0/23,no-resolve
-IP-CIDR,24.199.123.28/32,no-resolve
-IP-CIDR,64.23.132.171/32,no-resolve
 IP-CIDR6,2604:f20::/32,no-resolve
 IP-ASN,401518,no-resolve
 
-# OpenAI / Third-Party
+# OpenAI / Authentication
+DOMAIN,cdn.workos.com
+DOMAIN,client-api.arkoselabs.com
+DOMAIN,forwarder.workos.com
+DOMAIN,frontend-apps-multi-region.workos.com
+DOMAIN,images.workoscdn.com
 DOMAIN,openai-api.arkoselabs.com
+DOMAIN,setup.workos.com
+DOMAIN,workos.imgix.net
+
+# OpenAI / Third-Party
+DOMAIN,api.statsig.com
+DOMAIN,js.stripe.com
 DOMAIN,openaiassets.blob.core.windows.net
 DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 DOMAIN,openaicomproductionae4b.blob.core.windows.net
 DOMAIN,production-openaicom-storage.azureedge.net
-DOMAIN-SUFFIX,api.statsig.com
 DOMAIN-SUFFIX,chatgpt.site
 DOMAIN-SUFFIX,host.livekit.cloud
 DOMAIN-SUFFIX,oaistatsig.com

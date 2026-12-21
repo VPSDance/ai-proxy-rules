@@ -7,6 +7,8 @@ domain_set:
   - "api.minimax.io"
   - "api.minimaxi.com"
   - "hunyuan.tencentcloudapi.com"
+  - "tokenhub-intl.tencentmaas.com"
+  - "tokenhub.tencentmaas.com"
 domain_suffix_set:
   - "hailuoai.com"
   - "hunyuan.tencent.com"

@@ -8,11 +8,6 @@ aliases:
   - chatgpt
   - codex
 sources:
-  - name: blackmatrix7
-    type: remote-text
-    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/OpenAI/OpenAI.yaml
-    parser: clash-yaml
-    importAsn: false
   - name: v2fly
     type: remote-text
     url: https://cdn.jsdelivr.net/gh/v2fly/domain-list-community@master/data/openai
@@ -47,7 +42,6 @@ groups:
   - name: Network
     include:
       asn:
-        # OpenAI-owned ASN; replaces broad hosting ASN 20473 from upstream.
         - 401518
       ipCidr:
         - 199.47.142.0/23
@@ -57,13 +51,27 @@ groups:
       - ipCidr
       - ipCidr6
 
+  # https://help.openai.com/en/articles/9247338
+  - name: Authentication
+    include:
+      domain:
+        - cdn.workos.com
+        - challenges.cloudflare.com
+        - client-api.arkoselabs.com
+        - forwarder.workos.com
+        - frontend-apps-multi-region.workos.com
+        - images.workoscdn.com
+        - openai-api.arkoselabs.com
+        - setup.workos.com
+        - workos.imgix.net
+
   - name: Third-Party
     include:
+      domain:
+        - api.statsig.com
+        - js.stripe.com
       domainSuffix:
+        - intercom.io
+        - intercomcdn.com
         - statsigapi.net
     fromSource: true
-patch:
-  remove:
-    asn:
-      # Vultr ASN from upstream references; too broad for OpenAI-specific routing.
-      - 20473

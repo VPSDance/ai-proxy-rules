@@ -1,12 +1,12 @@
 # STATUS
 
 Last generated: 2026-12-21
-Providers: 104 · Total rules: 473
+Providers: 104 · Total rules: 467
 
 | Provider | ID | Scope | Categories | Aliases | Rules | Sources |
 |---|---|---|---|---|---:|---|
 | Adobe Firefly | `adobe-firefly` | global | media | - | 2 | _handwritten_ |
-| Alibaba AI | `alibaba-ai` | cn | coding, model | bailian, dashscope, qoder-cn, qwen, tongyi | 11 | _handwritten_ |
+| Alibaba AI | `alibaba-ai` | cn | coding, model | bailian, dashscope, qoder-cn, qwen, tongyi | 16 | _handwritten_ |
 | Amazon Q Developer | `amazon-q` | global | coding | q-developer | 15 | _handwritten_ |
 | Anthropic | `anthropic` | global | coding, model | claude, claude-code | 52 | net-coffee, fetched 2026-12-21; xiaolai, fetched 2026-12-21; v2fly, fetched 2026-12-21 |
 | Augment Code | `augment-code` | global | coding | augment, auggie | 4 | _handwritten_ |
@@ -27,7 +27,7 @@ Providers: 104 · Total rules: 473
 | ComfyUI | `comfyui` | global | media | - | 2 | _handwritten_ |
 | Command Code | `command-code` | global | coding | commandcode | 1 | _handwritten_ |
 | Continue | `continue` | global | coding | - | 1 | _handwritten_ |
-| Copilot | `copilot` | global | coding | github-copilot, microsoft-copilot | 36 | blackmatrix7, fetched 2026-12-21; v2fly, fetched 2026-12-21 |
+| Copilot | `copilot` | global | coding | github-copilot, microsoft-copilot | 27 | v2fly, fetched 2026-12-21 |
 | CrewAI | `crewai` | global | coding | - | 1 | _handwritten_ |
 | Cursor | `cursor` | global | coding | - | 8 | v2fly, fetched 2026-12-21 |
 | DeepInfra | `deepinfra` | global | model | - | 1 | _handwritten_ |
@@ -43,7 +43,7 @@ Providers: 104 · Total rules: 473
 | Fireworks AI | `fireworks-ai` | global | model | - | 1 | _handwritten_ |
 | Gamma | `gamma` | global | - | - | 1 | _handwritten_ |
 | Genspark | `genspark` | global | - | - | 1 | _handwritten_ |
-| Google AI | `google-ai` | global | coding, model | gemini, ai-studio, notebooklm, antigravity | 61 | blackmatrix7, fetched 2026-12-21; v2fly, fetched 2026-12-21 |
+| Google AI | `google-ai` | global | coding, model | gemini, ai-studio, notebooklm, antigravity | 61 | v2fly, fetched 2026-12-21 |
 | Grammarly | `grammarly` | global | - | - | 1 | _handwritten_ |
 | Groq | `groq` | global | model | - | 1 | v2fly, fetched 2026-12-21 |
 | H2O.ai | `h2o-ai` | global | model | - | 1 | _handwritten_ |
@@ -69,11 +69,11 @@ Providers: 104 · Total rules: 473
 | Midjourney | `midjourney` | global | media | - | 1 | _handwritten_ |
 | MiniMax | `minimax` | cn | model, media | hailuo | 4 | _handwritten_ |
 | Mistral AI | `mistral-ai` | global | model | le-chat | 1 | _handwritten_ |
-| ModelScope | `modelscope` | cn | model | - | 2 | _handwritten_ |
-| Moonshot AI | `moonshot-ai` | cn | model | kimi, moonshot | 3 | _handwritten_ |
+| ModelScope | `modelscope` | cn | model | - | 3 | _handwritten_ |
+| Moonshot AI | `moonshot-ai` | cn | coding, model | kimi, kimi-code, moonshot | 4 | _handwritten_ |
 | Novita AI | `novita-ai` | global | model | novita | 1 | _handwritten_ |
 | Ollama | `ollama` | global | model | - | 1 | _handwritten_ |
-| OpenAI | `openai` | global | coding, model | chatgpt, codex | 56 | blackmatrix7, fetched 2026-12-21; v2fly, fetched 2026-12-21 |
+| OpenAI | `openai` | global | coding, model | chatgpt, codex | 50 | v2fly, fetched 2026-12-21 |
 | OpenArt | `openart` | global | media | - | 1 | _handwritten_ |
 | OpenClaw | `openclaw` | global | - | - | 1 | _handwritten_ |
 | OpenCode | `opencode` | global | coding | - | 1 | _handwritten_ |
@@ -96,7 +96,7 @@ Providers: 104 · Total rules: 473
 | Suno | `suno` | global | media | - | 2 | _handwritten_ |
 | Synthesia | `synthesia` | global | media | - | 1 | _handwritten_ |
 | Tabnine | `tabnine` | global | coding | - | 1 | _handwritten_ |
-| Tencent AI | `tencent-ai` | cn | model, media | hunyuan, yuanbao, yuanqi | 5 | _handwritten_ |
+| Tencent AI | `tencent-ai` | cn | model, media | hunyuan, tokenhub, yuanbao, yuanqi | 7 | _handwritten_ |
 | Together AI | `together-ai` | global | model | - | 2 | _handwritten_ |
 | Udio | `udio` | global | media | - | 1 | _handwritten_ |
 | v0 | `v0` | global | coding | vercel-v0 | 2 | _handwritten_ |

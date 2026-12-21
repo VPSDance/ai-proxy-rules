@@ -4,8 +4,10 @@
     {
       "domain": [
         "agent.xfyun.cn",
+        "api.kimi.ai",
         "bailian.console.aliyun.com",
         "console.xfyun.cn",
+        "dashscope-intl.aliyuncs.com",
         "dashscope.aliyuncs.com",
         "maas-api.cn-huabei-1.xf-yun.com",
         "maas-coding-api.cn-huabei-1.xf-yun.com",
@@ -17,6 +19,10 @@
         "spark-api.xf-yun.com",
         "spark-openapi-n.cn-huabei-1.xf-yun.com",
         "sso.xfyun.cn",
+        "token-plan.ap-southeast-1.maas.aliyuncs.com",
+        "token-plan.cn-beijing.maas.aliyuncs.com",
+        "token-plan.maas.qianwenaiapi.com",
+        "token-plan.maas.qwencloudapi.com",
         "xingchen-api.xf-yun.com",
         "xinghuo.xfyun.cn"
       ]
@@ -33,12 +39,15 @@
         "cozeide.cn",
         "cozesdk.com",
         "doudou.com",
+        "kimi.com",
         "marscode.cn",
         "marscode.com.cn",
         "mcbaas.work",
         "mcdemo.show",
         "mchost.guru",
         "mcprev.cn",
+        "moonshot.ai",
+        "moonshot.cn",
         "qianwen.aliyun.com",
         "qianwen.com",
         "qoder.cn",

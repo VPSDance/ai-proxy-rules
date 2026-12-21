@@ -1,43 +1,36 @@
 # AI Proxy Rules - Copilot
-# Microsoft Copilot and related services.
+# GitHub Copilot and Microsoft Copilot services.
 # https://github.com/VPSDance/ai-proxy-rules
 
 # Core
+HOST,copilot-reports.github.com,copilot
 HOST,location.microsoft.com,copilot
 HOST,odc.officeapps.live.com,copilot
+HOST,sydney.bing.com,copilot
+HOST-SUFFIX,copilot.cloud.microsoft,copilot
+HOST-SUFFIX,copilot.com,copilot
 HOST-SUFFIX,copilot.microsoft.com,copilot
 HOST-SUFFIX,githubcopilot.com,copilot
 
+# Realtime
+HOST,production-copilot-host-austriaeast.webpubsub.azure.com,copilot
+HOST,production-copilot-host-centralus-02.webpubsub.azure.com,copilot
+HOST,production-copilot-host-centralus.webpubsub.azure.com,copilot
+HOST,production-copilot-host-eastasia.webpubsub.azure.com,copilot
+HOST,production-copilot-host-westus.webpubsub.azure.com,copilot
+HOST,production-copilot-host-westus3.webpubsub.azure.com,copilot
+HOST,production-copilot-host.webpubsub.azure.com,copilot
+
 # Third-Party
 HOST,api.msn.com,copilot
-HOST,api.statsig.com,copilot
 HOST,assets.msn.com,copilot
-HOST,browser-intake-datadoghq.com,copilot
+HOST,bing-shopping.microsoft-falcon.io,copilot
+HOST,challenges.cloudflare.com,copilot
 HOST,copilot-proxy.githubusercontent.com,copilot
 HOST,copilot-workspace.githubnext.com,copilot
 HOST,copilotprodattachments.blob.core.windows.net,copilot
+HOST,default.exp-tas.com,copilot
+HOST,edgeservices.bing.com,copilot
 HOST,gateway.bingviz.microsoft.net,copilot
 HOST,gateway.bingviz.microsoftapp.net,copilot
-HOST,in.appcenter.ms,copilot
-HOST,production-copilot-host-westus.webpubsub.azure.com,copilot
-HOST,self.events.data.microsoft.com,copilot
-HOST,static.cloudflareinsights.com,copilot
-HOST,sydney.bing.com,copilot
-HOST-SUFFIX,algolia.net,copilot
-HOST-SUFFIX,api.microsoftapp.net,copilot
-HOST-SUFFIX,auth0.com,copilot
-HOST-SUFFIX,bing-shopping.microsoft-falcon.io,copilot
-HOST-SUFFIX,challenges.cloudflare.com,copilot
-HOST-SUFFIX,client-api.arkoselabs.com,copilot
-HOST-SUFFIX,edgeservices.bing.com,copilot
-HOST-SUFFIX,events.statsigapi.net,copilot
-HOST-SUFFIX,featuregates.org,copilot
-HOST-SUFFIX,identrust.com,copilot
-HOST-SUFFIX,intercom.io,copilot
-HOST-SUFFIX,intercomcdn.com,copilot
-HOST-SUFFIX,launchdarkly.com,copilot
-HOST-SUFFIX,observeit.net,copilot
-HOST-SUFFIX,segment.io,copilot
-HOST-SUFFIX,sentry.io,copilot
-HOST-SUFFIX,stripe.com,copilot
-IP-ASN,14061,copilot,no-resolve
+HOST,origin-tracker.githubusercontent.com,copilot

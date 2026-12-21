@@ -3,6 +3,7 @@
 # https://github.com/VPSDance/ai-proxy-rules
 
 # Core
+DOMAIN,api.kimi.ai
 DOMAIN-SUFFIX,kimi.com
 DOMAIN-SUFFIX,moonshot.ai
 DOMAIN-SUFFIX,moonshot.cn

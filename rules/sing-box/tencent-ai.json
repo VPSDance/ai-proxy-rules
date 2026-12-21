@@ -4,7 +4,9 @@
     {
       "domain": [
         "api.hunyuan.cloud.tencent.com",
-        "hunyuan.tencentcloudapi.com"
+        "hunyuan.tencentcloudapi.com",
+        "tokenhub-intl.tencentmaas.com",
+        "tokenhub.tencentmaas.com"
       ]
     },
     {

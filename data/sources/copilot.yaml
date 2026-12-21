@@ -1,84 +1,53 @@
 provider: copilot
 name: Copilot
-description: Microsoft Copilot and related services.
+description: GitHub Copilot and Microsoft Copilot services.
 categories:
   - coding
 aliases:
   - github-copilot
   - microsoft-copilot
 sources:
-  - name: blackmatrix7
-    type: remote-text
-    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Shadowrocket/Copilot/Copilot.list
-    parser: classical
   - name: v2fly
     type: remote-text
     url: https://cdn.jsdelivr.net/gh/v2fly/domain-list-community@master/data/github-copilot
     parser: domain-list-community
+    importAsn: false
 groups:
   - name: Core
     include:
       domainSuffix:
+        - copilot.cloud.microsoft
+        - copilot.com
         - copilot.microsoft.com
         - githubcopilot.com
       domain:
-        - copilot.microsoft.com
-        - githubcopilot.com
+        - copilot-reports.github.com
         - location.microsoft.com
         - odc.officeapps.live.com
+        - sydney.bing.com
 
-  - name: Network
+  # https://docs.github.com/en/copilot/reference/copilot-allowlist-reference
+  - name: Realtime
     include:
-      ipCidr:
-        - 24.199.123.28/32
-        - 64.23.132.171/32
-    fromSource:
-      - ipCidr
+      domain:
+        - production-copilot-host-austriaeast.webpubsub.azure.com
+        - production-copilot-host-centralus-02.webpubsub.azure.com
+        - production-copilot-host-centralus.webpubsub.azure.com
+        - production-copilot-host-eastasia.webpubsub.azure.com
+        - production-copilot-host-westus.webpubsub.azure.com
+        - production-copilot-host-westus3.webpubsub.azure.com
+        - production-copilot-host.webpubsub.azure.com
 
   - name: Third-Party
     include:
-      domainSuffix:
-        - algolia.net
-        - api.microsoftapp.net
-        - auth0.com
+      domain:
+        - api.msn.com
+        - assets.msn.com
         - bing-shopping.microsoft-falcon.io
         - challenges.cloudflare.com
+        - default.exp-tas.com
         - edgeservices.bing.com
-        - events.statsigapi.net
-        - featuregates.org
-        - identrust.com
-        - intercom.io
-        - intercomcdn.com
-        - launchdarkly.com
-        - observeit.net
-        - segment.io
-        - sentry.io
-        - stripe.com
+        - gateway.bingviz.microsoft.net
+        - gateway.bingviz.microsoftapp.net
+        - origin-tracker.githubusercontent.com
     fromSource: true
-patch:
-  remove:
-    domain:
-      - chat.openai.com.cdn.cloudflare.net
-      - openai-api.arkoselabs.com
-      - openaicomproductionae4b.blob.core.windows.net
-      - production-openaicom-storage.azureedge.net
-      - r.bing.com
-      - services.bingapis.com
-      - www.bing.com
-    asn:
-      - 20473
-    domainSuffix:
-      - chatgpt.com
-      - chatgpt.livekit.cloud
-      - host.livekit.cloud
-      - oaistatic.com
-      - oaiusercontent.com
-      - openai.com
-      - openaiapi-site.azureedge.net
-      - openaicom.imgix.net
-      - turn.livekit.cloud
-    domainKeyword:
-      - openaicom-api
-    ipCidr:
-      - 24.199.123.28/32
-      - 64.23.132.171/32

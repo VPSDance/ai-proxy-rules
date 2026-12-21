@@ -1,12 +1,13 @@
 provider: tencent-ai
 name: Tencent AI
-description: Tencent Hunyuan, Yuanbao, and Yuanqi AI services.
+description: Tencent Hunyuan, TokenHub, Yuanbao, and Yuanqi AI services.
 scope: cn
 categories:
   - model
   - media
 aliases:
   - hunyuan
+  - tokenhub
   - yuanbao
   - yuanqi
 allowDangerousDomainSuffix: []
@@ -16,6 +17,8 @@ groups:
       domain:
         - api.hunyuan.cloud.tencent.com
         - hunyuan.tencentcloudapi.com
+        - tokenhub-intl.tencentmaas.com
+        - tokenhub.tencentmaas.com
       domainSuffix:
         - hunyuan.tencent.com
         - yuanbao.tencent.com

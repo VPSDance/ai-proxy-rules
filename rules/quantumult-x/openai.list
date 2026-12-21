@@ -19,40 +19,36 @@ HOST-KEYWORD,openai,openai
 
 # Network
 IP-CIDR,199.47.142.0/23,openai,no-resolve
-IP-CIDR,24.199.123.28/32,openai,no-resolve
-IP-CIDR,64.23.132.171/32,openai,no-resolve
 IP6-CIDR,2604:f20::/32,openai,no-resolve
 IP-ASN,401518,openai,no-resolve
 
-# Third-Party
-HOST,browser-intake-datadoghq.com,openai
+# Authentication
+HOST,cdn.workos.com,openai
+HOST,challenges.cloudflare.com,openai
+HOST,client-api.arkoselabs.com,openai
+HOST,forwarder.workos.com,openai
+HOST,frontend-apps-multi-region.workos.com,openai
+HOST,images.workoscdn.com,openai
 HOST,openai-api.arkoselabs.com,openai
+HOST,setup.workos.com,openai
+HOST,workos.imgix.net,openai
+
+# Third-Party
+HOST,api.statsig.com,openai
+HOST,js.stripe.com,openai
 HOST,openaiassets.blob.core.windows.net,openai
 HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,openai
 HOST,openaicomproductionae4b.blob.core.windows.net,openai
 HOST,production-openaicom-storage.azureedge.net,openai
-HOST,static.cloudflareinsights.com,openai
-HOST-SUFFIX,algolia.net,openai
-HOST-SUFFIX,api.statsig.com,openai
-HOST-SUFFIX,auth0.com,openai
 HOST-SUFFIX,chatgpt.site,openai
-HOST-SUFFIX,client-api.arkoselabs.com,openai
-HOST-SUFFIX,events.statsigapi.net,openai
-HOST-SUFFIX,featuregates.org,openai
 HOST-SUFFIX,host.livekit.cloud,openai
-HOST-SUFFIX,identrust.com,openai
 HOST-SUFFIX,intercom.io,openai
 HOST-SUFFIX,intercomcdn.com,openai
-HOST-SUFFIX,launchdarkly.com,openai
 HOST-SUFFIX,oaistatsig.com,openai
-HOST-SUFFIX,observeit.net,openai
 HOST-SUFFIX,openai.com.cdn.cloudflare.net,openai
 HOST-SUFFIX,openai.org,openai
 HOST-SUFFIX,openaifoundation.org,openai
 HOST-SUFFIX,openaimerge.com,openai
 HOST-SUFFIX,searchgpt.com,openai
-HOST-SUFFIX,segment.io,openai
-HOST-SUFFIX,sentry.io,openai
 HOST-SUFFIX,statsigapi.net,openai
-HOST-SUFFIX,stripe.com,openai
 HOST-SUFFIX,turn.livekit.cloud,openai

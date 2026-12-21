@@ -1,10 +1,12 @@
 # AI Proxy Rules - Tencent AI
-# Tencent Hunyuan, Yuanbao, and Yuanqi AI services.
+# Tencent Hunyuan, TokenHub, Yuanbao, and Yuanqi AI services.
 # https://github.com/VPSDance/ai-proxy-rules
 
 # Core
 HOST,api.hunyuan.cloud.tencent.com,tencent-ai
 HOST,hunyuan.tencentcloudapi.com,tencent-ai
+HOST,tokenhub-intl.tencentmaas.com,tencent-ai
+HOST,tokenhub.tencentmaas.com,tencent-ai
 HOST-SUFFIX,hunyuan.tencent.com,tencent-ai
 HOST-SUFFIX,yuanbao.tencent.com,tencent-ai
 HOST-SUFFIX,yuanqi.tencent.com,tencent-ai

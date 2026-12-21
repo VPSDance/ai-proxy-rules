@@ -4,7 +4,7 @@
 [![providers](https://img.shields.io/github/directory-file-count/VPSDance/ai-proxy-rules/data/sources?type=file&extension=yaml&label=providers)](./STATUS.md)
 [![last update](https://img.shields.io/github/last-commit/VPSDance/ai-proxy-rules/main?label=last%20update)](https://github.com/VPSDance/ai-proxy-rules/commits/main)
 
-AI 服务分流规则, 每日自动更新. 整合 v2fly, blackmatrix7 等上游并合并去重; 针对 OpenAI, Anthropic 等热门服务汇集更多来源, 补全遗漏并修正规则. 海外与中国 AI 服务分别汇总, 支持 Clash / Mihomo, sing-box, Surge, Shadowrocket, Loon, Stash, Quantumult X 和 Egern.
+AI 服务分流规则, 每日自动更新. 整合 v2fly 等多源规则, 结合官方文档补漏纠错. 海外与中国 AI 服务分别汇总, 支持 Clash / Mihomo, sing-box, Surge, Shadowrocket, Loon, Stash, Quantumult X 和 Egern.
 
 ## 规则订阅
 
@@ -153,7 +153,7 @@ rules:
 
 - DeepSeek (`deepseek`): 深度求索 - `model`
 - MiniMax (`minimax`): 稀宇科技 / 海螺 AI / 星野 - `model` `media`
-- Moonshot AI / Kimi (`moonshot-ai`): 月之暗面 / Kimi - `model`
+- Moonshot AI / Kimi (`moonshot-ai`): 月之暗面 / Kimi - `coding` `model`
 - StepFun (`stepfun`): 阶跃星辰 - `model`
 - Zhipu AI / GLM (`zhipu-ai`): 智谱 AI / GLM - `model`
 - SiliconFlow (`siliconflow`): 硅基流动 - `model`
@@ -213,6 +213,5 @@ GitHub Actions 会在影响规则生成的文件变化时自动运行同步, 检
 - https://docs.anthropic.com/en/api/ip-addresses
 - https://bgp.he.net/net/160.79.104.0/23#_dnsrecords
 - https://bgp.he.net/net/2607:6bc0::/48#_dnsrecords
-- https://github.com/blackmatrix7/ios_rule_script
 - https://github.com/v2fly/domain-list-community
 - https://github.com/SkywalkerJi/Clash-Rules

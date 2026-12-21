@@ -37,46 +37,43 @@ groups:
     rules:
       ipCidr:
         - 199.47.142.0/23
-        - 24.199.123.28/32
-        - 64.23.132.171/32
       ipCidr6:
         - 2604:f20::/32
       asn:
         - 401518
+  - name: Authentication
+    rules:
+      domain:
+        - cdn.workos.com
+        - challenges.cloudflare.com
+        - client-api.arkoselabs.com
+        - forwarder.workos.com
+        - frontend-apps-multi-region.workos.com
+        - images.workoscdn.com
+        - openai-api.arkoselabs.com
+        - setup.workos.com
+        - workos.imgix.net
   - name: Third-Party
     rules:
       domain:
-        - browser-intake-datadoghq.com
-        - openai-api.arkoselabs.com
+        - api.statsig.com
+        - js.stripe.com
         - openaiassets.blob.core.windows.net
         - openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
         - openaicomproductionae4b.blob.core.windows.net
         - production-openaicom-storage.azureedge.net
-        - static.cloudflareinsights.com
       domainSuffix:
-        - algolia.net
-        - api.statsig.com
-        - auth0.com
         - chatgpt.site
-        - client-api.arkoselabs.com
-        - events.statsigapi.net
-        - featuregates.org
         - host.livekit.cloud
-        - identrust.com
         - intercom.io
         - intercomcdn.com
-        - launchdarkly.com
         - oaistatsig.com
-        - observeit.net
         - openai.com.cdn.cloudflare.net
         - openai.org
         - openaifoundation.org
         - openaimerge.com
         - searchgpt.com
-        - segment.io
-        - sentry.io
         - statsigapi.net
-        - stripe.com
         - turn.livekit.cloud
       domainRegex:
         - ^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$

@@ -141,41 +141,37 @@ HOST-SUFFIX,commandcode.ai,global
 HOST-SUFFIX,continue.dev,global
 
 # Copilot / Core
+HOST,copilot-reports.github.com,global
 HOST,location.microsoft.com,global
 HOST,odc.officeapps.live.com,global
+HOST,sydney.bing.com,global
+HOST-SUFFIX,copilot.cloud.microsoft,global
+HOST-SUFFIX,copilot.com,global
 HOST-SUFFIX,copilot.microsoft.com,global
 HOST-SUFFIX,githubcopilot.com,global
 
+# Copilot / Realtime
+HOST,production-copilot-host-austriaeast.webpubsub.azure.com,global
+HOST,production-copilot-host-centralus-02.webpubsub.azure.com,global
+HOST,production-copilot-host-centralus.webpubsub.azure.com,global
+HOST,production-copilot-host-eastasia.webpubsub.azure.com,global
+HOST,production-copilot-host-westus.webpubsub.azure.com,global
+HOST,production-copilot-host-westus3.webpubsub.azure.com,global
+HOST,production-copilot-host.webpubsub.azure.com,global
+
 # Copilot / Third-Party
 HOST,api.msn.com,global
-HOST,api.statsig.com,global
 HOST,assets.msn.com,global
-HOST,browser-intake-datadoghq.com,global
+HOST,bing-shopping.microsoft-falcon.io,global
+HOST,challenges.cloudflare.com,global
 HOST,copilot-proxy.githubusercontent.com,global
 HOST,copilot-workspace.githubnext.com,global
 HOST,copilotprodattachments.blob.core.windows.net,global
+HOST,default.exp-tas.com,global
+HOST,edgeservices.bing.com,global
 HOST,gateway.bingviz.microsoft.net,global
 HOST,gateway.bingviz.microsoftapp.net,global
-HOST,in.appcenter.ms,global
-HOST,production-copilot-host-westus.webpubsub.azure.com,global
-HOST,self.events.data.microsoft.com,global
-HOST,static.cloudflareinsights.com,global
-HOST,sydney.bing.com,global
-HOST-SUFFIX,algolia.net,global
-HOST-SUFFIX,api.microsoftapp.net,global
-HOST-SUFFIX,auth0.com,global
-HOST-SUFFIX,bing-shopping.microsoft-falcon.io,global
-HOST-SUFFIX,challenges.cloudflare.com,global
-HOST-SUFFIX,client-api.arkoselabs.com,global
-HOST-SUFFIX,edgeservices.bing.com,global
-HOST-SUFFIX,events.statsigapi.net,global
-HOST-SUFFIX,featuregates.org,global
-HOST-SUFFIX,identrust.com,global
-HOST-SUFFIX,launchdarkly.com,global
-HOST-SUFFIX,observeit.net,global
-HOST-SUFFIX,segment.io,global
-HOST-SUFFIX,stripe.com,global
-IP-ASN,14061,global,no-resolve
+HOST,origin-tracker.githubusercontent.com,global
 
 # CrewAI / Core
 HOST-SUFFIX,crewai.com,global
@@ -399,18 +395,26 @@ HOST-KEYWORD,openai,global
 
 # OpenAI / Network
 IP-CIDR,199.47.142.0/23,global,no-resolve
-IP-CIDR,24.199.123.28/32,global,no-resolve
-IP-CIDR,64.23.132.171/32,global,no-resolve
 IP6-CIDR,2604:f20::/32,global,no-resolve
 IP-ASN,401518,global,no-resolve
 
-# OpenAI / Third-Party
+# OpenAI / Authentication
+HOST,cdn.workos.com,global
+HOST,client-api.arkoselabs.com,global
+HOST,forwarder.workos.com,global
+HOST,frontend-apps-multi-region.workos.com,global
+HOST,images.workoscdn.com,global
 HOST,openai-api.arkoselabs.com,global
+HOST,setup.workos.com,global
+HOST,workos.imgix.net,global
+
+# OpenAI / Third-Party
+HOST,api.statsig.com,global
+HOST,js.stripe.com,global
 HOST,openaiassets.blob.core.windows.net,global
 HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,global
 HOST,openaicomproductionae4b.blob.core.windows.net,global
 HOST,production-openaicom-storage.azureedge.net,global
-HOST-SUFFIX,api.statsig.com,global
 HOST-SUFFIX,chatgpt.site,global
 HOST-SUFFIX,host.livekit.cloud,global
 HOST-SUFFIX,oaistatsig.com,global

@@ -18,6 +18,11 @@ groups:
         - bailian.console.aliyun.com
         - dashscope.aliyuncs.com
         - qodercn-jb.oss-cn-hangzhou.aliyuncs.com
+        - dashscope-intl.aliyuncs.com
+        - token-plan.ap-southeast-1.maas.aliyuncs.com
+        - token-plan.cn-beijing.maas.aliyuncs.com
+        - token-plan.maas.qianwenaiapi.com
+        - token-plan.maas.qwencloudapi.com
       domainSuffix:
         # v2fly/domain-list-community category-ai-cn: Qwen.
         - qianwen.aliyun.com

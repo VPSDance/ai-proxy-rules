@@ -10,11 +10,6 @@ aliases:
   - notebooklm
   - antigravity
 sources:
-  - name: blackmatrix7
-    type: remote-text
-    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Shadowrocket/Gemini/Gemini.list
-    parser: classical
-    importAsn: false
   - name: v2fly
     type: remote-text
     url: https://cdn.jsdelivr.net/gh/v2fly/domain-list-community@master/data/google-deepmind

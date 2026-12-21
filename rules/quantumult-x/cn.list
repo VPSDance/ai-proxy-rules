@@ -4,8 +4,13 @@
 
 # Alibaba AI / Core
 HOST,bailian.console.aliyun.com,cn
+HOST,dashscope-intl.aliyuncs.com,cn
 HOST,dashscope.aliyuncs.com,cn
 HOST,qodercn-jb.oss-cn-hangzhou.aliyuncs.com,cn
+HOST,token-plan.ap-southeast-1.maas.aliyuncs.com,cn
+HOST,token-plan.cn-beijing.maas.aliyuncs.com,cn
+HOST,token-plan.maas.qianwenaiapi.com,cn
+HOST,token-plan.maas.qwencloudapi.com,cn
 HOST-SUFFIX,qianwen.aliyun.com,cn
 HOST-SUFFIX,qianwen.com,cn
 HOST-SUFFIX,qoder.cn,cn
@@ -71,10 +76,12 @@ HOST-SUFFIX,hailuoai.com,cn
 HOST-SUFFIX,xingyeai.com,cn
 
 # ModelScope / Core
+HOST,api-inference.modelscope.ai,cn
 HOST-SUFFIX,modelscope.cn,cn
 HOST-SUFFIX,modelscope.com,cn
 
 # Moonshot AI / Core
+HOST,api.kimi.ai,cn
 HOST-SUFFIX,kimi.com,cn
 HOST-SUFFIX,moonshot.ai,cn
 HOST-SUFFIX,moonshot.cn,cn
@@ -94,6 +101,8 @@ HOST-SUFFIX,stepfun.com,cn
 # Tencent AI / Core
 HOST,api.hunyuan.cloud.tencent.com,cn
 HOST,hunyuan.tencentcloudapi.com,cn
+HOST,tokenhub-intl.tencentmaas.com,cn
+HOST,tokenhub.tencentmaas.com,cn
 HOST-SUFFIX,hunyuan.tencent.com,cn
 HOST-SUFFIX,yuanbao.tencent.com,cn
 HOST-SUFFIX,yuanqi.tencent.com,cn

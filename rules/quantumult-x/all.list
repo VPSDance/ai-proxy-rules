@@ -8,8 +8,13 @@ HOST-SUFFIX,firefly.adobe.io,all
 
 # Alibaba AI / Core
 HOST,bailian.console.aliyun.com,all
+HOST,dashscope-intl.aliyuncs.com,all
 HOST,dashscope.aliyuncs.com,all
 HOST,qodercn-jb.oss-cn-hangzhou.aliyuncs.com,all
+HOST,token-plan.ap-southeast-1.maas.aliyuncs.com,all
+HOST,token-plan.cn-beijing.maas.aliyuncs.com,all
+HOST,token-plan.maas.qianwenaiapi.com,all
+HOST,token-plan.maas.qwencloudapi.com,all
 HOST-SUFFIX,qianwen.aliyun.com,all
 HOST-SUFFIX,qianwen.com,all
 HOST-SUFFIX,qoder.cn,all
@@ -182,41 +187,37 @@ HOST-SUFFIX,commandcode.ai,all
 HOST-SUFFIX,continue.dev,all
 
 # Copilot / Core
+HOST,copilot-reports.github.com,all
 HOST,location.microsoft.com,all
 HOST,odc.officeapps.live.com,all
+HOST,sydney.bing.com,all
+HOST-SUFFIX,copilot.cloud.microsoft,all
+HOST-SUFFIX,copilot.com,all
 HOST-SUFFIX,copilot.microsoft.com,all
 HOST-SUFFIX,githubcopilot.com,all
 
+# Copilot / Realtime
+HOST,production-copilot-host-austriaeast.webpubsub.azure.com,all
+HOST,production-copilot-host-centralus-02.webpubsub.azure.com,all
+HOST,production-copilot-host-centralus.webpubsub.azure.com,all
+HOST,production-copilot-host-eastasia.webpubsub.azure.com,all
+HOST,production-copilot-host-westus.webpubsub.azure.com,all
+HOST,production-copilot-host-westus3.webpubsub.azure.com,all
+HOST,production-copilot-host.webpubsub.azure.com,all
+
 # Copilot / Third-Party
 HOST,api.msn.com,all
-HOST,api.statsig.com,all
 HOST,assets.msn.com,all
-HOST,browser-intake-datadoghq.com,all
+HOST,bing-shopping.microsoft-falcon.io,all
+HOST,challenges.cloudflare.com,all
 HOST,copilot-proxy.githubusercontent.com,all
 HOST,copilot-workspace.githubnext.com,all
 HOST,copilotprodattachments.blob.core.windows.net,all
+HOST,default.exp-tas.com,all
+HOST,edgeservices.bing.com,all
 HOST,gateway.bingviz.microsoft.net,all
 HOST,gateway.bingviz.microsoftapp.net,all
-HOST,in.appcenter.ms,all
-HOST,production-copilot-host-westus.webpubsub.azure.com,all
-HOST,self.events.data.microsoft.com,all
-HOST,static.cloudflareinsights.com,all
-HOST,sydney.bing.com,all
-HOST-SUFFIX,algolia.net,all
-HOST-SUFFIX,api.microsoftapp.net,all
-HOST-SUFFIX,auth0.com,all
-HOST-SUFFIX,bing-shopping.microsoft-falcon.io,all
-HOST-SUFFIX,challenges.cloudflare.com,all
-HOST-SUFFIX,client-api.arkoselabs.com,all
-HOST-SUFFIX,edgeservices.bing.com,all
-HOST-SUFFIX,events.statsigapi.net,all
-HOST-SUFFIX,featuregates.org,all
-HOST-SUFFIX,identrust.com,all
-HOST-SUFFIX,launchdarkly.com,all
-HOST-SUFFIX,observeit.net,all
-HOST-SUFFIX,segment.io,all
-HOST-SUFFIX,stripe.com,all
-IP-ASN,14061,all,no-resolve
+HOST,origin-tracker.githubusercontent.com,all
 
 # CrewAI / Core
 HOST-SUFFIX,crewai.com,all
@@ -445,10 +446,12 @@ HOST-SUFFIX,xingyeai.com,all
 HOST-SUFFIX,mistral.ai,all
 
 # ModelScope / Core
+HOST,api-inference.modelscope.ai,all
 HOST-SUFFIX,modelscope.cn,all
 HOST-SUFFIX,modelscope.com,all
 
 # Moonshot AI / Core
+HOST,api.kimi.ai,all
 HOST-SUFFIX,kimi.com,all
 HOST-SUFFIX,moonshot.ai,all
 HOST-SUFFIX,moonshot.cn,all
@@ -476,18 +479,26 @@ HOST-KEYWORD,openai,all
 
 # OpenAI / Network
 IP-CIDR,199.47.142.0/23,all,no-resolve
-IP-CIDR,24.199.123.28/32,all,no-resolve
-IP-CIDR,64.23.132.171/32,all,no-resolve
 IP6-CIDR,2604:f20::/32,all,no-resolve
 IP-ASN,401518,all,no-resolve
 
-# OpenAI / Third-Party
+# OpenAI / Authentication
+HOST,cdn.workos.com,all
+HOST,client-api.arkoselabs.com,all
+HOST,forwarder.workos.com,all
+HOST,frontend-apps-multi-region.workos.com,all
+HOST,images.workoscdn.com,all
 HOST,openai-api.arkoselabs.com,all
+HOST,setup.workos.com,all
+HOST,workos.imgix.net,all
+
+# OpenAI / Third-Party
+HOST,api.statsig.com,all
+HOST,js.stripe.com,all
 HOST,openaiassets.blob.core.windows.net,all
 HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,all
 HOST,openaicomproductionae4b.blob.core.windows.net,all
 HOST,production-openaicom-storage.azureedge.net,all
-HOST-SUFFIX,api.statsig.com,all
 HOST-SUFFIX,chatgpt.site,all
 HOST-SUFFIX,host.livekit.cloud,all
 HOST-SUFFIX,oaistatsig.com,all
@@ -585,6 +596,8 @@ HOST-SUFFIX,tabnine.com,all
 # Tencent AI / Core
 HOST,api.hunyuan.cloud.tencent.com,all
 HOST,hunyuan.tencentcloudapi.com,all
+HOST,tokenhub-intl.tencentmaas.com,all
+HOST,tokenhub.tencentmaas.com,all
 HOST-SUFFIX,hunyuan.tencent.com,all
 HOST-SUFFIX,yuanbao.tencent.com,all
 HOST-SUFFIX,yuanqi.tencent.com,all

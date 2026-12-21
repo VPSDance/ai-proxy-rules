@@ -5,8 +5,13 @@
 payload:
   # Alibaba AI / Core
   - DOMAIN,bailian.console.aliyun.com
+  - DOMAIN,dashscope-intl.aliyuncs.com
   - DOMAIN,dashscope.aliyuncs.com
   - DOMAIN,qodercn-jb.oss-cn-hangzhou.aliyuncs.com
+  - DOMAIN,token-plan.ap-southeast-1.maas.aliyuncs.com
+  - DOMAIN,token-plan.cn-beijing.maas.aliyuncs.com
+  - DOMAIN,token-plan.maas.qianwenaiapi.com
+  - DOMAIN,token-plan.maas.qwencloudapi.com
   - DOMAIN-SUFFIX,qianwen.aliyun.com
   - DOMAIN-SUFFIX,qianwen.com
   - DOMAIN-SUFFIX,qoder.cn
@@ -55,3 +60,9 @@ payload:
   # iFLYTEK AI / Authentication
   - DOMAIN,console.xfyun.cn
   - DOMAIN,sso.xfyun.cn
+
+  # Moonshot AI / Core
+  - DOMAIN,api.kimi.ai
+  - DOMAIN-SUFFIX,kimi.com
+  - DOMAIN-SUFFIX,moonshot.ai
+  - DOMAIN-SUFFIX,moonshot.cn

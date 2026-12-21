@@ -4,8 +4,13 @@
 
 # Alibaba AI / Core
 HOST,bailian.console.aliyun.com,model
+HOST,dashscope-intl.aliyuncs.com,model
 HOST,dashscope.aliyuncs.com,model
 HOST,qodercn-jb.oss-cn-hangzhou.aliyuncs.com,model
+HOST,token-plan.ap-southeast-1.maas.aliyuncs.com,model
+HOST,token-plan.cn-beijing.maas.aliyuncs.com,model
+HOST,token-plan.maas.qianwenaiapi.com,model
+HOST,token-plan.maas.qwencloudapi.com,model
 HOST-SUFFIX,qianwen.aliyun.com,model
 HOST-SUFFIX,qianwen.com,model
 HOST-SUFFIX,qoder.cn,model
@@ -218,10 +223,12 @@ HOST-SUFFIX,xingyeai.com,model
 HOST-SUFFIX,mistral.ai,model
 
 # ModelScope / Core
+HOST,api-inference.modelscope.ai,model
 HOST-SUFFIX,modelscope.cn,model
 HOST-SUFFIX,modelscope.com,model
 
 # Moonshot AI / Core
+HOST,api.kimi.ai,model
 HOST-SUFFIX,kimi.com,model
 HOST-SUFFIX,moonshot.ai,model
 HOST-SUFFIX,moonshot.cn,model
@@ -249,38 +256,35 @@ HOST-KEYWORD,openai,model
 
 # OpenAI / Network
 IP-CIDR,199.47.142.0/23,model,no-resolve
-IP-CIDR,24.199.123.28/32,model,no-resolve
-IP-CIDR,64.23.132.171/32,model,no-resolve
 IP6-CIDR,2604:f20::/32,model,no-resolve
 IP-ASN,401518,model,no-resolve
 
-# OpenAI / Third-Party
-HOST,browser-intake-datadoghq.com,model
+# OpenAI / Authentication
+HOST,cdn.workos.com,model
+HOST,challenges.cloudflare.com,model
+HOST,client-api.arkoselabs.com,model
+HOST,forwarder.workos.com,model
+HOST,frontend-apps-multi-region.workos.com,model
+HOST,images.workoscdn.com,model
 HOST,openai-api.arkoselabs.com,model
+HOST,setup.workos.com,model
+HOST,workos.imgix.net,model
+
+# OpenAI / Third-Party
+HOST,api.statsig.com,model
+HOST,js.stripe.com,model
 HOST,openaiassets.blob.core.windows.net,model
 HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,model
 HOST,openaicomproductionae4b.blob.core.windows.net,model
 HOST,production-openaicom-storage.azureedge.net,model
-HOST,static.cloudflareinsights.com,model
-HOST-SUFFIX,algolia.net,model
-HOST-SUFFIX,api.statsig.com,model
-HOST-SUFFIX,auth0.com,model
 HOST-SUFFIX,chatgpt.site,model
-HOST-SUFFIX,client-api.arkoselabs.com,model
-HOST-SUFFIX,events.statsigapi.net,model
-HOST-SUFFIX,featuregates.org,model
 HOST-SUFFIX,host.livekit.cloud,model
-HOST-SUFFIX,identrust.com,model
-HOST-SUFFIX,launchdarkly.com,model
 HOST-SUFFIX,oaistatsig.com,model
-HOST-SUFFIX,observeit.net,model
 HOST-SUFFIX,openai.com.cdn.cloudflare.net,model
 HOST-SUFFIX,openai.org,model
 HOST-SUFFIX,openaifoundation.org,model
 HOST-SUFFIX,openaimerge.com,model
 HOST-SUFFIX,searchgpt.com,model
-HOST-SUFFIX,segment.io,model
-HOST-SUFFIX,stripe.com,model
 HOST-SUFFIX,turn.livekit.cloud,model
 
 # OpenRouter / Core
@@ -305,6 +309,8 @@ HOST-SUFFIX,stepfun.com,model
 # Tencent AI / Core
 HOST,api.hunyuan.cloud.tencent.com,model
 HOST,hunyuan.tencentcloudapi.com,model
+HOST,tokenhub-intl.tencentmaas.com,model
+HOST,tokenhub.tencentmaas.com,model
 HOST-SUFFIX,hunyuan.tencent.com,model
 HOST-SUFFIX,yuanbao.tencent.com,model
 HOST-SUFFIX,yuanqi.tencent.com,model

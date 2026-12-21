@@ -4,44 +4,36 @@
     {
       "domain": [
         "api.msn.com",
-        "api.statsig.com",
         "assets.msn.com",
-        "browser-intake-datadoghq.com",
+        "bing-shopping.microsoft-falcon.io",
+        "challenges.cloudflare.com",
         "copilot-proxy.githubusercontent.com",
+        "copilot-reports.github.com",
         "copilot-workspace.githubnext.com",
         "copilotprodattachments.blob.core.windows.net",
+        "default.exp-tas.com",
+        "edgeservices.bing.com",
         "gateway.bingviz.microsoft.net",
         "gateway.bingviz.microsoftapp.net",
-        "in.appcenter.ms",
         "location.microsoft.com",
         "odc.officeapps.live.com",
+        "origin-tracker.githubusercontent.com",
+        "production-copilot-host-austriaeast.webpubsub.azure.com",
+        "production-copilot-host-centralus-02.webpubsub.azure.com",
+        "production-copilot-host-centralus.webpubsub.azure.com",
+        "production-copilot-host-eastasia.webpubsub.azure.com",
         "production-copilot-host-westus.webpubsub.azure.com",
-        "self.events.data.microsoft.com",
-        "static.cloudflareinsights.com",
+        "production-copilot-host-westus3.webpubsub.azure.com",
+        "production-copilot-host.webpubsub.azure.com",
         "sydney.bing.com"
       ]
     },
     {
       "domain_suffix": [
-        "algolia.net",
-        "api.microsoftapp.net",
-        "auth0.com",
-        "bing-shopping.microsoft-falcon.io",
-        "challenges.cloudflare.com",
-        "client-api.arkoselabs.com",
+        "copilot.cloud.microsoft",
+        "copilot.com",
         "copilot.microsoft.com",
-        "edgeservices.bing.com",
-        "events.statsigapi.net",
-        "featuregates.org",
-        "githubcopilot.com",
-        "identrust.com",
-        "intercom.io",
-        "intercomcdn.com",
-        "launchdarkly.com",
-        "observeit.net",
-        "segment.io",
-        "sentry.io",
-        "stripe.com"
+        "githubcopilot.com"
       ]
     }
   ]

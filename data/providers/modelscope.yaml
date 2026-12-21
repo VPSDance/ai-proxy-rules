@@ -9,6 +9,8 @@ allowDangerousDomainSuffix: []
 groups:
   - name: Core
     rules:
+      domain:
+        - api-inference.modelscope.ai
       domainSuffix:
         - modelscope.cn
         - modelscope.com
