@@ -12,7 +12,8 @@ export const discoveryFile = "_discovery.json";
 const region = z.object({
   catalogSize: z.number().int().nonnegative(),
   entries: z.array(z.string()),
-  missingSince: z.record(z.string(), z.iso.date())
+  missingSince: z.record(z.string(), z.iso.date()),
+  pendingSince: z.record(z.string(), z.iso.date()).optional()
 });
 const schema = z.object({ global: region, cn: region });
 export type Discovery = z.infer<typeof schema>;
@@ -74,8 +75,20 @@ export function reconcile(previous: Discovery | undefined, catalogs: Catalogs, e
     const other = scope === "cn" ? "global" : "cn";
     const blocked = [...existing, ...[...catalogs[other].seen, ...retained[other].active].map(host)];
     const { active, missingSince } = retained[scope];
-    for (const rule of catalogs[scope].agreed) {
+    const { community, excluded, seen, agreedCount } = catalogs[scope];
+    for (const rule of community) {
       if (eligible(rule, blocked)) active.add(rule);
+    }
+    // The compiled list loses tags. Never infer a wider suffix from an
+    // exact v2fly host, or reintroduce a tagged exclusion via the mirror.
+    const mirrorBlocked = [...blocked, ...Array.from(community, host), ...Array.from(excluded, host)];
+    const pendingSince: Record<string, string> = {};
+    for (const rule of seen) {
+      if (active.has(rule) || community.has(rule) || excluded.has(rule)) continue;
+      if (!eligible(rule, mirrorBlocked)) continue;
+      const since = previous?.[scope].pendingSince?.[rule];
+      if (since && since < today) active.add(rule);
+      else pendingSince[rule] = today;
     }
     const suffixes = [...active].filter((entry) => entry.startsWith("+.")).map(host);
     const entries = [...active].filter((rule) =>
@@ -84,7 +97,10 @@ export function reconcile(previous: Discovery | undefined, catalogs: Catalogs, e
     for (const rule of Object.keys(missingSince)) {
       if (!entries.includes(rule)) delete missingSince[rule];
     }
-    return { catalogSize: catalogs[scope].agreed.size, entries: entries.sort(), missingSince };
+    return {
+      catalogSize: agreedCount, entries: entries.sort(), missingSince,
+      ...(Object.keys(pendingSince).length ? { pendingSince } : {})
+    };
   }
   return { global: update("global"), cn: update("cn") };
 }
@@ -100,6 +116,12 @@ export async function refreshDiscovery(
       saved.entries = saved.entries.filter((entry) => eligible(entry, existing));
       for (const entry of Object.keys(saved.missingSince)) {
         if (!saved.entries.includes(entry)) delete saved.missingSince[entry];
+      }
+      if (saved.pendingSince) {
+        for (const entry of Object.keys(saved.pendingSince)) {
+          if (!eligible(entry, existing)) delete saved.pendingSince[entry];
+        }
+        if (!Object.keys(saved.pendingSince).length) delete saved.pendingSince;
       }
     }
   }

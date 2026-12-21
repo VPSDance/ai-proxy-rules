@@ -82,6 +82,7 @@ HOST,anthropic.com.cdn.cloudflare.net,all
 HOST,browser-intake-us5-datadoghq.com,all
 HOST,cdn.growthbook.io,all
 HOST,cdn.usefathom.com,all
+HOST,http-intake.logs.us5.datadoghq.com,all
 HOST,servd-anthropic-website.b-cdn.net,all
 HOST,storage.googleapis.com,all
 HOST-SUFFIX,ant.dev,all
@@ -227,6 +228,7 @@ HOST-SUFFIX,continue.dev,all
 
 # Copilot / Core
 HOST,copilot-reports.github.com,all
+HOST,copilot-telemetry.githubusercontent.com,all
 HOST,location.microsoft.com,all
 HOST,odc.officeapps.live.com,all
 HOST,sydney.bing.com,all
@@ -250,6 +252,7 @@ HOST,assets.msn.com,all
 HOST,bing-shopping.microsoft-falcon.io,all
 HOST,challenges.cloudflare.com,all
 HOST,copilot-proxy.githubusercontent.com,all
+HOST,copilot-telemetry-service.githubusercontent.com,all
 HOST,copilot-workspace.githubnext.com,all
 HOST,copilotprodattachments.blob.core.windows.net,all
 HOST,default.exp-tas.com,all
@@ -578,11 +581,17 @@ HOST,workos.imgix.net,all
 
 # OpenAI / Third-Party
 HOST,api.statsig.com,all
+HOST,browser-intake-datadoghq.com,all
 HOST,js.stripe.com,all
+HOST,o207216.ingest.sentry.io,all
+HOST,o207216.ingest.us.sentry.io,all
+HOST,o33249.ingest.sentry.io,all
+HOST,o33249.ingest.us.sentry.io,all
 HOST,openaiassets.blob.core.windows.net,all
 HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,all
 HOST,openaicomproductionae4b.blob.core.windows.net,all
 HOST,production-openaicom-storage.azureedge.net,all
+HOST,rum.browser-intake-datadoghq.com,all
 HOST-SUFFIX,chatgpt.site,all
 HOST-SUFFIX,host.livekit.cloud,all
 HOST-SUFFIX,oaistatsig.com,all

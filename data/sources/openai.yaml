@@ -74,6 +74,9 @@ groups:
       domain:
         - api.statsig.com
         - js.stripe.com
+        # OpenAI's network allowlist names this host separately from the v2fly intake host.
+        # https://help.openai.com/en/articles/9247338
+        - rum.browser-intake-datadoghq.com
       domainSuffix:
         - intercom.io
         - intercomcdn.com

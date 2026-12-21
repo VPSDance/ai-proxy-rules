@@ -87,6 +87,7 @@ DOMAIN,anthropic.com.cdn.cloudflare.net
 DOMAIN,browser-intake-us5-datadoghq.com
 DOMAIN,cdn.growthbook.io
 DOMAIN,cdn.usefathom.com
+DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,storage.googleapis.com
 DOMAIN-SUFFIX,ant.dev
@@ -235,6 +236,7 @@ DOMAIN-SUFFIX,continue.dev
 
 # Copilot / Core
 DOMAIN,copilot-reports.github.com
+DOMAIN,copilot-telemetry.githubusercontent.com
 DOMAIN,location.microsoft.com
 DOMAIN,odc.officeapps.live.com
 DOMAIN,sydney.bing.com
@@ -258,6 +260,7 @@ DOMAIN,assets.msn.com
 DOMAIN,bing-shopping.microsoft-falcon.io
 DOMAIN,challenges.cloudflare.com
 DOMAIN,copilot-proxy.githubusercontent.com
+DOMAIN,copilot-telemetry-service.githubusercontent.com
 DOMAIN,copilot-workspace.githubnext.com
 DOMAIN,copilotprodattachments.blob.core.windows.net
 DOMAIN,default.exp-tas.com
@@ -598,11 +601,17 @@ DOMAIN,workos.imgix.net
 
 # OpenAI / Third-Party
 DOMAIN,api.statsig.com
+DOMAIN,browser-intake-datadoghq.com
 DOMAIN,js.stripe.com
+DOMAIN,o207216.ingest.sentry.io
+DOMAIN,o207216.ingest.us.sentry.io
+DOMAIN,o33249.ingest.sentry.io
+DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,openaiassets.blob.core.windows.net
 DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 DOMAIN,openaicomproductionae4b.blob.core.windows.net
 DOMAIN,production-openaicom-storage.azureedge.net
+DOMAIN,rum.browser-intake-datadoghq.com
 DOMAIN-SUFFIX,chatgpt.site
 DOMAIN-SUFFIX,host.livekit.cloud
 DOMAIN-SUFFIX,oaistatsig.com

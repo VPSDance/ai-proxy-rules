@@ -39,6 +39,7 @@ DOMAIN,anthropic.com.cdn.cloudflare.net
 DOMAIN,browser-intake-us5-datadoghq.com
 DOMAIN,cdn.growthbook.io
 DOMAIN,cdn.usefathom.com
+DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,storage.googleapis.com
 DOMAIN-SUFFIX,ant.dev

@@ -9,6 +9,7 @@
         "browser-intake-us5-datadoghq.com",
         "cdn.growthbook.io",
         "cdn.usefathom.com",
+        "http-intake.logs.us5.datadoghq.com",
         "servd-anthropic-website.b-cdn.net",
         "storage.googleapis.com"
       ]

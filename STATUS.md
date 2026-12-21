@@ -1,7 +1,7 @@
 # STATUS
 
 Last generated: 2026-12-21
-Providers: 124 · Provider rules: 514
+Providers: 124 · Provider rules: 523
 
 [Additional auto-discovered rules](data/providers/_discovery.json): 19 global · 71 cn
 
@@ -12,7 +12,7 @@ Providers: 124 · Provider rules: 514
 | AIHubMix | `aihubmix` | global | model | - | 2 | _handwritten_ |
 | Alibaba AI | `alibaba-ai` | cn | coding, model | bailian, dashscope, qoder-cn, qwen, tongyi | 18 | _handwritten_ |
 | Amazon Q Developer | `amazon-q` | global | coding | q-developer | 15 | _handwritten_ |
-| Anthropic | `anthropic` | global | coding, model | claude, claude-code | 52 | net-coffee, fetched 2026-12-21; xiaolai, fetched 2026-12-21; v2fly, fetched 2026-12-21 |
+| Anthropic | `anthropic` | global | coding, model | claude, claude-code | 53 | net-coffee, fetched 2026-12-21; xiaolai, fetched 2026-12-21; v2fly, fetched 2026-12-21 |
 | AnythingLLM | `anythingllm` | global | model | - | 1 | _handwritten_ |
 | Artificial Analysis | `artificial-analysis` | global | - | artificialanalysis | 1 | _handwritten_ |
 | Augment Code | `augment-code` | global | coding | augment, auggie | 4 | _handwritten_ |
@@ -36,7 +36,7 @@ Providers: 124 · Provider rules: 514
 | Command Code | `command-code` | global | coding | commandcode | 1 | _handwritten_ |
 | Context7 | `context7` | global | coding | - | 1 | _handwritten_ |
 | Continue | `continue` | global | coding | - | 1 | _handwritten_ |
-| Copilot | `copilot` | global | coding | github-copilot, microsoft-copilot | 27 | v2fly, fetched 2026-12-21 |
+| Copilot | `copilot` | global | coding | github-copilot, microsoft-copilot | 29 | v2fly, fetched 2026-12-21 |
 | CrewAI | `crewai` | global | coding | - | 1 | _handwritten_ |
 | Cursor | `cursor` | global | coding | - | 8 | v2fly, fetched 2026-12-21 |
 | DeepInfra | `deepinfra` | global | model | - | 1 | _handwritten_ |
@@ -89,7 +89,7 @@ Providers: 124 · Provider rules: 514
 | Novita AI | `novita-ai` | global | model | novita | 1 | _handwritten_ |
 | NVIDIA NIM | `nvidia-nim` | global | model | nim | 2 | _handwritten_ |
 | Ollama | `ollama` | global | model | - | 1 | _handwritten_ |
-| OpenAI | `openai` | global | coding, model | chatgpt, codex | 52 | v2fly, fetched 2026-12-21 |
+| OpenAI | `openai` | global | coding, model | chatgpt, codex | 58 | v2fly, fetched 2026-12-21 |
 | OpenArt | `openart` | global | media | - | 1 | _handwritten_ |
 | OpenClaw | `openclaw` | global | - | clawhub | 2 | _handwritten_ |
 | OpenCode | `opencode` | global | coding | - | 1 | _handwritten_ |

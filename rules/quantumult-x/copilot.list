@@ -4,6 +4,7 @@
 
 # Core
 HOST,copilot-reports.github.com,copilot
+HOST,copilot-telemetry.githubusercontent.com,copilot
 HOST,location.microsoft.com,copilot
 HOST,odc.officeapps.live.com,copilot
 HOST,sydney.bing.com,copilot
@@ -27,6 +28,7 @@ HOST,assets.msn.com,copilot
 HOST,bing-shopping.microsoft-falcon.io,copilot
 HOST,challenges.cloudflare.com,copilot
 HOST,copilot-proxy.githubusercontent.com,copilot
+HOST,copilot-telemetry-service.githubusercontent.com,copilot
 HOST,copilot-workspace.githubnext.com,copilot
 HOST,copilotprodattachments.blob.core.windows.net,copilot
 HOST,default.exp-tas.com,copilot

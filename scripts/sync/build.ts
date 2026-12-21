@@ -201,6 +201,9 @@ async function loadSourceRules(
       const parsed = await parseSourceRules(text, source.parser as SourceParser, {
         sourceUrl: source.type === "remote-text" || source.type === "remote-html" ? source.url : undefined,
         followIncludes: source.followIncludes,
+        // Only provider feeds establish which service owns the request.
+        // Category discovery must not assign shared telemetry to a region.
+        includeTelemetryHosts: true,
         fetchText: async (url) => {
           const cached = textCache.get(url);
           if (cached) {

@@ -12,6 +12,7 @@ groups:
     rules:
       domain:
         - copilot-reports.github.com
+        - copilot-telemetry.githubusercontent.com
         - location.microsoft.com
         - odc.officeapps.live.com
         - sydney.bing.com
@@ -38,6 +39,7 @@ groups:
         - bing-shopping.microsoft-falcon.io
         - challenges.cloudflare.com
         - copilot-proxy.githubusercontent.com
+        - copilot-telemetry-service.githubusercontent.com
         - copilot-workspace.githubnext.com
         - copilotprodattachments.blob.core.windows.net
         - default.exp-tas.com

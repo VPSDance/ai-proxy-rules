@@ -22,6 +22,8 @@ groups:
         - githubcopilot.com
       domain:
         - copilot-reports.github.com
+        # GitHub's Copilot allowlist: keep client telemetry even if upstream retags it.
+        - copilot-telemetry.githubusercontent.com
         - location.microsoft.com
         - odc.officeapps.live.com
         - sydney.bing.com

@@ -8,6 +8,8 @@ export interface ParseSourceOptions {
   sourceUrl?: string;
   fetchText?: (url: string) => Promise<string>;
   followIncludes?: boolean;
+  includeTelemetryHosts?: boolean;
+  onExcludedDomain?: (host: string, exact: boolean) => void;
 }
 
 export async function parseSourceRules(
@@ -150,7 +152,10 @@ export async function parseDomainListCommunityRules(
       continue;
     }
 
-    if (!hasOnlyAllowedTags(rawValue)) {
+    if (!hasOnlyAllowedTags(rawValue, prefix === "full" && !!options.includeTelemetryHosts)) {
+      if (prefix !== "keyword" && prefix !== "regexp") {
+        options.onExcludedDomain?.(stripTrailingTags(rawValue).toLowerCase(), prefix === "full");
+      }
       continue;
     }
 
@@ -196,18 +201,19 @@ function splitDomainListEntry(line: string): [string, string] {
   return [line.slice(0, colonIndex).trim().toLowerCase(), line.slice(colonIndex + 1).trim()];
 }
 
-const ALLOWED_TAGS = new Set(["!cn"]);
-
 function stripTrailingTags(value: string): string {
   const [clean = ""] = value.split(/\s+@/);
   return clean.trim();
 }
 
-function hasOnlyAllowedTags(value: string): boolean {
-  const parts = value.split(/\s+/).slice(1);
-  return parts
+function hasOnlyAllowedTags(value: string, allowTelemetry: boolean): boolean {
+  const tags = value.split(/\s+/).slice(1)
     .filter((part) => part.startsWith("@"))
-    .every((part) => ALLOWED_TAGS.has(part.slice(1).toLowerCase()));
+    .map((part) => part.slice(1).toLowerCase());
+  // v2fly also marks some error reporting endpoints as ads. Allow that
+  // combination only on exact telemetry hosts, never on ad-only rules.
+  const telemetry = allowTelemetry && tags.includes("telemetry");
+  return tags.every((tag) => tag === "!cn" || (telemetry && (tag === "telemetry" || tag === "ads")));
 }
 
 function mergeInto(target: RuleSet, source: RuleSet): void {

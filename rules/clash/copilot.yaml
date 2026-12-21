@@ -5,6 +5,7 @@
 payload:
   # Core
   - DOMAIN,copilot-reports.github.com
+  - DOMAIN,copilot-telemetry.githubusercontent.com
   - DOMAIN,location.microsoft.com
   - DOMAIN,odc.officeapps.live.com
   - DOMAIN,sydney.bing.com
@@ -28,6 +29,7 @@ payload:
   - DOMAIN,bing-shopping.microsoft-falcon.io
   - DOMAIN,challenges.cloudflare.com
   - DOMAIN,copilot-proxy.githubusercontent.com
+  - DOMAIN,copilot-telemetry-service.githubusercontent.com
   - DOMAIN,copilot-workspace.githubnext.com
   - DOMAIN,copilotprodattachments.blob.core.windows.net
   - DOMAIN,default.exp-tas.com

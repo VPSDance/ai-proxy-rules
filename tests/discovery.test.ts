@@ -7,25 +7,58 @@ import { readCatalog } from "../scripts/sync/catalog.js";
 import { applyDiscovery, readDiscovery, reconcile, refreshDiscovery } from "../scripts/sync/discovery.js";
 
 const today = "2026-12-21";
-const catalog = (entries: string[]) => ({ agreed: new Set(entries), seen: new Set(entries) });
+const catalog = (entries: string[], mirrorOnly: string[] = []) => ({
+  community: new Set(entries), excluded: new Set<string>(),
+  seen: new Set([...entries, ...mirrorOnly]), agreedCount: entries.length
+});
 const catalogs = (global: string[], cn: string[] = []) => ({ global: catalog(global), cn: catalog(cn) });
 
 describe("AI catalog discovery", () => {
-  it("requires matching published rules and respects upstream tags, includes and full hosts", async () => {
+  it("accepts unpublished v2fly domains without letting the mirror undo tags or widen exact hosts", async () => {
     const common = Array.from({ length: 55 }, (_, i) => `example${i}.org`);
-    const list = [...common.map((d) => "+." + d), "+.tracker.net", "api.example.com", "+.mirror.org", "+.exact.org"];
+    const list = [...common.map((d) => "+." + d), "+.tracker.net", "api.example.com", "+.mirror.org", "+.exact.org", "+.ads.org"];
     const result = await readCatalog("global", async (url) => {
       if (url.endsWith(".list")) return list.join("\n");
-      if (url.endsWith("/example")) return "full:api.example.com\ntracker.net @telemetry";
+      if (url.endsWith("/example")) return "full:api.example.com\ntracker.net @telemetry\nfull:pixel.ads.org @ads";
       return [...common, "include:example", "full:exact.org", "unpublished.org"].join("\n");
     });
-    expect(result.agreed).toEqual(new Set([...common.map((d) => "+." + d), "api.example.com"]));
-    const original = reconcile(undefined, catalogs(["+.unpublished.org", "+.mirror.org"]), [], today);
+    expect(result.agreedCount).toBe(common.length + 1);
+    const feeds = { global: result, cn: catalog([]) };
+    const first = reconcile(undefined, feeds, [], today);
+    expect(first.global.entries).toEqual(expect.arrayContaining(["+.unpublished.org", "exact.org", "api.example.com"]));
+    expect(first.global.pendingSince).toEqual({ "+.mirror.org": today });
+    expect(reconcile(first, feeds, [], today)).toEqual(first);
+    const confirmed = reconcile(first, feeds, [], "2026-12-22");
+    expect(confirmed.global.entries).toContain("+.mirror.org");
+    expect(confirmed.global.entries).not.toContain("+.exact.org");
+    expect(confirmed.global.entries).not.toContain("+.tracker.net");
+    expect(confirmed.global.pendingSince).toBeUndefined();
+    const original = reconcile(undefined, catalogs(["+.unpublished.org", "+.mirror.org", "+.tracker.net"]), [], today);
     const absent = reconcile(original, catalogs([]), [], today);
     const next = reconcile(absent, { global: result, cn: catalog([]) }, [], "2026-12-22");
     expect(next.global.entries).toEqual(expect.arrayContaining(["+.unpublished.org", "+.mirror.org"]));
     expect(next.global.missingSince).toEqual({});
-    expect(next.global.entries).not.toContain("+.tracker.net");
+    // A new tag must not silently withdraw a previously routed domain.
+    expect(next.global.entries).toContain("+.tracker.net");
+  });
+
+  it("requires consecutive eligible observations in the same region only for mirror additions", () => {
+    const rule = "api.service.org";
+    const mirror = { global: catalog([], [rule]), cn: catalog([]) };
+    const first = reconcile(undefined, mirror, [], today);
+    expect(first.global.entries).toEqual([]);
+    const absent = reconcile(first, catalogs([]), [], today);
+    expect(reconcile(absent, mirror, [], "2026-12-22").global.entries).toEqual([]);
+    const conflict = reconcile(first, { ...mirror, cn: catalog(["+.service.org"]) }, [], "2026-12-22");
+    expect(conflict.global.pendingSince).toBeUndefined();
+    expect(conflict.global.entries).toEqual([]);
+    expect(conflict.cn.entries).toEqual([]);
+    const moved = reconcile(first, { cn: mirror.global, global: mirror.cn }, [], "2026-12-22");
+    expect(moved.cn.pendingSince).toEqual({ [rule]: "2026-12-22" });
+    const excluded = reconcile(first, mirror, ["service.org"], "2026-12-22");
+    expect(excluded.global.pendingSince).toBeUndefined();
+    expect(excluded.global.entries).toEqual([]);
+    expect(reconcile(first, catalogs([rule]), [], today).global.entries).toEqual([rule]);
   });
 
   it("rejects truncated feeds and includes outside the configured catalog", async () => {
@@ -76,11 +109,15 @@ describe("AI catalog discovery", () => {
     const summary = path.join(dir, "summary.md");
     vi.stubEnv("GITHUB_ACTIONS", "true");
     vi.stubEnv("GITHUB_STEP_SUMMARY", summary);
+    vi.useFakeTimers({ toFake: ["Date"] });
+    vi.setSystemTime(new Date(today));
     const log = vi.spyOn(console, "log").mockImplementation(() => {});
     try {
-      const live = catalogs(["+.example.org"], ["+.service.cn"]);
+      const live = { global: catalog(["+.example.org"], ["api.other.org"]), cn: catalog(["+.service.cn"]) };
       await refreshDiscovery(dir, [], async (scope) => live[scope]);
       const saved = await readDiscovery(dir);
+      expect(saved?.global.pendingSince).toHaveProperty(["api.other.org"]);
+      vi.setSystemTime(new Date("2026-12-22"));
       await refreshDiscovery(dir, [], async () => { throw new Error("offline"); });
       expect(await readDiscovery(dir)).toEqual(saved);
       await refreshDiscovery(dir, [], async () => catalog([]));
@@ -90,8 +127,11 @@ describe("AI catalog discovery", () => {
       const report = await readFile(summary, "utf8");
       expect(report).toContain("Keeping previous snapshot: Error: offline");
       expect(report).toContain("global catalog size changed by more than 30%");
+      await refreshDiscovery(dir, [], async (scope) => live[scope]);
+      expect((await readDiscovery(dir))?.global.entries).toContain("api.other.org");
     } finally {
       log.mockRestore();
+      vi.useRealTimers();
       vi.unstubAllEnvs();
       await rm(dir, { recursive: true, force: true });
     }
@@ -116,7 +156,7 @@ describe("AI catalog discovery", () => {
       expect(await readDiscovery(dir)).toEqual(first);
       expect(warn).toHaveBeenCalledWith(expect.stringContaining("cn discovery would lose"));
       await refreshDiscovery(dir, ["service0.cn", "service1.cn"], async (scope) => replacement[scope]);
-      expect((await readDiscovery(dir))?.cn.entries).toEqual([...replacement.cn.agreed].sort());
+      expect((await readDiscovery(dir))?.cn.entries).toEqual([...replacement.cn.community].sort());
       expect(warn).toHaveBeenCalledTimes(1);
     } finally {
       warn.mockRestore();

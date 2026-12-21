@@ -51,6 +51,7 @@ HOST,anthropic.com.cdn.cloudflare.net,global-coding
 HOST,browser-intake-us5-datadoghq.com,global-coding
 HOST,cdn.growthbook.io,global-coding
 HOST,cdn.usefathom.com,global-coding
+HOST,http-intake.logs.us5.datadoghq.com,global-coding
 HOST,servd-anthropic-website.b-cdn.net,global-coding
 HOST,storage.googleapis.com,global-coding
 HOST-SUFFIX,ant.dev,global-coding
@@ -112,6 +113,7 @@ HOST-SUFFIX,continue.dev,global-coding
 
 # Copilot / Core
 HOST,copilot-reports.github.com,global-coding
+HOST,copilot-telemetry.githubusercontent.com,global-coding
 HOST,location.microsoft.com,global-coding
 HOST,odc.officeapps.live.com,global-coding
 HOST,sydney.bing.com,global-coding
@@ -135,6 +137,7 @@ HOST,assets.msn.com,global-coding
 HOST,bing-shopping.microsoft-falcon.io,global-coding
 HOST,challenges.cloudflare.com,global-coding
 HOST,copilot-proxy.githubusercontent.com,global-coding
+HOST,copilot-telemetry-service.githubusercontent.com,global-coding
 HOST,copilot-workspace.githubnext.com,global-coding
 HOST,copilotprodattachments.blob.core.windows.net,global-coding
 HOST,default.exp-tas.com,global-coding
@@ -302,11 +305,17 @@ HOST,workos.imgix.net,global-coding
 
 # OpenAI / Third-Party
 HOST,api.statsig.com,global-coding
+HOST,browser-intake-datadoghq.com,global-coding
 HOST,js.stripe.com,global-coding
+HOST,o207216.ingest.sentry.io,global-coding
+HOST,o207216.ingest.us.sentry.io,global-coding
+HOST,o33249.ingest.sentry.io,global-coding
+HOST,o33249.ingest.us.sentry.io,global-coding
 HOST,openaiassets.blob.core.windows.net,global-coding
 HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,global-coding
 HOST,openaicomproductionae4b.blob.core.windows.net,global-coding
 HOST,production-openaicom-storage.azureedge.net,global-coding
+HOST,rum.browser-intake-datadoghq.com,global-coding
 HOST-SUFFIX,chatgpt.site,global-coding
 HOST-SUFFIX,host.livekit.cloud,global-coding
 HOST-SUFFIX,oaistatsig.com,global-coding

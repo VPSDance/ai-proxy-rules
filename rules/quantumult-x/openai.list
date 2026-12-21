@@ -37,11 +37,17 @@ HOST,workos.imgix.net,openai
 
 # Third-Party
 HOST,api.statsig.com,openai
+HOST,browser-intake-datadoghq.com,openai
 HOST,js.stripe.com,openai
+HOST,o207216.ingest.sentry.io,openai
+HOST,o207216.ingest.us.sentry.io,openai
+HOST,o33249.ingest.sentry.io,openai
+HOST,o33249.ingest.us.sentry.io,openai
 HOST,openaiassets.blob.core.windows.net,openai
 HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,openai
 HOST,openaicomproductionae4b.blob.core.windows.net,openai
 HOST,production-openaicom-storage.azureedge.net,openai
+HOST,rum.browser-intake-datadoghq.com,openai
 HOST-SUFFIX,chatgpt.site,openai
 HOST-SUFFIX,host.livekit.cloud,openai
 HOST-SUFFIX,intercom.io,openai

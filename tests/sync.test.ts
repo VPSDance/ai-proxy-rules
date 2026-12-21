@@ -140,6 +140,32 @@ full:exact.example.com @ads
 });
 
 describe("buildProviderData", () => {
+  it("routes exact provider telemetry without importing broad, ad-only or excluded rules", async () => {
+    const upstream = [
+      "full:reports.example.org @telemetry",
+      "full:errors.example.org @ads @telemetry",
+      "full:monitor.example.org @telemetry @!cn",
+      "full:blocked.example.org @telemetry",
+      "full:ads.example.org @ads",
+      "full:other.example.org @telemetry @unknown",
+      "full:regional.example.org @cn @telemetry",
+      "shared.org @telemetry",
+      "keyword:tracker @telemetry",
+      "regexp:.* @telemetry"
+    ].join("\n");
+    const data = await buildProviderData({
+      provider: "demo", name: "Demo",
+      sources: [{ name: "service", type: "remote-text", parser: "domain-list-community", url: "https://example.org/data/demo" }],
+      groups: [{ name: "Service", fromSource: true }],
+      patch: { remove: { domain: ["blocked.example.org"] } }
+    }, ".", { fetcher: async (url) => url.endsWith("/demo") ? "include:child" : upstream });
+    expect(data.groups[0]?.rules).toEqual({
+      domain: ["errors.example.org", "monitor.example.org", "reports.example.org"]
+    });
+    // The very same entries must stay out of unassigned category discovery.
+    expect((await parseDomainListCommunityRules(upstream)).domain).toEqual([]);
+  });
+
   it("removes patch.remove entries from explicit includes and source rules", async () => {
     const data = await buildProviderData(
       {

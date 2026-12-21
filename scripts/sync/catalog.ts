@@ -17,8 +17,10 @@ async function download(url: string): Promise<string> {
 }
 
 export interface Catalog {
-  agreed: Set<string>;
+  community: Set<string>;
+  excluded: Set<string>;
   seen: Set<string>;
+  agreedCount: number;
 }
 
 // The compiled list shares upstream data with v2fly. Use it to check publication
@@ -28,8 +30,10 @@ export async function readCatalog(scope: ProviderScope, get = download): Promise
   const root = community + name;
   const [raw, list] = await Promise.all([get(root), get(compiled + name + ".list")]);
   let includes = 0;
+  const excluded = new Set<string>();
   const rules = await parseSourceRules(raw, "domain-list-community", {
     sourceUrl: root,
+    onExcludedDomain: (host, exact) => excluded.add(exact ? host : "+." + host),
     fetchText: async (url) => {
       if (!url.startsWith(community) || !/^[a-z0-9!_-]+$/.test(url.slice(community.length)) || ++includes > 64) {
         throw new Error(`Invalid or excessive includes in ${name}`);
@@ -39,10 +43,11 @@ export async function readCatalog(scope: ProviderScope, get = download): Promise
   });
   const published = new Set(list.toLowerCase().split(/\s+/).filter(Boolean));
   const entries = [...rules.domain, ...rules.domainSuffix.map((domain) => "+." + domain)];
-  const agreed = new Set(entries.filter((rule) => published.has(rule)));
-  if (agreed.size < 50 || agreed.size < 0.7 * Math.max(entries.length, published.size)) {
-    throw new Error(`Incomplete or inconsistent ${name} catalogs (${agreed.size} matches)`);
+  // Publication lag must not hold back v2fly additions. Still use the
+  // intersection to detect truncated feeds and keep the historic size baseline.
+  const agreedCount = entries.filter((rule) => published.has(rule)).length;
+  if (agreedCount < 50 || agreedCount < 0.7 * Math.max(entries.length, published.size)) {
+    throw new Error(`Incomplete or inconsistent ${name} catalogs (${agreedCount} matches)`);
   }
-  // One source is enough to retain an existing rule, never to add a new one.
-  return { agreed, seen: new Set([...entries, ...published]) };
+  return { community: new Set(entries), excluded, seen: new Set([...entries, ...published, ...excluded]), agreedCount };
 }
