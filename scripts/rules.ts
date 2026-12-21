@@ -104,7 +104,7 @@ export function compactRuleSet(rules: RuleSet): Partial<RuleSet> {
   return compacted;
 }
 
-function isDomainCoveredBySuffix(domain: string, suffix: string): boolean {
+export function isDomainCoveredBySuffix(domain: string, suffix: string): boolean {
   return domain === suffix || domain.endsWith(`.${suffix}`);
 }
 

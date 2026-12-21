@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 import { Command } from "commander";
 import { evaluateGuard } from "./checks/guard.js";
+import { criticalCoverage } from "./checks/coverage.js";
 
 interface GuardOptions {
   input: string;
@@ -12,7 +13,7 @@ const program = new Command();
 
 program
   .name("guard-provider-data")
-  .description("Detect suspicious mass deletions of rules between current data/providers and the previous git ref.")
+  .description("Check critical coverage, broad suffixes and unexpected rule count drops.")
   .option("-i, --input <dir>", "provider data directory", "data/providers")
   .option("-t, --threshold <pct>", "fail when a provider loses more than this percent of rules", "30")
   .option("-r, --ref <ref>", "git ref to compare against", "HEAD")
@@ -26,6 +27,7 @@ async function guard(options: GuardOptions): Promise<void> {
   const isGithubActions = process.env.GITHUB_ACTIONS === "true";
   const result = await evaluateGuard({
     input: options.input,
+    requiredCoverage: criticalCoverage,
     threshold: Number.parseFloat(options.threshold),
     ref: options.ref
   });
@@ -54,9 +56,18 @@ async function guard(options: GuardOptions): Promise<void> {
     }
   }
 
+  for (const { provider, missing } of result.coverageFailures) {
+    const message = `${provider}: missing required coverage: ${missing.join(", ")}`;
+    if (isGithubActions) {
+      console.log(`::error::${message}`);
+    } else {
+      console.error(`[guard] ${message}`);
+    }
+  }
+
   if (!result.ok) {
     throw new Error(
-      `Guard failed: ${result.failures.length} provider(s) lost more than ${options.threshold}% of rules and ${result.dangerousSuffixFailures.length} provider(s) included dangerous broad domain suffixes. Review the diff and source data.`
+      `Guard failed: ${result.failures.length} count drops, ${result.dangerousSuffixFailures.length} broad suffix violations, ${result.coverageFailures.length} providers missing critical coverage.`
     );
   }
 }

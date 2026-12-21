@@ -90,7 +90,7 @@ function buildTargets(providers: ProviderSource[], providerOption: string): Rend
   const providerTargets = providers.map(providerToTarget);
   const providerNames = parseCsv(providerOption);
 
-  if (providerNames.includes("all") || providers.length > 1) {
+  if (providerNames.includes("all")) {
     return [
       ...providerTargets,
       ...aggregateProvidersByCategory(providers),

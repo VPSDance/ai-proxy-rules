@@ -214,7 +214,9 @@ pnpm install
 
 ```bash
 pnpm sync
+pnpm guard
 pnpm generate
+pnpm status
 ```
 
 验证:
@@ -224,7 +226,9 @@ pnpm check
 pnpm test
 ```
 
-GitHub Actions 会在影响规则生成的文件变化时自动运行同步, 检查和生成, 并在 `data/` 或 `rules/` 有变化时提交生成结果.
+GitHub Actions 每日自动同步，也会在影响规则生成的文件变更时运行检查和生成。规则未变化时，仍会记录每日同步状态。
+
+[同步状态](STATUS.md) 中的 `fetched` 表示最近一次成功抓取的日期。上游内容不变也会刷新日期；抓取失败时沿用缓存并保留原日期，超过 30 天未成功抓取的来源会标记为 `stale`。
 
 ## References
 

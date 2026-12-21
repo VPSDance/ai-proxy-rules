@@ -154,7 +154,10 @@ export function providerToTarget(provider: ProviderSource): RenderTarget {
 export { mergeRuleSets };
 
 async function parseProviderFile(filePath: string): Promise<ProviderSource> {
-  const raw = await readFile(filePath, "utf8");
+  return parseProvider(await readFile(filePath, "utf8"), filePath);
+}
+
+export function parseProvider(raw: string, filePath: string): ProviderSource {
   const result = providerSchema.safeParse(parse(raw));
   if (!result.success) {
     throw new Error(`Invalid provider data in ${filePath}:\n${z.prettifyError(result.error)}`);

@@ -126,6 +126,56 @@ groups:
     expect(result.dangerousSuffixFailures).toEqual([]);
   });
 
+  it("catches lost hosts and exact IPs even if the provider gains rules", async () => {
+    await writeFile(path.join(dir, "demo.yaml"),
+      `provider: demo
+name: Demo
+groups:
+  - name: Core
+    rules:
+      domainSuffix: [example.com]
+      domainKeyword: [example]
+      ipCidr: [192.0.2.0/24]
+      asn: [64512]
+`, "utf8");
+    const result = await evaluateGuard({
+      input: dir, threshold: 30, ref: "HEAD",
+      requiredCoverage: { demo: { hosts: ["notexample.com"], ipCidr: ["192.0.2.1/32"] } },
+      getFileAtRef: async () => "groups: [{name: Core, rules: {domain: [notexample.com], ipCidr: [192.0.2.1/32]}}]"
+    });
+    expect(result.ok).toBe(false);
+    expect(result.failures).toEqual([]);
+    expect(result.coverageFailures).toEqual([{ provider: "demo", missing: ["notexample.com", "192.0.2.1/32"] }]);
+  });
+
+  it("accepts exact and parent suffix matches across groups without a Git baseline", async () => {
+    await writeFile(path.join(dir, "demo.yaml"),
+      `provider: demo
+name: Demo
+groups:
+  - name: Core
+    rules: {domain: [API.EXAMPLE.ORG], domainSuffix: [example.com]}
+  - name: Compatibility
+    rules: {ipCidr: [192.0.2.1/32]}
+`, "utf8");
+    const result = await evaluateGuard({
+      input: dir, threshold: 30, ref: "HEAD",
+      requiredCoverage: { demo: { hosts: ["api.example.org", "cdn.example.com"], ipCidr: ["192.0.2.1/32"] } },
+      getFileAtRef: async () => null
+    });
+    expect(result.ok).toBe(true);
+  });
+
+  it("fails if a required provider file disappears", async () => {
+    const result = await evaluateGuard({
+      input: dir, threshold: 30, ref: "HEAD",
+      requiredCoverage: { demo: { hosts: ["example.com"] } },
+      getFileAtRef: async () => null
+    });
+    expect(result.ok).toBe(false);
+    expect(result.coverageFailures).toEqual([{ provider: "demo", missing: ["provider file"] }]);
+  });
+
   it("rejects invalid threshold", async () => {
     await expect(
       evaluateGuard({ input: dir, threshold: -1, ref: "HEAD", getFileAtRef: async () => null })

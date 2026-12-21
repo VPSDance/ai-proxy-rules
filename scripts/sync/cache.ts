@@ -1,5 +1,5 @@
 import { createHash } from "node:crypto";
-import { mkdir, readdir, readFile, stat, unlink, writeFile } from "node:fs/promises";
+import { mkdir, readdir, readFile, unlink, writeFile } from "node:fs/promises";
 import path from "node:path";
 
 export interface CacheWarning {
@@ -13,12 +13,18 @@ export interface StaleCacheWarning {
   ageDays: number;
 }
 
-const STALE_CACHE_DAYS = 30;
+export const STALE_CACHE_DAYS = 30;
+
+export function cacheAgeDays(fetchedAt: string): number {
+  return (Date.now() - Date.parse(fetchedAt)) / 86_400_000;
+}
 
 export class FetchCache {
   private warnings: CacheWarning[] = [];
   private staleWarnings: StaleCacheWarning[] = [];
-  private indexCache: Record<string, string> | null = null;
+  private indexCache?: Promise<Record<string, string>>;
+  private fetchTimes?: Promise<Record<string, string>>;
+  private pendingWrite = Promise.resolve();
   private usedKeys = new Set<string>();
 
   constructor(private cacheDir: string) {}
@@ -35,10 +41,9 @@ export class FetchCache {
 
   async cached(key: string, fresh: () => Promise<string>): Promise<string> {
     this.usedKeys.add(this.cacheKey(key));
+    let text: string;
     try {
-      const text = await fresh();
-      await this.write(key, text);
-      return text;
+      text = await fresh();
     } catch (error) {
       const cachedEntry = await this.read(key);
       if (cachedEntry !== null) {
@@ -48,7 +53,7 @@ export class FetchCache {
           cachedAt: cachedEntry.cachedAt
         });
         if (cachedEntry.cachedAt) {
-          const ageDays = (Date.now() - new Date(cachedEntry.cachedAt).getTime()) / 86_400_000;
+          const ageDays = cacheAgeDays(cachedEntry.cachedAt);
           if (ageDays > STALE_CACHE_DAYS) {
             this.staleWarnings.push({ url: key, ageDays: Math.floor(ageDays) });
           }
@@ -61,6 +66,16 @@ export class FetchCache {
         }`
       );
     }
+    // A provider can fetch several sources concurrently. Serialize writes to shared indexes.
+    const fetchedAt = new Date().toISOString();
+    this.pendingWrite = this.pendingWrite.then(() => this.write(key, text, fetchedAt));
+    await this.pendingWrite;
+    return text;
+  }
+
+  async lastFetched(key: string): Promise<string | undefined> {
+    const times = await this.readFetchTimes();
+    return times[this.cacheKey(key)];
   }
 
   async pruneOrphans(): Promise<string[]> {
@@ -79,21 +94,23 @@ export class FetchCache {
     }
 
     if (indexChanged) {
-      this.indexCache = index;
-      await writeFile(
-        this.indexFile(),
-        `${JSON.stringify(sortKeys(index), null, 2)}\n`,
-        "utf8"
-      );
+      await this.writeRecord("_index.json", index);
     }
 
-    const expectedKeys = new Set(Object.keys(index));
-    const expectedKeys2 = new Set([...expectedKeys].map((k) => `${k}.txt`));
-    expectedKeys2.add("_index.json");
+    const times = await this.readFetchTimes();
+    const orphans = Object.keys(times).filter((key) => !(key in index));
+    if (orphans.length) {
+      for (const key of orphans) delete times[key];
+      await this.writeRecord("_fetched.json", times);
+    }
+
+    const expectedFiles = new Set(Object.keys(index).map((key) => `${key}.txt`));
+    expectedFiles.add("_index.json");
+    expectedFiles.add("_fetched.json");
     try {
       const entries = await readdir(this.cacheDir);
       for (const entry of entries) {
-        if (!expectedKeys2.has(entry)) {
+        if (!expectedFiles.has(entry)) {
           await unlink(path.join(this.cacheDir, entry)).catch(() => undefined);
           removed.push(entry);
         }
@@ -121,57 +138,50 @@ export class FetchCache {
     return path.join(this.cacheDir, `${this.cacheKey(url)}.txt`);
   }
 
-  private indexFile(): string {
-    return path.join(this.cacheDir, "_index.json");
+  private readIndex() {
+    return this.indexCache ??= this.readRecord("_index.json");
   }
 
-  private async readIndex(): Promise<Record<string, string>> {
-    if (this.indexCache !== null) {
-      return this.indexCache;
-    }
+  private readFetchTimes() {
+    return this.fetchTimes ??= this.readRecord("_fetched.json");
+  }
+
+  private async readRecord(name: string): Promise<Record<string, string>> {
     try {
-      const raw = await readFile(this.indexFile(), "utf8");
-      this.indexCache = JSON.parse(raw) as Record<string, string>;
-    } catch {
-      this.indexCache = {};
+      return JSON.parse(await readFile(path.join(this.cacheDir, name), "utf8"));
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException).code === "ENOENT") return {};
+      throw error;
     }
-    return this.indexCache;
   }
 
-  private async write(url: string, text: string): Promise<void> {
-    await mkdir(this.cacheDir, { recursive: true });
+  private async writeRecord(name: string, record: Record<string, string>): Promise<void> {
+    const sorted = Object.fromEntries(Object.entries(record).sort(([a], [b]) => a.localeCompare(b)));
+    await writeFile(path.join(this.cacheDir, name), JSON.stringify(sorted, null, 2) + "\n", "utf8");
+  }
 
+  private async write(url: string, text: string, fetchedAt: string): Promise<void> {
+    await mkdir(this.cacheDir, { recursive: true });
     const file = this.cacheFile(url);
     const existing = await readFile(file, "utf8").catch(() => null);
     if (existing !== text) {
       await writeFile(file, text, "utf8");
     }
 
+    const key = this.cacheKey(url);
     const index = await this.readIndex();
-    if (index[this.cacheKey(url)] !== url) {
-      index[this.cacheKey(url)] = url;
-      await writeFile(
-        this.indexFile(),
-        `${JSON.stringify(sortKeys(index), null, 2)}\n`,
-        "utf8"
-      );
+    if (index[key] !== url) {
+      index[key] = url;
+      await this.writeRecord("_index.json", index);
     }
+    const times = await this.readFetchTimes();
+    times[key] = fetchedAt;
+    await this.writeRecord("_fetched.json", times);
   }
 
   private async read(url: string): Promise<{ text: string; cachedAt?: string } | null> {
-    const file = this.cacheFile(url);
-    try {
-      const [text, stats] = await Promise.all([
-        readFile(file, "utf8"),
-        stat(file)
-      ]);
-      return { text, cachedAt: stats.mtime.toISOString() };
-    } catch {
-      return null;
-    }
+    const text = await readFile(this.cacheFile(url), "utf8").catch(() => null);
+    if (text === null) return null;
+    return { text, cachedAt: await this.lastFetched(url) };
   }
-}
-
-function sortKeys(record: Record<string, string>): Record<string, string> {
-  return Object.fromEntries(Object.entries(record).sort(([a], [b]) => a.localeCompare(b)));
 }

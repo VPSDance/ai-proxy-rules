@@ -1,4 +1,4 @@
-import { mkdtemp, readFile, rm, utimes, writeFile, mkdir } from "node:fs/promises";
+import { mkdtemp, readFile, rm, writeFile, mkdir } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
@@ -14,6 +14,7 @@ describe("FetchCache", () => {
   });
 
   afterEach(async () => {
+    vi.useRealTimers();
     globalThis.fetch = originalFetch;
     await rm(cacheDir, { recursive: true, force: true });
   });
@@ -57,29 +58,36 @@ describe("FetchCache", () => {
     await expect(cache.fetch("https://example.com/c")).rejects.toThrow(/no cache available/);
   });
 
-  it("emits stale warning when cached entry is older than 30 days", async () => {
-    globalThis.fetch = vi.fn().mockResolvedValue(
-      new Response("ancient", { status: 200 })
-    ) as typeof globalThis.fetch;
-    const cache1 = new FetchCache(cacheDir);
-    await cache1.fetch("https://example.com/d");
+  it("refreshes unchanged content but keeps the last successful time on fallback", async () => {
+    const key = "https://example.com/d";
+    const offline = async () => { throw new Error("offline"); };
+    vi.useFakeTimers({ toFake: ["Date"] });
+    vi.setSystemTime(new Date("2025-01-01T00:00:00Z"));
+    await new FetchCache(cacheDir).cached(key, async () => "same text");
+    vi.setSystemTime(new Date("2025-02-01T00:00:00Z"));
+    await new FetchCache(cacheDir).cached(key, async () => "same text");
 
-    // Backdate the cache file mtime by 40 days
-    const cacheFiles = (await import("node:fs/promises")).readdir;
-    const entries = await cacheFiles(cacheDir);
-    const cacheFile = entries.find((name) => name.endsWith(".txt"));
-    expect(cacheFile).toBeTruthy();
-    const target = path.join(cacheDir, cacheFile!);
-    const oldDate = new Date(Date.now() - 40 * 86_400_000);
-    await utimes(target, oldDate, oldDate);
+    vi.setSystemTime(new Date("2025-02-02T00:00:00Z"));
+    const recent = new FetchCache(cacheDir);
+    expect(await recent.cached(key, offline)).toBe("same text");
+    expect(recent.getStaleWarnings()).toEqual([]);
+    expect(recent.getWarnings()[0]?.cachedAt).toBe("2025-02-01T00:00:00.000Z");
 
-    globalThis.fetch = vi.fn().mockRejectedValue(new Error("temporary 503")) as typeof globalThis.fetch;
-    const cache2 = new FetchCache(cacheDir);
-    await cache2.fetch("https://example.com/d");
+    vi.setSystemTime(new Date("2025-03-13T00:00:00Z"));
+    const stale = new FetchCache(cacheDir);
+    await stale.cached(key, offline);
+    expect(stale.getStaleWarnings()).toEqual([{ url: key, ageDays: 40 }]);
+    expect(await new FetchCache(cacheDir).lastFetched(key)).toBe("2025-02-01T00:00:00.000Z");
+  });
 
-    const stale = cache2.getStaleWarnings();
-    expect(stale).toHaveLength(1);
-    expect(stale[0]?.ageDays).toBeGreaterThanOrEqual(40);
+  it("does not infer a successful fetch from a legacy cache file's modification time", async () => {
+    const key = "https://example.com/legacy";
+    await new FetchCache(cacheDir).cached(key, async () => "legacy");
+    await rm(path.join(cacheDir, "_fetched.json"));
+    const cache = new FetchCache(cacheDir);
+    expect(await cache.cached(key, async () => { throw new Error("offline"); })).toBe("legacy");
+    expect(cache.getWarnings()[0]?.cachedAt).toBeUndefined();
+    expect(await cache.lastFetched(key)).toBeUndefined();
   });
 
   it("prunes orphan cache entries not used in this run", async () => {
@@ -87,8 +95,10 @@ describe("FetchCache", () => {
       Promise.resolve(new Response(`body-of-${url}`, { status: 200 }))
     ) as typeof globalThis.fetch;
     const cache1 = new FetchCache(cacheDir);
-    await cache1.fetch("https://example.com/keep");
-    await cache1.fetch("https://example.com/drop");
+    await Promise.all([cache1.fetch("https://example.com/keep"), cache1.fetch("https://example.com/drop")]);
+    const snapshot = new FetchCache(cacheDir);
+    expect(await snapshot.lastFetched("https://example.com/keep")).toBeDefined();
+    expect(await snapshot.lastFetched("https://example.com/drop")).toBeDefined();
 
     // Second run only uses one URL
     const cache2 = new FetchCache(cacheDir);
@@ -100,6 +110,9 @@ describe("FetchCache", () => {
     const indexRaw = await readFile(path.join(cacheDir, "_index.json"), "utf8");
     expect(indexRaw).toContain("/keep");
     expect(indexRaw).not.toContain("/drop");
+    const pruned = new FetchCache(cacheDir);
+    expect(await pruned.lastFetched("https://example.com/keep")).toBeDefined();
+    expect(await pruned.lastFetched("https://example.com/drop")).toBeUndefined();
   });
 
   it("removes stray files in cache dir during prune", async () => {

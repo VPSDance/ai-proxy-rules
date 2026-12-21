@@ -3,6 +3,8 @@ import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { promisify } from "node:util";
 import { parse } from "yaml";
+import { parseProvider } from "../data.js";
+import { missingCoverage, type CoverageRequirement } from "./coverage.js";
 
 const exec = promisify(execFile);
 
@@ -10,6 +12,7 @@ export interface GuardResult {
   ok: boolean;
   failures: GuardEntry[];
   dangerousSuffixFailures: DangerousSuffixFailure[];
+  coverageFailures: Array<{ provider: string; missing: string[] }>;
   inspected: GuardEntry[];
 }
 
@@ -24,6 +27,7 @@ export interface GuardParams {
   input: string;
   threshold: number;
   ref: string;
+  requiredCoverage?: Record<string, CoverageRequirement>;
   getFileAtRef?: (ref: string, relPath: string) => Promise<string | null>;
 }
 
@@ -69,10 +73,21 @@ export async function evaluateGuard(params: GuardParams): Promise<GuardResult> {
   const failures: GuardEntry[] = [];
   const dangerousSuffixFailures: DangerousSuffixFailure[] = [];
   const inspected: GuardEntry[] = [];
+  const coverageFailures: GuardResult["coverageFailures"] = [];
+  const unchecked = new Map(Object.entries(params.requiredCoverage ?? {}));
 
   for (const fileName of yamlFiles) {
     const relPath = path.join(params.input, fileName).replace(/\\/g, "/");
     const raw = await readFile(relPath, "utf8");
+    const id = path.parse(fileName).name;
+    const required = unchecked.get(id);
+    if (required) {
+      const { provider, rules } = parseProvider(raw, relPath);
+      if (provider !== id) throw new Error(`Provider ID mismatch in ${relPath}: ${provider}`);
+      const missing = missingCoverage(required, rules);
+      if (missing.length) coverageFailures.push({ provider, missing });
+      unchecked.delete(id);
+    }
     const dangerousSuffixFailure = findDangerousSuffixes(raw, relPath);
     if (dangerousSuffixFailure) {
       dangerousSuffixFailures.push(dangerousSuffixFailure);
@@ -99,8 +114,13 @@ export async function evaluateGuard(params: GuardParams): Promise<GuardResult> {
     }
   }
 
+  for (const provider of unchecked.keys()) {
+    coverageFailures.push({ provider, missing: ["provider file"] });
+  }
+
   return {
-    ok: failures.length === 0 && dangerousSuffixFailures.length === 0,
+    ok: failures.length === 0 && dangerousSuffixFailures.length === 0 && coverageFailures.length === 0,
+    coverageFailures,
     failures,
     dangerousSuffixFailures,
     inspected

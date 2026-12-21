@@ -56,9 +56,10 @@ jobs:
           git config user.email "dancevps@gmail.com"
           SUMMARY=$(pnpm -s diff-summary || echo "rule change summary unavailable")
           git add data rules STATUS.md 2>/dev/null || git add data rules
-          if git diff --cached --quiet; then
+          # Repeated runs on the same day may only refresh fetch timestamps.
+          if git diff --cached --quiet -- . ':(exclude)data/cache/_fetched.json'; then
             echo "No generated changes"
-          elif git diff --cached --quiet -- data rules; then
+          elif git diff --cached --quiet -- data rules ':(exclude)data/cache/_fetched.json'; then
             git commit -m "chore(status): record daily sync with no rule changes"
             git push
           else
