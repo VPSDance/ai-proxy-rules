@@ -5,4 +5,5 @@
 domain_set:
   - "ark.cn-beijing.volces.com"
 domain_suffix_set:
+  - "doubao-dev.com"
   - "doubao.com"

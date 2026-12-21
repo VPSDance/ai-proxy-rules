@@ -7,3 +7,6 @@ HOST-SUFFIX,codebuddy.ai,codebuddy
 HOST-SUFFIX,codebuddy.cn,codebuddy
 HOST-SUFFIX,workbuddy.ai,codebuddy
 HOST-SUFFIX,workbuddy.cn,codebuddy
+
+# Discovered
+HOST-SUFFIX,workbuddy.host,codebuddy

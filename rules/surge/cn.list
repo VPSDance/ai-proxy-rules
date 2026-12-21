@@ -54,11 +54,21 @@ DOMAIN-SUFFIX,trae.com.cn
 DOMAIN-SUFFIX,trae.guru
 DOMAIN-SUFFIX,yoma.cn
 
+# ByteDance AI (China) / Discovered
+DOMAIN-SUFFIX,coze.email
+DOMAIN-SUFFIX,coze.site
+DOMAIN-SUFFIX,cozetest.cn
+DOMAIN-SUFFIX,cozetest2.cn
+DOMAIN-SUFFIX,cozetest3.cn
+
 # CodeBuddy / WorkBuddy / Core
 DOMAIN-SUFFIX,codebuddy.ai
 DOMAIN-SUFFIX,codebuddy.cn
 DOMAIN-SUFFIX,workbuddy.ai
 DOMAIN-SUFFIX,workbuddy.cn
+
+# CodeBuddy / WorkBuddy / Discovered
+DOMAIN-SUFFIX,workbuddy.host
 
 # DeepSeek / Core
 DOMAIN-SUFFIX,deepseek.com
@@ -165,6 +175,9 @@ DOMAIN-SUFFIX,yuanqi.tencent.com
 DOMAIN,ark.cn-beijing.volces.com
 DOMAIN-SUFFIX,doubao.com
 
+# Volcengine AI / Discovered
+DOMAIN-SUFFIX,doubao-dev.com
+
 # Xiaomi AI / Core
 DOMAIN-SUFFIX,miaibox.com
 DOMAIN-SUFFIX,mimo.mi.com
@@ -188,3 +201,69 @@ DOMAIN-SUFFIX,chatglm.cn
 DOMAIN-SUFFIX,z.ai
 DOMAIN-SUFFIX,zhipuai.cn
 DOMAIN-SUFFIX,zhipucn.com
+
+# Discovered (cn) / AI services
+DOMAIN,ai.zhaomi.cn
+DOMAIN,cueme-api.quark.cn
+DOMAIN-SUFFIX,ai-indeed.com
+DOMAIN-SUFFIX,antafu.com
+DOMAIN-SUFFIX,antaq.com
+DOMAIN-SUFFIX,aorizon.cn
+DOMAIN-SUFFIX,api-building.fun
+DOMAIN-SUFFIX,appmiaoda.com
+DOMAIN-SUFFIX,askdiandian.com
+DOMAIN-SUFFIX,building.fun
+DOMAIN-SUFFIX,butterfly-static.cn
+DOMAIN-SUFFIX,butterflyai.cn
+DOMAIN-SUFFIX,chatterfly.cn
+DOMAIN-SUFFIX,chatterflycdn.com
+DOMAIN-SUFFIX,clawhub-mirror.com
+DOMAIN-SUFFIX,coze-dns-01.com
+DOMAIN-SUFFIX,cueme.cn
+DOMAIN-SUFFIX,dbbuilding.fun
+DOMAIN-SUFFIX,diandianlife.top
+DOMAIN-SUFFIX,doubaoapps.com
+DOMAIN-SUFFIX,doubaocdn.com
+DOMAIN-SUFFIX,dui.ai
+DOMAIN-SUFFIX,duiopen.com
+DOMAIN-SUFFIX,dumate.cn
+DOMAIN-SUFFIX,favonis.cloud
+DOMAIN-SUFFIX,favonis.com
+DOMAIN-SUFFIX,favonis.space
+DOMAIN-SUFFIX,faxingbao.com
+DOMAIN-SUFFIX,happyhorse.cn
+DOMAIN-SUFFIX,happyshrimp.cn
+DOMAIN-SUFFIX,hi-butterfly.cn
+DOMAIN-SUFFIX,hivoice.cn
+DOMAIN-SUFFIX,instreet.com
+DOMAIN-SUFFIX,kakaxing.com
+DOMAIN-SUFFIX,linka2a.net
+DOMAIN-SUFFIX,maoxiangai.com
+DOMAIN-SUFFIX,mcpworld.com
+DOMAIN-SUFFIX,meta.law
+DOMAIN-SUFFIX,miaoyanai.com
+DOMAIN-SUFFIX,myparallelstory.com
+DOMAIN-SUFFIX,n.cn
+DOMAIN-SUFFIX,namiso.com
+DOMAIN-SUFFIX,nia-teams.com
+DOMAIN-SUFFIX,obriccloud.com
+DOMAIN-SUFFIX,obricclouddw.com
+DOMAIN-SUFFIX,oceancloudapi.com
+DOMAIN-SUFFIX,picpic-ai.cn
+DOMAIN-SUFFIX,pixeldance.com
+DOMAIN-SUFFIX,safeskill.cn
+DOMAIN-SUFFIX,senseaudio.cn
+DOMAIN-SUFFIX,senseavatar.com
+DOMAIN-SUFFIX,sensecore.cn
+DOMAIN-SUFFIX,sensefoundry.cn
+DOMAIN-SUFFIX,shunjing.xin
+DOMAIN-SUFFIX,skillhub.cn
+DOMAIN-SUFFIX,sleeplesshorizon.cn
+DOMAIN-SUFFIX,tapnow.top
+DOMAIN-SUFFIX,tiangong.cn
+DOMAIN-SUFFIX,unisound.com
+DOMAIN-SUFFIX,xiaohuanxiong.com
+DOMAIN-SUFFIX,xiezuocat.com
+DOMAIN-SUFFIX,yunzhisheng.cn
+DOMAIN-SUFFIX,yzsgo.com
+DOMAIN-SUFFIX,zhiexa.com

@@ -6,3 +6,6 @@ payload:
   # Core
   - DOMAIN,ark.cn-beijing.volces.com
   - DOMAIN-SUFFIX,doubao.com
+
+  # Discovered
+  - DOMAIN-SUFFIX,doubao-dev.com

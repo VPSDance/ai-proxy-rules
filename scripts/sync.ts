@@ -11,6 +11,8 @@ import {
   type SourceProviderData
 } from "./sync/build.js";
 import { FetchCache } from "./sync/cache.js";
+import { refreshDiscovery } from "./sync/discovery.js";
+import { reportSyncIssue } from "./sync/report.js";
 
 interface SyncOptions {
   input: string;
@@ -29,7 +31,12 @@ program
   .option("-p, --provider <names>", "comma-separated provider names or all", "all")
   .option("--cache <dir>", "fetch cache directory used as fallback on upstream failure", "data/cache")
   .action(async (options: SyncOptions) => {
-    await sync(options);
+    try {
+      await sync(options);
+    } catch (error) {
+      reportSyncIssue(error instanceof Error ? error.message : String(error), "error");
+      throw error;
+    }
   });
 
 await program.parseAsync();
@@ -38,6 +45,7 @@ async function sync(options: SyncOptions): Promise<void> {
   const sourceFiles = await selectSourceFiles(options.input, options.provider);
   const writes: string[] = [];
   const cache = new FetchCache(options.cache);
+  const existing: string[] = [];
 
   await mkdir(options.output, { recursive: true });
 
@@ -48,6 +56,11 @@ async function sync(options: SyncOptions): Promise<void> {
       cache
     });
     const outPath = path.join(options.output, `${provider.provider}.yaml`);
+    for (const { rules } of normalized.groups) {
+      existing.push(...(rules.domain ?? []), ...(rules.domainSuffix ?? []));
+    }
+    const removed = provider.patch?.remove;
+    existing.push(...(removed?.domain ?? []), ...(removed?.domainSuffix ?? []));
 
     await writeFile(outPath, stringifyProviderData(normalized), "utf8");
     writes.push(outPath);
@@ -58,6 +71,9 @@ async function sync(options: SyncOptions): Promise<void> {
   }
 
   if (isFullSync(options.provider)) {
+    if (path.resolve(options.input) === path.resolve("data/sources")) {
+      await refreshDiscovery(options.output, existing);
+    }
     const removed = await cache.pruneOrphans();
     if (removed.length > 0) {
       const isGithubActions = process.env.GITHUB_ACTIONS === "true";
@@ -72,26 +88,14 @@ async function sync(options: SyncOptions): Promise<void> {
 function reportCacheWarnings(cache: FetchCache): void {
   const warnings = cache.getWarnings();
   const staleWarnings = cache.getStaleWarnings();
-  const isGithubActions = process.env.GITHUB_ACTIONS === "true";
-  const warn = (msg: string) => {
-    if (isGithubActions) {
-      console.log(`::warning::${msg}`);
-    } else {
-      console.warn(`[warning] ${msg}`);
-    }
-  };
 
   for (const warning of warnings) {
     const cachedHint = warning.cachedAt ? ` (cached at ${warning.cachedAt})` : "";
-    warn(`Upstream fetch failed for ${warning.url}: ${warning.reason}. Using cached copy${cachedHint}.`);
+    reportSyncIssue(`Upstream fetch failed for ${warning.url}: ${warning.reason}. Using cached copy${cachedHint}.`);
   }
 
   for (const stale of staleWarnings) {
-    warn(`Cached copy of ${stale.url} is ${stale.ageDays} days old; upstream may be permanently down.`);
-  }
-
-  if (warnings.length > 0) {
-    warn(`${warnings.length} upstream source(s) served from cache. Investigate and refresh when convenient.`);
+    reportSyncIssue(`Cached copy of ${stale.url} is ${stale.ageDays} days old; upstream may be permanently down.`);
   }
 }
 

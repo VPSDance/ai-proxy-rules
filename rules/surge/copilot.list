@@ -34,3 +34,6 @@ DOMAIN,edgeservices.bing.com
 DOMAIN,gateway.bingviz.microsoft.net
 DOMAIN,gateway.bingviz.microsoftapp.net
 DOMAIN,origin-tracker.githubusercontent.com
+
+# Discovered
+DOMAIN-SUFFIX,copilot-stg.com

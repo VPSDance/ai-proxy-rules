@@ -11,6 +11,7 @@ import {
   providerToTarget
 } from "./data.js";
 import { render } from "./generators/index.js";
+import { applyDiscovery, readDiscovery } from "./sync/discovery.js";
 import { formats, providerCategories, providerScopes, type Format, type ProviderSource, type RenderTarget } from "./types.js";
 
 interface GenerateOptions {
@@ -43,7 +44,9 @@ await program.parseAsync();
 async function generate(options: GenerateOptions): Promise<void> {
   const selectedFormats = parseFormats(options.format);
   const providers = await selectProviders(options.input, options.provider);
-  const targets = buildTargets(providers, options.provider);
+  const snapshot = await readDiscovery(options.input);
+  const extras = snapshot ? applyDiscovery(providers, snapshot) : [];
+  const targets = buildTargets(providers, options.provider, extras);
 
   const writes: string[] = [];
 
@@ -77,7 +80,7 @@ async function selectProviders(inputDir: string, providerOption: string): Promis
   return providers.sort((a, b) => a.provider.localeCompare(b.provider));
 }
 
-function buildTargets(providers: ProviderSource[], providerOption: string): RenderTarget[] {
+function buildTargets(providers: ProviderSource[], providerOption: string, extras: ProviderSource[]): RenderTarget[] {
   const reservedIds = new Set<string>([
     "all", ...providerScopes, ...providerCategories,
     ...providerScopes.flatMap((scope) => providerCategories.map((category) => `${scope}-${category}`))
@@ -91,13 +94,14 @@ function buildTargets(providers: ProviderSource[], providerOption: string): Rend
   const providerNames = parseCsv(providerOption);
 
   if (providerNames.includes("all")) {
+    const combined = [...providers, ...extras];
     return [
       ...providerTargets,
       ...aggregateProvidersByCategory(providers),
       ...providerScopes.flatMap((scope) => aggregateProvidersByCategory(providers, scope)),
-      aggregateProvidersByScope(providers, "cn", "cn", "China AI Providers", "Aggregated China AI provider rules."),
-      aggregateProvidersByScope(providers, "global", "global", "Global AI Providers", "Aggregated global AI provider rules."),
-      aggregateProviders(providers)
+      aggregateProvidersByScope(combined, "cn", "cn", "China AI Providers", "Aggregated China AI provider rules."),
+      aggregateProvidersByScope(combined, "global", "global", "Global AI Providers", "Aggregated global AI provider rules."),
+      aggregateProviders(combined)
     ];
   }
 

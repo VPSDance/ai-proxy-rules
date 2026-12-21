@@ -138,6 +138,13 @@ HOST-SUFFIX,trae.com.cn,coding
 HOST-SUFFIX,trae.guru,coding
 HOST-SUFFIX,yoma.cn,coding
 
+# ByteDance AI (China) / Discovered
+HOST-SUFFIX,coze.email,coding
+HOST-SUFFIX,coze.site,coding
+HOST-SUFFIX,cozetest.cn,coding
+HOST-SUFFIX,cozetest2.cn,coding
+HOST-SUFFIX,cozetest3.cn,coding
+
 # Cline / Core
 HOST-SUFFIX,cline.bot,coding
 
@@ -146,6 +153,9 @@ HOST-SUFFIX,codebuddy.ai,coding
 HOST-SUFFIX,codebuddy.cn,coding
 HOST-SUFFIX,workbuddy.ai,coding
 HOST-SUFFIX,workbuddy.cn,coding
+
+# CodeBuddy / WorkBuddy / Discovered
+HOST-SUFFIX,workbuddy.host,coding
 
 # CodeRabbit / Core
 HOST-SUFFIX,coderabbit.ai,coding
@@ -192,6 +202,9 @@ HOST,gateway.bingviz.microsoft.net,coding
 HOST,gateway.bingviz.microsoftapp.net,coding
 HOST,origin-tracker.githubusercontent.com,coding
 
+# Copilot / Discovered
+HOST-SUFFIX,copilot-stg.com,coding
+
 # CrewAI / Core
 HOST-SUFFIX,crewai.com,coding
 
@@ -205,6 +218,9 @@ HOST-SUFFIX,cursorvm.com,coding
 # Devin / Core
 HOST-SUFFIX,deepwiki.com,coding
 HOST-SUFFIX,devin.ai,coding
+
+# Devin / Discovered
+HOST-SUFFIX,deepwiki.org,coding
 
 # Dify / Core
 HOST-SUFFIX,dify.ai,coding

@@ -190,6 +190,9 @@ HOST,gateway.bingviz.microsoft.net,global
 HOST,gateway.bingviz.microsoftapp.net,global
 HOST,origin-tracker.githubusercontent.com,global
 
+# Copilot / Discovered
+HOST-SUFFIX,copilot-stg.com,global
+
 # CrewAI / Core
 HOST-SUFFIX,crewai.com,global
 
@@ -209,6 +212,9 @@ HOST-SUFFIX,descript.com,global
 # Devin / Core
 HOST-SUFFIX,deepwiki.com,global
 HOST-SUFFIX,devin.ai,global
+
+# Devin / Discovered
+HOST-SUFFIX,deepwiki.org,global
 
 # Dia Browser / Core
 HOST-SUFFIX,diabrowser.com,global
@@ -568,3 +574,22 @@ HOST-SUFFIX,youmind.site,global
 
 # Zed / Core
 HOST-SUFFIX,zed.dev,global
+
+# Discovered (global) / AI services
+HOST-SUFFIX,agentclientprotocol.com,global
+HOST-SUFFIX,comfyci.org,global
+HOST-SUFFIX,dreamgen.com,global
+HOST-SUFFIX,magnific.com,global
+HOST-SUFFIX,mozilla.ai,global
+HOST-SUFFIX,notegpt.io,global
+HOST-SUFFIX,novelai.net,global
+HOST-SUFFIX,oystermercury.top,global
+HOST-SUFFIX,plannotator.ai,global
+HOST-SUFFIX,sider.ai,global
+HOST-SUFFIX,spicywriter.com,global
+HOST-SUFFIX,syntx.ai,global
+HOST-SUFFIX,talkai.info,global
+HOST-SUFFIX,tapnow.ai,global
+HOST-SUFFIX,tripo3d.ai,global
+HOST-SUFFIX,typesafe.ai,global
+HOST-SUFFIX,undetectable.ai,global

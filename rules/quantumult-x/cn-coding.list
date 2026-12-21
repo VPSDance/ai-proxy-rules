@@ -45,11 +45,21 @@ HOST-SUFFIX,trae.com.cn,cn-coding
 HOST-SUFFIX,trae.guru,cn-coding
 HOST-SUFFIX,yoma.cn,cn-coding
 
+# ByteDance AI (China) / Discovered
+HOST-SUFFIX,coze.email,cn-coding
+HOST-SUFFIX,coze.site,cn-coding
+HOST-SUFFIX,cozetest.cn,cn-coding
+HOST-SUFFIX,cozetest2.cn,cn-coding
+HOST-SUFFIX,cozetest3.cn,cn-coding
+
 # CodeBuddy / WorkBuddy / Core
 HOST-SUFFIX,codebuddy.ai,cn-coding
 HOST-SUFFIX,codebuddy.cn,cn-coding
 HOST-SUFFIX,workbuddy.ai,cn-coding
 HOST-SUFFIX,workbuddy.cn,cn-coding
+
+# CodeBuddy / WorkBuddy / Discovered
+HOST-SUFFIX,workbuddy.host,cn-coding
 
 # iFLYTEK AI / Core
 HOST,agent.xfyun.cn,cn-coding

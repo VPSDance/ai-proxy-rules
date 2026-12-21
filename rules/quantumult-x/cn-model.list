@@ -111,6 +111,9 @@ HOST-SUFFIX,yuanqi.tencent.com,cn-model
 HOST,ark.cn-beijing.volces.com,cn-model
 HOST-SUFFIX,doubao.com,cn-model
 
+# Volcengine AI / Discovered
+HOST-SUFFIX,doubao-dev.com,cn-model
+
 # Xiaomi AI / Core
 HOST-SUFFIX,miaibox.com,cn-model
 HOST-SUFFIX,mimo.mi.com,cn-model

@@ -5,6 +5,7 @@ import { Command } from "commander";
 import { parse } from "yaml";
 import { countRulesFromText } from "./checks/guard.js";
 import { cacheAgeDays, FetchCache, STALE_CACHE_DAYS } from "./sync/cache.js";
+import { readDiscovery, type Discovery } from "./sync/discovery.js";
 
 interface StatusOptions {
   sources: string;
@@ -96,17 +97,23 @@ async function run(options: StatusOptions): Promise<void> {
     rows.push({ id, name, scope, categories, aliases, rules, sources: sourceEntries });
   }
 
-  await writeFile(options.output, renderMarkdown(rows), "utf8");
+  const discovery = await readDiscovery(options.providers);
+  await writeFile(options.output, renderMarkdown(rows, discovery), "utf8");
   console.log(`[status] wrote ${options.output} (${rows.length} providers)`);
 }
 
-function renderMarkdown(rows: Row[]): string {
+function renderMarkdown(rows: Row[], discovery?: Discovery): string {
   const totalRules = rows.reduce((sum, row) => sum + row.rules, 0);
   const lines: string[] = [];
   lines.push("# STATUS");
   lines.push("");
   lines.push(`Last generated: ${new Date().toISOString().slice(0, 10)}`);
-  lines.push(`Providers: ${rows.length} · Total rules: ${totalRules}`);
+  lines.push(`Providers: ${rows.length} · Provider rules: ${totalRules}`);
+  if (discovery) {
+    const { global, cn } = discovery;
+    lines.push("");
+    lines.push(`[Additional auto-discovered rules](data/providers/_discovery.json): ${global.entries.length} global · ${cn.entries.length} cn`);
+  }
   lines.push("");
   lines.push("| Provider | ID | Scope | Categories | Aliases | Rules | Sources |");
   lines.push("|---|---|---|---|---|---:|---|");

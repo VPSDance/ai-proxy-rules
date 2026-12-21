@@ -27,6 +27,7 @@ domain_set:
   - "production-copilot-host.webpubsub.azure.com"
   - "sydney.bing.com"
 domain_suffix_set:
+  - "copilot-stg.com"
   - "copilot.cloud.microsoft"
   - "copilot.com"
   - "copilot.microsoft.com"

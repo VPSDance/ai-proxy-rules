@@ -14,6 +14,7 @@ import {
   type RuleKey
 } from "../rules.js";
 import { parseSourceRules, type SourceParser } from "./parsers.js";
+import { fetchUpstream } from "./request.js";
 import { providerCategories, providerScopes, type RuleGroup, type RuleSet } from "../types.js";
 
 const partialRulesSchema = z
@@ -136,7 +137,7 @@ export async function buildProviderData(
   context: BuildContext = {}
 ): Promise<SourceProviderData> {
   const normalizedProvider = sourceProviderSchema.parse(provider);
-  const fetcher = context.fetcher ?? defaultFetcher;
+  const fetcher = context.fetcher ?? fetchUpstream;
   const sourceRules = await loadSourceRules(normalizedProvider.sources, baseDir, fetcher, context.cache);
   const removeRules = normalizePartialRuleSet(normalizedProvider.patch.remove);
   const explicitRules = mergeRuleSets(
@@ -238,7 +239,9 @@ async function loadSourceText(
   }
 
   const cacheKey = `html-extract:${source.url}#${source.selector}`;
-  const fresh = async () => extractHtml(await defaultFetcher(source.url), source.url, source.selector);
+  const fresh = () => fetchUpstream(source.url, {
+    extract: (html) => extractHtml(html, source.url, source.selector)
+  });
 
   return cache ? cache.cached(cacheKey, fresh) : fresh();
 }
@@ -253,15 +256,6 @@ function extractHtml(html: string, url: string, selector: string): string {
     .map((_, element) => $(element).text())
     .get()
     .join("\n");
-}
-
-async function defaultFetcher(url: string): Promise<string> {
-  const response = await fetch(url);
-  if (!response.ok) {
-    throw new Error(`Failed to fetch ${url}: ${response.status} ${response.statusText}`);
-  }
-
-  return response.text();
 }
 
 function compactGroups(rulesByIndex: RuleSet[], groups: RuleGroup[]): OutputGroup[] {

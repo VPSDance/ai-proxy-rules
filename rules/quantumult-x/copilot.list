@@ -34,3 +34,6 @@ HOST,edgeservices.bing.com,copilot
 HOST,gateway.bingviz.microsoft.net,copilot
 HOST,gateway.bingviz.microsoftapp.net,copilot
 HOST,origin-tracker.githubusercontent.com,copilot
+
+# Discovered
+HOST-SUFFIX,copilot-stg.com,copilot

@@ -5,3 +5,6 @@
 # Core
 HOST-SUFFIX,deepwiki.com,devin
 HOST-SUFFIX,devin.ai,devin
+
+# Discovered
+HOST-SUFFIX,deepwiki.org,devin

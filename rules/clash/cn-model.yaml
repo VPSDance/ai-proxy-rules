@@ -112,6 +112,9 @@ payload:
   - DOMAIN,ark.cn-beijing.volces.com
   - DOMAIN-SUFFIX,doubao.com
 
+  # Volcengine AI / Discovered
+  - DOMAIN-SUFFIX,doubao-dev.com
+
   # Xiaomi AI / Core
   - DOMAIN-SUFFIX,miaibox.com
   - DOMAIN-SUFFIX,mimo.mi.com

@@ -1,6 +1,7 @@
 import { createHash } from "node:crypto";
 import { mkdir, readdir, readFile, unlink, writeFile } from "node:fs/promises";
 import path from "node:path";
+import { fetchUpstream, validateRuleText } from "./request.js";
 
 export interface CacheWarning {
   url: string;
@@ -30,20 +31,14 @@ export class FetchCache {
   constructor(private cacheDir: string) {}
 
   async fetch(url: string): Promise<string> {
-    return this.cached(url, async () => {
-      const response = await fetch(url);
-      if (!response.ok) {
-        throw new Error(`HTTP ${response.status} ${response.statusText}`);
-      }
-      return response.text();
-    });
+    return this.cached(url, () => fetchUpstream(url));
   }
 
   async cached(key: string, fresh: () => Promise<string>): Promise<string> {
     this.usedKeys.add(this.cacheKey(key));
     let text: string;
     try {
-      text = await fresh();
+      text = validateRuleText(await fresh());
     } catch (error) {
       const cachedEntry = await this.read(key);
       if (cachedEntry !== null) {

@@ -198,6 +198,9 @@ DOMAIN,gateway.bingviz.microsoft.net
 DOMAIN,gateway.bingviz.microsoftapp.net
 DOMAIN,origin-tracker.githubusercontent.com
 
+# Copilot / Discovered
+DOMAIN-SUFFIX,copilot-stg.com
+
 # CrewAI / Core
 DOMAIN-SUFFIX,crewai.com
 
@@ -220,6 +223,9 @@ DOMAIN-SUFFIX,descript.com
 # Devin / Core
 DOMAIN-SUFFIX,deepwiki.com
 DOMAIN-SUFFIX,devin.ai
+
+# Devin / Discovered
+DOMAIN-SUFFIX,deepwiki.org
 
 # Dia Browser / Core
 DOMAIN-SUFFIX,diabrowser.com
@@ -591,3 +597,22 @@ DOMAIN-SUFFIX,youmind.site
 
 # Zed / Core
 DOMAIN-SUFFIX,zed.dev
+
+# Discovered (global) / AI services
+DOMAIN-SUFFIX,agentclientprotocol.com
+DOMAIN-SUFFIX,comfyci.org
+DOMAIN-SUFFIX,dreamgen.com
+DOMAIN-SUFFIX,magnific.com
+DOMAIN-SUFFIX,mozilla.ai
+DOMAIN-SUFFIX,notegpt.io
+DOMAIN-SUFFIX,novelai.net
+DOMAIN-SUFFIX,oystermercury.top
+DOMAIN-SUFFIX,plannotator.ai
+DOMAIN-SUFFIX,sider.ai
+DOMAIN-SUFFIX,spicywriter.com
+DOMAIN-SUFFIX,syntx.ai
+DOMAIN-SUFFIX,talkai.info
+DOMAIN-SUFFIX,tapnow.ai
+DOMAIN-SUFFIX,tripo3d.ai
+DOMAIN-SUFFIX,typesafe.ai
+DOMAIN-SUFFIX,undetectable.ai

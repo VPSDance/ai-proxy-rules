@@ -1,7 +1,9 @@
 # STATUS
 
 Last generated: 2026-12-21
-Providers: 124 · Total rules: 514
+Providers: 124 · Provider rules: 514
+
+[Additional auto-discovered rules](data/providers/_discovery.json): 19 global · 71 cn
 
 | Provider | ID | Scope | Categories | Aliases | Rules | Sources |
 |---|---|---|---|---|---:|---|

@@ -366,6 +366,9 @@ HOST,ai-gateway.vercel.sh,model
 HOST,ark.cn-beijing.volces.com,model
 HOST-SUFFIX,doubao.com,model
 
+# Volcengine AI / Discovered
+HOST-SUFFIX,doubao-dev.com,model
+
 # Voyage AI / Core
 HOST-SUFFIX,voyageai.com,model
 

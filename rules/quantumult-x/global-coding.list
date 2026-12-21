@@ -143,6 +143,9 @@ HOST,gateway.bingviz.microsoft.net,global-coding
 HOST,gateway.bingviz.microsoftapp.net,global-coding
 HOST,origin-tracker.githubusercontent.com,global-coding
 
+# Copilot / Discovered
+HOST-SUFFIX,copilot-stg.com,global-coding
+
 # CrewAI / Core
 HOST-SUFFIX,crewai.com,global-coding
 
@@ -156,6 +159,9 @@ HOST-SUFFIX,cursorvm.com,global-coding
 # Devin / Core
 HOST-SUFFIX,deepwiki.com,global-coding
 HOST-SUFFIX,devin.ai,global-coding
+
+# Devin / Discovered
+HOST-SUFFIX,deepwiki.org,global-coding
 
 # Dify / Core
 HOST-SUFFIX,dify.ai,global-coding

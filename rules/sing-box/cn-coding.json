@@ -31,6 +31,8 @@
         "codebuddy.ai",
         "codebuddy.cn",
         "coze.cn",
+        "coze.email",
+        "coze.site",
         "cozeapp.net",
         "cozebaas.cn",
         "cozebuild.com",
@@ -39,6 +41,9 @@
         "cozefn.cn",
         "cozeide.cn",
         "cozesdk.com",
+        "cozetest.cn",
+        "cozetest2.cn",
+        "cozetest3.cn",
         "doudou.com",
         "kimi.ai",
         "kimi.com",
@@ -70,6 +75,7 @@
         "trae.guru",
         "workbuddy.ai",
         "workbuddy.cn",
+        "workbuddy.host",
         "yoma.cn"
       ]
     }

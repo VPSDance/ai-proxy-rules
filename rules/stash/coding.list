@@ -146,6 +146,13 @@ DOMAIN-SUFFIX,trae.com.cn
 DOMAIN-SUFFIX,trae.guru
 DOMAIN-SUFFIX,yoma.cn
 
+# ByteDance AI (China) / Discovered
+DOMAIN-SUFFIX,coze.email
+DOMAIN-SUFFIX,coze.site
+DOMAIN-SUFFIX,cozetest.cn
+DOMAIN-SUFFIX,cozetest2.cn
+DOMAIN-SUFFIX,cozetest3.cn
+
 # Cline / Core
 DOMAIN-SUFFIX,cline.bot
 
@@ -154,6 +161,9 @@ DOMAIN-SUFFIX,codebuddy.ai
 DOMAIN-SUFFIX,codebuddy.cn
 DOMAIN-SUFFIX,workbuddy.ai
 DOMAIN-SUFFIX,workbuddy.cn
+
+# CodeBuddy / WorkBuddy / Discovered
+DOMAIN-SUFFIX,workbuddy.host
 
 # CodeRabbit / Core
 DOMAIN-SUFFIX,coderabbit.ai
@@ -200,6 +210,9 @@ DOMAIN,gateway.bingviz.microsoft.net
 DOMAIN,gateway.bingviz.microsoftapp.net
 DOMAIN,origin-tracker.githubusercontent.com
 
+# Copilot / Discovered
+DOMAIN-SUFFIX,copilot-stg.com
+
 # CrewAI / Core
 DOMAIN-SUFFIX,crewai.com
 
@@ -216,6 +229,9 @@ PROCESS-NAME,cursor
 # Devin / Core
 DOMAIN-SUFFIX,deepwiki.com
 DOMAIN-SUFFIX,devin.ai
+
+# Devin / Discovered
+DOMAIN-SUFFIX,deepwiki.org
 
 # Dify / Core
 DOMAIN-SUFFIX,dify.ai

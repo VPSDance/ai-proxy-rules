@@ -1,0 +1,150 @@
+import { mkdtemp, readFile, rm } from "node:fs/promises";
+import os from "node:os";
+import path from "node:path";
+import { describe, expect, it, vi } from "vitest";
+import { parseProvider } from "../scripts/data.js";
+import { readCatalog } from "../scripts/sync/catalog.js";
+import { applyDiscovery, readDiscovery, reconcile, refreshDiscovery } from "../scripts/sync/discovery.js";
+
+const today = "2026-12-21";
+const catalog = (entries: string[]) => ({ agreed: new Set(entries), seen: new Set(entries) });
+const catalogs = (global: string[], cn: string[] = []) => ({ global: catalog(global), cn: catalog(cn) });
+
+describe("AI catalog discovery", () => {
+  it("requires matching published rules and respects upstream tags, includes and full hosts", async () => {
+    const common = Array.from({ length: 55 }, (_, i) => `example${i}.org`);
+    const list = [...common.map((d) => "+." + d), "+.tracker.net", "api.example.com", "+.mirror.org", "+.exact.org"];
+    const result = await readCatalog("global", async (url) => {
+      if (url.endsWith(".list")) return list.join("\n");
+      if (url.endsWith("/example")) return "full:api.example.com\ntracker.net @telemetry";
+      return [...common, "include:example", "full:exact.org", "unpublished.org"].join("\n");
+    });
+    expect(result.agreed).toEqual(new Set([...common.map((d) => "+." + d), "api.example.com"]));
+    const original = reconcile(undefined, catalogs(["+.unpublished.org", "+.mirror.org"]), [], today);
+    const absent = reconcile(original, catalogs([]), [], today);
+    const next = reconcile(absent, { global: result, cn: catalog([]) }, [], "2026-12-22");
+    expect(next.global.entries).toEqual(expect.arrayContaining(["+.unpublished.org", "+.mirror.org"]));
+    expect(next.global.missingSince).toEqual({});
+    expect(next.global.entries).not.toContain("+.tracker.net");
+  });
+
+  it("rejects truncated feeds and includes outside the configured catalog", async () => {
+    await expect(readCatalog("cn", async () => "example.org")).rejects.toThrow(/Incomplete/);
+    const get = vi.fn(async () => "include:https://example.org/elsewhere");
+    await expect(readCatalog("cn", get)).rejects.toThrow(/Invalid or excessive/);
+    expect(get).toHaveBeenCalledTimes(2);
+  });
+
+  it("excludes shared roots, curated domains, malformed rules and cross-region collisions", () => {
+    const next = reconcile(undefined, catalogs([
+      "+.google.com", "+.co.uk", "+.github.io", "+.lovable.app", "+.example.org", "api.curated.com",
+      "+.shared.ai", "192.0.2.1", "*.wild.com", "bad/path.com",
+      "api.valid.ai", "+.valid.ai", "api.example.net"
+    ], ["api.shared.ai", "+.service.cn"]), ["cdn.example.org", "curated.com"], today);
+    expect(next.global.entries).toEqual(["+.valid.ai", "api.example.net"]);
+    expect(next.cn.entries).toEqual(["+.service.cn"]);
+  });
+
+  it("keeps the original scope when regions overlap and transfers only after confirmed withdrawal", () => {
+    const original = reconcile(undefined, catalogs(["+.example.org"], ["api.service.cn"]), [], today);
+    const conflict = catalogs(["+.example.org", "+.service.cn"], ["+.example.org", "app.example.org", "api.service.cn"]);
+    const kept = reconcile(original, conflict, [], today);
+    expect(kept.global.entries).toEqual(["+.example.org"]);
+    expect(kept.cn.entries).toEqual(["api.service.cn"]);
+    const moved = catalogs([], ["+.example.org", "api.service.cn"]);
+    const pending = reconcile(kept, moved, [], today);
+    expect(pending.global.entries).toEqual(["+.example.org"]);
+    expect(pending.cn.entries).toEqual(["api.service.cn"]);
+    const transferred = reconcile(pending, moved, [], "2026-12-22");
+    expect(transferred.global.entries).toEqual([]);
+    expect(transferred.cn.entries).toEqual(["+.example.org", "api.service.cn"]);
+  });
+
+  it("requires absence on two distinct successful UTC dates and resets on recovery", () => {
+    const live = catalogs(["+.example.com"]);
+    const original = reconcile(undefined, live, [], today);
+    const first = reconcile(original, catalogs([]), [], today);
+    expect(first.global.entries).toEqual(["+.example.com"]);
+    expect(reconcile(first, catalogs([]), [], today)).toEqual(first);
+    expect(reconcile(first, live, [], "2026-12-22")).toEqual(original);
+    expect(reconcile(first, catalogs([]), [], "2026-12-22").global.entries).toEqual([]);
+    expect(reconcile(original, live, ["example.com"], today).global.entries).toEqual([]);
+  });
+
+  it("annotates failed fetches and mass deletions in Actions without advancing the snapshot", async () => {
+    const dir = await mkdtemp(path.join(os.tmpdir(), "ai-discovery-"));
+    const summary = path.join(dir, "summary.md");
+    vi.stubEnv("GITHUB_ACTIONS", "true");
+    vi.stubEnv("GITHUB_STEP_SUMMARY", summary);
+    const log = vi.spyOn(console, "log").mockImplementation(() => {});
+    try {
+      const live = catalogs(["+.example.org"], ["+.service.cn"]);
+      await refreshDiscovery(dir, [], async (scope) => live[scope]);
+      const saved = await readDiscovery(dir);
+      await refreshDiscovery(dir, [], async () => { throw new Error("offline"); });
+      expect(await readDiscovery(dir)).toEqual(saved);
+      await refreshDiscovery(dir, [], async () => catalog([]));
+      expect(await readDiscovery(dir)).toEqual(saved);
+      const warnings = log.mock.calls.filter(([line]) => line.startsWith("::warning::"));
+      expect(warnings).toHaveLength(2);
+      const report = await readFile(summary, "utf8");
+      expect(report).toContain("Keeping previous snapshot: Error: offline");
+      expect(report).toContain("global catalog size changed by more than 30%");
+    } finally {
+      log.mockRestore();
+      vi.unstubAllEnvs();
+      await rm(dir, { recursive: true, force: true });
+    }
+  });
+
+  it("guards regional losses even if the catalog size is stable and new rules mask the loss", async () => {
+    const dir = await mkdtemp(path.join(os.tmpdir(), "ai-discovery-"));
+    const warn = vi.spyOn(console, "warn").mockImplementation(() => {});
+    vi.stubEnv("GITHUB_ACTIONS", "false");
+    vi.useFakeTimers({ toFake: ["Date"] });
+    try {
+      const domains = Array.from({ length: 10 }, (_, i) => `+.service${i}.cn`);
+      const global = Array.from({ length: 50 }, (_, i) => `+.other${i}.org`);
+      const live = catalogs(global, domains);
+      const replacement = catalogs(global, [...domains.slice(5), "+.one.cn", "+.two.cn", "+.three.cn", "+.four.cn", "+.five.cn"]);
+      vi.setSystemTime(new Date(today));
+      await refreshDiscovery(dir, [], async (scope) => live[scope]);
+      await refreshDiscovery(dir, [], async (scope) => replacement[scope]);
+      const first = await readDiscovery(dir);
+      vi.setSystemTime(new Date("2026-12-22"));
+      await refreshDiscovery(dir, [], async (scope) => replacement[scope]);
+      expect(await readDiscovery(dir)).toEqual(first);
+      expect(warn).toHaveBeenCalledWith(expect.stringContaining("cn discovery would lose"));
+      await refreshDiscovery(dir, ["service0.cn", "service1.cn"], async (scope) => replacement[scope]);
+      expect((await readDiscovery(dir))?.cn.entries).toEqual([...replacement.cn.agreed].sort());
+      expect(warn).toHaveBeenCalledTimes(1);
+    } finally {
+      warn.mockRestore();
+      vi.useRealTimers();
+      vi.unstubAllEnvs();
+      await rm(dir, { recursive: true, force: true });
+    }
+  });
+
+  it("retains environment-like names and assigns Coze's Chinese domains only to the CN provider", () => {
+    const cn = parseProvider("provider: local\nname: Local\nscope: cn\naliases: [coze-cn]\nrules: {domainSuffix: [coze.cn]}", "local.yaml");
+    const global = parseProvider("provider: coze\nname: Coze\nrules: {domainSuffix: [coze.com]}", "coze.yaml");
+    const hosts = ["cozetest.cn", "cozetest2.cn", "cozetest3.cn"];
+    const live = catalogs(["+.copilot-stg.com", "+.latest.org"], [...hosts.map((d) => "+." + d), "+.doubao-dev.com"]);
+    const snapshot = reconcile(undefined, live, [], today);
+    const extra = applyDiscovery([global, cn], snapshot);
+    expect(cn.rules.domainSuffix).toEqual(["coze.cn", ...hosts]);
+    expect(global.rules.domainSuffix).toEqual(["coze.com"]);
+    expect(extra.find((p) => p.scope === "global")?.rules.domainSuffix).toEqual(["copilot-stg.com", "latest.org"]);
+    expect(extra.find((p) => p.scope === "cn")?.rules.domainSuffix).toEqual(["doubao-dev.com"]);
+  });
+
+  it("only assigns confirmed aliases in the right scope and keeps other discoveries regional", () => {
+    const provider = parseProvider("provider: demo\nname: Demo\naliases: [agent]\nrules: { domainSuffix: [agent.org] }", "demo.yaml");
+    const snapshot = reconcile(undefined, catalogs(["+.agent.ai", "app.example.org"], ["+.agent.cn"]), [], today);
+    const extra = applyDiscovery([provider], snapshot);
+    expect(provider.rules.domainSuffix).toEqual(["agent.ai", "agent.org"]);
+    expect(extra.find((p) => p.scope === "global")?.rules.domain).toEqual(["app.example.org"]);
+    expect(extra.find((p) => p.scope === "cn")?.rules.domainSuffix).toEqual(["agent.cn"]);
+  });
+});

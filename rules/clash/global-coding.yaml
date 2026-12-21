@@ -152,6 +152,9 @@ payload:
   - DOMAIN,gateway.bingviz.microsoftapp.net
   - DOMAIN,origin-tracker.githubusercontent.com
 
+  # Copilot / Discovered
+  - DOMAIN-SUFFIX,copilot-stg.com
+
   # CrewAI / Core
   - DOMAIN-SUFFIX,crewai.com
 
@@ -168,6 +171,9 @@ payload:
   # Devin / Core
   - DOMAIN-SUFFIX,deepwiki.com
   - DOMAIN-SUFFIX,devin.ai
+
+  # Devin / Discovered
+  - DOMAIN-SUFFIX,deepwiki.org
 
   # Dify / Core
   - DOMAIN-SUFFIX,dify.ai

@@ -24,3 +24,10 @@ HOST-SUFFIX,trae.cn,bytedance-ai-cn
 HOST-SUFFIX,trae.com.cn,bytedance-ai-cn
 HOST-SUFFIX,trae.guru,bytedance-ai-cn
 HOST-SUFFIX,yoma.cn,bytedance-ai-cn
+
+# Discovered
+HOST-SUFFIX,coze.email,bytedance-ai-cn
+HOST-SUFFIX,coze.site,bytedance-ai-cn
+HOST-SUFFIX,cozetest.cn,bytedance-ai-cn
+HOST-SUFFIX,cozetest2.cn,bytedance-ai-cn
+HOST-SUFFIX,cozetest3.cn,bytedance-ai-cn

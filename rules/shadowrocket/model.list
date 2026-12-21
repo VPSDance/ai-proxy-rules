@@ -380,6 +380,9 @@ DOMAIN,ai-gateway.vercel.sh
 DOMAIN,ark.cn-beijing.volces.com
 DOMAIN-SUFFIX,doubao.com
 
+# Volcengine AI / Discovered
+DOMAIN-SUFFIX,doubao-dev.com
+
 # Voyage AI / Core
 DOMAIN-SUFFIX,voyageai.com
 

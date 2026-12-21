@@ -5,6 +5,8 @@ import path from "node:path";
 import { promisify } from "node:util";
 import { Command } from "commander";
 import { countRulesFromText } from "./checks/guard.js";
+import { discoveryFile, readDiscovery, type Discovery } from "./sync/discovery.js";
+import { providerScopes } from "./types.js";
 
 const exec = promisify(execFile);
 
@@ -53,6 +55,15 @@ async function diffSummary(options: DiffOptions): Promise<string> {
       continue;
     }
     changes.push({ id, delta, newCount });
+  }
+
+  const current = await readDiscovery(options.input);
+  const before = await getFileAtRef(options.ref, path.join(options.input, discoveryFile).replace(/\\/g, "/"));
+  const previous: Discovery | undefined = before ? JSON.parse(before) : undefined;
+  for (const scope of providerScopes) {
+    const newCount = current?.[scope].entries.length ?? 0;
+    const delta = newCount - (previous?.[scope].entries.length ?? 0);
+    if (delta) changes.push({ id: "discovery-" + scope, delta, newCount });
   }
 
   if (changes.length === 0) {

@@ -5,3 +5,6 @@
 # Core
 HOST,ark.cn-beijing.volces.com,volcengine-ai
 HOST-SUFFIX,doubao.com,volcengine-ai
+
+# Discovered
+HOST-SUFFIX,doubao-dev.com,volcengine-ai

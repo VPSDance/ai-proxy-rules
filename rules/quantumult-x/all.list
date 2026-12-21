@@ -167,6 +167,13 @@ HOST-SUFFIX,trae.com.cn,all
 HOST-SUFFIX,trae.guru,all
 HOST-SUFFIX,yoma.cn,all
 
+# ByteDance AI (China) / Discovered
+HOST-SUFFIX,coze.email,all
+HOST-SUFFIX,coze.site,all
+HOST-SUFFIX,cozetest.cn,all
+HOST-SUFFIX,cozetest2.cn,all
+HOST-SUFFIX,cozetest3.cn,all
+
 # Cerebras / Core
 HOST-SUFFIX,cerebras.ai,all
 
@@ -194,6 +201,9 @@ HOST-SUFFIX,codebuddy.ai,all
 HOST-SUFFIX,codebuddy.cn,all
 HOST-SUFFIX,workbuddy.ai,all
 HOST-SUFFIX,workbuddy.cn,all
+
+# CodeBuddy / WorkBuddy / Discovered
+HOST-SUFFIX,workbuddy.host,all
 
 # CodeRabbit / Core
 HOST-SUFFIX,coderabbit.ai,all
@@ -248,6 +258,9 @@ HOST,gateway.bingviz.microsoft.net,all
 HOST,gateway.bingviz.microsoftapp.net,all
 HOST,origin-tracker.githubusercontent.com,all
 
+# Copilot / Discovered
+HOST-SUFFIX,copilot-stg.com,all
+
 # CrewAI / Core
 HOST-SUFFIX,crewai.com,all
 
@@ -271,6 +284,9 @@ HOST-SUFFIX,descript.com,all
 # Devin / Core
 HOST-SUFFIX,deepwiki.com,all
 HOST-SUFFIX,devin.ai,all
+
+# Devin / Discovered
+HOST-SUFFIX,deepwiki.org,all
 
 # Dia Browser / Core
 HOST-SUFFIX,diabrowser.com,all
@@ -703,6 +719,9 @@ HOST,ai-gateway.vercel.sh,all
 HOST,ark.cn-beijing.volces.com,all
 HOST-SUFFIX,doubao.com,all
 
+# Volcengine AI / Discovered
+HOST-SUFFIX,doubao-dev.com,all
+
 # Voyage AI / Core
 HOST-SUFFIX,voyageai.com,all
 
@@ -755,3 +774,88 @@ HOST-SUFFIX,chatglm.cn,all
 HOST-SUFFIX,z.ai,all
 HOST-SUFFIX,zhipuai.cn,all
 HOST-SUFFIX,zhipucn.com,all
+
+# Discovered (global) / AI services
+HOST-SUFFIX,agentclientprotocol.com,all
+HOST-SUFFIX,comfyci.org,all
+HOST-SUFFIX,dreamgen.com,all
+HOST-SUFFIX,magnific.com,all
+HOST-SUFFIX,mozilla.ai,all
+HOST-SUFFIX,notegpt.io,all
+HOST-SUFFIX,novelai.net,all
+HOST-SUFFIX,oystermercury.top,all
+HOST-SUFFIX,plannotator.ai,all
+HOST-SUFFIX,sider.ai,all
+HOST-SUFFIX,spicywriter.com,all
+HOST-SUFFIX,syntx.ai,all
+HOST-SUFFIX,talkai.info,all
+HOST-SUFFIX,tapnow.ai,all
+HOST-SUFFIX,tripo3d.ai,all
+HOST-SUFFIX,typesafe.ai,all
+HOST-SUFFIX,undetectable.ai,all
+
+# Discovered (cn) / AI services
+HOST,ai.zhaomi.cn,all
+HOST,cueme-api.quark.cn,all
+HOST-SUFFIX,ai-indeed.com,all
+HOST-SUFFIX,antafu.com,all
+HOST-SUFFIX,antaq.com,all
+HOST-SUFFIX,aorizon.cn,all
+HOST-SUFFIX,api-building.fun,all
+HOST-SUFFIX,appmiaoda.com,all
+HOST-SUFFIX,askdiandian.com,all
+HOST-SUFFIX,building.fun,all
+HOST-SUFFIX,butterfly-static.cn,all
+HOST-SUFFIX,butterflyai.cn,all
+HOST-SUFFIX,chatterfly.cn,all
+HOST-SUFFIX,chatterflycdn.com,all
+HOST-SUFFIX,clawhub-mirror.com,all
+HOST-SUFFIX,coze-dns-01.com,all
+HOST-SUFFIX,cueme.cn,all
+HOST-SUFFIX,dbbuilding.fun,all
+HOST-SUFFIX,diandianlife.top,all
+HOST-SUFFIX,doubaoapps.com,all
+HOST-SUFFIX,doubaocdn.com,all
+HOST-SUFFIX,dui.ai,all
+HOST-SUFFIX,duiopen.com,all
+HOST-SUFFIX,dumate.cn,all
+HOST-SUFFIX,favonis.cloud,all
+HOST-SUFFIX,favonis.com,all
+HOST-SUFFIX,favonis.space,all
+HOST-SUFFIX,faxingbao.com,all
+HOST-SUFFIX,happyhorse.cn,all
+HOST-SUFFIX,happyshrimp.cn,all
+HOST-SUFFIX,hi-butterfly.cn,all
+HOST-SUFFIX,hivoice.cn,all
+HOST-SUFFIX,instreet.com,all
+HOST-SUFFIX,kakaxing.com,all
+HOST-SUFFIX,linka2a.net,all
+HOST-SUFFIX,maoxiangai.com,all
+HOST-SUFFIX,mcpworld.com,all
+HOST-SUFFIX,meta.law,all
+HOST-SUFFIX,miaoyanai.com,all
+HOST-SUFFIX,myparallelstory.com,all
+HOST-SUFFIX,n.cn,all
+HOST-SUFFIX,namiso.com,all
+HOST-SUFFIX,nia-teams.com,all
+HOST-SUFFIX,obriccloud.com,all
+HOST-SUFFIX,obricclouddw.com,all
+HOST-SUFFIX,oceancloudapi.com,all
+HOST-SUFFIX,picpic-ai.cn,all
+HOST-SUFFIX,pixeldance.com,all
+HOST-SUFFIX,safeskill.cn,all
+HOST-SUFFIX,senseaudio.cn,all
+HOST-SUFFIX,senseavatar.com,all
+HOST-SUFFIX,sensecore.cn,all
+HOST-SUFFIX,sensefoundry.cn,all
+HOST-SUFFIX,shunjing.xin,all
+HOST-SUFFIX,skillhub.cn,all
+HOST-SUFFIX,sleeplesshorizon.cn,all
+HOST-SUFFIX,tapnow.top,all
+HOST-SUFFIX,tiangong.cn,all
+HOST-SUFFIX,unisound.com,all
+HOST-SUFFIX,xiaohuanxiong.com,all
+HOST-SUFFIX,xiezuocat.com,all
+HOST-SUFFIX,yunzhisheng.cn,all
+HOST-SUFFIX,yzsgo.com,all
+HOST-SUFFIX,zhiexa.com,all

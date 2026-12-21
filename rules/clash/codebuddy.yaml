@@ -8,3 +8,6 @@ payload:
   - DOMAIN-SUFFIX,codebuddy.cn
   - DOMAIN-SUFFIX,workbuddy.ai
   - DOMAIN-SUFFIX,workbuddy.cn
+
+  # Discovered
+  - DOMAIN-SUFFIX,workbuddy.host

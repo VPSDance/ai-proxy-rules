@@ -37,7 +37,7 @@ export interface DangerousSuffixFailure {
   suffixes: string[];
 }
 
-const dangerousDomainSuffixes = new Set([
+export const dangerousDomainSuffixes = new Set([
   "adobe.com",
   "amazon.com",
   "amazonaws.com",
