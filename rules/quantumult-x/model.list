@@ -319,6 +319,8 @@ HOST-SUFFIX,doubao.com,model
 
 # Xiaomi AI / Core
 HOST-SUFFIX,miaibox.com,model
+HOST-SUFFIX,mimo.mi.com,model
+HOST-SUFFIX,mimo.xiaomi.com,model
 HOST-SUFFIX,xiaoaiassist.com,model
 HOST-SUFFIX,xiaomimimo.com,model
 

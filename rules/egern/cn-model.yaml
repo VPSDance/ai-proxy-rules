@@ -43,6 +43,8 @@ domain_suffix_set:
   - "hunyuan.tencent.com"
   - "kimi.com"
   - "miaibox.com"
+  - "mimo.mi.com"
+  - "mimo.xiaomi.com"
   - "modelscope.cn"
   - "modelscope.com"
   - "moonshot.ai"

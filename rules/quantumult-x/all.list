@@ -621,6 +621,8 @@ HOST-SUFFIX,x.ai,all
 
 # Xiaomi AI / Core
 HOST-SUFFIX,miaibox.com,all
+HOST-SUFFIX,mimo.mi.com,all
+HOST-SUFFIX,mimo.xiaomi.com,all
 HOST-SUFFIX,xiaoaiassist.com,all
 HOST-SUFFIX,xiaomimimo.com,all
 
