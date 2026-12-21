@@ -64,7 +64,9 @@ rules:
 - Meta AI / Llama / Muse (`meta-ai`) - `coding` `model`
 - Mistral AI / Le Chat (`mistral-ai`) - `model`
 - Cohere (`cohere`) - `model`
-- LMArena (`lmarena`) - `model`
+- Arena / LMArena (`lmarena`) - `model`
+- AnythingLLM (`anythingllm`) - `model`
+- Artificial Analysis (`artificial-analysis`)
 - Hugging Face (`huggingface`) - `model`
 - Groq (`groq`) - `model`
 - OpenRouter (`openrouter`) - `model`
@@ -101,8 +103,10 @@ rules:
 - Replit (`replit`) - `coding`
 - Amazon Q Developer (`amazon-q`) - `coding`
 - Kiro (`kiro`) - `coding`
-- ByteDance AI / Trae / Coze / MarsCode / Cici (`bytedance-ai`) - `coding`
-- Devin (`devin`) - `coding`
+- ByteDance AI / Trae / Coze / MarsCode / Dola / Cici (`bytedance-ai`) - `coding`
+- Devin / DeepWiki (`devin`) - `coding`
+- Context7 (`context7`) - `coding`
+- OpenSpec (`openspec`) - `coding`
 - v0 (`v0`) - `coding`
 - Bolt.new (`bolt`) - `coding`
 - Lovable (`lovable`) - `coding`
@@ -147,7 +151,7 @@ rules:
 - Grammarly (`grammarly`)
 - Jasper (`jasper`)
 - YouMind (`youmind`)
-- OpenClaw (`openclaw`)
+- OpenClaw / ClawHub (`openclaw`)
 - Hermes Agent (`hermes-agent`)
 - Eigent (`eigent`)
 
@@ -164,6 +168,15 @@ rules:
 - SiliconFlow (`siliconflow`): 硅基流动 - `model`
 - PPIO (`ppio`): 派欧云 - `model`
 - LongCat (`longcat`): 美团 LongCat - `coding` `model`
+- Tabbit (`tabbit`): 美团页问
+- Kling AI (`kling-ai`): 快手可灵 - `media`
+- LiblibAI / LibTV (`liblib`): 哩布哩布 AI / LibTV - `media`
+- RWKV (`rwkv`): RWKV 大模型 - `model`
+- Baidu Miaoda (`miaoda`): 百度秒哒 - `coding`
+- CodeBuddy / WorkBuddy (`codebuddy`): 腾讯代码助手 / WorkBuddy - `coding`
+- Baichuan AI (`baichuan-ai`): 百川智能 - `model`
+- Metaso (`metaso`): 秘塔 AI 搜索
+- SenseNova (`sensenova`): 商汤日日新 - `model`
 - Huawei Cloud MaaS (`huawei-maas`): 华为云 MaaS - `model`
 - Alibaba Cloud Model Studio / Qwen / Qoder China (`alibaba-ai`): 阿里云百炼 / 通义千问 / Qoder 国内版 - `coding` `model`
 - ModelScope (`modelscope`): 魔搭社区 - `model`

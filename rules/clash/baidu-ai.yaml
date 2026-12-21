@@ -6,4 +6,5 @@ payload:
   # Core
   - DOMAIN,ernie.baidu.com
   - DOMAIN,qianfan.baidubce.com
+  - DOMAIN,wenxin.baidu.com
   - DOMAIN,yiyan.baidu.com

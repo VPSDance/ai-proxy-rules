@@ -1,0 +1,14 @@
+provider: baichuan-ai
+name: Baichuan AI
+description: Baichuan language models and developer platform.
+scope: cn
+categories:
+  - model
+aliases:
+  - baichuan
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - baichuan-ai.com

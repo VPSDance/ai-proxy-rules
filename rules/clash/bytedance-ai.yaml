@@ -1,5 +1,5 @@
 # AI Proxy Rules - ByteDance AI
-# ByteDance AI products overseas (Trae, Coze, MarsCode, Cici).
+# ByteDance AI products overseas (Trae, Coze, MarsCode, Dola, Cici).
 # https://github.com/VPSDance/ai-proxy-rules
 
 payload:
@@ -11,6 +11,7 @@ payload:
   - DOMAIN-SUFFIX,ciciai.com
   - DOMAIN-SUFFIX,ciciaicdn.com
   - DOMAIN-SUFFIX,coze.com
+  - DOMAIN-SUFFIX,dola.com
   - DOMAIN-SUFFIX,lf3-static.bytednsdoc.com
   - DOMAIN-SUFFIX,marscode.com
   - DOMAIN-SUFFIX,sf16-short-sg.bytedapm.com

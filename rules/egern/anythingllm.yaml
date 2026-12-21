@@ -1,0 +1,6 @@
+# AI Proxy Rules - AnythingLLM
+# AnythingLLM model applications and documentation.
+# https://github.com/VPSDance/ai-proxy-rules
+
+domain_suffix_set:
+  - "anythingllm.com"

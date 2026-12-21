@@ -33,8 +33,23 @@ DOMAIN-SUFFIX,heygen.com
 # Ideogram / Core
 DOMAIN-SUFFIX,ideogram.ai
 
+# Kling AI / Core
+DOMAIN-SUFFIX,kechuangai.com
+DOMAIN-SUFFIX,kling-ai.com
+DOMAIN-SUFFIX,kling.ai
+DOMAIN-SUFFIX,klingai.com
+
 # Leonardo AI / Core
 DOMAIN-SUFFIX,leonardo.ai
+
+# LiblibAI / LibTV / Core
+DOMAIN-SUFFIX,liblib.art
+DOMAIN-SUFFIX,liblib.tv
+DOMAIN-SUFFIX,libtv.com
+
+# LiblibAI / LibTV / Resources
+DOMAIN,liblibai-online.liblib.cloud
+DOMAIN,liblibai-web-static.liblib.cloud
 
 # Lovart / Core
 DOMAIN-SUFFIX,lovart.ai
@@ -46,9 +61,11 @@ DOMAIN-SUFFIX,lumalabs.ai
 DOMAIN-SUFFIX,midjourney.com
 
 # MiniMax / Core
-DOMAIN,api.minimax.io
-DOMAIN,api.minimaxi.com
+DOMAIN,filecdn.minimax.chat
 DOMAIN-SUFFIX,hailuoai.com
+DOMAIN-SUFFIX,minimax.cn
+DOMAIN-SUFFIX,minimax.io
+DOMAIN-SUFFIX,minimaxi.com
 DOMAIN-SUFFIX,xingyeai.com
 
 # OpenArt / Core

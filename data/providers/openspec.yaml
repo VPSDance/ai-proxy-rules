@@ -1,0 +1,12 @@
+provider: openspec
+name: OpenSpec
+description: OpenSpec development tools and documentation.
+categories:
+  - coding
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - openspec.dev

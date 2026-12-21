@@ -1,0 +1,7 @@
+# AI Proxy Rules - Tabbit
+# Meituan Tabbit AI browser and skill services.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST-SUFFIX,tabbit.ai,tabbit
+HOST-SUFFIX,tabbit.com,tabbit

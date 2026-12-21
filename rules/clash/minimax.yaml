@@ -1,10 +1,12 @@
 # AI Proxy Rules - MiniMax
-# MiniMax API services.
+# MiniMax web apps, developer platforms and inference APIs.
 # https://github.com/VPSDance/ai-proxy-rules
 
 payload:
   # Core
-  - DOMAIN,api.minimax.io
-  - DOMAIN,api.minimaxi.com
+  - DOMAIN,filecdn.minimax.chat
   - DOMAIN-SUFFIX,hailuoai.com
+  - DOMAIN-SUFFIX,minimax.cn
+  - DOMAIN-SUFFIX,minimax.io
+  - DOMAIN-SUFFIX,minimaxi.com
   - DOMAIN-SUFFIX,xingyeai.com

@@ -1,6 +1,6 @@
 provider: bytedance-ai
 name: ByteDance AI
-description: ByteDance AI products overseas (Trae, Coze, MarsCode, Cici).
+description: ByteDance AI products overseas (Trae, Coze, MarsCode, Dola, Cici).
 categories:
   - coding
 aliases:
@@ -8,6 +8,7 @@ aliases:
   - coze
   - marscode
   - cici
+  - dola
 allowDangerousDomainSuffix: []
 groups:
   - name: Core
@@ -20,6 +21,7 @@ groups:
         - ciciai.com
         - ciciaicdn.com
         - coze.com
+        - dola.com
         - lf3-static.bytednsdoc.com
         - marscode.com
         - sf16-short-sg.bytedapm.com

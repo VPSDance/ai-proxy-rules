@@ -1,9 +1,12 @@
 provider: openclaw
 name: OpenClaw
-description: OpenClaw open-source personal AI assistant.
+description: OpenClaw personal AI assistant and ClawHub skill registry.
+aliases:
+  - clawhub
 groups:
   - name: Core
     include:
       domainSuffix:
+        - clawhub.ai
         - openclaw.ai
 

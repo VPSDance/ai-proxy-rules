@@ -1,0 +1,10 @@
+provider: artificial-analysis
+name: Artificial Analysis
+description: AI benchmark results, model comparisons and evaluation data API.
+aliases:
+  - artificialanalysis
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - artificialanalysis.ai

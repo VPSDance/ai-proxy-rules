@@ -4,7 +4,6 @@
     {
       "domain": [
         "agent.xfyun.cn",
-        "api.kimi.ai",
         "bailian.console.aliyun.com",
         "console.xfyun.cn",
         "dashscope-intl.aliyuncs.com",
@@ -29,6 +28,8 @@
     },
     {
       "domain_suffix": [
+        "codebuddy.ai",
+        "codebuddy.cn",
         "coze.cn",
         "cozeapp.net",
         "cozebaas.cn",
@@ -39,6 +40,7 @@
         "cozeide.cn",
         "cozesdk.com",
         "doudou.com",
+        "kimi.ai",
         "kimi.com",
         "longcat.ai",
         "longcat.chat",
@@ -49,13 +51,16 @@
         "mcdemo.show",
         "mchost.guru",
         "mcprev.cn",
+        "miaoda.cn",
         "moonshot.ai",
         "moonshot.cn",
         "qianwen.aliyun.com",
         "qianwen.com",
+        "qianwenai.com",
         "qoder.cn",
         "qoder.com.cn",
         "qwen.ai",
+        "qwen.com",
         "qwenlm.ai",
         "tcwqqdy.guru",
         "tongyi.aliyun.com",
@@ -63,6 +68,8 @@
         "trae.cn",
         "trae.com.cn",
         "trae.guru",
+        "workbuddy.ai",
+        "workbuddy.cn",
         "yoma.cn"
       ]
     }

@@ -1,0 +1,6 @@
+# AI Proxy Rules - Artificial Analysis
+# AI benchmark results, model comparisons and evaluation data API.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST-SUFFIX,artificialanalysis.ai,artificial-analysis

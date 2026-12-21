@@ -1,5 +1,5 @@
 # AI Proxy Rules - ByteDance AI
-# ByteDance AI products overseas (Trae, Coze, MarsCode, Cici).
+# ByteDance AI products overseas (Trae, Coze, MarsCode, Dola, Cici).
 # https://github.com/VPSDance/ai-proxy-rules
 
 domain_suffix_set:
@@ -10,6 +10,7 @@ domain_suffix_set:
   - "ciciai.com"
   - "ciciaicdn.com"
   - "coze.com"
+  - "dola.com"
   - "lf3-static.bytednsdoc.com"
   - "marscode.com"
   - "sf16-short-sg.bytedapm.com"

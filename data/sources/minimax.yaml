@@ -1,6 +1,6 @@
 provider: minimax
 name: MiniMax
-description: MiniMax API services.
+description: MiniMax web apps, developer platforms and inference APIs.
 scope: cn
 categories:
   - model
@@ -11,9 +11,11 @@ groups:
   - name: Core
     include:
       domain:
-        - api.minimax.io
-        - api.minimaxi.com
+        - filecdn.minimax.chat
       domainSuffix:
         # v2fly/domain-list-community category-ai-cn: MiniMax.
         - hailuoai.com
+        - minimax.cn
+        - minimax.io
+        - minimaxi.com
         - xingyeai.com

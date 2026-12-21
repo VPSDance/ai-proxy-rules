@@ -1,0 +1,10 @@
+provider: openspec
+name: OpenSpec
+description: OpenSpec development tools and documentation.
+categories:
+  - coding
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - openspec.dev

@@ -1,0 +1,6 @@
+# AI Proxy Rules - OpenSpec
+# OpenSpec development tools and documentation.
+# https://github.com/VPSDance/ai-proxy-rules
+
+domain_suffix_set:
+  - "openspec.dev"

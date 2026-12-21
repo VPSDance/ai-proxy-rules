@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "kechuangai.com",
+        "kling-ai.com",
+        "kling.ai",
+        "klingai.com"
+      ]
+    }
+  ]
+}

@@ -2,12 +2,8 @@
   "version": 2,
   "rules": [
     {
-      "domain": [
-        "api.kimi.ai"
-      ]
-    },
-    {
       "domain_suffix": [
+        "kimi.ai",
         "kimi.com",
         "moonshot.ai",
         "moonshot.cn"

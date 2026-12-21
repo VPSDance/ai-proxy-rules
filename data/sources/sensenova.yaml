@@ -1,0 +1,11 @@
+provider: sensenova
+name: SenseNova
+description: SenseTime SenseNova model platform and APIs.
+scope: cn
+categories:
+  - model
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - sensenova.cn

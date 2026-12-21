@@ -83,6 +83,12 @@ HOST-KEYWORD,datadog,global
 HOST-KEYWORD,sentry,global
 HOST-KEYWORD,sift,global
 
+# AnythingLLM / Core
+HOST-SUFFIX,anythingllm.com,global
+
+# Artificial Analysis / Core
+HOST-SUFFIX,artificialanalysis.ai,global
+
 # Augment Code / Core
 HOST-SUFFIX,augmentcode.com,global
 
@@ -100,6 +106,7 @@ HOST-SUFFIX,cici.com,global
 HOST-SUFFIX,ciciai.com,global
 HOST-SUFFIX,ciciaicdn.com,global
 HOST-SUFFIX,coze.com,global
+HOST-SUFFIX,dola.com,global
 HOST-SUFFIX,lf3-static.bytednsdoc.com,global
 HOST-SUFFIX,marscode.com,global
 HOST-SUFFIX,sf16-short-sg.bytedapm.com,global
@@ -143,6 +150,9 @@ HOST-SUFFIX,comfyregistry.org,global
 
 # Command Code / Core
 HOST-SUFFIX,commandcode.ai,global
+
+# Context7 / Core
+HOST-SUFFIX,context7.com,global
 
 # Continue / Core
 HOST-SUFFIX,continue.dev,global
@@ -197,6 +207,7 @@ HOST-SUFFIX,deepinfra.com,global
 HOST-SUFFIX,descript.com,global
 
 # Devin / Core
+HOST-SUFFIX,deepwiki.com,global
 HOST-SUFFIX,devin.ai,global
 
 # Dia Browser / Core
@@ -340,6 +351,7 @@ HOST-SUFFIX,langchain.com,global
 HOST-SUFFIX,leonardo.ai,global
 
 # LMArena / Core
+HOST-SUFFIX,arena.ai,global
 HOST-SUFFIX,lmarena.ai,global
 
 # LM Studio / Core
@@ -406,6 +418,8 @@ HOST-KEYWORD,openai,global
 
 # OpenAI / Network
 IP-CIDR,199.47.142.0/23,global,no-resolve
+IP-CIDR,24.199.123.28/32,global,no-resolve
+IP-CIDR,64.23.132.171/32,global,no-resolve
 IP6-CIDR,2604:f20::/32,global,no-resolve
 IP-ASN,401518,global,no-resolve
 
@@ -440,6 +454,7 @@ HOST-SUFFIX,turn.livekit.cloud,global
 HOST-SUFFIX,openart.ai,global
 
 # OpenClaw / Core
+HOST-SUFFIX,clawhub.ai,global
 HOST-SUFFIX,openclaw.ai,global
 
 # OpenCode / Core
@@ -447,6 +462,9 @@ HOST-SUFFIX,opencode.ai,global
 
 # OpenRouter / Core
 HOST-SUFFIX,openrouter.ai,global
+
+# OpenSpec / Core
+HOST-SUFFIX,openspec.dev,global
 
 # Otter.ai / Core
 HOST-SUFFIX,otter.ai,global

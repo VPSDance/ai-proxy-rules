@@ -1,0 +1,13 @@
+provider: sensenova
+name: SenseNova
+description: SenseTime SenseNova model platform and APIs.
+scope: cn
+categories:
+  - model
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - sensenova.cn

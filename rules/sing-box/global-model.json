@@ -79,6 +79,8 @@
         "antigravity.google",
         "antigravity.google.com",
         "antspace.dev",
+        "anythingllm.com",
+        "arena.ai",
         "atmeta.com",
         "bard.google.com",
         "cerebras.ai",
@@ -222,6 +224,8 @@
       "ip_cidr": [
         "160.79.104.0/21",
         "199.47.142.0/23",
+        "24.199.123.28/32",
+        "64.23.132.171/32",
         "2604:f20::/32",
         "2607:6bc0::/32"
       ]

@@ -20,9 +20,11 @@ HOST,token-plan.maas.qianwenaiapi.com,model
 HOST,token-plan.maas.qwencloudapi.com,model
 HOST-SUFFIX,qianwen.aliyun.com,model
 HOST-SUFFIX,qianwen.com,model
+HOST-SUFFIX,qianwenai.com,model
 HOST-SUFFIX,qoder.cn,model
 HOST-SUFFIX,qoder.com.cn,model
 HOST-SUFFIX,qwen.ai,model
+HOST-SUFFIX,qwen.com,model
 HOST-SUFFIX,qwenlm.ai,model
 HOST-SUFFIX,tongyi.aliyun.com,model
 HOST-SUFFIX,tongyi.com,model
@@ -80,9 +82,16 @@ HOST-KEYWORD,datadog,model
 HOST-KEYWORD,sentry,model
 HOST-KEYWORD,sift,model
 
+# AnythingLLM / Core
+HOST-SUFFIX,anythingllm.com,model
+
+# Baichuan AI / Core
+HOST-SUFFIX,baichuan-ai.com,model
+
 # Baidu AI / Core
 HOST,ernie.baidu.com,model
 HOST,qianfan.baidubce.com,model
+HOST,wenxin.baidu.com,model
 HOST,yiyan.baidu.com,model
 
 # Cerebras / Core
@@ -203,6 +212,7 @@ HOST,console.xfyun.cn,model
 HOST,sso.xfyun.cn,model
 
 # LMArena / Core
+HOST-SUFFIX,arena.ai,model
 HOST-SUFFIX,lmarena.ai,model
 
 # LM Studio / Core
@@ -229,9 +239,11 @@ HOST-SUFFIX,muse.ai,model
 HOST-SUFFIX,vibes.ai,model
 
 # MiniMax / Core
-HOST,api.minimax.io,model
-HOST,api.minimaxi.com,model
+HOST,filecdn.minimax.chat,model
 HOST-SUFFIX,hailuoai.com,model
+HOST-SUFFIX,minimax.cn,model
+HOST-SUFFIX,minimax.io,model
+HOST-SUFFIX,minimaxi.com,model
 HOST-SUFFIX,xingyeai.com,model
 
 # Mistral AI / Core
@@ -243,7 +255,7 @@ HOST-SUFFIX,modelscope.cn,model
 HOST-SUFFIX,modelscope.com,model
 
 # Moonshot AI / Core
-HOST,api.kimi.ai,model
+HOST-SUFFIX,kimi.ai,model
 HOST-SUFFIX,kimi.com,model
 HOST-SUFFIX,moonshot.ai,model
 HOST-SUFFIX,moonshot.cn,model
@@ -275,6 +287,8 @@ HOST-KEYWORD,openai,model
 
 # OpenAI / Network
 IP-CIDR,199.47.142.0/23,model,no-resolve
+IP-CIDR,24.199.123.28/32,model,no-resolve
+IP-CIDR,64.23.132.171/32,model,no-resolve
 IP6-CIDR,2604:f20::/32,model,no-resolve
 IP-ASN,401518,model,no-resolve
 
@@ -316,6 +330,13 @@ HOST-SUFFIX,ppio.com,model
 # Replicate / Core
 HOST-SUFFIX,replicate.com,model
 HOST-SUFFIX,replicate.delivery,model
+
+# RWKV / Core
+HOST-SUFFIX,rwkv.cn,model
+HOST-SUFFIX,rwkv.com,model
+
+# SenseNova / Core
+HOST-SUFFIX,sensenova.cn,model
 
 # SiliconFlow / Core
 HOST-SUFFIX,siliconflow.cn,model

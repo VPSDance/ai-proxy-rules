@@ -1,11 +1,13 @@
 provider: openclaw
 name: OpenClaw
-description: OpenClaw open-source personal AI assistant.
+description: OpenClaw personal AI assistant and ClawHub skill registry.
 categories: []
-aliases: []
+aliases:
+  - clawhub
 allowDangerousDomainSuffix: []
 groups:
   - name: Core
     rules:
       domainSuffix:
+        - clawhub.ai
         - openclaw.ai

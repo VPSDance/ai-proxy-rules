@@ -13,9 +13,11 @@ HOST,token-plan.maas.qianwenaiapi.com,coding
 HOST,token-plan.maas.qwencloudapi.com,coding
 HOST-SUFFIX,qianwen.aliyun.com,coding
 HOST-SUFFIX,qianwen.com,coding
+HOST-SUFFIX,qianwenai.com,coding
 HOST-SUFFIX,qoder.cn,coding
 HOST-SUFFIX,qoder.com.cn,coding
 HOST-SUFFIX,qwen.ai,coding
+HOST-SUFFIX,qwen.com,coding
 HOST-SUFFIX,qwenlm.ai,coding
 HOST-SUFFIX,tongyi.aliyun.com,coding
 HOST-SUFFIX,tongyi.com,coding
@@ -104,6 +106,7 @@ HOST-SUFFIX,cici.com,coding
 HOST-SUFFIX,ciciai.com,coding
 HOST-SUFFIX,ciciaicdn.com,coding
 HOST-SUFFIX,coze.com,coding
+HOST-SUFFIX,dola.com,coding
 HOST-SUFFIX,lf3-static.bytednsdoc.com,coding
 HOST-SUFFIX,marscode.com,coding
 HOST-SUFFIX,sf16-short-sg.bytedapm.com,coding
@@ -138,11 +141,20 @@ HOST-SUFFIX,yoma.cn,coding
 # Cline / Core
 HOST-SUFFIX,cline.bot,coding
 
+# CodeBuddy / WorkBuddy / Core
+HOST-SUFFIX,codebuddy.ai,coding
+HOST-SUFFIX,codebuddy.cn,coding
+HOST-SUFFIX,workbuddy.ai,coding
+HOST-SUFFIX,workbuddy.cn,coding
+
 # CodeRabbit / Core
 HOST-SUFFIX,coderabbit.ai,coding
 
 # Command Code / Core
 HOST-SUFFIX,commandcode.ai,coding
+
+# Context7 / Core
+HOST-SUFFIX,context7.com,coding
 
 # Continue / Core
 HOST-SUFFIX,continue.dev,coding
@@ -191,6 +203,7 @@ HOST-SUFFIX,cursorapi.com,coding
 HOST-SUFFIX,cursorvm.com,coding
 
 # Devin / Core
+HOST-SUFFIX,deepwiki.com,coding
 HOST-SUFFIX,devin.ai,coding
 
 # Dify / Core
@@ -320,8 +333,11 @@ HOST-SUFFIX,metaaivm.com,coding
 HOST-SUFFIX,muse.ai,coding
 HOST-SUFFIX,vibes.ai,coding
 
+# Baidu Miaoda / Core
+HOST-SUFFIX,miaoda.cn,coding
+
 # Moonshot AI / Core
-HOST,api.kimi.ai,coding
+HOST-SUFFIX,kimi.ai,coding
 HOST-SUFFIX,kimi.com,coding
 HOST-SUFFIX,moonshot.ai,coding
 HOST-SUFFIX,moonshot.cn,coding
@@ -343,6 +359,8 @@ HOST-KEYWORD,openai,coding
 
 # OpenAI / Network
 IP-CIDR,199.47.142.0/23,coding,no-resolve
+IP-CIDR,24.199.123.28/32,coding,no-resolve
+IP-CIDR,64.23.132.171/32,coding,no-resolve
 IP6-CIDR,2604:f20::/32,coding,no-resolve
 IP-ASN,401518,coding,no-resolve
 
@@ -375,6 +393,9 @@ HOST-SUFFIX,turn.livekit.cloud,coding
 
 # OpenCode / Core
 HOST-SUFFIX,opencode.ai,coding
+
+# OpenSpec / Core
+HOST-SUFFIX,openspec.dev,coding
 
 # Qoder / Core
 HOST-SUFFIX,qoder.com,coding

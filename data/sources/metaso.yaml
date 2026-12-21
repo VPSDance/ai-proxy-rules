@@ -1,0 +1,9 @@
+provider: metaso
+name: Metaso
+description: Metaso AI search and research services.
+scope: cn
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - metaso.cn

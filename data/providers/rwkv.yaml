@@ -1,0 +1,14 @@
+provider: rwkv
+name: RWKV
+description: RWKV language models and related services.
+scope: cn
+categories:
+  - model
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - rwkv.cn
+        - rwkv.com

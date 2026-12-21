@@ -1,0 +1,10 @@
+provider: context7
+name: Context7
+description: Context7 documentation and MCP services.
+categories:
+  - coding
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - context7.com

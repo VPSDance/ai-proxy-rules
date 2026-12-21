@@ -3,13 +3,15 @@
   "rules": [
     {
       "domain": [
-        "api.minimax.io",
-        "api.minimaxi.com"
+        "filecdn.minimax.chat"
       ]
     },
     {
       "domain_suffix": [
         "hailuoai.com",
+        "minimax.cn",
+        "minimax.io",
+        "minimaxi.com",
         "xingyeai.com"
       ]
     }

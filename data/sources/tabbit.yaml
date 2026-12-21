@@ -1,0 +1,10 @@
+provider: tabbit
+name: Tabbit
+description: Meituan Tabbit AI browser and skill services.
+scope: cn
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - tabbit.ai
+        - tabbit.com

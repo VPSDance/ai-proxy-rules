@@ -1,5 +1,5 @@
 # AI Proxy Rules - ByteDance AI
-# ByteDance AI products overseas (Trae, Coze, MarsCode, Cici).
+# ByteDance AI products overseas (Trae, Coze, MarsCode, Dola, Cici).
 # https://github.com/VPSDance/ai-proxy-rules
 
 # Core
@@ -10,6 +10,7 @@ HOST-SUFFIX,cici.com,bytedance-ai
 HOST-SUFFIX,ciciai.com,bytedance-ai
 HOST-SUFFIX,ciciaicdn.com,bytedance-ai
 HOST-SUFFIX,coze.com,bytedance-ai
+HOST-SUFFIX,dola.com,bytedance-ai
 HOST-SUFFIX,lf3-static.bytednsdoc.com,bytedance-ai
 HOST-SUFFIX,marscode.com,bytedance-ai
 HOST-SUFFIX,sf16-short-sg.bytedapm.com,bytedance-ai

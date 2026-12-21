@@ -62,6 +62,9 @@ HOST-KEYWORD,datadog,global-model
 HOST-KEYWORD,sentry,global-model
 HOST-KEYWORD,sift,global-model
 
+# AnythingLLM / Core
+HOST-SUFFIX,anythingllm.com,global-model
+
 # Cerebras / Core
 HOST-SUFFIX,cerebras.ai,global-model
 
@@ -156,6 +159,7 @@ HOST-SUFFIX,hf.space,global-model
 HOST-SUFFIX,huggingface.co,global-model
 
 # LMArena / Core
+HOST-SUFFIX,arena.ai,global-model
 HOST-SUFFIX,lmarena.ai,global-model
 
 # LM Studio / Core
@@ -206,6 +210,8 @@ HOST-KEYWORD,openai,global-model
 
 # OpenAI / Network
 IP-CIDR,199.47.142.0/23,global-model,no-resolve
+IP-CIDR,24.199.123.28/32,global-model,no-resolve
+IP-CIDR,64.23.132.171/32,global-model,no-resolve
 IP6-CIDR,2604:f20::/32,global-model,no-resolve
 IP-ASN,401518,global-model,no-resolve
 

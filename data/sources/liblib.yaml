@@ -1,0 +1,22 @@
+provider: liblib
+name: LiblibAI / LibTV
+description: LiblibAI and LibTV image and video creation.
+scope: cn
+categories:
+  - media
+aliases:
+  - liblibai
+  - libtv
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - liblib.art
+        - liblib.tv
+        - libtv.com
+  - name: Resources
+    include:
+      # Shared cloud domain: limit matching to hosts used by LiblibAI and LibTV.
+      domain:
+        - liblibai-online.liblib.cloud
+        - liblibai-web-static.liblib.cloud

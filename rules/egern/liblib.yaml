@@ -1,0 +1,11 @@
+# AI Proxy Rules - LiblibAI / LibTV
+# LiblibAI and LibTV image and video creation.
+# https://github.com/VPSDance/ai-proxy-rules
+
+domain_set:
+  - "liblibai-online.liblib.cloud"
+  - "liblibai-web-static.liblib.cloud"
+domain_suffix_set:
+  - "liblib.art"
+  - "liblib.tv"
+  - "libtv.com"

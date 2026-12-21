@@ -1,0 +1,22 @@
+provider: liblib
+name: LiblibAI / LibTV
+description: LiblibAI and LibTV image and video creation.
+scope: cn
+categories:
+  - media
+aliases:
+  - liblibai
+  - libtv
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - liblib.art
+        - liblib.tv
+        - libtv.com
+  - name: Resources
+    rules:
+      domain:
+        - liblibai-online.liblib.cloud
+        - liblibai-web-static.liblib.cloud

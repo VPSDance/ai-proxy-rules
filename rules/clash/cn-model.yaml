@@ -14,16 +14,22 @@ payload:
   - DOMAIN,token-plan.maas.qwencloudapi.com
   - DOMAIN-SUFFIX,qianwen.aliyun.com
   - DOMAIN-SUFFIX,qianwen.com
+  - DOMAIN-SUFFIX,qianwenai.com
   - DOMAIN-SUFFIX,qoder.cn
   - DOMAIN-SUFFIX,qoder.com.cn
   - DOMAIN-SUFFIX,qwen.ai
+  - DOMAIN-SUFFIX,qwen.com
   - DOMAIN-SUFFIX,qwenlm.ai
   - DOMAIN-SUFFIX,tongyi.aliyun.com
   - DOMAIN-SUFFIX,tongyi.com
 
+  # Baichuan AI / Core
+  - DOMAIN-SUFFIX,baichuan-ai.com
+
   # Baidu AI / Core
   - DOMAIN,ernie.baidu.com
   - DOMAIN,qianfan.baidubce.com
+  - DOMAIN,wenxin.baidu.com
   - DOMAIN,yiyan.baidu.com
 
   # DeepSeek / Core
@@ -56,9 +62,11 @@ payload:
   - DOMAIN-SUFFIX,longcat.com
 
   # MiniMax / Core
-  - DOMAIN,api.minimax.io
-  - DOMAIN,api.minimaxi.com
+  - DOMAIN,filecdn.minimax.chat
   - DOMAIN-SUFFIX,hailuoai.com
+  - DOMAIN-SUFFIX,minimax.cn
+  - DOMAIN-SUFFIX,minimax.io
+  - DOMAIN-SUFFIX,minimaxi.com
   - DOMAIN-SUFFIX,xingyeai.com
 
   # ModelScope / Core
@@ -67,7 +75,7 @@ payload:
   - DOMAIN-SUFFIX,modelscope.com
 
   # Moonshot AI / Core
-  - DOMAIN,api.kimi.ai
+  - DOMAIN-SUFFIX,kimi.ai
   - DOMAIN-SUFFIX,kimi.com
   - DOMAIN-SUFFIX,moonshot.ai
   - DOMAIN-SUFFIX,moonshot.cn
@@ -75,6 +83,13 @@ payload:
   # PPIO / Core
   - DOMAIN-SUFFIX,ppio.cn
   - DOMAIN-SUFFIX,ppio.com
+
+  # RWKV / Core
+  - DOMAIN-SUFFIX,rwkv.cn
+  - DOMAIN-SUFFIX,rwkv.com
+
+  # SenseNova / Core
+  - DOMAIN-SUFFIX,sensenova.cn
 
   # SiliconFlow / Core
   - DOMAIN-SUFFIX,siliconflow.cn

@@ -1,0 +1,18 @@
+provider: kling-ai
+name: Kling AI
+description: Kling AI video and image generation.
+scope: cn
+categories:
+  - media
+aliases:
+  - kling
+  - klingai
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - kechuangai.com
+        - kling-ai.com
+        - kling.ai
+        - klingai.com

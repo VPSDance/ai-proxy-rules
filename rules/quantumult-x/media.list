@@ -33,8 +33,23 @@ HOST-SUFFIX,heygen.com,media
 # Ideogram / Core
 HOST-SUFFIX,ideogram.ai,media
 
+# Kling AI / Core
+HOST-SUFFIX,kechuangai.com,media
+HOST-SUFFIX,kling-ai.com,media
+HOST-SUFFIX,kling.ai,media
+HOST-SUFFIX,klingai.com,media
+
 # Leonardo AI / Core
 HOST-SUFFIX,leonardo.ai,media
+
+# LiblibAI / LibTV / Core
+HOST-SUFFIX,liblib.art,media
+HOST-SUFFIX,liblib.tv,media
+HOST-SUFFIX,libtv.com,media
+
+# LiblibAI / LibTV / Resources
+HOST,liblibai-online.liblib.cloud,media
+HOST,liblibai-web-static.liblib.cloud,media
 
 # Lovart / Core
 HOST-SUFFIX,lovart.ai,media
@@ -46,9 +61,11 @@ HOST-SUFFIX,lumalabs.ai,media
 HOST-SUFFIX,midjourney.com,media
 
 # MiniMax / Core
-HOST,api.minimax.io,media
-HOST,api.minimaxi.com,media
+HOST,filecdn.minimax.chat,media
 HOST-SUFFIX,hailuoai.com,media
+HOST-SUFFIX,minimax.cn,media
+HOST-SUFFIX,minimax.io,media
+HOST-SUFFIX,minimaxi.com,media
 HOST-SUFFIX,xingyeai.com,media
 
 # OpenArt / Core

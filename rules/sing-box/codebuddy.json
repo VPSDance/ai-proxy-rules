@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "codebuddy.ai",
+        "codebuddy.cn",
+        "workbuddy.ai",
+        "workbuddy.cn"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+provider: miaoda
+name: Baidu Miaoda
+description: Baidu Miaoda no-code application builder.
+scope: cn
+categories:
+  - coding
+aliases:
+  - baidu-miaoda
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - miaoda.cn

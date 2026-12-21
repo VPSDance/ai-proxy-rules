@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "liblibai-online.liblib.cloud",
+        "liblibai-web-static.liblib.cloud"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "liblib.art",
+        "liblib.tv",
+        "libtv.com"
+      ]
+    }
+  ]
+}

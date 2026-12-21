@@ -1,0 +1,7 @@
+# AI Proxy Rules - RWKV
+# RWKV language models and related services.
+# https://github.com/VPSDance/ai-proxy-rules
+
+domain_suffix_set:
+  - "rwkv.cn"
+  - "rwkv.com"

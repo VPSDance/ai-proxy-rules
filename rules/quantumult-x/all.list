@@ -24,9 +24,11 @@ HOST,token-plan.maas.qianwenaiapi.com,all
 HOST,token-plan.maas.qwencloudapi.com,all
 HOST-SUFFIX,qianwen.aliyun.com,all
 HOST-SUFFIX,qianwen.com,all
+HOST-SUFFIX,qianwenai.com,all
 HOST-SUFFIX,qoder.cn,all
 HOST-SUFFIX,qoder.com.cn,all
 HOST-SUFFIX,qwen.ai,all
+HOST-SUFFIX,qwen.com,all
 HOST-SUFFIX,qwenlm.ai,all
 HOST-SUFFIX,tongyi.aliyun.com,all
 HOST-SUFFIX,tongyi.com,all
@@ -101,12 +103,22 @@ HOST-KEYWORD,datadog,all
 HOST-KEYWORD,sentry,all
 HOST-KEYWORD,sift,all
 
+# AnythingLLM / Core
+HOST-SUFFIX,anythingllm.com,all
+
+# Artificial Analysis / Core
+HOST-SUFFIX,artificialanalysis.ai,all
+
 # Augment Code / Core
 HOST-SUFFIX,augmentcode.com,all
+
+# Baichuan AI / Core
+HOST-SUFFIX,baichuan-ai.com,all
 
 # Baidu AI / Core
 HOST,ernie.baidu.com,all
 HOST,qianfan.baidubce.com,all
+HOST,wenxin.baidu.com,all
 HOST,yiyan.baidu.com,all
 
 # Black Forest Labs / Core
@@ -123,6 +135,7 @@ HOST-SUFFIX,cici.com,all
 HOST-SUFFIX,ciciai.com,all
 HOST-SUFFIX,ciciaicdn.com,all
 HOST-SUFFIX,coze.com,all
+HOST-SUFFIX,dola.com,all
 HOST-SUFFIX,lf3-static.bytednsdoc.com,all
 HOST-SUFFIX,marscode.com,all
 HOST-SUFFIX,sf16-short-sg.bytedapm.com,all
@@ -176,6 +189,12 @@ HOST-SUFFIX,clipdrop.co,all
 HOST,api.cloudflare.com,all
 HOST-SUFFIX,ai.cloudflare.com,all
 
+# CodeBuddy / WorkBuddy / Core
+HOST-SUFFIX,codebuddy.ai,all
+HOST-SUFFIX,codebuddy.cn,all
+HOST-SUFFIX,workbuddy.ai,all
+HOST-SUFFIX,workbuddy.cn,all
+
 # CodeRabbit / Core
 HOST-SUFFIX,coderabbit.ai,all
 
@@ -189,6 +208,9 @@ HOST-SUFFIX,comfyregistry.org,all
 
 # Command Code / Core
 HOST-SUFFIX,commandcode.ai,all
+
+# Context7 / Core
+HOST-SUFFIX,context7.com,all
 
 # Continue / Core
 HOST-SUFFIX,continue.dev,all
@@ -247,6 +269,7 @@ HOST-SUFFIX,deepseeksvc.com,all
 HOST-SUFFIX,descript.com,all
 
 # Devin / Core
+HOST-SUFFIX,deepwiki.com,all
 HOST-SUFFIX,devin.ai,all
 
 # Dia Browser / Core
@@ -403,13 +426,29 @@ HOST-SUFFIX,kilo.codes,all
 # Kiro / Core
 HOST-SUFFIX,kiro.dev,all
 
+# Kling AI / Core
+HOST-SUFFIX,kechuangai.com,all
+HOST-SUFFIX,kling-ai.com,all
+HOST-SUFFIX,kling.ai,all
+HOST-SUFFIX,klingai.com,all
+
 # LangChain / Core
 HOST-SUFFIX,langchain.com,all
 
 # Leonardo AI / Core
 HOST-SUFFIX,leonardo.ai,all
 
+# LiblibAI / LibTV / Core
+HOST-SUFFIX,liblib.art,all
+HOST-SUFFIX,liblib.tv,all
+HOST-SUFFIX,libtv.com,all
+
+# LiblibAI / LibTV / Resources
+HOST,liblibai-online.liblib.cloud,all
+HOST,liblibai-web-static.liblib.cloud,all
+
 # LMArena / Core
+HOST-SUFFIX,arena.ai,all
 HOST-SUFFIX,lmarena.ai,all
 
 # LM Studio / Core
@@ -448,13 +487,21 @@ HOST-SUFFIX,metaaivm.com,all
 HOST-SUFFIX,muse.ai,all
 HOST-SUFFIX,vibes.ai,all
 
+# Metaso / Core
+HOST-SUFFIX,metaso.cn,all
+
+# Baidu Miaoda / Core
+HOST-SUFFIX,miaoda.cn,all
+
 # Midjourney / Core
 HOST-SUFFIX,midjourney.com,all
 
 # MiniMax / Core
-HOST,api.minimax.io,all
-HOST,api.minimaxi.com,all
+HOST,filecdn.minimax.chat,all
 HOST-SUFFIX,hailuoai.com,all
+HOST-SUFFIX,minimax.cn,all
+HOST-SUFFIX,minimax.io,all
+HOST-SUFFIX,minimaxi.com,all
 HOST-SUFFIX,xingyeai.com,all
 
 # Mistral AI / Core
@@ -466,7 +513,7 @@ HOST-SUFFIX,modelscope.cn,all
 HOST-SUFFIX,modelscope.com,all
 
 # Moonshot AI / Core
-HOST,api.kimi.ai,all
+HOST-SUFFIX,kimi.ai,all
 HOST-SUFFIX,kimi.com,all
 HOST-SUFFIX,moonshot.ai,all
 HOST-SUFFIX,moonshot.cn,all
@@ -498,6 +545,8 @@ HOST-KEYWORD,openai,all
 
 # OpenAI / Network
 IP-CIDR,199.47.142.0/23,all,no-resolve
+IP-CIDR,24.199.123.28/32,all,no-resolve
+IP-CIDR,64.23.132.171/32,all,no-resolve
 IP6-CIDR,2604:f20::/32,all,no-resolve
 IP-ASN,401518,all,no-resolve
 
@@ -532,6 +581,7 @@ HOST-SUFFIX,turn.livekit.cloud,all
 HOST-SUFFIX,openart.ai,all
 
 # OpenClaw / Core
+HOST-SUFFIX,clawhub.ai,all
 HOST-SUFFIX,openclaw.ai,all
 
 # OpenCode / Core
@@ -539,6 +589,9 @@ HOST-SUFFIX,opencode.ai,all
 
 # OpenRouter / Core
 HOST-SUFFIX,openrouter.ai,all
+
+# OpenSpec / Core
+HOST-SUFFIX,openspec.dev,all
 
 # Otter.ai / Core
 HOST-SUFFIX,otter.ai,all
@@ -585,6 +638,13 @@ HOST-SUFFIX,replit.dev,all
 HOST-SUFFIX,runway.com,all
 HOST-SUFFIX,runwayml.com,all
 
+# RWKV / Core
+HOST-SUFFIX,rwkv.cn,all
+HOST-SUFFIX,rwkv.com,all
+
+# SenseNova / Core
+HOST-SUFFIX,sensenova.cn,all
+
 # SiliconFlow / Core
 HOST-SUFFIX,siliconflow.cn,all
 HOST-SUFFIX,siliconflow.com,all
@@ -608,6 +668,10 @@ HOST-SUFFIX,suno.com,all
 
 # Synthesia / Core
 HOST-SUFFIX,synthesia.io,all
+
+# Tabbit / Core
+HOST-SUFFIX,tabbit.ai,all
+HOST-SUFFIX,tabbit.com,all
 
 # Tabnine / Core
 HOST-SUFFIX,tabnine.com,all

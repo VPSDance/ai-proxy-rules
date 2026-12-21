@@ -1,0 +1,12 @@
+provider: context7
+name: Context7
+description: Context7 documentation and MCP services.
+categories:
+  - coding
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - context7.com

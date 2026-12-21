@@ -141,6 +141,7 @@
         "cody.dev",
         "commandcode.ai",
         "console.aws.a2z.com",
+        "context7.com",
         "continue.dev",
         "copilot.cloud.microsoft",
         "copilot.com",
@@ -155,8 +156,10 @@
         "cursorvm.com",
         "deepmind.com",
         "deepmind.google",
+        "deepwiki.com",
         "devin.ai",
         "dify.ai",
+        "dola.com",
         "factory.ai",
         "flow.google",
         "flow.google.com",
@@ -222,6 +225,7 @@
         "openaifoundation.org",
         "openaimerge.com",
         "opencode.ai",
+        "openspec.dev",
         "proactivebackend-pa.googleapis.com",
         "q.eu-central-1.amazonaws.com",
         "q.us-east-1.amazonaws.com",
@@ -300,6 +304,8 @@
       "ip_cidr": [
         "160.79.104.0/21",
         "199.47.142.0/23",
+        "24.199.123.28/32",
+        "64.23.132.171/32",
         "2604:f20::/32",
         "2607:6bc0::/32"
       ]

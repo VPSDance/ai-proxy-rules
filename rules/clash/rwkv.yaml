@@ -1,0 +1,8 @@
+# AI Proxy Rules - RWKV
+# RWKV language models and related services.
+# https://github.com/VPSDance/ai-proxy-rules
+
+payload:
+  # Core
+  - DOMAIN-SUFFIX,rwkv.cn
+  - DOMAIN-SUFFIX,rwkv.com

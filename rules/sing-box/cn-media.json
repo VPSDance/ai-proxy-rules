@@ -4,9 +4,10 @@
     {
       "domain": [
         "api.hunyuan.cloud.tencent.com",
-        "api.minimax.io",
-        "api.minimaxi.com",
+        "filecdn.minimax.chat",
         "hunyuan.tencentcloudapi.com",
+        "liblibai-online.liblib.cloud",
+        "liblibai-web-static.liblib.cloud",
         "tokenhub-intl.tencentmaas.com",
         "tokenhub.tencentmaas.com"
       ]
@@ -15,6 +16,16 @@
       "domain_suffix": [
         "hailuoai.com",
         "hunyuan.tencent.com",
+        "kechuangai.com",
+        "kling-ai.com",
+        "kling.ai",
+        "klingai.com",
+        "liblib.art",
+        "liblib.tv",
+        "libtv.com",
+        "minimax.cn",
+        "minimax.io",
+        "minimaxi.com",
         "xingyeai.com",
         "yuanbao.tencent.com",
         "yuanqi.tencent.com"

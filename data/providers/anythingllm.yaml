@@ -1,0 +1,12 @@
+provider: anythingllm
+name: AnythingLLM
+description: AnythingLLM model applications and documentation.
+categories:
+  - model
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - anythingllm.com

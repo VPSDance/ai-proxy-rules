@@ -4,9 +4,10 @@
     {
       "domain": [
         "api.hunyuan.cloud.tencent.com",
-        "api.minimax.io",
-        "api.minimaxi.com",
+        "filecdn.minimax.chat",
         "hunyuan.tencentcloudapi.com",
+        "liblibai-online.liblib.cloud",
+        "liblibai-web-static.liblib.cloud",
         "tokenhub-intl.tencentmaas.com",
         "tokenhub.tencentmaas.com"
       ]
@@ -28,10 +29,20 @@
         "heygen.com",
         "hunyuan.tencent.com",
         "ideogram.ai",
+        "kechuangai.com",
+        "kling-ai.com",
+        "kling.ai",
+        "klingai.com",
         "leonardo.ai",
+        "liblib.art",
+        "liblib.tv",
+        "libtv.com",
         "lovart.ai",
         "lumalabs.ai",
         "midjourney.com",
+        "minimax.cn",
+        "minimax.io",
+        "minimaxi.com",
         "openart.ai",
         "pika.art",
         "recraft.ai",

@@ -14,9 +14,11 @@ payload:
   - DOMAIN,token-plan.maas.qwencloudapi.com
   - DOMAIN-SUFFIX,qianwen.aliyun.com
   - DOMAIN-SUFFIX,qianwen.com
+  - DOMAIN-SUFFIX,qianwenai.com
   - DOMAIN-SUFFIX,qoder.cn
   - DOMAIN-SUFFIX,qoder.com.cn
   - DOMAIN-SUFFIX,qwen.ai
+  - DOMAIN-SUFFIX,qwen.com
   - DOMAIN-SUFFIX,qwenlm.ai
   - DOMAIN-SUFFIX,tongyi.aliyun.com
   - DOMAIN-SUFFIX,tongyi.com
@@ -113,6 +115,7 @@ payload:
   - DOMAIN-SUFFIX,ciciai.com
   - DOMAIN-SUFFIX,ciciaicdn.com
   - DOMAIN-SUFFIX,coze.com
+  - DOMAIN-SUFFIX,dola.com
   - DOMAIN-SUFFIX,lf3-static.bytednsdoc.com
   - DOMAIN-SUFFIX,marscode.com
   - DOMAIN-SUFFIX,sf16-short-sg.bytedapm.com
@@ -147,11 +150,20 @@ payload:
   # Cline / Core
   - DOMAIN-SUFFIX,cline.bot
 
+  # CodeBuddy / WorkBuddy / Core
+  - DOMAIN-SUFFIX,codebuddy.ai
+  - DOMAIN-SUFFIX,codebuddy.cn
+  - DOMAIN-SUFFIX,workbuddy.ai
+  - DOMAIN-SUFFIX,workbuddy.cn
+
   # CodeRabbit / Core
   - DOMAIN-SUFFIX,coderabbit.ai
 
   # Command Code / Core
   - DOMAIN-SUFFIX,commandcode.ai
+
+  # Context7 / Core
+  - DOMAIN-SUFFIX,context7.com
 
   # Continue / Core
   - DOMAIN-SUFFIX,continue.dev
@@ -203,6 +215,7 @@ payload:
   - PROCESS-NAME,cursor
 
   # Devin / Core
+  - DOMAIN-SUFFIX,deepwiki.com
   - DOMAIN-SUFFIX,devin.ai
 
   # Dify / Core
@@ -335,8 +348,11 @@ payload:
   - DOMAIN-SUFFIX,muse.ai
   - DOMAIN-SUFFIX,vibes.ai
 
+  # Baidu Miaoda / Core
+  - DOMAIN-SUFFIX,miaoda.cn
+
   # Moonshot AI / Core
-  - DOMAIN,api.kimi.ai
+  - DOMAIN-SUFFIX,kimi.ai
   - DOMAIN-SUFFIX,kimi.com
   - DOMAIN-SUFFIX,moonshot.ai
   - DOMAIN-SUFFIX,moonshot.cn
@@ -364,6 +380,8 @@ payload:
 
   # OpenAI / Network
   - IP-CIDR,199.47.142.0/23,no-resolve
+  - IP-CIDR,24.199.123.28/32,no-resolve
+  - IP-CIDR,64.23.132.171/32,no-resolve
   - IP-CIDR6,2604:f20::/32,no-resolve
   - IP-ASN,401518,no-resolve
 
@@ -397,6 +415,9 @@ payload:
 
   # OpenCode / Core
   - DOMAIN-SUFFIX,opencode.ai
+
+  # OpenSpec / Core
+  - DOMAIN-SUFFIX,openspec.dev
 
   # Qoder / Core
   - DOMAIN-SUFFIX,qoder.com

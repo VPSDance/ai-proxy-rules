@@ -86,6 +86,7 @@ HOST-SUFFIX,cici.com,global-coding
 HOST-SUFFIX,ciciai.com,global-coding
 HOST-SUFFIX,ciciaicdn.com,global-coding
 HOST-SUFFIX,coze.com,global-coding
+HOST-SUFFIX,dola.com,global-coding
 HOST-SUFFIX,lf3-static.bytednsdoc.com,global-coding
 HOST-SUFFIX,marscode.com,global-coding
 HOST-SUFFIX,sf16-short-sg.bytedapm.com,global-coding
@@ -102,6 +103,9 @@ HOST-SUFFIX,coderabbit.ai,global-coding
 
 # Command Code / Core
 HOST-SUFFIX,commandcode.ai,global-coding
+
+# Context7 / Core
+HOST-SUFFIX,context7.com,global-coding
 
 # Continue / Core
 HOST-SUFFIX,continue.dev,global-coding
@@ -150,6 +154,7 @@ HOST-SUFFIX,cursorapi.com,global-coding
 HOST-SUFFIX,cursorvm.com,global-coding
 
 # Devin / Core
+HOST-SUFFIX,deepwiki.com,global-coding
 HOST-SUFFIX,devin.ai,global-coding
 
 # Dify / Core
@@ -274,6 +279,8 @@ HOST-KEYWORD,openai,global-coding
 
 # OpenAI / Network
 IP-CIDR,199.47.142.0/23,global-coding,no-resolve
+IP-CIDR,24.199.123.28/32,global-coding,no-resolve
+IP-CIDR,64.23.132.171/32,global-coding,no-resolve
 IP6-CIDR,2604:f20::/32,global-coding,no-resolve
 IP-ASN,401518,global-coding,no-resolve
 
@@ -306,6 +313,9 @@ HOST-SUFFIX,turn.livekit.cloud,global-coding
 
 # OpenCode / Core
 HOST-SUFFIX,opencode.ai,global-coding
+
+# OpenSpec / Core
+HOST-SUFFIX,openspec.dev,global-coding
 
 # Qoder / Core
 HOST-SUFFIX,qoder.com,global-coding

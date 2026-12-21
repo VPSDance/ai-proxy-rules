@@ -1,0 +1,16 @@
+provider: codebuddy
+name: CodeBuddy / WorkBuddy
+description: Tencent CodeBuddy and WorkBuddy coding and office agents.
+scope: cn
+categories:
+  - coding
+aliases:
+  - workbuddy
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - codebuddy.ai
+        - codebuddy.cn
+        - workbuddy.ai
+        - workbuddy.cn

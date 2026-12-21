@@ -13,16 +13,22 @@ HOST,token-plan.maas.qianwenaiapi.com,cn-model
 HOST,token-plan.maas.qwencloudapi.com,cn-model
 HOST-SUFFIX,qianwen.aliyun.com,cn-model
 HOST-SUFFIX,qianwen.com,cn-model
+HOST-SUFFIX,qianwenai.com,cn-model
 HOST-SUFFIX,qoder.cn,cn-model
 HOST-SUFFIX,qoder.com.cn,cn-model
 HOST-SUFFIX,qwen.ai,cn-model
+HOST-SUFFIX,qwen.com,cn-model
 HOST-SUFFIX,qwenlm.ai,cn-model
 HOST-SUFFIX,tongyi.aliyun.com,cn-model
 HOST-SUFFIX,tongyi.com,cn-model
 
+# Baichuan AI / Core
+HOST-SUFFIX,baichuan-ai.com,cn-model
+
 # Baidu AI / Core
 HOST,ernie.baidu.com,cn-model
 HOST,qianfan.baidubce.com,cn-model
+HOST,wenxin.baidu.com,cn-model
 HOST,yiyan.baidu.com,cn-model
 
 # DeepSeek / Core
@@ -55,9 +61,11 @@ HOST-SUFFIX,longcat.chat,cn-model
 HOST-SUFFIX,longcat.com,cn-model
 
 # MiniMax / Core
-HOST,api.minimax.io,cn-model
-HOST,api.minimaxi.com,cn-model
+HOST,filecdn.minimax.chat,cn-model
 HOST-SUFFIX,hailuoai.com,cn-model
+HOST-SUFFIX,minimax.cn,cn-model
+HOST-SUFFIX,minimax.io,cn-model
+HOST-SUFFIX,minimaxi.com,cn-model
 HOST-SUFFIX,xingyeai.com,cn-model
 
 # ModelScope / Core
@@ -66,7 +74,7 @@ HOST-SUFFIX,modelscope.cn,cn-model
 HOST-SUFFIX,modelscope.com,cn-model
 
 # Moonshot AI / Core
-HOST,api.kimi.ai,cn-model
+HOST-SUFFIX,kimi.ai,cn-model
 HOST-SUFFIX,kimi.com,cn-model
 HOST-SUFFIX,moonshot.ai,cn-model
 HOST-SUFFIX,moonshot.cn,cn-model
@@ -74,6 +82,13 @@ HOST-SUFFIX,moonshot.cn,cn-model
 # PPIO / Core
 HOST-SUFFIX,ppio.cn,cn-model
 HOST-SUFFIX,ppio.com,cn-model
+
+# RWKV / Core
+HOST-SUFFIX,rwkv.cn,cn-model
+HOST-SUFFIX,rwkv.com,cn-model
+
+# SenseNova / Core
+HOST-SUFFIX,sensenova.cn,cn-model
 
 # SiliconFlow / Core
 HOST-SUFFIX,siliconflow.cn,cn-model

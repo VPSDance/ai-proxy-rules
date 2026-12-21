@@ -1,0 +1,10 @@
+provider: anythingllm
+name: AnythingLLM
+description: AnythingLLM model applications and documentation.
+categories:
+  - model
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - anythingllm.com

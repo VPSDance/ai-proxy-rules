@@ -12,10 +12,9 @@ aliases:
 groups:
   - name: Core
     include:
-      domain:
-        - api.kimi.ai
       domainSuffix:
         # v2fly/domain-list-community category-ai-cn: Moonshot AI.
+        - kimi.ai
         - kimi.com
         - moonshot.ai
         - moonshot.cn

@@ -1,0 +1,9 @@
+# AI Proxy Rules - Kling AI
+# Kling AI video and image generation.
+# https://github.com/VPSDance/ai-proxy-rules
+
+domain_suffix_set:
+  - "kechuangai.com"
+  - "kling-ai.com"
+  - "kling.ai"
+  - "klingai.com"

@@ -1,0 +1,12 @@
+provider: rwkv
+name: RWKV
+description: RWKV language models and related services.
+scope: cn
+categories:
+  - model
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - rwkv.cn
+        - rwkv.com

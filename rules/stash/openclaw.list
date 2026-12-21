@@ -1,6 +1,7 @@
 # AI Proxy Rules - OpenClaw
-# OpenClaw open-source personal AI assistant.
+# OpenClaw personal AI assistant and ClawHub skill registry.
 # https://github.com/VPSDance/ai-proxy-rules
 
 # Core
+DOMAIN-SUFFIX,clawhub.ai
 DOMAIN-SUFFIX,openclaw.ai

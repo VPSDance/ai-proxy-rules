@@ -1,0 +1,6 @@
+# AI Proxy Rules - Baichuan AI
+# Baichuan language models and developer platform.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST-SUFFIX,baichuan-ai.com,baichuan-ai

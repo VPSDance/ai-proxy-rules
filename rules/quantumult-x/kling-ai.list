@@ -1,0 +1,9 @@
+# AI Proxy Rules - Kling AI
+# Kling AI video and image generation.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST-SUFFIX,kechuangai.com,kling-ai
+HOST-SUFFIX,kling-ai.com,kling-ai
+HOST-SUFFIX,kling.ai,kling-ai
+HOST-SUFFIX,klingai.com,kling-ai

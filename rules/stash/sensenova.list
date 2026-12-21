@@ -1,0 +1,6 @@
+# AI Proxy Rules - SenseNova
+# SenseTime SenseNova model platform and APIs.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+DOMAIN-SUFFIX,sensenova.cn

@@ -1,6 +1,6 @@
 provider: bytedance-ai
 name: ByteDance AI
-description: ByteDance AI products overseas (Trae, Coze, MarsCode, Cici).
+description: ByteDance AI products overseas (Trae, Coze, MarsCode, Dola, Cici).
 categories:
   - coding
 aliases:
@@ -8,7 +8,13 @@ aliases:
   - coze
   - marscode
   - cici
+  - dola
 sources:
+  - name: v2fly-dola
+    type: remote-text
+    url: https://cdn.jsdelivr.net/gh/v2fly/domain-list-community@master/data/dola
+    parser: domain-list-community
+    followIncludes: false
   - name: skywalkerji
     type: remote-text
     url: https://cdn.jsdelivr.net/gh/SkywalkerJi/Clash-Rules@master/AI/Trae.yaml
@@ -21,6 +27,7 @@ groups:
         - ciciai.com
         - ciciaicdn.com
         - coze.com
+        - dola.com
         - marscode.com
         - trae.ai
     fromSource: true

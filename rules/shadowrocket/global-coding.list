@@ -94,6 +94,7 @@ DOMAIN-SUFFIX,cici.com
 DOMAIN-SUFFIX,ciciai.com
 DOMAIN-SUFFIX,ciciaicdn.com
 DOMAIN-SUFFIX,coze.com
+DOMAIN-SUFFIX,dola.com
 DOMAIN-SUFFIX,lf3-static.bytednsdoc.com
 DOMAIN-SUFFIX,marscode.com
 DOMAIN-SUFFIX,sf16-short-sg.bytedapm.com
@@ -110,6 +111,9 @@ DOMAIN-SUFFIX,coderabbit.ai
 
 # Command Code / Core
 DOMAIN-SUFFIX,commandcode.ai
+
+# Context7 / Core
+DOMAIN-SUFFIX,context7.com
 
 # Continue / Core
 DOMAIN-SUFFIX,continue.dev
@@ -161,6 +165,7 @@ PROCESS-NAME,Cursor.exe
 PROCESS-NAME,cursor
 
 # Devin / Core
+DOMAIN-SUFFIX,deepwiki.com
 DOMAIN-SUFFIX,devin.ai
 
 # Dify / Core
@@ -294,6 +299,8 @@ PROCESS-NAME,codex
 
 # OpenAI / Network
 IP-CIDR,199.47.142.0/23,no-resolve
+IP-CIDR,24.199.123.28/32,no-resolve
+IP-CIDR,64.23.132.171/32,no-resolve
 IP-CIDR6,2604:f20::/32,no-resolve
 IP-ASN,401518,no-resolve
 
@@ -326,6 +333,9 @@ DOMAIN-SUFFIX,turn.livekit.cloud
 
 # OpenCode / Core
 DOMAIN-SUFFIX,opencode.ai
+
+# OpenSpec / Core
+DOMAIN-SUFFIX,openspec.dev
 
 # Qoder / Core
 DOMAIN-SUFFIX,qoder.com

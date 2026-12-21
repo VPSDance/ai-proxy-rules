@@ -13,9 +13,11 @@ HOST,token-plan.maas.qianwenaiapi.com,alibaba-ai
 HOST,token-plan.maas.qwencloudapi.com,alibaba-ai
 HOST-SUFFIX,qianwen.aliyun.com,alibaba-ai
 HOST-SUFFIX,qianwen.com,alibaba-ai
+HOST-SUFFIX,qianwenai.com,alibaba-ai
 HOST-SUFFIX,qoder.cn,alibaba-ai
 HOST-SUFFIX,qoder.com.cn,alibaba-ai
 HOST-SUFFIX,qwen.ai,alibaba-ai
+HOST-SUFFIX,qwen.com,alibaba-ai
 HOST-SUFFIX,qwenlm.ai,alibaba-ai
 HOST-SUFFIX,tongyi.aliyun.com,alibaba-ai
 HOST-SUFFIX,tongyi.com,alibaba-ai

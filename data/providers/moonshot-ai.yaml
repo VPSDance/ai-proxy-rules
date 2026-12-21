@@ -13,9 +13,8 @@ allowDangerousDomainSuffix: []
 groups:
   - name: Core
     rules:
-      domain:
-        - api.kimi.ai
       domainSuffix:
+        - kimi.ai
         - kimi.com
         - moonshot.ai
         - moonshot.cn

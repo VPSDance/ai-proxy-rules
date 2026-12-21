@@ -19,6 +19,8 @@ HOST-KEYWORD,openai,openai
 
 # Network
 IP-CIDR,199.47.142.0/23,openai,no-resolve
+IP-CIDR,24.199.123.28/32,openai,no-resolve
+IP-CIDR,64.23.132.171/32,openai,no-resolve
 IP6-CIDR,2604:f20::/32,openai,no-resolve
 IP-ASN,401518,openai,no-resolve
 

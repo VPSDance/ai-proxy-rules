@@ -13,9 +13,11 @@ HOST,token-plan.maas.qianwenaiapi.com,cn-coding
 HOST,token-plan.maas.qwencloudapi.com,cn-coding
 HOST-SUFFIX,qianwen.aliyun.com,cn-coding
 HOST-SUFFIX,qianwen.com,cn-coding
+HOST-SUFFIX,qianwenai.com,cn-coding
 HOST-SUFFIX,qoder.cn,cn-coding
 HOST-SUFFIX,qoder.com.cn,cn-coding
 HOST-SUFFIX,qwen.ai,cn-coding
+HOST-SUFFIX,qwen.com,cn-coding
 HOST-SUFFIX,qwenlm.ai,cn-coding
 HOST-SUFFIX,tongyi.aliyun.com,cn-coding
 HOST-SUFFIX,tongyi.com,cn-coding
@@ -43,6 +45,12 @@ HOST-SUFFIX,trae.com.cn,cn-coding
 HOST-SUFFIX,trae.guru,cn-coding
 HOST-SUFFIX,yoma.cn,cn-coding
 
+# CodeBuddy / WorkBuddy / Core
+HOST-SUFFIX,codebuddy.ai,cn-coding
+HOST-SUFFIX,codebuddy.cn,cn-coding
+HOST-SUFFIX,workbuddy.ai,cn-coding
+HOST-SUFFIX,workbuddy.cn,cn-coding
+
 # iFLYTEK AI / Core
 HOST,agent.xfyun.cn,cn-coding
 HOST,maas-api.cn-huabei-1.xf-yun.com,cn-coding
@@ -65,8 +73,11 @@ HOST-SUFFIX,longcat.ai,cn-coding
 HOST-SUFFIX,longcat.chat,cn-coding
 HOST-SUFFIX,longcat.com,cn-coding
 
+# Baidu Miaoda / Core
+HOST-SUFFIX,miaoda.cn,cn-coding
+
 # Moonshot AI / Core
-HOST,api.kimi.ai,cn-coding
+HOST-SUFFIX,kimi.ai,cn-coding
 HOST-SUFFIX,kimi.com,cn-coding
 HOST-SUFFIX,moonshot.ai,cn-coding
 HOST-SUFFIX,moonshot.cn,cn-coding

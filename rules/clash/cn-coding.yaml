@@ -14,9 +14,11 @@ payload:
   - DOMAIN,token-plan.maas.qwencloudapi.com
   - DOMAIN-SUFFIX,qianwen.aliyun.com
   - DOMAIN-SUFFIX,qianwen.com
+  - DOMAIN-SUFFIX,qianwenai.com
   - DOMAIN-SUFFIX,qoder.cn
   - DOMAIN-SUFFIX,qoder.com.cn
   - DOMAIN-SUFFIX,qwen.ai
+  - DOMAIN-SUFFIX,qwen.com
   - DOMAIN-SUFFIX,qwenlm.ai
   - DOMAIN-SUFFIX,tongyi.aliyun.com
   - DOMAIN-SUFFIX,tongyi.com
@@ -44,6 +46,12 @@ payload:
   - DOMAIN-SUFFIX,trae.guru
   - DOMAIN-SUFFIX,yoma.cn
 
+  # CodeBuddy / WorkBuddy / Core
+  - DOMAIN-SUFFIX,codebuddy.ai
+  - DOMAIN-SUFFIX,codebuddy.cn
+  - DOMAIN-SUFFIX,workbuddy.ai
+  - DOMAIN-SUFFIX,workbuddy.cn
+
   # iFLYTEK AI / Core
   - DOMAIN,agent.xfyun.cn
   - DOMAIN,maas-api.cn-huabei-1.xf-yun.com
@@ -66,8 +74,11 @@ payload:
   - DOMAIN-SUFFIX,longcat.chat
   - DOMAIN-SUFFIX,longcat.com
 
+  # Baidu Miaoda / Core
+  - DOMAIN-SUFFIX,miaoda.cn
+
   # Moonshot AI / Core
-  - DOMAIN,api.kimi.ai
+  - DOMAIN-SUFFIX,kimi.ai
   - DOMAIN-SUFFIX,kimi.com
   - DOMAIN-SUFFIX,moonshot.ai
   - DOMAIN-SUFFIX,moonshot.cn

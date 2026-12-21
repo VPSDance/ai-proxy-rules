@@ -3,6 +3,7 @@
   "rules": [
     {
       "domain_suffix": [
+        "arena.ai",
         "lmarena.ai"
       ]
     }

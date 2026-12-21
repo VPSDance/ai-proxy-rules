@@ -1,6 +1,7 @@
 # AI Proxy Rules - Devin
-# Cognition Devin (autonomous coding agent).
+# Cognition Devin and DeepWiki code intelligence services.
 # https://github.com/VPSDance/ai-proxy-rules
 
 domain_suffix_set:
+  - "deepwiki.com"
   - "devin.ai"

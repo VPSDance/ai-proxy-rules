@@ -67,6 +67,9 @@ DOMAIN-KEYWORD,datadog
 DOMAIN-KEYWORD,sentry
 DOMAIN-KEYWORD,sift
 
+# AnythingLLM / Core
+DOMAIN-SUFFIX,anythingllm.com
+
 # Cerebras / Core
 DOMAIN-SUFFIX,cerebras.ai
 
@@ -164,6 +167,7 @@ DOMAIN-SUFFIX,hf.space
 DOMAIN-SUFFIX,huggingface.co
 
 # LMArena / Core
+DOMAIN-SUFFIX,arena.ai
 DOMAIN-SUFFIX,lmarena.ai
 
 # LM Studio / Core
@@ -220,6 +224,8 @@ PROCESS-NAME,codex
 
 # OpenAI / Network
 IP-CIDR,199.47.142.0/23,no-resolve
+IP-CIDR,24.199.123.28/32,no-resolve
+IP-CIDR,64.23.132.171/32,no-resolve
 IP-CIDR6,2604:f20::/32,no-resolve
 IP-ASN,401518,no-resolve
 

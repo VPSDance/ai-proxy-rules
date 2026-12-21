@@ -2,10 +2,27 @@
 # Aggregated cn media AI provider rules.
 # https://github.com/VPSDance/ai-proxy-rules
 
+# Kling AI / Core
+HOST-SUFFIX,kechuangai.com,cn-media
+HOST-SUFFIX,kling-ai.com,cn-media
+HOST-SUFFIX,kling.ai,cn-media
+HOST-SUFFIX,klingai.com,cn-media
+
+# LiblibAI / LibTV / Core
+HOST-SUFFIX,liblib.art,cn-media
+HOST-SUFFIX,liblib.tv,cn-media
+HOST-SUFFIX,libtv.com,cn-media
+
+# LiblibAI / LibTV / Resources
+HOST,liblibai-online.liblib.cloud,cn-media
+HOST,liblibai-web-static.liblib.cloud,cn-media
+
 # MiniMax / Core
-HOST,api.minimax.io,cn-media
-HOST,api.minimaxi.com,cn-media
+HOST,filecdn.minimax.chat,cn-media
 HOST-SUFFIX,hailuoai.com,cn-media
+HOST-SUFFIX,minimax.cn,cn-media
+HOST-SUFFIX,minimax.io,cn-media
+HOST-SUFFIX,minimaxi.com,cn-media
 HOST-SUFFIX,xingyeai.com,cn-media
 
 # Tencent AI / Core

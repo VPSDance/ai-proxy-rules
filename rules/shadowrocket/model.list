@@ -20,9 +20,11 @@ DOMAIN,token-plan.maas.qianwenaiapi.com
 DOMAIN,token-plan.maas.qwencloudapi.com
 DOMAIN-SUFFIX,qianwen.aliyun.com
 DOMAIN-SUFFIX,qianwen.com
+DOMAIN-SUFFIX,qianwenai.com
 DOMAIN-SUFFIX,qoder.cn
 DOMAIN-SUFFIX,qoder.com.cn
 DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,tongyi.aliyun.com
 DOMAIN-SUFFIX,tongyi.com
@@ -85,9 +87,16 @@ DOMAIN-KEYWORD,datadog
 DOMAIN-KEYWORD,sentry
 DOMAIN-KEYWORD,sift
 
+# AnythingLLM / Core
+DOMAIN-SUFFIX,anythingllm.com
+
+# Baichuan AI / Core
+DOMAIN-SUFFIX,baichuan-ai.com
+
 # Baidu AI / Core
 DOMAIN,ernie.baidu.com
 DOMAIN,qianfan.baidubce.com
+DOMAIN,wenxin.baidu.com
 DOMAIN,yiyan.baidu.com
 
 # Cerebras / Core
@@ -211,6 +220,7 @@ DOMAIN,console.xfyun.cn
 DOMAIN,sso.xfyun.cn
 
 # LMArena / Core
+DOMAIN-SUFFIX,arena.ai
 DOMAIN-SUFFIX,lmarena.ai
 
 # LM Studio / Core
@@ -237,9 +247,11 @@ DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,vibes.ai
 
 # MiniMax / Core
-DOMAIN,api.minimax.io
-DOMAIN,api.minimaxi.com
+DOMAIN,filecdn.minimax.chat
 DOMAIN-SUFFIX,hailuoai.com
+DOMAIN-SUFFIX,minimax.cn
+DOMAIN-SUFFIX,minimax.io
+DOMAIN-SUFFIX,minimaxi.com
 DOMAIN-SUFFIX,xingyeai.com
 
 # Mistral AI / Core
@@ -251,7 +263,7 @@ DOMAIN-SUFFIX,modelscope.cn
 DOMAIN-SUFFIX,modelscope.com
 
 # Moonshot AI / Core
-DOMAIN,api.kimi.ai
+DOMAIN-SUFFIX,kimi.ai
 DOMAIN-SUFFIX,kimi.com
 DOMAIN-SUFFIX,moonshot.ai
 DOMAIN-SUFFIX,moonshot.cn
@@ -289,6 +301,8 @@ PROCESS-NAME,codex
 
 # OpenAI / Network
 IP-CIDR,199.47.142.0/23,no-resolve
+IP-CIDR,24.199.123.28/32,no-resolve
+IP-CIDR,64.23.132.171/32,no-resolve
 IP-CIDR6,2604:f20::/32,no-resolve
 IP-ASN,401518,no-resolve
 
@@ -330,6 +344,13 @@ DOMAIN-SUFFIX,ppio.com
 # Replicate / Core
 DOMAIN-SUFFIX,replicate.com
 DOMAIN-SUFFIX,replicate.delivery
+
+# RWKV / Core
+DOMAIN-SUFFIX,rwkv.cn
+DOMAIN-SUFFIX,rwkv.com
+
+# SenseNova / Core
+DOMAIN-SUFFIX,sensenova.cn
 
 # SiliconFlow / Core
 DOMAIN-SUFFIX,siliconflow.cn

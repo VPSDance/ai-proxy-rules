@@ -1,12 +1,14 @@
 provider: lmarena
 name: LMArena
-description: LMArena model evaluation and chat services.
+description: Arena (formerly LMArena) model evaluation and chat services.
 categories:
   - model
-aliases: []
+aliases:
+  - arena
 allowDangerousDomainSuffix: []
 groups:
   - name: Core
     rules:
       domainSuffix:
+        - arena.ai
         - lmarena.ai

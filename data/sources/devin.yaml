@@ -1,10 +1,13 @@
 provider: devin
 name: Devin
-description: Cognition Devin (autonomous coding agent).
+description: Cognition Devin and DeepWiki code intelligence services.
 categories:
   - coding
+aliases:
+  - deepwiki
 groups:
   - name: Core
     include:
       domainSuffix:
+        - deepwiki.com
         - devin.ai
