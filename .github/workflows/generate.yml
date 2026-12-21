@@ -10,6 +10,7 @@ on:
       - "tests/**"
       - "package.json"
       - "pnpm-lock.yaml"
+      - "pnpm-workspace.yaml"
       - "tsconfig.json"
       - ".github/workflows/generate.yml"
   pull_request:
@@ -19,6 +20,7 @@ on:
       - "tests/**"
       - "package.json"
       - "pnpm-lock.yaml"
+      - "pnpm-workspace.yaml"
       - "tsconfig.json"
       - ".github/workflows/generate.yml"
   schedule:
