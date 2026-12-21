@@ -203,13 +203,15 @@ rules:
 
 ## 更新与维护
 
-GitHub Actions 每日同步上游规则，比对 v2fly 和 MetaCubeX 的 AI 分类，[自动补充双方都收录的域名](data/providers/_discovery.json)。各服务的规则数量和上游抓取时间见[同步状态](STATUS.md)，超过 30 天未成功抓取的来源会标为 `stale`。
-
-新增服务、修正规则或适配客户端，请参阅[贡献指南](CONTRIBUTING.md)。
+规则每日自动更新，详见[同步状态](STATUS.md)。欢迎参考[贡献指南](CONTRIBUTING.md)参与完善。
 
 ## 参考来源
 
-- AI 分类与服务规则：[v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)、[MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat)
-- Trae 规则：[SkywalkerJi/Clash-Rules](https://github.com/SkywalkerJi/Clash-Rules)
-- Claude 规则：[xiaolai/anthropic-claude-surge-rules-set](https://github.com/xiaolai/anthropic-claude-surge-rules-set)、[Net Coffee](https://ip.net.coffee/claude/site.html)
-- Anthropic IP 地址：[官方文档](https://platform.claude.com/docs/en/api/ip-addresses)、[IPv4 网段](https://bgp.he.net/net/160.79.104.0/23#_dnsrecords)、[IPv6 网段](https://bgp.he.net/net/2607:6bc0::/48#_dnsrecords)
+- [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)
+- [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat)
+- [SkywalkerJi/Clash-Rules](https://github.com/SkywalkerJi/Clash-Rules)
+- [xiaolai/anthropic-claude-surge-rules-set](https://github.com/xiaolai/anthropic-claude-surge-rules-set)
+- [Net Coffee Claude](https://ip.net.coffee/claude/site.html)
+- [Anthropic IP 地址](https://platform.claude.com/docs/en/api/ip-addresses)
+- [BGP Toolkit · 160.79.104.0/23](https://bgp.he.net/net/160.79.104.0/23#_dnsrecords)
+- [BGP Toolkit · 2607:6bc0::/48](https://bgp.he.net/net/2607:6bc0::/48#_dnsrecords)
