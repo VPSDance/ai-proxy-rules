@@ -3,9 +3,16 @@
 # https://github.com/VPSDance/ai-proxy-rules
 
 payload:
+  # 302.AI / Core
+  - DOMAIN-SUFFIX,302.ai
+
   # Adobe Firefly / Core
   - DOMAIN-SUFFIX,firefly.adobe.com
   - DOMAIN-SUFFIX,firefly.adobe.io
+
+  # AIHubMix / Core
+  - DOMAIN,api.inferera.com
+  - DOMAIN-SUFFIX,aihubmix.com
 
   # Amazon Q Developer / Core
   - DOMAIN,aws-language-servers.us-east-1.amazonaws.com
@@ -390,6 +397,10 @@ payload:
   # Novita AI / Core
   - DOMAIN-SUFFIX,novita.ai
 
+  # NVIDIA NIM / Core
+  - DOMAIN,build.nvidia.com
+  - DOMAIN,integrate.api.nvidia.com
+
   # Ollama / Core
   - DOMAIN-SUFFIX,ollama.com
 
@@ -529,6 +540,12 @@ payload:
   # v0 / Core
   - DOMAIN-SUFFIX,v0.app
   - DOMAIN-SUFFIX,v0.dev
+
+  # Vercel AI Gateway / Core
+  - DOMAIN,ai-gateway.vercel.sh
+
+  # Voyage AI / Core
+  - DOMAIN-SUFFIX,voyageai.com
 
   # Windsurf / Core
   - DOMAIN-SUFFIX,codeium.com

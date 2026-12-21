@@ -1,0 +1,11 @@
+provider: vercel-ai-gateway
+name: Vercel AI Gateway
+description: Vercel AI Gateway model routing API.
+categories:
+  - model
+groups:
+  - name: Core
+    # https://vercel.com/docs/ai-gateway
+    include:
+      domain:
+        - ai-gateway.vercel.sh

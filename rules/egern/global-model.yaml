@@ -4,6 +4,7 @@
 
 no_resolve: true
 domain_set:
+  - "ai-gateway.vercel.sh"
   - "ai.developer.meta.com"
   - "aicode.clients.google.com"
   - "aicode.clients6.google.com"
@@ -18,11 +19,13 @@ domain_set:
   - "antigravity.googleapis.com"
   - "antigravity.static.usercontent.goog"
   - "api.cloudflare.com"
+  - "api.inferera.com"
   - "api.statsig.com"
   - "appsgenaiserver-pa.clients.google.com"
   - "appsgenaiserver-pa.clients6.google.com"
   - "appsgenaiserver-pa.googleapis.com"
   - "browser-intake-us5-datadoghq.com"
+  - "build.nvidia.com"
   - "cdn.growthbook.io"
   - "cdn.usefathom.com"
   - "cdn.workos.com"
@@ -37,6 +40,7 @@ domain_set:
   - "geminiweb-pa.clients.google.com"
   - "geminiweb-pa.clients6.google.com"
   - "images.workoscdn.com"
+  - "integrate.api.nvidia.com"
   - "js.stripe.com"
   - "llama.developer.meta.com"
   - "notebooklm-pa.googleapis.com"
@@ -53,6 +57,7 @@ domain_set:
   - "webchannel-alkalimakersuite-pa.clients6.google.com"
   - "workos.imgix.net"
 domain_suffix_set:
+  - "302.ai"
   - "ai.cloudflare.com"
   - "ai.com"
   - "ai.google.dev"
@@ -61,6 +66,7 @@ domain_suffix_set:
   - "aicode.googleapis.com"
   - "aida.googleapis.com"
   - "aidemos.meta.com"
+  - "aihubmix.com"
   - "aisandbox-pa.googleapis.com"
   - "aistudio.google.com"
   - "ant.dev"
@@ -175,6 +181,7 @@ domain_suffix_set:
   - "together.xyz"
   - "turn.livekit.cloud"
   - "vibes.ai"
+  - "voyageai.com"
 domain_keyword_set:
   - "chatgpt-async-webps-prod"
   - "datadog"

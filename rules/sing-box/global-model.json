@@ -3,6 +3,7 @@
   "rules": [
     {
       "domain": [
+        "ai-gateway.vercel.sh",
         "ai.developer.meta.com",
         "aicode.clients.google.com",
         "aicode.clients6.google.com",
@@ -17,11 +18,13 @@
         "antigravity.googleapis.com",
         "antigravity.static.usercontent.goog",
         "api.cloudflare.com",
+        "api.inferera.com",
         "api.statsig.com",
         "appsgenaiserver-pa.clients.google.com",
         "appsgenaiserver-pa.clients6.google.com",
         "appsgenaiserver-pa.googleapis.com",
         "browser-intake-us5-datadoghq.com",
+        "build.nvidia.com",
         "cdn.growthbook.io",
         "cdn.usefathom.com",
         "cdn.workos.com",
@@ -36,6 +39,7 @@
         "geminiweb-pa.clients.google.com",
         "geminiweb-pa.clients6.google.com",
         "images.workoscdn.com",
+        "integrate.api.nvidia.com",
         "js.stripe.com",
         "llama.developer.meta.com",
         "notebooklm-pa.googleapis.com",
@@ -55,6 +59,7 @@
     },
     {
       "domain_suffix": [
+        "302.ai",
         "ai.cloudflare.com",
         "ai.com",
         "ai.google.dev",
@@ -63,6 +68,7 @@
         "aicode.googleapis.com",
         "aida.googleapis.com",
         "aidemos.meta.com",
+        "aihubmix.com",
         "aisandbox-pa.googleapis.com",
         "aistudio.google.com",
         "ant.dev",
@@ -176,7 +182,8 @@
         "together.ai",
         "together.xyz",
         "turn.livekit.cloud",
-        "vibes.ai"
+        "vibes.ai",
+        "voyageai.com"
       ]
     },
     {

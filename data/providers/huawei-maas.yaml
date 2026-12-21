@@ -1,0 +1,14 @@
+provider: huawei-maas
+name: Huawei Cloud MaaS
+description: Huawei Cloud ModelArts MaaS inference and Token Plan APIs.
+scope: cn
+categories:
+  - model
+aliases:
+  - modelarts-maas
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domain:
+        - api.modelarts-maas.com

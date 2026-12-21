@@ -1,0 +1,6 @@
+# AI Proxy Rules - Huawei Cloud MaaS
+# Huawei Cloud ModelArts MaaS inference and Token Plan APIs.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST,api.modelarts-maas.com,huawei-maas

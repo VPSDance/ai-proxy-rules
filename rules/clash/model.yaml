@@ -3,6 +3,13 @@
 # https://github.com/VPSDance/ai-proxy-rules
 
 payload:
+  # 302.AI / Core
+  - DOMAIN-SUFFIX,302.ai
+
+  # AIHubMix / Core
+  - DOMAIN,api.inferera.com
+  - DOMAIN-SUFFIX,aihubmix.com
+
   # Alibaba AI / Core
   - DOMAIN,bailian.console.aliyun.com
   - DOMAIN,dashscope-intl.aliyuncs.com
@@ -179,6 +186,9 @@ payload:
   # H2O.ai / Core
   - DOMAIN-SUFFIX,h2o.ai
 
+  # Huawei Cloud MaaS / Core
+  - DOMAIN,api.modelarts-maas.com
+
   # Hugging Face / Core
   - DOMAIN-SUFFIX,hf.co
   - DOMAIN-SUFFIX,hf.space
@@ -206,6 +216,11 @@ payload:
 
   # LM Studio / Core
   - DOMAIN-SUFFIX,lmstudio.ai
+
+  # LongCat / Core
+  - DOMAIN-SUFFIX,longcat.ai
+  - DOMAIN-SUFFIX,longcat.chat
+  - DOMAIN-SUFFIX,longcat.com
 
   # Meta AI / Core
   - DOMAIN,ai.developer.meta.com
@@ -244,6 +259,10 @@ payload:
 
   # Novita AI / Core
   - DOMAIN-SUFFIX,novita.ai
+
+  # NVIDIA NIM / Core
+  - DOMAIN,build.nvidia.com
+  - DOMAIN,integrate.api.nvidia.com
 
   # Ollama / Core
   - DOMAIN-SUFFIX,ollama.com
@@ -335,9 +354,15 @@ payload:
   - DOMAIN-SUFFIX,together.ai
   - DOMAIN-SUFFIX,together.xyz
 
+  # Vercel AI Gateway / Core
+  - DOMAIN,ai-gateway.vercel.sh
+
   # Volcengine AI / Core
   - DOMAIN,ark.cn-beijing.volces.com
   - DOMAIN-SUFFIX,doubao.com
+
+  # Voyage AI / Core
+  - DOMAIN-SUFFIX,voyageai.com
 
   # Xiaomi AI / Core
   - DOMAIN-SUFFIX,miaibox.com

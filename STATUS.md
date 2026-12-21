@@ -1,11 +1,13 @@
 # STATUS
 
 Last generated: 2026-12-21
-Providers: 104 · Total rules: 467
+Providers: 111 · Total rules: 478
 
 | Provider | ID | Scope | Categories | Aliases | Rules | Sources |
 |---|---|---|---|---|---:|---|
+| 302.AI | `302-ai` | global | model | 302ai | 1 | _handwritten_ |
 | Adobe Firefly | `adobe-firefly` | global | media | - | 2 | _handwritten_ |
+| AIHubMix | `aihubmix` | global | model | - | 2 | _handwritten_ |
 | Alibaba AI | `alibaba-ai` | cn | coding, model | bailian, dashscope, qoder-cn, qwen, tongyi | 16 | _handwritten_ |
 | Amazon Q Developer | `amazon-q` | global | coding | q-developer | 15 | _handwritten_ |
 | Anthropic | `anthropic` | global | coding, model | claude, claude-code | 52 | net-coffee, fetched 2026-12-21; xiaolai, fetched 2026-12-21; v2fly, fetched 2026-12-21 |
@@ -49,6 +51,7 @@ Providers: 104 · Total rules: 467
 | H2O.ai | `h2o-ai` | global | model | - | 1 | _handwritten_ |
 | Hermes Agent | `hermes-agent` | global | - | - | 1 | _handwritten_ |
 | HeyGen | `heygen` | global | media | - | 1 | _handwritten_ |
+| Huawei Cloud MaaS | `huawei-maas` | cn | model | modelarts-maas | 1 | _handwritten_ |
 | Hugging Face | `huggingface` | global | model | hugging-face | 3 | v2fly, fetched 2026-12-21 |
 | Ideogram | `ideogram` | global | media | - | 1 | _handwritten_ |
 | iFLYTEK AI | `iflytek` | cn | coding, model | xinghuo, xingchen, astron | 13 | _handwritten_ |
@@ -61,6 +64,7 @@ Providers: 104 · Total rules: 467
 | Leonardo AI | `leonardo-ai` | global | media | - | 1 | _handwritten_ |
 | LMArena | `lmarena` | global | model | - | 1 | _handwritten_ |
 | LM Studio | `lmstudio` | global | model | lm-studio | 1 | _handwritten_ |
+| LongCat | `longcat` | cn | coding, model | meituan-longcat | 3 | _handwritten_ |
 | Lovable | `lovable` | global | coding | - | 1 | _handwritten_ |
 | Lovart | `lovart` | global | media | - | 1 | _handwritten_ |
 | Luma AI | `luma-ai` | global | media | dream-machine | 1 | _handwritten_ |
@@ -72,6 +76,7 @@ Providers: 104 · Total rules: 467
 | ModelScope | `modelscope` | cn | model | - | 3 | _handwritten_ |
 | Moonshot AI | `moonshot-ai` | cn | coding, model | kimi, kimi-code, moonshot | 4 | _handwritten_ |
 | Novita AI | `novita-ai` | global | model | novita | 1 | _handwritten_ |
+| NVIDIA NIM | `nvidia-nim` | global | model | nim | 2 | _handwritten_ |
 | Ollama | `ollama` | global | model | - | 1 | _handwritten_ |
 | OpenAI | `openai` | global | coding, model | chatgpt, codex | 50 | v2fly, fetched 2026-12-21 |
 | OpenArt | `openart` | global | media | - | 1 | _handwritten_ |
@@ -100,7 +105,9 @@ Providers: 104 · Total rules: 467
 | Together AI | `together-ai` | global | model | - | 2 | _handwritten_ |
 | Udio | `udio` | global | media | - | 1 | _handwritten_ |
 | v0 | `v0` | global | coding | vercel-v0 | 2 | _handwritten_ |
+| Vercel AI Gateway | `vercel-ai-gateway` | global | model | - | 1 | _handwritten_ |
 | Volcengine AI | `volcengine-ai` | cn | model | ark, doubao | 2 | _handwritten_ |
+| Voyage AI | `voyage-ai` | global | model | voyageai | 1 | _handwritten_ |
 | Windsurf | `windsurf` | global | coding | codeium | 7 | v2fly, fetched 2026-12-21 |
 | xAI | `x-ai` | global | - | grok | 7 | v2fly, fetched 2026-12-21 |
 | Xiaomi AI | `xiaomi-ai` | cn | model | - | 5 | v2fly, fetched 2026-12-21 |

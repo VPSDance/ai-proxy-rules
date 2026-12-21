@@ -1,0 +1,7 @@
+# AI Proxy Rules - NVIDIA NIM
+# NVIDIA hosted inference APIs and model catalog.
+# https://github.com/VPSDance/ai-proxy-rules
+
+domain_set:
+  - "build.nvidia.com"
+  - "integrate.api.nvidia.com"

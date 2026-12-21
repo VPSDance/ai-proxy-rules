@@ -1,0 +1,7 @@
+# AI Proxy Rules - AIHubMix
+# AIHubMix model gateway and fallback API.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST,api.inferera.com,aihubmix
+HOST-SUFFIX,aihubmix.com,aihubmix

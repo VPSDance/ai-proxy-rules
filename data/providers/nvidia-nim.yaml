@@ -1,0 +1,14 @@
+provider: nvidia-nim
+name: NVIDIA NIM
+description: NVIDIA hosted inference APIs and model catalog.
+categories:
+  - model
+aliases:
+  - nim
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domain:
+        - build.nvidia.com
+        - integrate.api.nvidia.com

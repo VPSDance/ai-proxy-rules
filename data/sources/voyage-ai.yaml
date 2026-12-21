@@ -1,0 +1,13 @@
+provider: voyage-ai
+name: Voyage AI
+description: Voyage AI embeddings and reranking services.
+categories:
+  - model
+aliases:
+  - voyageai
+groups:
+  - name: Core
+    # https://docs.voyageai.com/docs/embeddings
+    include:
+      domainSuffix:
+        - voyageai.com

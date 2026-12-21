@@ -2,6 +2,13 @@
 # Aggregated global model AI provider rules.
 # https://github.com/VPSDance/ai-proxy-rules
 
+# 302.AI / Core
+HOST-SUFFIX,302.ai,global-model
+
+# AIHubMix / Core
+HOST,api.inferera.com,global-model
+HOST-SUFFIX,aihubmix.com,global-model
+
 # Anthropic / Core
 HOST-SUFFIX,anthropic.com,global-model
 HOST-SUFFIX,anthropic.com.cn,global-model
@@ -175,6 +182,10 @@ HOST-SUFFIX,mistral.ai,global-model
 # Novita AI / Core
 HOST-SUFFIX,novita.ai,global-model
 
+# NVIDIA NIM / Core
+HOST,build.nvidia.com,global-model
+HOST,integrate.api.nvidia.com,global-model
+
 # Ollama / Core
 HOST-SUFFIX,ollama.com,global-model
 
@@ -236,3 +247,9 @@ HOST-SUFFIX,replicate.delivery,global-model
 # Together AI / Core
 HOST-SUFFIX,together.ai,global-model
 HOST-SUFFIX,together.xyz,global-model
+
+# Vercel AI Gateway / Core
+HOST,ai-gateway.vercel.sh,global-model
+
+# Voyage AI / Core
+HOST-SUFFIX,voyageai.com,global-model

@@ -1,0 +1,13 @@
+provider: aihubmix
+name: AIHubMix
+description: AIHubMix model gateway and fallback API.
+categories:
+  - model
+groups:
+  - name: Core
+    # https://docs.aihubmix.com/cn/quick-start
+    include:
+      domain:
+        - api.inferera.com
+      domainSuffix:
+        - aihubmix.com

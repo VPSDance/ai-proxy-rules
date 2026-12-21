@@ -1,0 +1,8 @@
+# AI Proxy Rules - LongCat
+# Meituan LongCat coding agent, chat and model APIs.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+DOMAIN-SUFFIX,longcat.ai
+DOMAIN-SUFFIX,longcat.chat
+DOMAIN-SUFFIX,longcat.com

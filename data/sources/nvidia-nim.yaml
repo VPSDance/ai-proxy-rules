@@ -1,0 +1,14 @@
+provider: nvidia-nim
+name: NVIDIA NIM
+description: NVIDIA hosted inference APIs and model catalog.
+categories:
+  - model
+aliases:
+  - nim
+groups:
+  - name: Core
+    # https://docs.api.nvidia.com/nim/reference/llm-apis
+    include:
+      domain:
+        - build.nvidia.com
+        - integrate.api.nvidia.com

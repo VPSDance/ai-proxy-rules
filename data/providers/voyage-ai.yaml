@@ -1,0 +1,13 @@
+provider: voyage-ai
+name: Voyage AI
+description: Voyage AI embeddings and reranking services.
+categories:
+  - model
+aliases:
+  - voyageai
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - voyageai.com

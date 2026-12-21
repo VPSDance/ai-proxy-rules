@@ -2,9 +2,16 @@
 # Aggregated global AI provider rules.
 # https://github.com/VPSDance/ai-proxy-rules
 
+# 302.AI / Core
+HOST-SUFFIX,302.ai,global
+
 # Adobe Firefly / Core
 HOST-SUFFIX,firefly.adobe.com,global
 HOST-SUFFIX,firefly.adobe.io,global
+
+# AIHubMix / Core
+HOST,api.inferera.com,global
+HOST-SUFFIX,aihubmix.com,global
 
 # Amazon Q Developer / Core
 HOST,aws-language-servers.us-east-1.amazonaws.com,global
@@ -375,6 +382,10 @@ HOST-SUFFIX,mistral.ai,global
 # Novita AI / Core
 HOST-SUFFIX,novita.ai,global
 
+# NVIDIA NIM / Core
+HOST,build.nvidia.com,global
+HOST,integrate.api.nvidia.com,global
+
 # Ollama / Core
 HOST-SUFFIX,ollama.com,global
 
@@ -507,6 +518,12 @@ HOST-SUFFIX,udio.com,global
 # v0 / Core
 HOST-SUFFIX,v0.app,global
 HOST-SUFFIX,v0.dev,global
+
+# Vercel AI Gateway / Core
+HOST,ai-gateway.vercel.sh,global
+
+# Voyage AI / Core
+HOST-SUFFIX,voyageai.com,global
 
 # Windsurf / Core
 HOST-SUFFIX,codeium.com,global

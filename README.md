@@ -68,6 +68,11 @@ rules:
 - Hugging Face (`huggingface`) - `model`
 - Groq (`groq`) - `model`
 - OpenRouter (`openrouter`) - `model`
+- NVIDIA NIM (`nvidia-nim`) - `model`
+- Vercel AI Gateway (`vercel-ai-gateway`) - `model`
+- Voyage AI (`voyage-ai`) - `model`
+- AIHubMix (`aihubmix`) - `model`
+- 302.AI (`302-ai`) - `model`
 - Together AI (`together-ai`) - `model`
 - Fireworks AI (`fireworks-ai`) - `model`
 - Novita AI (`novita-ai`) - `model`
@@ -158,6 +163,8 @@ rules:
 - Zhipu AI / GLM (`zhipu-ai`): 智谱 AI / GLM - `model`
 - SiliconFlow (`siliconflow`): 硅基流动 - `model`
 - PPIO (`ppio`): 派欧云 - `model`
+- LongCat (`longcat`): 美团 LongCat - `coding` `model`
+- Huawei Cloud MaaS (`huawei-maas`): 华为云 MaaS - `model`
 - Alibaba Cloud Model Studio / Qwen / Qoder China (`alibaba-ai`): 阿里云百炼 / 通义千问 / Qoder 国内版 - `coding` `model`
 - ModelScope (`modelscope`): 魔搭社区 - `model`
 - Baidu Qianfan / ERNIE (`baidu-ai`): 百度千帆 / 文心一言 - `model`

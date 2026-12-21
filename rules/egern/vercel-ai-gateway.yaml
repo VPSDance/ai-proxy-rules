@@ -1,0 +1,6 @@
+# AI Proxy Rules - Vercel AI Gateway
+# Vercel AI Gateway model routing API.
+# https://github.com/VPSDance/ai-proxy-rules
+
+domain_set:
+  - "ai-gateway.vercel.sh"

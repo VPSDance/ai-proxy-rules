@@ -3,6 +3,7 @@
   "rules": [
     {
       "domain": [
+        "ai-gateway.vercel.sh",
         "ai.developer.meta.com",
         "aicode.clients.google.com",
         "aicode.clients6.google.com",
@@ -17,6 +18,7 @@
         "antigravity.googleapis.com",
         "antigravity.static.usercontent.goog",
         "api.cloudflare.com",
+        "api.inferera.com",
         "api.msn.com",
         "api.statsig.com",
         "appsgenaiserver-pa.clients.google.com",
@@ -27,6 +29,7 @@
         "aws-toolkit-language-servers.amazonaws.com",
         "bing-shopping.microsoft-falcon.io",
         "browser-intake-us5-datadoghq.com",
+        "build.nvidia.com",
         "cdn.growthbook.io",
         "cdn.usefathom.com",
         "cdn.workos.com",
@@ -54,6 +57,7 @@
         "idetoolkits-hostedfiles.amazonaws.com",
         "idetoolkits.amazonwebservices.com",
         "images.workoscdn.com",
+        "integrate.api.nvidia.com",
         "js.stripe.com",
         "llama.developer.meta.com",
         "location.microsoft.com",
@@ -87,6 +91,7 @@
     },
     {
       "domain_suffix": [
+        "302.ai",
         "abtestvm-sg.bytedance.com",
         "ai.cloudflare.com",
         "ai.com",
@@ -96,6 +101,7 @@
         "aicode.googleapis.com",
         "aida.googleapis.com",
         "aidemos.meta.com",
+        "aihubmix.com",
         "aisandbox-pa.googleapis.com",
         "aistudio.google.com",
         "ampcode.com",
@@ -328,6 +334,7 @@
         "v0.app",
         "v0.dev",
         "vibes.ai",
+        "voyageai.com",
         "windsurf.build",
         "windsurf.com",
         "x.ai",

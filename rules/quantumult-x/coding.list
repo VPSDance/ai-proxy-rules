@@ -293,6 +293,11 @@ HOST-SUFFIX,kiro.dev,coding
 # LangChain / Core
 HOST-SUFFIX,langchain.com,coding
 
+# LongCat / Core
+HOST-SUFFIX,longcat.ai,coding
+HOST-SUFFIX,longcat.chat,coding
+HOST-SUFFIX,longcat.com,coding
+
 # Lovable / Core
 HOST-SUFFIX,lovable.dev,coding
 

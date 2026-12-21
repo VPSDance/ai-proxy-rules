@@ -1,0 +1,6 @@
+# AI Proxy Rules - 302.AI
+# 302.AI model gateway and AI tools.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+DOMAIN-SUFFIX,302.ai

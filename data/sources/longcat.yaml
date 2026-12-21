@@ -1,0 +1,17 @@
+provider: longcat
+name: LongCat
+description: Meituan LongCat coding agent, chat and model APIs.
+scope: cn
+categories:
+  - coding
+  - model
+aliases:
+  - meituan-longcat
+groups:
+  - name: Core
+    # https://longcat.chat/platform/docs/zh/
+    include:
+      domainSuffix:
+        - longcat.ai
+        - longcat.chat
+        - longcat.com

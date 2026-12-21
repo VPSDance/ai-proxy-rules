@@ -60,6 +60,11 @@ HOST,xinghuo.xfyun.cn,cn-coding
 HOST,console.xfyun.cn,cn-coding
 HOST,sso.xfyun.cn,cn-coding
 
+# LongCat / Core
+HOST-SUFFIX,longcat.ai,cn-coding
+HOST-SUFFIX,longcat.chat,cn-coding
+HOST-SUFFIX,longcat.com,cn-coding
+
 # Moonshot AI / Core
 HOST,api.kimi.ai,cn-coding
 HOST-SUFFIX,kimi.com,cn-coding

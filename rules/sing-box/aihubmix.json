@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "api.inferera.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "aihubmix.com"
+      ]
+    }
+  ]
+}

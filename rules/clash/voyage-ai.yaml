@@ -1,0 +1,7 @@
+# AI Proxy Rules - Voyage AI
+# Voyage AI embeddings and reranking services.
+# https://github.com/VPSDance/ai-proxy-rules
+
+payload:
+  # Core
+  - DOMAIN-SUFFIX,voyageai.com

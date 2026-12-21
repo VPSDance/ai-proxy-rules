@@ -308,6 +308,11 @@ payload:
   # LangChain / Core
   - DOMAIN-SUFFIX,langchain.com
 
+  # LongCat / Core
+  - DOMAIN-SUFFIX,longcat.ai
+  - DOMAIN-SUFFIX,longcat.chat
+  - DOMAIN-SUFFIX,longcat.com
+
   # Lovable / Core
   - DOMAIN-SUFFIX,lovable.dev
 

@@ -52,6 +52,9 @@ HOST-SUFFIX,yoma.cn,cn
 HOST-SUFFIX,deepseek.com,cn
 HOST-SUFFIX,deepseeksvc.com,cn
 
+# Huawei Cloud MaaS / Core
+HOST,api.modelarts-maas.com,cn
+
 # iFLYTEK AI / Core
 HOST,agent.xfyun.cn,cn
 HOST,maas-api.cn-huabei-1.xf-yun.com,cn
@@ -68,6 +71,11 @@ HOST,xinghuo.xfyun.cn,cn
 # iFLYTEK AI / Authentication
 HOST,console.xfyun.cn,cn
 HOST,sso.xfyun.cn,cn
+
+# LongCat / Core
+HOST-SUFFIX,longcat.ai,cn
+HOST-SUFFIX,longcat.chat,cn
+HOST-SUFFIX,longcat.com,cn
 
 # MiniMax / Core
 HOST,api.minimax.io,cn

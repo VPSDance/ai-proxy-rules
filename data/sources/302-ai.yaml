@@ -1,0 +1,13 @@
+provider: 302-ai
+name: 302.AI
+description: 302.AI model gateway and AI tools.
+categories:
+  - model
+aliases:
+  - 302ai
+groups:
+  - name: Core
+    # https://doc.302.ai/3704971m0
+    include:
+      domainSuffix:
+        - 302.ai

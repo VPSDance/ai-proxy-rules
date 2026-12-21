@@ -1,0 +1,7 @@
+# AI Proxy Rules - NVIDIA NIM
+# NVIDIA hosted inference APIs and model catalog.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST,build.nvidia.com,nvidia-nim
+HOST,integrate.api.nvidia.com,nvidia-nim

@@ -60,6 +60,11 @@ DOMAIN,xinghuo.xfyun.cn
 DOMAIN,console.xfyun.cn
 DOMAIN,sso.xfyun.cn
 
+# LongCat / Core
+DOMAIN-SUFFIX,longcat.ai
+DOMAIN-SUFFIX,longcat.chat
+DOMAIN-SUFFIX,longcat.com
+
 # Moonshot AI / Core
 DOMAIN,api.kimi.ai
 DOMAIN-SUFFIX,kimi.com

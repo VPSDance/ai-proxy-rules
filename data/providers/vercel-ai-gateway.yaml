@@ -1,0 +1,12 @@
+provider: vercel-ai-gateway
+name: Vercel AI Gateway
+description: Vercel AI Gateway model routing API.
+categories:
+  - model
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domain:
+        - ai-gateway.vercel.sh

@@ -1,0 +1,13 @@
+provider: 302-ai
+name: 302.AI
+description: 302.AI model gateway and AI tools.
+categories:
+  - model
+aliases:
+  - 302ai
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - 302.ai

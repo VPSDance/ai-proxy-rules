@@ -2,6 +2,13 @@
 # Aggregated model AI provider rules.
 # https://github.com/VPSDance/ai-proxy-rules
 
+# 302.AI / Core
+HOST-SUFFIX,302.ai,model
+
+# AIHubMix / Core
+HOST,api.inferera.com,model
+HOST-SUFFIX,aihubmix.com,model
+
 # Alibaba AI / Core
 HOST,bailian.console.aliyun.com,model
 HOST,dashscope-intl.aliyuncs.com,model
@@ -170,6 +177,9 @@ HOST-SUFFIX,groq.com,model
 # H2O.ai / Core
 HOST-SUFFIX,h2o.ai,model
 
+# Huawei Cloud MaaS / Core
+HOST,api.modelarts-maas.com,model
+
 # Hugging Face / Core
 HOST-SUFFIX,hf.co,model
 HOST-SUFFIX,hf.space,model
@@ -197,6 +207,11 @@ HOST-SUFFIX,lmarena.ai,model
 
 # LM Studio / Core
 HOST-SUFFIX,lmstudio.ai,model
+
+# LongCat / Core
+HOST-SUFFIX,longcat.ai,model
+HOST-SUFFIX,longcat.chat,model
+HOST-SUFFIX,longcat.com,model
 
 # Meta AI / Core
 HOST,ai.developer.meta.com,model
@@ -235,6 +250,10 @@ HOST-SUFFIX,moonshot.cn,model
 
 # Novita AI / Core
 HOST-SUFFIX,novita.ai,model
+
+# NVIDIA NIM / Core
+HOST,build.nvidia.com,model
+HOST,integrate.api.nvidia.com,model
 
 # Ollama / Core
 HOST-SUFFIX,ollama.com,model
@@ -319,9 +338,15 @@ HOST-SUFFIX,yuanqi.tencent.com,model
 HOST-SUFFIX,together.ai,model
 HOST-SUFFIX,together.xyz,model
 
+# Vercel AI Gateway / Core
+HOST,ai-gateway.vercel.sh,model
+
 # Volcengine AI / Core
 HOST,ark.cn-beijing.volces.com,model
 HOST-SUFFIX,doubao.com,model
+
+# Voyage AI / Core
+HOST-SUFFIX,voyageai.com,model
 
 # Xiaomi AI / Core
 HOST-SUFFIX,miaibox.com,model
