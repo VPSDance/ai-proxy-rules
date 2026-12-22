@@ -1,0 +1,55 @@
+provider: tencent-speech
+name: Tencent Cloud Speech
+description: Tencent Cloud speech synthesis, streaming and voice cloning.
+scope: cn
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Speech Synthesis
+    rules:
+      domain:
+        - tts.ap-bangkok.tencentcloudapi.com
+        - tts.ap-beijing.tencentcloudapi.com
+        - tts.ap-chengdu.tencentcloudapi.com
+        - tts.ap-chongqing.tencentcloudapi.com
+        - tts.ap-guangzhou.tencentcloudapi.com
+        - tts.ap-hongkong.tencentcloudapi.com
+        - tts.ap-jakarta.tencentcloudapi.com
+        - tts.ap-nanjing.tencentcloudapi.com
+        - tts.ap-seoul.tencentcloudapi.com
+        - tts.ap-shanghai-fsi.tencentcloudapi.com
+        - tts.ap-shanghai.tencentcloudapi.com
+        - tts.ap-shenzhen-fsi.tencentcloudapi.com
+        - tts.ap-singapore.tencentcloudapi.com
+        - tts.ap-tokyo.tencentcloudapi.com
+        - tts.cloud.tencent.com
+        - tts.eu-frankfurt.tencentcloudapi.com
+        - tts.intl.tencentcloudapi.com
+        - tts.na-ashburn.tencentcloudapi.com
+        - tts.na-siliconvalley.tencentcloudapi.com
+        - tts.sa-saopaulo.tencentcloudapi.com
+        - tts.tencentcloudapi.com
+  - name: Voice Cloning
+    rules:
+      domain:
+        - vrs.ap-bangkok.tencentcloudapi.com
+        - vrs.ap-beijing.tencentcloudapi.com
+        - vrs.ap-chengdu.tencentcloudapi.com
+        - vrs.ap-chongqing.tencentcloudapi.com
+        - vrs.ap-guangzhou.tencentcloudapi.com
+        - vrs.ap-hongkong.tencentcloudapi.com
+        - vrs.ap-jakarta.tencentcloudapi.com
+        - vrs.ap-nanjing.tencentcloudapi.com
+        - vrs.ap-seoul.tencentcloudapi.com
+        - vrs.ap-shanghai-fsi.tencentcloudapi.com
+        - vrs.ap-shanghai.tencentcloudapi.com
+        - vrs.ap-shenzhen-fsi.tencentcloudapi.com
+        - vrs.ap-singapore.tencentcloudapi.com
+        - vrs.ap-tokyo.tencentcloudapi.com
+        - vrs.eu-frankfurt.tencentcloudapi.com
+        - vrs.na-ashburn.tencentcloudapi.com
+        - vrs.na-siliconvalley.tencentcloudapi.com
+        - vrs.sa-saopaulo.tencentcloudapi.com
+        - vrs.tencentcloudapi.com

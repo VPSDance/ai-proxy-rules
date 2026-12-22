@@ -1,0 +1,14 @@
+provider: baidu-speech
+name: Baidu Speech
+description: Baidu speech synthesis and voice cloning.
+scope: cn
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Speech Synthesis
+    rules:
+      domain:
+        - aip.baidubce.com
+        - tsn.baidu.com

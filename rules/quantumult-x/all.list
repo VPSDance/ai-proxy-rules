@@ -54,6 +54,14 @@ HOST-SUFFIX,cn-hongkong.maas.aliyuncs.com,all
 HOST-SUFFIX,eu-central-1.maas.aliyuncs.com,all
 HOST-SUFFIX,us-east-1.maas.aliyuncs.com,all
 
+# Alibaba Cloud Intelligent Speech Interaction / Speech Synthesis
+HOST,nls-gateway-cn-beijing.aliyuncs.com,all
+HOST,nls-gateway-cn-shanghai.aliyuncs.com,all
+HOST,nls-gateway-cn-shenzhen.aliyuncs.com,all
+
+# Alibaba Cloud Intelligent Speech Interaction / Authentication
+HOST,nls-meta.cn-shanghai.aliyuncs.com,all
+
 # Amazon Q Developer / Core
 HOST,aws-language-servers.us-east-1.amazonaws.com,all
 HOST,aws-toolkit-language-servers.amazonaws.com,all
@@ -131,6 +139,22 @@ HOST-SUFFIX,artificialanalysis.ai,all
 # Augment Code / Core
 HOST-SUFFIX,augmentcode.com,all
 
+# Azure Speech / Studio
+HOST,speech.azure.us,all
+HOST,speech.microsoft.com,all
+
+# Azure Speech / Speech Synthesis
+HOST-SUFFIX,customvoice.api.speech.microsoft.com,all
+HOST-SUFFIX,tts.speech.azure.us,all
+HOST-SUFFIX,tts.speech.microsoft.com,all
+HOST-SUFFIX,voice.speech.microsoft.com,all
+
+# Azure Speech (China) / Studio
+HOST,speech.azure.cn,all
+
+# Azure Speech (China) / Speech Synthesis
+HOST-SUFFIX,tts.speech.azure.cn,all
+
 # Baichuan AI / Core
 HOST-SUFFIX,baichuan-ai.com,all
 
@@ -139,6 +163,10 @@ HOST,ernie.baidu.com,all
 HOST,qianfan.baidubce.com,all
 HOST,wenxin.baidu.com,all
 HOST,yiyan.baidu.com,all
+
+# Baidu Speech / Speech Synthesis
+HOST,aip.baidubce.com,all
+HOST,tsn.baidu.com,all
 
 # Black Forest Labs / Core
 HOST-SUFFIX,bfl.ai,all
@@ -455,6 +483,19 @@ HOST-SUFFIX,stitch.withgoogle.com,all
 
 # Google Flow / Core
 HOST,labs.google,all
+
+# Google Cloud Text-to-Speech / Core
+HOST,asia-northeast1-texttospeech.googleapis.com,all
+HOST,asia-southeast1-texttospeech.googleapis.com,all
+HOST,content-texttospeech.googleapis.com,all
+HOST,content-texttospeech.mtls.googleapis.com,all
+HOST,eu-texttospeech.googleapis.com,all
+HOST,europe-west2-texttospeech.googleapis.com,all
+HOST,northamerica-northeast1-texttospeech.googleapis.com,all
+HOST,texttospeech.googleapis.com,all
+HOST,texttospeech.mtls.googleapis.com,all
+HOST,us-central1-texttospeech.googleapis.com,all
+HOST,us-texttospeech.googleapis.com,all
 
 # Grammarly / Core
 HOST-SUFFIX,grammarly.com,all
@@ -916,6 +957,50 @@ HOST,tokenhub.tencentmaas.com,all
 HOST-SUFFIX,hunyuan.tencent.com,all
 HOST-SUFFIX,yuanbao.tencent.com,all
 HOST-SUFFIX,yuanqi.tencent.com,all
+
+# Tencent Cloud Speech / Speech Synthesis
+HOST,tts.ap-bangkok.tencentcloudapi.com,all
+HOST,tts.ap-beijing.tencentcloudapi.com,all
+HOST,tts.ap-chengdu.tencentcloudapi.com,all
+HOST,tts.ap-chongqing.tencentcloudapi.com,all
+HOST,tts.ap-guangzhou.tencentcloudapi.com,all
+HOST,tts.ap-hongkong.tencentcloudapi.com,all
+HOST,tts.ap-jakarta.tencentcloudapi.com,all
+HOST,tts.ap-nanjing.tencentcloudapi.com,all
+HOST,tts.ap-seoul.tencentcloudapi.com,all
+HOST,tts.ap-shanghai-fsi.tencentcloudapi.com,all
+HOST,tts.ap-shanghai.tencentcloudapi.com,all
+HOST,tts.ap-shenzhen-fsi.tencentcloudapi.com,all
+HOST,tts.ap-singapore.tencentcloudapi.com,all
+HOST,tts.ap-tokyo.tencentcloudapi.com,all
+HOST,tts.cloud.tencent.com,all
+HOST,tts.eu-frankfurt.tencentcloudapi.com,all
+HOST,tts.intl.tencentcloudapi.com,all
+HOST,tts.na-ashburn.tencentcloudapi.com,all
+HOST,tts.na-siliconvalley.tencentcloudapi.com,all
+HOST,tts.sa-saopaulo.tencentcloudapi.com,all
+HOST,tts.tencentcloudapi.com,all
+
+# Tencent Cloud Speech / Voice Cloning
+HOST,vrs.ap-bangkok.tencentcloudapi.com,all
+HOST,vrs.ap-beijing.tencentcloudapi.com,all
+HOST,vrs.ap-chengdu.tencentcloudapi.com,all
+HOST,vrs.ap-chongqing.tencentcloudapi.com,all
+HOST,vrs.ap-guangzhou.tencentcloudapi.com,all
+HOST,vrs.ap-hongkong.tencentcloudapi.com,all
+HOST,vrs.ap-jakarta.tencentcloudapi.com,all
+HOST,vrs.ap-nanjing.tencentcloudapi.com,all
+HOST,vrs.ap-seoul.tencentcloudapi.com,all
+HOST,vrs.ap-shanghai-fsi.tencentcloudapi.com,all
+HOST,vrs.ap-shanghai.tencentcloudapi.com,all
+HOST,vrs.ap-shenzhen-fsi.tencentcloudapi.com,all
+HOST,vrs.ap-singapore.tencentcloudapi.com,all
+HOST,vrs.ap-tokyo.tencentcloudapi.com,all
+HOST,vrs.eu-frankfurt.tencentcloudapi.com,all
+HOST,vrs.na-ashburn.tencentcloudapi.com,all
+HOST,vrs.na-siliconvalley.tencentcloudapi.com,all
+HOST,vrs.sa-saopaulo.tencentcloudapi.com,all
+HOST,vrs.tencentcloudapi.com,all
 
 # Together AI / Core
 HOST-SUFFIX,together.ai,all

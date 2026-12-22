@@ -1,0 +1,13 @@
+provider: baidu-speech
+name: Baidu Speech
+description: Baidu speech synthesis and voice cloning.
+scope: cn
+categories:
+  - media
+groups:
+  - name: Speech Synthesis
+    include:
+      # Long-form synthesis and voice cloning require the shared Baidu AI gateway.
+      domain:
+        - tsn.baidu.com
+        - aip.baidubce.com

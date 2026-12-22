@@ -1,0 +1,20 @@
+provider: azure-speech
+name: Azure Speech
+description: Azure Speech Studio, text-to-speech and custom voice services.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Studio
+    rules:
+      domain:
+        - speech.azure.us
+        - speech.microsoft.com
+  - name: Speech Synthesis
+    rules:
+      domainSuffix:
+        - customvoice.api.speech.microsoft.com
+        - tts.speech.azure.us
+        - tts.speech.microsoft.com
+        - voice.speech.microsoft.com

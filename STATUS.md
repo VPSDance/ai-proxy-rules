@@ -1,7 +1,7 @@
 # STATUS
 
 Last generated: 2026-12-22
-Providers: 166 · Provider rules: 688
+Providers: 172 · Provider rules: 753
 
 [Additional auto-discovered rules](data/providers/_discovery.json): 18 global · 70 cn
 
@@ -11,13 +11,17 @@ Providers: 166 · Provider rules: 688
 | Adobe Firefly | `adobe-firefly` | global | media | - | 2 | _handwritten_ |
 | AIHubMix | `aihubmix` | global | model | - | 2 | _handwritten_ |
 | Alibaba AI | `alibaba-ai` | cn | coding, model | bailian, dashscope, qoder-cn, qwen, tongyi | 37 | DashScope |
+| Alibaba Cloud Intelligent Speech Interaction | `alibaba-speech` | cn | media | - | 4 | _handwritten_ |
 | Amazon Q Developer | `amazon-q` | global | coding | q-developer | 15 | _handwritten_ |
 | Anthropic | `anthropic` | global | coding, model | claude, claude-code | 50 | net-coffee, fetched 2026-12-22; xiaolai, fetched 2026-12-22; v2fly, fetched 2026-12-22 |
 | AnythingLLM | `anythingllm` | global | model | - | 1 | _handwritten_ |
 | Artificial Analysis | `artificial-analysis` | global | - | artificialanalysis | 1 | _handwritten_ |
 | Augment Code | `augment-code` | global | coding | augment, auggie | 4 | _handwritten_ |
+| Azure Speech (China) | `azure-speech-cn` | cn | media | - | 2 | _handwritten_ |
+| Azure Speech | `azure-speech` | global | media | - | 6 | _handwritten_ |
 | Baichuan AI | `baichuan-ai` | cn | model | baichuan | 1 | _handwritten_ |
 | Baidu AI | `baidu-ai` | cn | model | qianfan, ernie, wenxin | 4 | _handwritten_ |
+| Baidu Speech | `baidu-speech` | cn | media | - | 2 | _handwritten_ |
 | Black Forest Labs | `black-forest-labs` | global | media | flux | 1 | _handwritten_ |
 | Bolt.new | `bolt` | global | coding | - | 1 | _handwritten_ |
 | ByteDance AI (China) | `bytedance-ai-cn` | cn | coding | trae-cn, coze-cn, marscode-cn | 21 | v2fly-trae, fetched 2026-12-22 |
@@ -64,6 +68,7 @@ Providers: 166 · Provider rules: 688
 | Genspark | `genspark` | global | - | - | 1 | _handwritten_ |
 | Google AI | `google-ai` | global | coding, model | gemini, ai-studio, notebooklm, antigravity | 62 | v2fly, fetched 2026-12-22 |
 | Google Flow | `google-flow` | global | media | - | 5 | _handwritten_ |
+| Google Cloud Text-to-Speech | `google-tts` | global | media | - | 11 | _handwritten_ |
 | Grammarly | `grammarly` | global | - | - | 1 | _handwritten_ |
 | Groq | `groq` | global | model | - | 1 | v2fly, fetched 2026-12-22 |
 | H2O.ai | `h2o-ai` | global | model | - | 1 | _handwritten_ |
@@ -150,6 +155,7 @@ Providers: 166 · Provider rules: 688
 | TapNow (China) | `tapnow-cn` | cn | media | - | 1 | _handwritten_ |
 | TapNow | `tapnow` | global | media | - | 2 | _handwritten_ |
 | Tencent AI | `tencent-ai` | cn | model, media | hunyuan, tokenhub, yuanbao, yuanqi | 7 | _handwritten_ |
+| Tencent Cloud Speech | `tencent-speech` | cn | media | - | 40 | _handwritten_ |
 | Together AI | `together-ai` | global | model | - | 2 | _handwritten_ |
 | TopView | `topview` | global | media | - | 3 | _handwritten_ |
 | Typecast | `typecast` | global | media | - | 1 | _handwritten_ |

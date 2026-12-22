@@ -43,6 +43,20 @@ DOMAIN-SUFFIX,cn-hongkong.maas.aliyuncs.com
 DOMAIN-SUFFIX,eu-central-1.maas.aliyuncs.com
 DOMAIN-SUFFIX,us-east-1.maas.aliyuncs.com
 
+# Alibaba Cloud Intelligent Speech Interaction / Speech Synthesis
+DOMAIN,nls-gateway-cn-beijing.aliyuncs.com
+DOMAIN,nls-gateway-cn-shanghai.aliyuncs.com
+DOMAIN,nls-gateway-cn-shenzhen.aliyuncs.com
+
+# Alibaba Cloud Intelligent Speech Interaction / Authentication
+DOMAIN,nls-meta.cn-shanghai.aliyuncs.com
+
+# Azure Speech (China) / Studio
+DOMAIN,speech.azure.cn
+
+# Azure Speech (China) / Speech Synthesis
+DOMAIN-SUFFIX,tts.speech.azure.cn
+
 # Baichuan AI / Core
 DOMAIN-SUFFIX,baichuan-ai.com
 
@@ -51,6 +65,10 @@ DOMAIN,ernie.baidu.com
 DOMAIN,qianfan.baidubce.com
 DOMAIN,wenxin.baidu.com
 DOMAIN,yiyan.baidu.com
+
+# Baidu Speech / Speech Synthesis
+DOMAIN,aip.baidubce.com
+DOMAIN,tsn.baidu.com
 
 # ByteDance AI (China) / Core
 DOMAIN-SUFFIX,coze.cn
@@ -256,6 +274,50 @@ DOMAIN,tokenhub.tencentmaas.com
 DOMAIN-SUFFIX,hunyuan.tencent.com
 DOMAIN-SUFFIX,yuanbao.tencent.com
 DOMAIN-SUFFIX,yuanqi.tencent.com
+
+# Tencent Cloud Speech / Speech Synthesis
+DOMAIN,tts.ap-bangkok.tencentcloudapi.com
+DOMAIN,tts.ap-beijing.tencentcloudapi.com
+DOMAIN,tts.ap-chengdu.tencentcloudapi.com
+DOMAIN,tts.ap-chongqing.tencentcloudapi.com
+DOMAIN,tts.ap-guangzhou.tencentcloudapi.com
+DOMAIN,tts.ap-hongkong.tencentcloudapi.com
+DOMAIN,tts.ap-jakarta.tencentcloudapi.com
+DOMAIN,tts.ap-nanjing.tencentcloudapi.com
+DOMAIN,tts.ap-seoul.tencentcloudapi.com
+DOMAIN,tts.ap-shanghai-fsi.tencentcloudapi.com
+DOMAIN,tts.ap-shanghai.tencentcloudapi.com
+DOMAIN,tts.ap-shenzhen-fsi.tencentcloudapi.com
+DOMAIN,tts.ap-singapore.tencentcloudapi.com
+DOMAIN,tts.ap-tokyo.tencentcloudapi.com
+DOMAIN,tts.cloud.tencent.com
+DOMAIN,tts.eu-frankfurt.tencentcloudapi.com
+DOMAIN,tts.intl.tencentcloudapi.com
+DOMAIN,tts.na-ashburn.tencentcloudapi.com
+DOMAIN,tts.na-siliconvalley.tencentcloudapi.com
+DOMAIN,tts.sa-saopaulo.tencentcloudapi.com
+DOMAIN,tts.tencentcloudapi.com
+
+# Tencent Cloud Speech / Voice Cloning
+DOMAIN,vrs.ap-bangkok.tencentcloudapi.com
+DOMAIN,vrs.ap-beijing.tencentcloudapi.com
+DOMAIN,vrs.ap-chengdu.tencentcloudapi.com
+DOMAIN,vrs.ap-chongqing.tencentcloudapi.com
+DOMAIN,vrs.ap-guangzhou.tencentcloudapi.com
+DOMAIN,vrs.ap-hongkong.tencentcloudapi.com
+DOMAIN,vrs.ap-jakarta.tencentcloudapi.com
+DOMAIN,vrs.ap-nanjing.tencentcloudapi.com
+DOMAIN,vrs.ap-seoul.tencentcloudapi.com
+DOMAIN,vrs.ap-shanghai-fsi.tencentcloudapi.com
+DOMAIN,vrs.ap-shanghai.tencentcloudapi.com
+DOMAIN,vrs.ap-shenzhen-fsi.tencentcloudapi.com
+DOMAIN,vrs.ap-singapore.tencentcloudapi.com
+DOMAIN,vrs.ap-tokyo.tencentcloudapi.com
+DOMAIN,vrs.eu-frankfurt.tencentcloudapi.com
+DOMAIN,vrs.na-ashburn.tencentcloudapi.com
+DOMAIN,vrs.na-siliconvalley.tencentcloudapi.com
+DOMAIN,vrs.sa-saopaulo.tencentcloudapi.com
+DOMAIN,vrs.tencentcloudapi.com
 
 # Vidu (China) / Core
 DOMAIN-SUFFIX,vidu.cn

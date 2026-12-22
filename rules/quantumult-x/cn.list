@@ -43,6 +43,20 @@ HOST-SUFFIX,cn-hongkong.maas.aliyuncs.com,cn
 HOST-SUFFIX,eu-central-1.maas.aliyuncs.com,cn
 HOST-SUFFIX,us-east-1.maas.aliyuncs.com,cn
 
+# Alibaba Cloud Intelligent Speech Interaction / Speech Synthesis
+HOST,nls-gateway-cn-beijing.aliyuncs.com,cn
+HOST,nls-gateway-cn-shanghai.aliyuncs.com,cn
+HOST,nls-gateway-cn-shenzhen.aliyuncs.com,cn
+
+# Alibaba Cloud Intelligent Speech Interaction / Authentication
+HOST,nls-meta.cn-shanghai.aliyuncs.com,cn
+
+# Azure Speech (China) / Studio
+HOST,speech.azure.cn,cn
+
+# Azure Speech (China) / Speech Synthesis
+HOST-SUFFIX,tts.speech.azure.cn,cn
+
 # Baichuan AI / Core
 HOST-SUFFIX,baichuan-ai.com,cn
 
@@ -51,6 +65,10 @@ HOST,ernie.baidu.com,cn
 HOST,qianfan.baidubce.com,cn
 HOST,wenxin.baidu.com,cn
 HOST,yiyan.baidu.com,cn
+
+# Baidu Speech / Speech Synthesis
+HOST,aip.baidubce.com,cn
+HOST,tsn.baidu.com,cn
 
 # ByteDance AI (China) / Core
 HOST-SUFFIX,coze.cn,cn
@@ -256,6 +274,50 @@ HOST,tokenhub.tencentmaas.com,cn
 HOST-SUFFIX,hunyuan.tencent.com,cn
 HOST-SUFFIX,yuanbao.tencent.com,cn
 HOST-SUFFIX,yuanqi.tencent.com,cn
+
+# Tencent Cloud Speech / Speech Synthesis
+HOST,tts.ap-bangkok.tencentcloudapi.com,cn
+HOST,tts.ap-beijing.tencentcloudapi.com,cn
+HOST,tts.ap-chengdu.tencentcloudapi.com,cn
+HOST,tts.ap-chongqing.tencentcloudapi.com,cn
+HOST,tts.ap-guangzhou.tencentcloudapi.com,cn
+HOST,tts.ap-hongkong.tencentcloudapi.com,cn
+HOST,tts.ap-jakarta.tencentcloudapi.com,cn
+HOST,tts.ap-nanjing.tencentcloudapi.com,cn
+HOST,tts.ap-seoul.tencentcloudapi.com,cn
+HOST,tts.ap-shanghai-fsi.tencentcloudapi.com,cn
+HOST,tts.ap-shanghai.tencentcloudapi.com,cn
+HOST,tts.ap-shenzhen-fsi.tencentcloudapi.com,cn
+HOST,tts.ap-singapore.tencentcloudapi.com,cn
+HOST,tts.ap-tokyo.tencentcloudapi.com,cn
+HOST,tts.cloud.tencent.com,cn
+HOST,tts.eu-frankfurt.tencentcloudapi.com,cn
+HOST,tts.intl.tencentcloudapi.com,cn
+HOST,tts.na-ashburn.tencentcloudapi.com,cn
+HOST,tts.na-siliconvalley.tencentcloudapi.com,cn
+HOST,tts.sa-saopaulo.tencentcloudapi.com,cn
+HOST,tts.tencentcloudapi.com,cn
+
+# Tencent Cloud Speech / Voice Cloning
+HOST,vrs.ap-bangkok.tencentcloudapi.com,cn
+HOST,vrs.ap-beijing.tencentcloudapi.com,cn
+HOST,vrs.ap-chengdu.tencentcloudapi.com,cn
+HOST,vrs.ap-chongqing.tencentcloudapi.com,cn
+HOST,vrs.ap-guangzhou.tencentcloudapi.com,cn
+HOST,vrs.ap-hongkong.tencentcloudapi.com,cn
+HOST,vrs.ap-jakarta.tencentcloudapi.com,cn
+HOST,vrs.ap-nanjing.tencentcloudapi.com,cn
+HOST,vrs.ap-seoul.tencentcloudapi.com,cn
+HOST,vrs.ap-shanghai-fsi.tencentcloudapi.com,cn
+HOST,vrs.ap-shanghai.tencentcloudapi.com,cn
+HOST,vrs.ap-shenzhen-fsi.tencentcloudapi.com,cn
+HOST,vrs.ap-singapore.tencentcloudapi.com,cn
+HOST,vrs.ap-tokyo.tencentcloudapi.com,cn
+HOST,vrs.eu-frankfurt.tencentcloudapi.com,cn
+HOST,vrs.na-ashburn.tencentcloudapi.com,cn
+HOST,vrs.na-siliconvalley.tencentcloudapi.com,cn
+HOST,vrs.sa-saopaulo.tencentcloudapi.com,cn
+HOST,vrs.tencentcloudapi.com,cn
 
 # Vidu (China) / Core
 HOST-SUFFIX,vidu.cn,cn

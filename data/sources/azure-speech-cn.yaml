@@ -1,0 +1,16 @@
+provider: azure-speech-cn
+name: Azure Speech (China)
+description: Azure Speech Studio and text-to-speech in Azure China.
+scope: cn
+categories:
+  - media
+groups:
+  - name: Studio
+    include:
+      domain:
+        - speech.azure.cn
+  - name: Speech Synthesis
+    include:
+      # https://learn.microsoft.com/en-us/azure/ai-services/speech-service/sovereign-clouds
+      domainSuffix:
+        - tts.speech.azure.cn

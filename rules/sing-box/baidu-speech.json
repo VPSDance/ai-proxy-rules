@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "aip.baidubce.com",
+        "tsn.baidu.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "speech.azure.cn"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "tts.speech.azure.cn"
+      ]
+    }
+  ]
+}

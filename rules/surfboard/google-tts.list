@@ -1,0 +1,16 @@
+# AI Proxy Rules - Google Cloud Text-to-Speech
+# Google Cloud speech synthesis with Gemini TTS, Chirp and Neural2.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+DOMAIN,asia-northeast1-texttospeech.googleapis.com
+DOMAIN,asia-southeast1-texttospeech.googleapis.com
+DOMAIN,content-texttospeech.googleapis.com
+DOMAIN,content-texttospeech.mtls.googleapis.com
+DOMAIN,eu-texttospeech.googleapis.com
+DOMAIN,europe-west2-texttospeech.googleapis.com
+DOMAIN,northamerica-northeast1-texttospeech.googleapis.com
+DOMAIN,texttospeech.googleapis.com
+DOMAIN,texttospeech.mtls.googleapis.com
+DOMAIN,us-central1-texttospeech.googleapis.com
+DOMAIN,us-texttospeech.googleapis.com

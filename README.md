@@ -190,6 +190,8 @@ rules:
 - Dubverse (`dubverse`) - `media`
 - Noiz AI (`noiz`) - `media`
 - Typecast (`typecast`) - `media`
+- Google Cloud Text-to-Speech (`google-tts`) - `media`
+- Azure Speech (`azure-speech`) - `media`
 - Otter.ai (`otter-ai`)
 - Grammarly (`grammarly`)
 - Jasper (`jasper`)
@@ -223,6 +225,10 @@ rules:
 - iFLYTEK Voice (`iflytek-voice`): 讯飞智作 / 讯飞语音 - `media`
 - Peiyine (`peiyine`): 配音鹅 - `media`
 - Peiyin Shenqi (`peiyinshenqi`): 配音神器 - `media`
+- Azure Speech (China) (`azure-speech-cn`): Azure 中国区语音 - `media`
+- Alibaba Cloud Speech (`alibaba-speech`): 阿里云智能语音交互 - `media`
+- Baidu Speech (`baidu-speech`): 百度智能云语音 - `media`
+- Tencent Cloud Speech (`tencent-speech`): 腾讯云语音合成 / 声音复刻 - `media`
 - RWKV (`rwkv`): RWKV 大模型 - `model`
 - Baidu Miaoda (`miaoda`): 百度秒哒 - `coding`
 - CodeBuddy / WorkBuddy (`codebuddy`): 腾讯代码助手 / WorkBuddy - `coding`

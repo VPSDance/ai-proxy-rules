@@ -1,0 +1,11 @@
+# AI Proxy Rules - Alibaba Cloud Intelligent Speech Interaction
+# Alibaba Cloud speech synthesis gateways and token service.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Speech Synthesis
+DOMAIN,nls-gateway-cn-beijing.aliyuncs.com
+DOMAIN,nls-gateway-cn-shanghai.aliyuncs.com
+DOMAIN,nls-gateway-cn-shenzhen.aliyuncs.com
+
+# Authentication
+DOMAIN,nls-meta.cn-shanghai.aliyuncs.com

@@ -98,6 +98,16 @@ PROCESS-NAME,Augment
 PROCESS-NAME,Augment.exe
 PROCESS-NAME,augment
 
+# Azure Speech / Studio
+DOMAIN,speech.azure.us
+DOMAIN,speech.microsoft.com
+
+# Azure Speech / Speech Synthesis
+DOMAIN-SUFFIX,customvoice.api.speech.microsoft.com
+DOMAIN-SUFFIX,tts.speech.azure.us
+DOMAIN-SUFFIX,tts.speech.microsoft.com
+DOMAIN-SUFFIX,voice.speech.microsoft.com
+
 # Black Forest Labs / Core
 DOMAIN-SUFFIX,bfl.ai
 
@@ -376,6 +386,19 @@ DOMAIN-SUFFIX,stitch.withgoogle.com
 
 # Google Flow / Core
 DOMAIN,labs.google
+
+# Google Cloud Text-to-Speech / Core
+DOMAIN,asia-northeast1-texttospeech.googleapis.com
+DOMAIN,asia-southeast1-texttospeech.googleapis.com
+DOMAIN,content-texttospeech.googleapis.com
+DOMAIN,content-texttospeech.mtls.googleapis.com
+DOMAIN,eu-texttospeech.googleapis.com
+DOMAIN,europe-west2-texttospeech.googleapis.com
+DOMAIN,northamerica-northeast1-texttospeech.googleapis.com
+DOMAIN,texttospeech.googleapis.com
+DOMAIN,texttospeech.mtls.googleapis.com
+DOMAIN,us-central1-texttospeech.googleapis.com
+DOMAIN,us-texttospeech.googleapis.com
 
 # Grammarly / Core
 DOMAIN-SUFFIX,grammarly.com

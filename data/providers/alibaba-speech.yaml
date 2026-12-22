@@ -1,0 +1,19 @@
+provider: alibaba-speech
+name: Alibaba Cloud Intelligent Speech Interaction
+description: Alibaba Cloud speech synthesis gateways and token service.
+scope: cn
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Speech Synthesis
+    rules:
+      domain:
+        - nls-gateway-cn-beijing.aliyuncs.com
+        - nls-gateway-cn-shanghai.aliyuncs.com
+        - nls-gateway-cn-shenzhen.aliyuncs.com
+  - name: Authentication
+    rules:
+      domain:
+        - nls-meta.cn-shanghai.aliyuncs.com

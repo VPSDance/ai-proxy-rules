@@ -6,6 +6,16 @@
 HOST-SUFFIX,firefly.adobe.com,global-media
 HOST-SUFFIX,firefly.adobe.io,global-media
 
+# Azure Speech / Studio
+HOST,speech.azure.us,global-media
+HOST,speech.microsoft.com,global-media
+
+# Azure Speech / Speech Synthesis
+HOST-SUFFIX,customvoice.api.speech.microsoft.com,global-media
+HOST-SUFFIX,tts.speech.azure.us,global-media
+HOST-SUFFIX,tts.speech.microsoft.com,global-media
+HOST-SUFFIX,voice.speech.microsoft.com,global-media
+
 # Black Forest Labs / Core
 HOST-SUFFIX,bfl.ai,global-media
 
@@ -84,6 +94,19 @@ HOST,labs.google,global-media
 HOST-SUFFIX,aisandbox-pa.googleapis.com,global-media
 HOST-SUFFIX,flow.google,global-media
 HOST-SUFFIX,flow.google.com,global-media
+
+# Google Cloud Text-to-Speech / Core
+HOST,asia-northeast1-texttospeech.googleapis.com,global-media
+HOST,asia-southeast1-texttospeech.googleapis.com,global-media
+HOST,content-texttospeech.googleapis.com,global-media
+HOST,content-texttospeech.mtls.googleapis.com,global-media
+HOST,eu-texttospeech.googleapis.com,global-media
+HOST,europe-west2-texttospeech.googleapis.com,global-media
+HOST,northamerica-northeast1-texttospeech.googleapis.com,global-media
+HOST,texttospeech.googleapis.com,global-media
+HOST,texttospeech.mtls.googleapis.com,global-media
+HOST,us-central1-texttospeech.googleapis.com,global-media
+HOST,us-texttospeech.googleapis.com,global-media
 
 # Hailuo AI / Core
 HOST-SUFFIX,hailuoai.video,global-media

@@ -1,0 +1,19 @@
+provider: alibaba-speech
+name: Alibaba Cloud Intelligent Speech Interaction
+description: Alibaba Cloud speech synthesis gateways and token service.
+scope: cn
+categories:
+  - media
+groups:
+  - name: Speech Synthesis
+    include:
+      # Public gateways only: https://help.aliyun.com/zh/isi/getting-started/regions-and-domain-names
+      domain:
+        - nls-gateway-cn-shanghai.aliyuncs.com
+        - nls-gateway-cn-beijing.aliyuncs.com
+        - nls-gateway-cn-shenzhen.aliyuncs.com
+  - name: Authentication
+    include:
+      # All three regions use the Shanghai token service.
+      domain:
+        - nls-meta.cn-shanghai.aliyuncs.com

@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "nls-gateway-cn-beijing.aliyuncs.com",
+        "nls-gateway-cn-shanghai.aliyuncs.com",
+        "nls-gateway-cn-shenzhen.aliyuncs.com",
+        "nls-meta.cn-shanghai.aliyuncs.com"
+      ]
+    }
+  ]
+}

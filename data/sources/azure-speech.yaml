@@ -1,0 +1,19 @@
+provider: azure-speech
+name: Azure Speech
+description: Azure Speech Studio, text-to-speech and custom voice services.
+categories:
+  - media
+groups:
+  - name: Studio
+    include:
+      domain:
+        - speech.microsoft.com
+        - speech.azure.us
+  - name: Speech Synthesis
+    include:
+      # Regional endpoints: https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-text-to-speech
+      domainSuffix:
+        - tts.speech.microsoft.com
+        - voice.speech.microsoft.com
+        - customvoice.api.speech.microsoft.com
+        - tts.speech.azure.us

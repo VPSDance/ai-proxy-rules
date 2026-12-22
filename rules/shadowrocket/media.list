@@ -6,6 +6,34 @@
 DOMAIN-SUFFIX,firefly.adobe.com
 DOMAIN-SUFFIX,firefly.adobe.io
 
+# Alibaba Cloud Intelligent Speech Interaction / Speech Synthesis
+DOMAIN,nls-gateway-cn-beijing.aliyuncs.com
+DOMAIN,nls-gateway-cn-shanghai.aliyuncs.com
+DOMAIN,nls-gateway-cn-shenzhen.aliyuncs.com
+
+# Alibaba Cloud Intelligent Speech Interaction / Authentication
+DOMAIN,nls-meta.cn-shanghai.aliyuncs.com
+
+# Azure Speech / Studio
+DOMAIN,speech.azure.us
+DOMAIN,speech.microsoft.com
+
+# Azure Speech / Speech Synthesis
+DOMAIN-SUFFIX,customvoice.api.speech.microsoft.com
+DOMAIN-SUFFIX,tts.speech.azure.us
+DOMAIN-SUFFIX,tts.speech.microsoft.com
+DOMAIN-SUFFIX,voice.speech.microsoft.com
+
+# Azure Speech (China) / Studio
+DOMAIN,speech.azure.cn
+
+# Azure Speech (China) / Speech Synthesis
+DOMAIN-SUFFIX,tts.speech.azure.cn
+
+# Baidu Speech / Speech Synthesis
+DOMAIN,aip.baidubce.com
+DOMAIN,tsn.baidu.com
+
 # Black Forest Labs / Core
 DOMAIN-SUFFIX,bfl.ai
 
@@ -84,6 +112,19 @@ DOMAIN,labs.google
 DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
 DOMAIN-SUFFIX,flow.google
 DOMAIN-SUFFIX,flow.google.com
+
+# Google Cloud Text-to-Speech / Core
+DOMAIN,asia-northeast1-texttospeech.googleapis.com
+DOMAIN,asia-southeast1-texttospeech.googleapis.com
+DOMAIN,content-texttospeech.googleapis.com
+DOMAIN,content-texttospeech.mtls.googleapis.com
+DOMAIN,eu-texttospeech.googleapis.com
+DOMAIN,europe-west2-texttospeech.googleapis.com
+DOMAIN,northamerica-northeast1-texttospeech.googleapis.com
+DOMAIN,texttospeech.googleapis.com
+DOMAIN,texttospeech.mtls.googleapis.com
+DOMAIN,us-central1-texttospeech.googleapis.com
+DOMAIN,us-texttospeech.googleapis.com
 
 # Hailuo AI / Core
 DOMAIN-SUFFIX,hailuoai.video
@@ -295,6 +336,50 @@ DOMAIN,tokenhub.tencentmaas.com
 DOMAIN-SUFFIX,hunyuan.tencent.com
 DOMAIN-SUFFIX,yuanbao.tencent.com
 DOMAIN-SUFFIX,yuanqi.tencent.com
+
+# Tencent Cloud Speech / Speech Synthesis
+DOMAIN,tts.ap-bangkok.tencentcloudapi.com
+DOMAIN,tts.ap-beijing.tencentcloudapi.com
+DOMAIN,tts.ap-chengdu.tencentcloudapi.com
+DOMAIN,tts.ap-chongqing.tencentcloudapi.com
+DOMAIN,tts.ap-guangzhou.tencentcloudapi.com
+DOMAIN,tts.ap-hongkong.tencentcloudapi.com
+DOMAIN,tts.ap-jakarta.tencentcloudapi.com
+DOMAIN,tts.ap-nanjing.tencentcloudapi.com
+DOMAIN,tts.ap-seoul.tencentcloudapi.com
+DOMAIN,tts.ap-shanghai-fsi.tencentcloudapi.com
+DOMAIN,tts.ap-shanghai.tencentcloudapi.com
+DOMAIN,tts.ap-shenzhen-fsi.tencentcloudapi.com
+DOMAIN,tts.ap-singapore.tencentcloudapi.com
+DOMAIN,tts.ap-tokyo.tencentcloudapi.com
+DOMAIN,tts.cloud.tencent.com
+DOMAIN,tts.eu-frankfurt.tencentcloudapi.com
+DOMAIN,tts.intl.tencentcloudapi.com
+DOMAIN,tts.na-ashburn.tencentcloudapi.com
+DOMAIN,tts.na-siliconvalley.tencentcloudapi.com
+DOMAIN,tts.sa-saopaulo.tencentcloudapi.com
+DOMAIN,tts.tencentcloudapi.com
+
+# Tencent Cloud Speech / Voice Cloning
+DOMAIN,vrs.ap-bangkok.tencentcloudapi.com
+DOMAIN,vrs.ap-beijing.tencentcloudapi.com
+DOMAIN,vrs.ap-chengdu.tencentcloudapi.com
+DOMAIN,vrs.ap-chongqing.tencentcloudapi.com
+DOMAIN,vrs.ap-guangzhou.tencentcloudapi.com
+DOMAIN,vrs.ap-hongkong.tencentcloudapi.com
+DOMAIN,vrs.ap-jakarta.tencentcloudapi.com
+DOMAIN,vrs.ap-nanjing.tencentcloudapi.com
+DOMAIN,vrs.ap-seoul.tencentcloudapi.com
+DOMAIN,vrs.ap-shanghai-fsi.tencentcloudapi.com
+DOMAIN,vrs.ap-shanghai.tencentcloudapi.com
+DOMAIN,vrs.ap-shenzhen-fsi.tencentcloudapi.com
+DOMAIN,vrs.ap-singapore.tencentcloudapi.com
+DOMAIN,vrs.ap-tokyo.tencentcloudapi.com
+DOMAIN,vrs.eu-frankfurt.tencentcloudapi.com
+DOMAIN,vrs.na-ashburn.tencentcloudapi.com
+DOMAIN,vrs.na-siliconvalley.tencentcloudapi.com
+DOMAIN,vrs.sa-saopaulo.tencentcloudapi.com
+DOMAIN,vrs.tencentcloudapi.com
 
 # TopView / Core
 DOMAIN,aigc.s3.amazonaws.com

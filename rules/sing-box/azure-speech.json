@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "speech.azure.us",
+        "speech.microsoft.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "customvoice.api.speech.microsoft.com",
+        "tts.speech.azure.us",
+        "tts.speech.microsoft.com",
+        "voice.speech.microsoft.com"
+      ]
+    }
+  ]
+}

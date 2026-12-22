@@ -4,7 +4,7 @@
 
 按精确域名、后缀和关键词比对 [all](../../rules/surge/all.list)、[global](../../rules/surge/global.list)、[cn](../../rules/surge/cn.list)、[media](../../rules/surge/media.list)、[global-media](../../rules/surge/global-media.list) 和 [cn-media](../../rules/surge/cn-media.list)。下列候选在当时的全量规则中均未命中。证据来自官方文档、SDK 和网页公开资源，未登录或实际付费合成。
 
-## 先补已有服务
+## 已有服务的语音入口
 
 | 归属 | 建议精确匹配 | 用途与依据 |
 | --- | --- | --- |
@@ -33,7 +33,7 @@
 - [超拟人合成](https://www.xfyun.cn/doc/spark/super%20smart-tts.html)：`cbm01.cn-huabei-1.xf-yun.com`。
 - [一句话复刻](https://www.xfyun.cn/doc/spark/voiceclone.html)：鉴权 `avatar-hci.xfyousheng.com`、训练 `opentrain.xfyousheng.com`、合成 `cn-huabei-1.xf-yun.com`。最后一项只匹配主机本身，后缀会覆盖同区域其他业务。
 
-## 后续候选
+## 第二批：语音 API 和配音工具
 
 | 服务 | 域名与依据 |
 | --- | --- |
@@ -42,8 +42,18 @@
 | Speechify | [开发者文档](https://docs.speechify.ai/llms.txt)列出 `speechify.ai` 下的主站、控制台、API 和美欧分区。`speechify.com` 是单独的阅读产品。 |
 | Dubverse、Noiz、Typecast | [Dubverse](https://dubverse.ai/) 的工作台和合成示例在 `dubverse.ai` 下；Noiz 的[语音合成](https://docs.noiz.ai/api-documentation/text-to-speech)和[声音克隆](https://docs.noiz.ai/api-documentation/voices)共用 `noiz.ai`；[Typecast](https://typecast.ai/) 的工作台与静态资源在 `typecast.ai` 下。 |
 | 配音鹅、配音神器 | [配音鹅](https://www.peiyine.com/)使用 `peiyine.com` 和 `txcdn.peiyinapp.com`；[配音神器](https://www.peiyinshenqi.com/)使用 `peiyinshenqi.com`。尚未确认成品下载链路。 |
-| 国内云语音 | 腾讯云 [API](https://github.com/TencentCloud/tencentcloud-sdk-python/blob/master/tencentcloud/tts/v20190823/tts_client.py) 与[流式 SDK](https://github.com/TencentCloud/tencentcloud-speech-sdk-go/blob/master/tts/speechsynthesizer.go)分别用 `tts.tencentcloudapi.com`、`tts.cloud.tencent.com`。百度[短文本](https://ai.baidu.com/ai-doc/SPEECH/mlbxh7xie)用 `tsn.baidu.com`，[声音复刻](https://ai.baidu.com/ai-doc/SPEECH/qmjiax60m)用共享的 `aip.baidubce.com`。阿里云[智能语音交互](https://help.aliyun.com/zh/isi/developer-reference/restful-api-3)示例用 `nls-gateway-cn-shanghai.aliyuncs.com`。 |
-| 海外云语音 | [Azure Speech](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-text-to-speech) 可用 `tts.speech.microsoft.com` 后缀匹配公共云区域合成入口。Google [标准入口](https://docs.cloud.google.com/text-to-speech/docs/reference/rest) `texttospeech.googleapis.com` 的后缀匹配不到[区域入口](https://docs.cloud.google.com/text-to-speech/docs/endpoints) `eu-texttospeech.googleapis.com`、`us-texttospeech.googleapis.com`、`us-central1-texttospeech.googleapis.com`，应逐个精确收录。 |
+
+## 云语音合成与复刻
+
+五家云服务按独立订阅收录，Azure 中国区单列。地域按服务所属平台划分，调用方指定的服务器位置不改变订阅归属。
+
+| 订阅 | 覆盖范围与边界 |
+| --- | --- |
+| [google-tts](../../data/sources/google-tts.yaml) | [服务地址表](https://docs.cloud.google.com/docs/security/compliance/restrict-endpoint-usage?hl=zh-cn)列出标准、`content-` 和 mTLS 主机。[区域入口](https://docs.cloud.google.com/text-to-speech/docs/endpoints)使用连字符前缀，不能用主站后缀覆盖。收录美欧多区域、Neural2 的美国中部、Chirp 3 表中标为支持的伦敦、东京和新加坡，以及 [Gemini TTS](https://docs.cloud.google.com/text-to-speech/docs/gemini-tts) 的蒙特利尔。 |
+| [azure-speech](../../data/sources/azure-speech.yaml) / [azure-speech-cn](../../data/sources/azure-speech-cn.yaml) | [公共云接口](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-text-to-speech)按合成与自定义声音的专用后缀匹配。[美国政府云和中国区](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/sovereign-clouds)各有独立工作台和合成后缀。共享的认知服务鉴权域名不按后缀收录。 |
+| [tencent-speech](../../data/sources/tencent-speech.yaml) | [默认合成](https://github.com/TencentCloud/tencentcloud-sdk-python/blob/master/tencentcloud/tts/v20190823/tts_client.py)、[流式 SDK](https://github.com/TencentCloud/tencentcloud-speech-sdk-go/blob/master/tts/speechsynthesizer.go)、[国际及指定地域](https://www-sg.tencentcloud.com/zh/document/api/1154/48909)和[声音复刻](https://cloud.tencent.com/document/api/1283/90068)分别列出主机，避免匹配其他腾讯云 API。 |
+| [alibaba-speech](../../data/sources/alibaba-speech.yaml) | [公共网关](https://help.aliyun.com/zh/isi/getting-started/regions-and-domain-names)覆盖上海、北京和深圳，三地共用上海令牌服务。内网网关不进入代理规则。 |
+| [baidu-speech](../../data/sources/baidu-speech.yaml) | [短文本](https://ai.baidu.com/ai-doc/SPEECH/mlbxh7xie)走 `tsn.baidu.com`；[声音复刻](https://ai.baidu.com/ai-doc/SPEECH/qmjiax60m)和[长文本](https://ai.baidu.com/ai-doc/SPEECH/ulbxh8rbu)共用 `aip.baidubce.com`，也会匹配该主机上的其他 AI 请求。长文本返回示例中的 `bj.bcebos.com` 是共享存储，域名规则无法限定到音频路径，未收录该下载主机。 |
 
 ## 无需重复新增
 

@@ -1,0 +1,47 @@
+# AI Proxy Rules - Tencent Cloud Speech
+# Tencent Cloud speech synthesis, streaming and voice cloning.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Speech Synthesis
+HOST,tts.ap-bangkok.tencentcloudapi.com,tencent-speech
+HOST,tts.ap-beijing.tencentcloudapi.com,tencent-speech
+HOST,tts.ap-chengdu.tencentcloudapi.com,tencent-speech
+HOST,tts.ap-chongqing.tencentcloudapi.com,tencent-speech
+HOST,tts.ap-guangzhou.tencentcloudapi.com,tencent-speech
+HOST,tts.ap-hongkong.tencentcloudapi.com,tencent-speech
+HOST,tts.ap-jakarta.tencentcloudapi.com,tencent-speech
+HOST,tts.ap-nanjing.tencentcloudapi.com,tencent-speech
+HOST,tts.ap-seoul.tencentcloudapi.com,tencent-speech
+HOST,tts.ap-shanghai-fsi.tencentcloudapi.com,tencent-speech
+HOST,tts.ap-shanghai.tencentcloudapi.com,tencent-speech
+HOST,tts.ap-shenzhen-fsi.tencentcloudapi.com,tencent-speech
+HOST,tts.ap-singapore.tencentcloudapi.com,tencent-speech
+HOST,tts.ap-tokyo.tencentcloudapi.com,tencent-speech
+HOST,tts.cloud.tencent.com,tencent-speech
+HOST,tts.eu-frankfurt.tencentcloudapi.com,tencent-speech
+HOST,tts.intl.tencentcloudapi.com,tencent-speech
+HOST,tts.na-ashburn.tencentcloudapi.com,tencent-speech
+HOST,tts.na-siliconvalley.tencentcloudapi.com,tencent-speech
+HOST,tts.sa-saopaulo.tencentcloudapi.com,tencent-speech
+HOST,tts.tencentcloudapi.com,tencent-speech
+
+# Voice Cloning
+HOST,vrs.ap-bangkok.tencentcloudapi.com,tencent-speech
+HOST,vrs.ap-beijing.tencentcloudapi.com,tencent-speech
+HOST,vrs.ap-chengdu.tencentcloudapi.com,tencent-speech
+HOST,vrs.ap-chongqing.tencentcloudapi.com,tencent-speech
+HOST,vrs.ap-guangzhou.tencentcloudapi.com,tencent-speech
+HOST,vrs.ap-hongkong.tencentcloudapi.com,tencent-speech
+HOST,vrs.ap-jakarta.tencentcloudapi.com,tencent-speech
+HOST,vrs.ap-nanjing.tencentcloudapi.com,tencent-speech
+HOST,vrs.ap-seoul.tencentcloudapi.com,tencent-speech
+HOST,vrs.ap-shanghai-fsi.tencentcloudapi.com,tencent-speech
+HOST,vrs.ap-shanghai.tencentcloudapi.com,tencent-speech
+HOST,vrs.ap-shenzhen-fsi.tencentcloudapi.com,tencent-speech
+HOST,vrs.ap-singapore.tencentcloudapi.com,tencent-speech
+HOST,vrs.ap-tokyo.tencentcloudapi.com,tencent-speech
+HOST,vrs.eu-frankfurt.tencentcloudapi.com,tencent-speech
+HOST,vrs.na-ashburn.tencentcloudapi.com,tencent-speech
+HOST,vrs.na-siliconvalley.tencentcloudapi.com,tencent-speech
+HOST,vrs.sa-saopaulo.tencentcloudapi.com,tencent-speech
+HOST,vrs.tencentcloudapi.com,tencent-speech

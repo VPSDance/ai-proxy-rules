@@ -1,0 +1,13 @@
+# AI Proxy Rules - Azure Speech
+# Azure Speech Studio, text-to-speech and custom voice services.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Studio
+DOMAIN,speech.azure.us
+DOMAIN,speech.microsoft.com
+
+# Speech Synthesis
+DOMAIN-SUFFIX,customvoice.api.speech.microsoft.com
+DOMAIN-SUFFIX,tts.speech.azure.us
+DOMAIN-SUFFIX,tts.speech.microsoft.com
+DOMAIN-SUFFIX,voice.speech.microsoft.com

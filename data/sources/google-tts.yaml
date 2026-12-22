@@ -1,0 +1,21 @@
+provider: google-tts
+name: Google Cloud Text-to-Speech
+description: Google Cloud speech synthesis with Gemini TTS, Chirp and Neural2.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      # Regional prefixes use a hyphen, not a subdomain. See docs/research/voice.md.
+      domain:
+        - texttospeech.googleapis.com
+        - texttospeech.mtls.googleapis.com
+        - content-texttospeech.googleapis.com
+        - content-texttospeech.mtls.googleapis.com
+        - us-texttospeech.googleapis.com
+        - eu-texttospeech.googleapis.com
+        - us-central1-texttospeech.googleapis.com
+        - northamerica-northeast1-texttospeech.googleapis.com
+        - europe-west2-texttospeech.googleapis.com
+        - asia-northeast1-texttospeech.googleapis.com
+        - asia-southeast1-texttospeech.googleapis.com

@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "asia-northeast1-texttospeech.googleapis.com",
+        "asia-southeast1-texttospeech.googleapis.com",
+        "content-texttospeech.googleapis.com",
+        "content-texttospeech.mtls.googleapis.com",
+        "eu-texttospeech.googleapis.com",
+        "europe-west2-texttospeech.googleapis.com",
+        "northamerica-northeast1-texttospeech.googleapis.com",
+        "texttospeech.googleapis.com",
+        "texttospeech.mtls.googleapis.com",
+        "us-central1-texttospeech.googleapis.com",
+        "us-texttospeech.googleapis.com"
+      ]
+    }
+  ]
+}

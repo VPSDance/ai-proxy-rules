@@ -1,0 +1,9 @@
+# AI Proxy Rules - Azure Speech (China)
+# Azure Speech Studio and text-to-speech in Azure China.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Studio
+DOMAIN,speech.azure.cn
+
+# Speech Synthesis
+DOMAIN-SUFFIX,tts.speech.azure.cn

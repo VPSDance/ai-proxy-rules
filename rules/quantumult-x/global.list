@@ -90,6 +90,16 @@ HOST-SUFFIX,artificialanalysis.ai,global
 # Augment Code / Core
 HOST-SUFFIX,augmentcode.com,global
 
+# Azure Speech / Studio
+HOST,speech.azure.us,global
+HOST,speech.microsoft.com,global
+
+# Azure Speech / Speech Synthesis
+HOST-SUFFIX,customvoice.api.speech.microsoft.com,global
+HOST-SUFFIX,tts.speech.azure.us,global
+HOST-SUFFIX,tts.speech.microsoft.com,global
+HOST-SUFFIX,voice.speech.microsoft.com,global
+
 # Black Forest Labs / Core
 HOST-SUFFIX,bfl.ai,global
 
@@ -362,6 +372,19 @@ HOST-SUFFIX,stitch.withgoogle.com,global
 
 # Google Flow / Core
 HOST,labs.google,global
+
+# Google Cloud Text-to-Speech / Core
+HOST,asia-northeast1-texttospeech.googleapis.com,global
+HOST,asia-southeast1-texttospeech.googleapis.com,global
+HOST,content-texttospeech.googleapis.com,global
+HOST,content-texttospeech.mtls.googleapis.com,global
+HOST,eu-texttospeech.googleapis.com,global
+HOST,europe-west2-texttospeech.googleapis.com,global
+HOST,northamerica-northeast1-texttospeech.googleapis.com,global
+HOST,texttospeech.googleapis.com,global
+HOST,texttospeech.mtls.googleapis.com,global
+HOST,us-central1-texttospeech.googleapis.com,global
+HOST,us-texttospeech.googleapis.com,global
 
 # Grammarly / Core
 HOST-SUFFIX,grammarly.com,global

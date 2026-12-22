@@ -6,6 +6,34 @@
 HOST-SUFFIX,firefly.adobe.com,media
 HOST-SUFFIX,firefly.adobe.io,media
 
+# Alibaba Cloud Intelligent Speech Interaction / Speech Synthesis
+HOST,nls-gateway-cn-beijing.aliyuncs.com,media
+HOST,nls-gateway-cn-shanghai.aliyuncs.com,media
+HOST,nls-gateway-cn-shenzhen.aliyuncs.com,media
+
+# Alibaba Cloud Intelligent Speech Interaction / Authentication
+HOST,nls-meta.cn-shanghai.aliyuncs.com,media
+
+# Azure Speech / Studio
+HOST,speech.azure.us,media
+HOST,speech.microsoft.com,media
+
+# Azure Speech / Speech Synthesis
+HOST-SUFFIX,customvoice.api.speech.microsoft.com,media
+HOST-SUFFIX,tts.speech.azure.us,media
+HOST-SUFFIX,tts.speech.microsoft.com,media
+HOST-SUFFIX,voice.speech.microsoft.com,media
+
+# Azure Speech (China) / Studio
+HOST,speech.azure.cn,media
+
+# Azure Speech (China) / Speech Synthesis
+HOST-SUFFIX,tts.speech.azure.cn,media
+
+# Baidu Speech / Speech Synthesis
+HOST,aip.baidubce.com,media
+HOST,tsn.baidu.com,media
+
 # Black Forest Labs / Core
 HOST-SUFFIX,bfl.ai,media
 
@@ -84,6 +112,19 @@ HOST,labs.google,media
 HOST-SUFFIX,aisandbox-pa.googleapis.com,media
 HOST-SUFFIX,flow.google,media
 HOST-SUFFIX,flow.google.com,media
+
+# Google Cloud Text-to-Speech / Core
+HOST,asia-northeast1-texttospeech.googleapis.com,media
+HOST,asia-southeast1-texttospeech.googleapis.com,media
+HOST,content-texttospeech.googleapis.com,media
+HOST,content-texttospeech.mtls.googleapis.com,media
+HOST,eu-texttospeech.googleapis.com,media
+HOST,europe-west2-texttospeech.googleapis.com,media
+HOST,northamerica-northeast1-texttospeech.googleapis.com,media
+HOST,texttospeech.googleapis.com,media
+HOST,texttospeech.mtls.googleapis.com,media
+HOST,us-central1-texttospeech.googleapis.com,media
+HOST,us-texttospeech.googleapis.com,media
 
 # Hailuo AI / Core
 HOST-SUFFIX,hailuoai.video,media
@@ -295,6 +336,50 @@ HOST,tokenhub.tencentmaas.com,media
 HOST-SUFFIX,hunyuan.tencent.com,media
 HOST-SUFFIX,yuanbao.tencent.com,media
 HOST-SUFFIX,yuanqi.tencent.com,media
+
+# Tencent Cloud Speech / Speech Synthesis
+HOST,tts.ap-bangkok.tencentcloudapi.com,media
+HOST,tts.ap-beijing.tencentcloudapi.com,media
+HOST,tts.ap-chengdu.tencentcloudapi.com,media
+HOST,tts.ap-chongqing.tencentcloudapi.com,media
+HOST,tts.ap-guangzhou.tencentcloudapi.com,media
+HOST,tts.ap-hongkong.tencentcloudapi.com,media
+HOST,tts.ap-jakarta.tencentcloudapi.com,media
+HOST,tts.ap-nanjing.tencentcloudapi.com,media
+HOST,tts.ap-seoul.tencentcloudapi.com,media
+HOST,tts.ap-shanghai-fsi.tencentcloudapi.com,media
+HOST,tts.ap-shanghai.tencentcloudapi.com,media
+HOST,tts.ap-shenzhen-fsi.tencentcloudapi.com,media
+HOST,tts.ap-singapore.tencentcloudapi.com,media
+HOST,tts.ap-tokyo.tencentcloudapi.com,media
+HOST,tts.cloud.tencent.com,media
+HOST,tts.eu-frankfurt.tencentcloudapi.com,media
+HOST,tts.intl.tencentcloudapi.com,media
+HOST,tts.na-ashburn.tencentcloudapi.com,media
+HOST,tts.na-siliconvalley.tencentcloudapi.com,media
+HOST,tts.sa-saopaulo.tencentcloudapi.com,media
+HOST,tts.tencentcloudapi.com,media
+
+# Tencent Cloud Speech / Voice Cloning
+HOST,vrs.ap-bangkok.tencentcloudapi.com,media
+HOST,vrs.ap-beijing.tencentcloudapi.com,media
+HOST,vrs.ap-chengdu.tencentcloudapi.com,media
+HOST,vrs.ap-chongqing.tencentcloudapi.com,media
+HOST,vrs.ap-guangzhou.tencentcloudapi.com,media
+HOST,vrs.ap-hongkong.tencentcloudapi.com,media
+HOST,vrs.ap-jakarta.tencentcloudapi.com,media
+HOST,vrs.ap-nanjing.tencentcloudapi.com,media
+HOST,vrs.ap-seoul.tencentcloudapi.com,media
+HOST,vrs.ap-shanghai-fsi.tencentcloudapi.com,media
+HOST,vrs.ap-shanghai.tencentcloudapi.com,media
+HOST,vrs.ap-shenzhen-fsi.tencentcloudapi.com,media
+HOST,vrs.ap-singapore.tencentcloudapi.com,media
+HOST,vrs.ap-tokyo.tencentcloudapi.com,media
+HOST,vrs.eu-frankfurt.tencentcloudapi.com,media
+HOST,vrs.na-ashburn.tencentcloudapi.com,media
+HOST,vrs.na-siliconvalley.tencentcloudapi.com,media
+HOST,vrs.sa-saopaulo.tencentcloudapi.com,media
+HOST,vrs.tencentcloudapi.com,media
 
 # TopView / Core
 HOST,aigc.s3.amazonaws.com,media
