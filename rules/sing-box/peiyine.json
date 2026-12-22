@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "biz.peiyinapp.com",
+        "iflytts.oss-cn-qingdao.aliyuncs.com",
+        "txcdn.peiyinapp.com",
+        "web-9gikcbug35bad3a8-1304825656.tcloudbaseapp.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "peiyine.com"
+      ]
+    }
+  ]
+}

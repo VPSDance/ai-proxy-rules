@@ -1,0 +1,18 @@
+provider: peiyinshenqi
+name: Peiyin Shenqi
+description: Peiyin Shenqi Pro text-to-speech and video voiceovers.
+scope: cn
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - peiyinshenqi.club
+        - peiyinshenqi.com
+  - name: Resources
+    rules:
+      domain:
+        - peiyinshenqi-1254161078.file.myqcloud.com

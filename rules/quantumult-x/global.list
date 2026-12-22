@@ -121,6 +121,9 @@ HOST,ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com,global
 HOST,ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com,global
 HOST,ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com,global
 
+# Cartesia / Core
+HOST-SUFFIX,cartesia.ai,global
+
 # Cerebras / Core
 HOST-SUFFIX,cerebras.ai,global
 
@@ -211,6 +214,9 @@ HOST-SUFFIX,cursor.sh,global
 HOST-SUFFIX,cursorapi.com,global
 HOST-SUFFIX,cursorvm.com,global
 
+# Deepgram / Core
+HOST-SUFFIX,deepgram.com,global
+
 # DeepInfra / Core
 HOST-SUFFIX,deepinfra.com,global
 
@@ -249,6 +255,9 @@ HOST,p19-dreamina-sign-sg.ibyteimg.com,global
 HOST,sf16-web-login-neutral.capcutstatic.com,global
 HOST,sf16-web-tos-buz.capcutstatic.com,global
 HOST,v16-cc.capcut.com,global
+
+# Dubverse / Core
+HOST-SUFFIX,dubverse.ai,global
 
 # DuckDuckGo AI / Core
 HOST-SUFFIX,duck.ai,global
@@ -474,6 +483,9 @@ HOST-SUFFIX,mistral.ai,global
 # Murf AI / Core
 HOST-SUFFIX,murf.ai,global
 
+# Noiz AI / Core
+HOST-SUFFIX,noiz.ai,global
+
 # Novita AI / Core
 HOST-SUFFIX,novita.ai,global
 
@@ -626,6 +638,13 @@ HOST-SUFFIX,ampworkers.com,global
 HOST-SUFFIX,cody.dev,global
 HOST-SUFFIX,sourcegraph.com,global
 
+# Speechify / Core
+HOST-SUFFIX,speechify.ai,global
+HOST-SUFFIX,speechify.com,global
+
+# Speechify / Reader
+HOST,us-central1-speechifymobile.cloudfunctions.net,global
+
 # Stability AI / Core
 HOST-SUFFIX,stability.ai,global
 
@@ -651,6 +670,9 @@ HOST-SUFFIX,together.xyz,global
 HOST,aigc.s3.amazonaws.com,global
 HOST-SUFFIX,topview.ai,global
 HOST-SUFFIX,topviewai.app,global
+
+# Typecast / Core
+HOST-SUFFIX,typecast.ai,global
 
 # Udio / Core
 HOST-SUFFIX,udio.com,global

@@ -1,0 +1,6 @@
+# AI Proxy Rules - Cartesia
+# Cartesia real-time speech synthesis, voice cloning and voice agents.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+DOMAIN-SUFFIX,cartesia.ai

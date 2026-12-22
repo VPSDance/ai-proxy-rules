@@ -1,0 +1,18 @@
+provider: peiyinshenqi
+name: Peiyin Shenqi
+description: Peiyin Shenqi Pro text-to-speech and video voiceovers.
+scope: cn
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      # The web app uses api3.peiyinshenqi.club for speech synthesis.
+      domainSuffix:
+        - peiyinshenqi.com
+        - peiyinshenqi.club
+  - name: Resources
+    include:
+      domain:
+        # www.peiyinshenqi.com loads its studio assets from this dedicated bucket.
+        - peiyinshenqi-1254161078.file.myqcloud.com

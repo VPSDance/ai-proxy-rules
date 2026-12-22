@@ -67,6 +67,22 @@ HOST-SUFFIX,moyin.com,cn-media
 # Moyin / Resources
 HOST,tc-nj-backend-ms-pub-cdn.mobvoi.com,cn-media
 
+# Peiyine / Core
+HOST-SUFFIX,peiyine.com,cn-media
+
+# Peiyine / Studio
+HOST,biz.peiyinapp.com,cn-media
+HOST,iflytts.oss-cn-qingdao.aliyuncs.com,cn-media
+HOST,txcdn.peiyinapp.com,cn-media
+HOST,web-9gikcbug35bad3a8-1304825656.tcloudbaseapp.com,cn-media
+
+# Peiyin Shenqi / Core
+HOST-SUFFIX,peiyinshenqi.club,cn-media
+HOST-SUFFIX,peiyinshenqi.com,cn-media
+
+# Peiyin Shenqi / Resources
+HOST,peiyinshenqi-1254161078.file.myqcloud.com,cn-media
+
 # Seko / Core
 HOST,seko-resource.sensetime.com,cn-media
 HOST-SUFFIX,seko.sensetime.com,cn-media

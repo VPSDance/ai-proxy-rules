@@ -1,0 +1,10 @@
+provider: noiz
+name: Noiz AI
+description: Noiz AI speech synthesis, voice cloning and voice design.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - noiz.ai

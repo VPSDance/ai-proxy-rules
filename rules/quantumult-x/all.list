@@ -201,6 +201,9 @@ HOST,ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com,all
 HOST,ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com,all
 HOST,ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com,all
 
+# Cartesia / Core
+HOST-SUFFIX,cartesia.ai,all
+
 # Cerebras / Core
 HOST-SUFFIX,cerebras.ai,all
 
@@ -300,6 +303,9 @@ HOST-SUFFIX,cursor.sh,all
 HOST-SUFFIX,cursorapi.com,all
 HOST-SUFFIX,cursorvm.com,all
 
+# Deepgram / Core
+HOST-SUFFIX,deepgram.com,all
+
 # DeepInfra / Core
 HOST-SUFFIX,deepinfra.com,all
 
@@ -342,6 +348,9 @@ HOST,p19-dreamina-sign-sg.ibyteimg.com,all
 HOST,sf16-web-login-neutral.capcutstatic.com,all
 HOST,sf16-web-tos-buz.capcutstatic.com,all
 HOST,v16-cc.capcut.com,all
+
+# Dubverse / Core
+HOST-SUFFIX,dubverse.ai,all
 
 # DuckDuckGo AI / Core
 HOST-SUFFIX,duck.ai,all
@@ -674,6 +683,9 @@ HOST,tc-nj-backend-ms-pub-cdn.mobvoi.com,all
 # Murf AI / Core
 HOST-SUFFIX,murf.ai,all
 
+# Noiz AI / Core
+HOST-SUFFIX,noiz.ai,all
+
 # Novita AI / Core
 HOST-SUFFIX,novita.ai,all
 
@@ -764,6 +776,22 @@ HOST-SUFFIX,openspec.dev,all
 # Otter.ai / Core
 HOST-SUFFIX,otter.ai,all
 
+# Peiyine / Core
+HOST-SUFFIX,peiyine.com,all
+
+# Peiyine / Studio
+HOST,biz.peiyinapp.com,all
+HOST,iflytts.oss-cn-qingdao.aliyuncs.com,all
+HOST,txcdn.peiyinapp.com,all
+HOST,web-9gikcbug35bad3a8-1304825656.tcloudbaseapp.com,all
+
+# Peiyin Shenqi / Core
+HOST-SUFFIX,peiyinshenqi.club,all
+HOST-SUFFIX,peiyinshenqi.com,all
+
+# Peiyin Shenqi / Resources
+HOST,peiyinshenqi-1254161078.file.myqcloud.com,all
+
 # Perplexity / Core
 HOST,ppl-ai-file-upload.s3.amazonaws.com,all
 HOST,pplx-res.cloudinary.com,all
@@ -845,6 +873,13 @@ HOST-SUFFIX,ampworkers.com,all
 HOST-SUFFIX,cody.dev,all
 HOST-SUFFIX,sourcegraph.com,all
 
+# Speechify / Core
+HOST-SUFFIX,speechify.ai,all
+HOST-SUFFIX,speechify.com,all
+
+# Speechify / Reader
+HOST,us-central1-speechifymobile.cloudfunctions.net,all
+
 # Stability AI / Core
 HOST-SUFFIX,stability.ai,all
 
@@ -890,6 +925,9 @@ HOST-SUFFIX,together.xyz,all
 HOST,aigc.s3.amazonaws.com,all
 HOST-SUFFIX,topview.ai,all
 HOST-SUFFIX,topviewai.app,all
+
+# Typecast / Core
+HOST-SUFFIX,typecast.ai,all
 
 # Udio / Core
 HOST-SUFFIX,udio.com,all

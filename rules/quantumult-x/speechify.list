@@ -1,0 +1,10 @@
+# AI Proxy Rules - Speechify
+# Speechify voice API and text-to-speech reader.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST-SUFFIX,speechify.ai,speechify
+HOST-SUFFIX,speechify.com,speechify
+
+# Reader
+HOST,us-central1-speechifymobile.cloudfunctions.net,speechify

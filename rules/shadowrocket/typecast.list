@@ -1,0 +1,6 @@
+# AI Proxy Rules - Typecast
+# Typecast expressive text-to-speech studio and API.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+DOMAIN-SUFFIX,typecast.ai

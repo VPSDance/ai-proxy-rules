@@ -17,6 +17,9 @@ DOMAIN,ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com
 DOMAIN,ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com
 DOMAIN,ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com
 
+# Cartesia / Core
+DOMAIN-SUFFIX,cartesia.ai
+
 # Civitai / Core
 DOMAIN-SUFFIX,civitai.com
 
@@ -26,6 +29,9 @@ DOMAIN-SUFFIX,clipdrop.co
 # ComfyUI / Core
 DOMAIN-SUFFIX,comfy.org
 DOMAIN-SUFFIX,comfyregistry.org
+
+# Deepgram / Core
+DOMAIN-SUFFIX,deepgram.com
 
 # Descript / Core
 DOMAIN-SUFFIX,descript.com
@@ -48,6 +54,9 @@ DOMAIN,p19-dreamina-sign-sg.ibyteimg.com
 DOMAIN,sf16-web-login-neutral.capcutstatic.com
 DOMAIN,sf16-web-tos-buz.capcutstatic.com
 DOMAIN,v16-cc.capcut.com
+
+# Dubverse / Core
+DOMAIN-SUFFIX,dubverse.ai
 
 # DupDub / Core
 DOMAIN-SUFFIX,dupdub.com
@@ -125,6 +134,9 @@ DOMAIN-SUFFIX,midjourney.com
 # Murf AI / Core
 DOMAIN-SUFFIX,murf.ai
 
+# Noiz AI / Core
+DOMAIN-SUFFIX,noiz.ai
+
 # OiiOii / Core
 DOMAIN,static-oiioii-sg.hogiai.cn
 DOMAIN-SUFFIX,oiioii.ai
@@ -166,6 +178,13 @@ DOMAIN-SUFFIX,seaart.me
 # SkyReels / Core
 DOMAIN-SUFFIX,skyreels.ai
 
+# Speechify / Core
+DOMAIN-SUFFIX,speechify.ai
+DOMAIN-SUFFIX,speechify.com
+
+# Speechify / Reader
+DOMAIN,us-central1-speechifymobile.cloudfunctions.net
+
 # Stability AI / Core
 DOMAIN-SUFFIX,stability.ai
 
@@ -184,6 +203,9 @@ DOMAIN-SUFFIX,tapnow.plus
 DOMAIN,aigc.s3.amazonaws.com
 DOMAIN-SUFFIX,topview.ai
 DOMAIN-SUFFIX,topviewai.app
+
+# Typecast / Core
+DOMAIN-SUFFIX,typecast.ai
 
 # Udio / Core
 DOMAIN-SUFFIX,udio.com

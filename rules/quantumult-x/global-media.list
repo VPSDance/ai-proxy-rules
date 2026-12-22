@@ -17,6 +17,9 @@ HOST,ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com,global-media
 HOST,ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com,global-media
 HOST,ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com,global-media
 
+# Cartesia / Core
+HOST-SUFFIX,cartesia.ai,global-media
+
 # Civitai / Core
 HOST-SUFFIX,civitai.com,global-media
 
@@ -26,6 +29,9 @@ HOST-SUFFIX,clipdrop.co,global-media
 # ComfyUI / Core
 HOST-SUFFIX,comfy.org,global-media
 HOST-SUFFIX,comfyregistry.org,global-media
+
+# Deepgram / Core
+HOST-SUFFIX,deepgram.com,global-media
 
 # Descript / Core
 HOST-SUFFIX,descript.com,global-media
@@ -48,6 +54,9 @@ HOST,p19-dreamina-sign-sg.ibyteimg.com,global-media
 HOST,sf16-web-login-neutral.capcutstatic.com,global-media
 HOST,sf16-web-tos-buz.capcutstatic.com,global-media
 HOST,v16-cc.capcut.com,global-media
+
+# Dubverse / Core
+HOST-SUFFIX,dubverse.ai,global-media
 
 # DupDub / Core
 HOST-SUFFIX,dupdub.com,global-media
@@ -125,6 +134,9 @@ HOST-SUFFIX,midjourney.com,global-media
 # Murf AI / Core
 HOST-SUFFIX,murf.ai,global-media
 
+# Noiz AI / Core
+HOST-SUFFIX,noiz.ai,global-media
+
 # OiiOii / Core
 HOST,static-oiioii-sg.hogiai.cn,global-media
 HOST-SUFFIX,oiioii.ai,global-media
@@ -166,6 +178,13 @@ HOST-SUFFIX,seaart.me,global-media
 # SkyReels / Core
 HOST-SUFFIX,skyreels.ai,global-media
 
+# Speechify / Core
+HOST-SUFFIX,speechify.ai,global-media
+HOST-SUFFIX,speechify.com,global-media
+
+# Speechify / Reader
+HOST,us-central1-speechifymobile.cloudfunctions.net,global-media
+
 # Stability AI / Core
 HOST-SUFFIX,stability.ai,global-media
 
@@ -184,6 +203,9 @@ HOST-SUFFIX,tapnow.plus,global-media
 HOST,aigc.s3.amazonaws.com,global-media
 HOST-SUFFIX,topview.ai,global-media
 HOST-SUFFIX,topviewai.app,global-media
+
+# Typecast / Core
+HOST-SUFFIX,typecast.ai,global-media
 
 # Udio / Core
 HOST-SUFFIX,udio.com,global-media

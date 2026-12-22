@@ -1,0 +1,12 @@
+provider: deepgram
+name: Deepgram
+description: Deepgram speech synthesis, transcription and voice agents.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - deepgram.com

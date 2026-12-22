@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "us-central1-speechifymobile.cloudfunctions.net"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "speechify.ai",
+        "speechify.com"
+      ]
+    }
+  ]
+}

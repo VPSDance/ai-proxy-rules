@@ -1,0 +1,12 @@
+provider: dubverse
+name: Dubverse
+description: Dubverse video dubbing and text-to-speech services.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - dubverse.ai

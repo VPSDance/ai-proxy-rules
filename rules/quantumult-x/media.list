@@ -17,6 +17,9 @@ HOST,ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com,media
 HOST,ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com,media
 HOST,ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com,media
 
+# Cartesia / Core
+HOST-SUFFIX,cartesia.ai,media
+
 # Civitai / Core
 HOST-SUFFIX,civitai.com,media
 
@@ -26,6 +29,9 @@ HOST-SUFFIX,clipdrop.co,media
 # ComfyUI / Core
 HOST-SUFFIX,comfy.org,media
 HOST-SUFFIX,comfyregistry.org,media
+
+# Deepgram / Core
+HOST-SUFFIX,deepgram.com,media
 
 # Descript / Core
 HOST-SUFFIX,descript.com,media
@@ -48,6 +54,9 @@ HOST,p19-dreamina-sign-sg.ibyteimg.com,media
 HOST,sf16-web-login-neutral.capcutstatic.com,media
 HOST,sf16-web-tos-buz.capcutstatic.com,media
 HOST,v16-cc.capcut.com,media
+
+# Dubverse / Core
+HOST-SUFFIX,dubverse.ai,media
 
 # DupDub / Core
 HOST-SUFFIX,dupdub.com,media
@@ -190,6 +199,9 @@ HOST,tc-nj-backend-ms-pub-cdn.mobvoi.com,media
 # Murf AI / Core
 HOST-SUFFIX,murf.ai,media
 
+# Noiz AI / Core
+HOST-SUFFIX,noiz.ai,media
+
 # OiiOii / Core
 HOST,static-oiioii-sg.hogiai.cn,media
 HOST-SUFFIX,oiioii.ai,media
@@ -198,6 +210,22 @@ HOST-SUFFIX,oiioii.tv,media
 
 # OpenArt / Core
 HOST-SUFFIX,openart.ai,media
+
+# Peiyine / Core
+HOST-SUFFIX,peiyine.com,media
+
+# Peiyine / Studio
+HOST,biz.peiyinapp.com,media
+HOST,iflytts.oss-cn-qingdao.aliyuncs.com,media
+HOST,txcdn.peiyinapp.com,media
+HOST,web-9gikcbug35bad3a8-1304825656.tcloudbaseapp.com,media
+
+# Peiyin Shenqi / Core
+HOST-SUFFIX,peiyinshenqi.club,media
+HOST-SUFFIX,peiyinshenqi.com,media
+
+# Peiyin Shenqi / Resources
+HOST,peiyinshenqi-1254161078.file.myqcloud.com,media
 
 # Pika / Core
 HOST-SUFFIX,pika.art,media
@@ -235,6 +263,13 @@ HOST-SUFFIX,seko.sensetime.com,media
 # SkyReels / Core
 HOST-SUFFIX,skyreels.ai,media
 
+# Speechify / Core
+HOST-SUFFIX,speechify.ai,media
+HOST-SUFFIX,speechify.com,media
+
+# Speechify / Reader
+HOST,us-central1-speechifymobile.cloudfunctions.net,media
+
 # Stability AI / Core
 HOST-SUFFIX,stability.ai,media
 
@@ -265,6 +300,9 @@ HOST-SUFFIX,yuanqi.tencent.com,media
 HOST,aigc.s3.amazonaws.com,media
 HOST-SUFFIX,topview.ai,media
 HOST-SUFFIX,topviewai.app,media
+
+# Typecast / Core
+HOST-SUFFIX,typecast.ai,media
 
 # Udio / Core
 HOST-SUFFIX,udio.com,media

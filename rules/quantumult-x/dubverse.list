@@ -1,0 +1,6 @@
+# AI Proxy Rules - Dubverse
+# Dubverse video dubbing and text-to-speech services.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST-SUFFIX,dubverse.ai,dubverse

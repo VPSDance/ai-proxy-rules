@@ -1,0 +1,21 @@
+provider: peiyine
+name: Peiyine
+description: Peiyine voiceover studio and text-to-speech services.
+scope: cn
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - peiyine.com
+  - name: Studio
+    include:
+      domain:
+        # www.peiyine.com uses these specific Peiyin business and asset hosts.
+        - biz.peiyinapp.com
+        - txcdn.peiyinapp.com
+        # Studio assets and the Android download linked by home.peiyine.com.
+        - iflytts.oss-cn-qingdao.aliyuncs.com
+        # Cloud SDK loaded by www.peiyine.com.
+        - web-9gikcbug35bad3a8-1304825656.tcloudbaseapp.com

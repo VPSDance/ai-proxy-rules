@@ -1,0 +1,10 @@
+# AI Proxy Rules - Peiyin Shenqi
+# Peiyin Shenqi Pro text-to-speech and video voiceovers.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+DOMAIN-SUFFIX,peiyinshenqi.club
+DOMAIN-SUFFIX,peiyinshenqi.com
+
+# Resources
+DOMAIN,peiyinshenqi-1254161078.file.myqcloud.com

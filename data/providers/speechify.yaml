@@ -1,0 +1,17 @@
+provider: speechify
+name: Speechify
+description: Speechify voice API and text-to-speech reader.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - speechify.ai
+        - speechify.com
+  - name: Reader
+    rules:
+      domain:
+        - us-central1-speechifymobile.cloudfunctions.net

@@ -202,6 +202,22 @@ HOST-SUFFIX,moyin.com,cn
 # Moyin / Resources
 HOST,tc-nj-backend-ms-pub-cdn.mobvoi.com,cn
 
+# Peiyine / Core
+HOST-SUFFIX,peiyine.com,cn
+
+# Peiyine / Studio
+HOST,biz.peiyinapp.com,cn
+HOST,iflytts.oss-cn-qingdao.aliyuncs.com,cn
+HOST,txcdn.peiyinapp.com,cn
+HOST,web-9gikcbug35bad3a8-1304825656.tcloudbaseapp.com,cn
+
+# Peiyin Shenqi / Core
+HOST-SUFFIX,peiyinshenqi.club,cn
+HOST-SUFFIX,peiyinshenqi.com,cn
+
+# Peiyin Shenqi / Resources
+HOST,peiyinshenqi-1254161078.file.myqcloud.com,cn
+
 # PPIO / Core
 HOST-SUFFIX,ppio.cn,cn
 HOST-SUFFIX,ppio.com,cn

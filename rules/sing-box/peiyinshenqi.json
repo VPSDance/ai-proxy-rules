@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "peiyinshenqi-1254161078.file.myqcloud.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "peiyinshenqi.club",
+        "peiyinshenqi.com"
+      ]
+    }
+  ]
+}

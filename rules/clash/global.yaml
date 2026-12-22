@@ -130,6 +130,9 @@ payload:
   - DOMAIN,ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com
   - DOMAIN,ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com
 
+  # Cartesia / Core
+  - DOMAIN-SUFFIX,cartesia.ai
+
   # Cerebras / Core
   - DOMAIN-SUFFIX,cerebras.ai
 
@@ -223,6 +226,9 @@ payload:
   - PROCESS-NAME,Cursor.exe
   - PROCESS-NAME,cursor
 
+  # Deepgram / Core
+  - DOMAIN-SUFFIX,deepgram.com
+
   # DeepInfra / Core
   - DOMAIN-SUFFIX,deepinfra.com
 
@@ -261,6 +267,9 @@ payload:
   - DOMAIN,sf16-web-login-neutral.capcutstatic.com
   - DOMAIN,sf16-web-tos-buz.capcutstatic.com
   - DOMAIN,v16-cc.capcut.com
+
+  # Dubverse / Core
+  - DOMAIN-SUFFIX,dubverse.ai
 
   # DuckDuckGo AI / Core
   - DOMAIN-SUFFIX,duck.ai
@@ -489,6 +498,9 @@ payload:
   # Murf AI / Core
   - DOMAIN-SUFFIX,murf.ai
 
+  # Noiz AI / Core
+  - DOMAIN-SUFFIX,noiz.ai
+
   # Novita AI / Core
   - DOMAIN-SUFFIX,novita.ai
 
@@ -648,6 +660,13 @@ payload:
   - DOMAIN-SUFFIX,cody.dev
   - DOMAIN-SUFFIX,sourcegraph.com
 
+  # Speechify / Core
+  - DOMAIN-SUFFIX,speechify.ai
+  - DOMAIN-SUFFIX,speechify.com
+
+  # Speechify / Reader
+  - DOMAIN,us-central1-speechifymobile.cloudfunctions.net
+
   # Stability AI / Core
   - DOMAIN-SUFFIX,stability.ai
 
@@ -673,6 +692,9 @@ payload:
   - DOMAIN,aigc.s3.amazonaws.com
   - DOMAIN-SUFFIX,topview.ai
   - DOMAIN-SUFFIX,topviewai.app
+
+  # Typecast / Core
+  - DOMAIN-SUFFIX,typecast.ai
 
   # Udio / Core
   - DOMAIN-SUFFIX,udio.com

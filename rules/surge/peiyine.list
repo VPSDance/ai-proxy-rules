@@ -1,0 +1,12 @@
+# AI Proxy Rules - Peiyine
+# Peiyine voiceover studio and text-to-speech services.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+DOMAIN-SUFFIX,peiyine.com
+
+# Studio
+DOMAIN,biz.peiyinapp.com
+DOMAIN,iflytts.oss-cn-qingdao.aliyuncs.com
+DOMAIN,txcdn.peiyinapp.com
+DOMAIN,web-9gikcbug35bad3a8-1304825656.tcloudbaseapp.com

@@ -1,0 +1,17 @@
+provider: speechify
+name: Speechify
+description: Speechify voice API and text-to-speech reader.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      # Developer API (.ai) and reader (.com), including audio and voice endpoints.
+      domainSuffix:
+        - speechify.ai
+        - speechify.com
+  - name: Reader
+    include:
+      domain:
+        # The reader at app.speechify.com uses this production Cloud Functions host.
+        - us-central1-speechifymobile.cloudfunctions.net

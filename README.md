@@ -184,6 +184,12 @@ rules:
 - Murf AI (`murf`) - `media`
 - DupDub (`dupdub`) - `media`
 - Rask AI (`rask`) - `media`
+- Cartesia (`cartesia`) - `media`
+- Deepgram (`deepgram`) - `media`
+- Speechify (`speechify`) - `media`
+- Dubverse (`dubverse`) - `media`
+- Noiz AI (`noiz`) - `media`
+- Typecast (`typecast`) - `media`
 - Otter.ai (`otter-ai`)
 - Grammarly (`grammarly`)
 - Jasper (`jasper`)
@@ -215,6 +221,8 @@ rules:
 - LiblibAI / LibTV (`liblib`): 哩布哩布 AI / LibTV - `media`
 - Moyin (`moyin`): 魔音工坊 - `media`
 - iFLYTEK Voice (`iflytek-voice`): 讯飞智作 / 讯飞语音 - `media`
+- Peiyine (`peiyine`): 配音鹅 - `media`
+- Peiyin Shenqi (`peiyinshenqi`): 配音神器 - `media`
 - RWKV (`rwkv`): RWKV 大模型 - `model`
 - Baidu Miaoda (`miaoda`): 百度秒哒 - `coding`
 - CodeBuddy / WorkBuddy (`codebuddy`): 腾讯代码助手 / WorkBuddy - `coding`

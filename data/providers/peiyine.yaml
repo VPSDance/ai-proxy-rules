@@ -1,0 +1,20 @@
+provider: peiyine
+name: Peiyine
+description: Peiyine voiceover studio and text-to-speech services.
+scope: cn
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - peiyine.com
+  - name: Studio
+    rules:
+      domain:
+        - biz.peiyinapp.com
+        - iflytts.oss-cn-qingdao.aliyuncs.com
+        - txcdn.peiyinapp.com
+        - web-9gikcbug35bad3a8-1304825656.tcloudbaseapp.com

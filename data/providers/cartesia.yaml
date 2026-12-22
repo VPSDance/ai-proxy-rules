@@ -1,0 +1,12 @@
+provider: cartesia
+name: Cartesia
+description: Cartesia real-time speech synthesis, voice cloning and voice agents.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - cartesia.ai

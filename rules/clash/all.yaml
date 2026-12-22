@@ -210,6 +210,9 @@ payload:
   - DOMAIN,ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com
   - DOMAIN,ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com
 
+  # Cartesia / Core
+  - DOMAIN-SUFFIX,cartesia.ai
+
   # Cerebras / Core
   - DOMAIN-SUFFIX,cerebras.ai
 
@@ -312,6 +315,9 @@ payload:
   - PROCESS-NAME,Cursor.exe
   - PROCESS-NAME,cursor
 
+  # Deepgram / Core
+  - DOMAIN-SUFFIX,deepgram.com
+
   # DeepInfra / Core
   - DOMAIN-SUFFIX,deepinfra.com
 
@@ -354,6 +360,9 @@ payload:
   - DOMAIN,sf16-web-login-neutral.capcutstatic.com
   - DOMAIN,sf16-web-tos-buz.capcutstatic.com
   - DOMAIN,v16-cc.capcut.com
+
+  # Dubverse / Core
+  - DOMAIN-SUFFIX,dubverse.ai
 
   # DuckDuckGo AI / Core
   - DOMAIN-SUFFIX,duck.ai
@@ -689,6 +698,9 @@ payload:
   # Murf AI / Core
   - DOMAIN-SUFFIX,murf.ai
 
+  # Noiz AI / Core
+  - DOMAIN-SUFFIX,noiz.ai
+
   # Novita AI / Core
   - DOMAIN-SUFFIX,novita.ai
 
@@ -786,6 +798,22 @@ payload:
   # Otter.ai / Core
   - DOMAIN-SUFFIX,otter.ai
 
+  # Peiyine / Core
+  - DOMAIN-SUFFIX,peiyine.com
+
+  # Peiyine / Studio
+  - DOMAIN,biz.peiyinapp.com
+  - DOMAIN,iflytts.oss-cn-qingdao.aliyuncs.com
+  - DOMAIN,txcdn.peiyinapp.com
+  - DOMAIN,web-9gikcbug35bad3a8-1304825656.tcloudbaseapp.com
+
+  # Peiyin Shenqi / Core
+  - DOMAIN-SUFFIX,peiyinshenqi.club
+  - DOMAIN-SUFFIX,peiyinshenqi.com
+
+  # Peiyin Shenqi / Resources
+  - DOMAIN,peiyinshenqi-1254161078.file.myqcloud.com
+
   # Perplexity / Core
   - DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
   - DOMAIN,pplx-res.cloudinary.com
@@ -867,6 +895,13 @@ payload:
   - DOMAIN-SUFFIX,cody.dev
   - DOMAIN-SUFFIX,sourcegraph.com
 
+  # Speechify / Core
+  - DOMAIN-SUFFIX,speechify.ai
+  - DOMAIN-SUFFIX,speechify.com
+
+  # Speechify / Reader
+  - DOMAIN,us-central1-speechifymobile.cloudfunctions.net
+
   # Stability AI / Core
   - DOMAIN-SUFFIX,stability.ai
 
@@ -912,6 +947,9 @@ payload:
   - DOMAIN,aigc.s3.amazonaws.com
   - DOMAIN-SUFFIX,topview.ai
   - DOMAIN-SUFFIX,topviewai.app
+
+  # Typecast / Core
+  - DOMAIN-SUFFIX,typecast.ai
 
   # Udio / Core
   - DOMAIN-SUFFIX,udio.com

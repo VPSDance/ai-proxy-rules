@@ -1,7 +1,7 @@
 # STATUS
 
 Last generated: 2026-12-22
-Providers: 158 · Provider rules: 672
+Providers: 166 · Provider rules: 688
 
 [Additional auto-discovered rules](data/providers/_discovery.json): 18 global · 70 cn
 
@@ -23,6 +23,7 @@ Providers: 158 · Provider rules: 672
 | ByteDance AI (China) | `bytedance-ai-cn` | cn | coding | trae-cn, coze-cn, marscode-cn | 21 | v2fly-trae, fetched 2026-12-22 |
 | ByteDance AI | `bytedance-ai` | global | coding | trae, coze, marscode, cici, dola | 15 | v2fly-dola, fetched 2026-12-22; skywalkerji, fetched 2026-12-22 |
 | BytePlus ModelArk | `byteplus-ai` | global | model, media | modelark | 4 | _handwritten_ |
+| Cartesia | `cartesia` | global | media | - | 1 | _handwritten_ |
 | Cerebras | `cerebras` | global | model | - | 1 | v2fly, fetched 2026-12-22 |
 | Character.AI | `character-ai` | global | - | - | 1 | _handwritten_ |
 | Chutes | `chutes` | global | model | - | 1 | _handwritten_ |
@@ -40,6 +41,7 @@ Providers: 158 · Provider rules: 672
 | Copilot | `copilot` | global | coding | github-copilot, microsoft-copilot | 29 | v2fly, fetched 2026-12-22 |
 | CrewAI | `crewai` | global | coding | - | 1 | _handwritten_ |
 | Cursor | `cursor` | global | coding | - | 8 | v2fly, fetched 2026-12-22 |
+| Deepgram | `deepgram` | global | media | - | 1 | _handwritten_ |
 | DeepInfra | `deepinfra` | global | model | - | 1 | _handwritten_ |
 | DeepSeek | `deepseek` | cn | model | - | 2 | v2fly, fetched 2026-12-22 |
 | Descript | `descript` | global | media | - | 1 | _handwritten_ |
@@ -48,6 +50,7 @@ Providers: 158 · Provider rules: 672
 | Dify | `dify` | global | coding | - | 1 | _handwritten_ |
 | DomoAI | `domoai` | global | media | - | 3 | _handwritten_ |
 | Dreamina | `dreamina` | global | media | - | 10 | _handwritten_ |
+| Dubverse | `dubverse` | global | media | - | 1 | _handwritten_ |
 | DuckDuckGo AI | `duck-ai` | global | - | - | 1 | _handwritten_ |
 | DupDub | `dupdub` | global | media | - | 1 | _handwritten_ |
 | Eigent | `eigent` | global | - | - | 1 | _handwritten_ |
@@ -104,6 +107,7 @@ Providers: 158 · Provider rules: 672
 | Moonshot AI | `moonshot-ai` | cn | coding, model | kimi, kimi-code, moonshot | 4 | _handwritten_ |
 | Moyin | `moyin` | cn | media | - | 2 | _handwritten_ |
 | Murf AI | `murf` | global | media | - | 1 | _handwritten_ |
+| Noiz AI | `noiz` | global | media | - | 1 | _handwritten_ |
 | Novita AI | `novita-ai` | global | model | novita | 1 | _handwritten_ |
 | NVIDIA NIM | `nvidia-nim` | global | model | nim | 2 | _handwritten_ |
 | OiiOii | `oiioii` | global | media | - | 4 | _handwritten_ |
@@ -115,6 +119,8 @@ Providers: 158 · Provider rules: 672
 | OpenRouter | `openrouter` | global | model | - | 1 | _handwritten_ |
 | OpenSpec | `openspec` | global | coding | - | 1 | _handwritten_ |
 | Otter.ai | `otter-ai` | global | - | otter | 1 | _handwritten_ |
+| Peiyine | `peiyine` | cn | media | - | 5 | _handwritten_ |
+| Peiyin Shenqi | `peiyinshenqi` | cn | media | - | 3 | _handwritten_ |
 | Perplexity | `perplexity` | global | - | - | 5 | v2fly, fetched 2026-12-22 |
 | Phind | `phind` | global | - | - | 1 | _handwritten_ |
 | Pika | `pika` | global | media | - | 1 | _handwritten_ |
@@ -134,6 +140,7 @@ Providers: 158 · Provider rules: 672
 | SiliconFlow | `siliconflow` | cn | model | - | 2 | _handwritten_ |
 | SkyReels | `skyreels` | global | media | - | 1 | _handwritten_ |
 | Sourcegraph | `sourcegraph` | global | coding | cody, amp | 4 | _handwritten_ |
+| Speechify | `speechify` | global | media | - | 3 | _handwritten_ |
 | Stability AI | `stability-ai` | global | media | stable-diffusion | 1 | _handwritten_ |
 | StepFun | `stepfun` | cn | model | - | 2 | _handwritten_ |
 | Suno | `suno` | global | media | - | 2 | _handwritten_ |
@@ -145,6 +152,7 @@ Providers: 158 · Provider rules: 672
 | Tencent AI | `tencent-ai` | cn | model, media | hunyuan, tokenhub, yuanbao, yuanqi | 7 | _handwritten_ |
 | Together AI | `together-ai` | global | model | - | 2 | _handwritten_ |
 | TopView | `topview` | global | media | - | 3 | _handwritten_ |
+| Typecast | `typecast` | global | media | - | 1 | _handwritten_ |
 | Udio | `udio` | global | media | - | 1 | _handwritten_ |
 | v0 | `v0` | global | coding | vercel-v0 | 2 | _handwritten_ |
 | Vercel AI Gateway | `vercel-ai-gateway` | global | model | - | 1 | _handwritten_ |

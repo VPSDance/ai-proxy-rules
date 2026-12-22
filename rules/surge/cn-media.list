@@ -67,6 +67,22 @@ DOMAIN-SUFFIX,moyin.com
 # Moyin / Resources
 DOMAIN,tc-nj-backend-ms-pub-cdn.mobvoi.com
 
+# Peiyine / Core
+DOMAIN-SUFFIX,peiyine.com
+
+# Peiyine / Studio
+DOMAIN,biz.peiyinapp.com
+DOMAIN,iflytts.oss-cn-qingdao.aliyuncs.com
+DOMAIN,txcdn.peiyinapp.com
+DOMAIN,web-9gikcbug35bad3a8-1304825656.tcloudbaseapp.com
+
+# Peiyin Shenqi / Core
+DOMAIN-SUFFIX,peiyinshenqi.club
+DOMAIN-SUFFIX,peiyinshenqi.com
+
+# Peiyin Shenqi / Resources
+DOMAIN,peiyinshenqi-1254161078.file.myqcloud.com
+
 # Seko / Core
 DOMAIN,seko-resource.sensetime.com
 DOMAIN-SUFFIX,seko.sensetime.com

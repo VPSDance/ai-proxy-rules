@@ -1,0 +1,10 @@
+provider: typecast
+name: Typecast
+description: Typecast expressive text-to-speech studio and API.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - typecast.ai
