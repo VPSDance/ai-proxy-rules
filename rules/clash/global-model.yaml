@@ -214,6 +214,9 @@ payload:
   # Mistral AI / Core
   - DOMAIN-SUFFIX,mistral.ai
 
+  # NovelAI / Core
+  - DOMAIN-SUFFIX,novelai.net
+
   # Novita AI / Core
   - DOMAIN-SUFFIX,novita.ai
 
@@ -290,6 +293,17 @@ payload:
   # OpenRouter / Core
   - DOMAIN-SUFFIX,openrouter.ai
 
+  # Perplexity / Core
+  - DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
+  - DOMAIN,pplx-res.cloudinary.com
+  - DOMAIN-SUFFIX,perplexity.ai
+  - DOMAIN-SUFFIX,perplexity.com
+  - DOMAIN-SUFFIX,pplx.ai
+
+  # Poe / Core
+  - DOMAIN-SUFFIX,poe.com
+  - DOMAIN-SUFFIX,poecdn.net
+
   # Replicate / Core
   - DOMAIN-SUFFIX,replicate.com
   - DOMAIN-SUFFIX,replicate.delivery
@@ -307,3 +321,15 @@ payload:
 
   # WaveSpeedAI / Core
   - DOMAIN-SUFFIX,wavespeed.ai
+
+  # xAI / Core
+  - DOMAIN-SUFFIX,grok.com
+  - DOMAIN-SUFFIX,grok.x.com
+  - DOMAIN-SUFFIX,grokbot.com
+  - DOMAIN-SUFFIX,grokipedia.com
+  - DOMAIN-SUFFIX,grokusercontent.com
+  - DOMAIN-SUFFIX,spacexsi.com
+  - DOMAIN-SUFFIX,x.ai
+
+  # You.com / Core
+  - DOMAIN-SUFFIX,you.com

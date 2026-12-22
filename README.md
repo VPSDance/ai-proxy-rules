@@ -26,11 +26,11 @@ AI 服务分流规则集，每日自动更新。整合多源规则，自动比�
 
 | 订阅范围 | 规则集名称 |
 | --- | --- |
-| 按用途（含海外和中国） | `coding` 编程工具、`model` 模型与 API、`media` 音视频与图片生成 |
+| 按用途（含海外和中国） | `coding` 编程工具、`model` 模型平台与推理 API、`media` 音视频与图片生成 |
 | 按地区和用途 | 在用途前加 `global-` 或 `cn-`，如 `global-coding`（海外编程工具）、`cn-model`（中国模型与 API） |
 | 按单个服务 | 使用[支持的服务](#支持的服务)中括号内的名称，如 `openai`、`anthropic`、`deepseek` |
 
-用途按服务划分，同一服务的完整规则可能出现在多个合集中。例如，`coding` 和 `model` 都包含 OpenAI 的规则，两者都会匹配 ChatGPT。
+同一服务可以归入多个用途，每个合集都会包含该服务的完整规则。例如，订阅 `model` 会同时匹配 Perplexity 的模型 API 和搜索网页。
 
 > 如果访问 jsDelivr 不稳定，可将地址中的 `cdn.jsdelivr.net` 替换为 `testingcf.jsdelivr.net`、`fastly.jsdelivr.net` 或 `cdn.jsdmirror.com`。
 
@@ -70,145 +70,150 @@ rules:
 - OpenAI / ChatGPT (`openai`) - `coding` `model`
 - Anthropic / Claude (`anthropic`) - `coding` `model`
 - Google AI / Gemini / AI Studio / NotebookLM / Antigravity (`google-ai`) - `coding` `model`
-- xAI / Grok (`x-ai`)
+- xAI / Grok (`x-ai`) - `coding` `model`
 - Meta AI / Llama / Muse (`meta-ai`) - `coding` `model`
-- Mistral AI / Le Chat (`mistral-ai`) - `model`
-- Cohere (`cohere`) - `model`
-- Arena / LMArena (`lmarena`) - `model`
-- AnythingLLM (`anythingllm`) - `model`
-- Artificial Analysis (`artificial-analysis`)
-- Hugging Face (`huggingface`) - `model`
-- Groq (`groq`) - `model`
-- OpenRouter (`openrouter`) - `model`
-- NVIDIA NIM (`nvidia-nim`) - `model`
-- Vercel AI Gateway (`vercel-ai-gateway`) - `model`
-- Voyage AI (`voyage-ai`) - `model`
-- AIHubMix (`aihubmix`) - `model`
-- 302.AI (`302-ai`) - `model`
-- Together AI (`together-ai`) - `model`
-- Fireworks AI (`fireworks-ai`) - `model`
-- Novita AI (`novita-ai`) - `model`
-- Replicate (`replicate`) - `model` `media`
-- fal.ai (`fal`) - `model` `media`
-- WaveSpeedAI (`wavespeed`) - `model` `media`
-- BytePlus ModelArk (`byteplus-ai`) - `model` `media`
-- Kie.ai (`kie-ai`) - `model` `media`
-- DeepInfra (`deepinfra`) - `model`
-- Cerebras (`cerebras`) - `model`
-- Chutes (`chutes`) - `model`
-- Cloudflare AI (`cloudflare-ai`) - `model`
-- H2O.ai (`h2o-ai`) - `model`
-- Ollama (`ollama`) - `model`
-- LM Studio (`lmstudio`) - `model`
 - GitHub Copilot (`copilot`) - `coding`
 - Cursor (`cursor`) - `coding`
-- Zed (`zed`) - `coding`
-- Windsurf / Codeium (`windsurf`) - `coding`
-- JetBrains AI / Grazie (`jetbrains-ai`) - `coding`
-- Augment Code (`augment-code`) - `coding`
-- Command Code (`command-code`) - `coding`
-- OpenCode (`opencode`) - `coding`
-- Cline (`cline`) - `coding`
-- Kilo (`kilo`) - `coding`
-- Qoder (`qoder`) - `coding`
-- Factory (`factory`) - `coding`
-- Sourcegraph / Amp / Cody (`sourcegraph`) - `coding`
-- Tabnine (`tabnine`) - `coding`
-- Replit (`replit`) - `coding`
-- Amazon Q Developer (`amazon-q`) - `coding`
-- Kiro (`kiro`) - `coding`
-- ByteDance AI / Trae / Coze / MarsCode / Dola / Cici (`bytedance-ai`) - `coding`
-- Devin / DeepWiki (`devin`) - `coding`
-- Context7 (`context7`) - `coding`
-- OpenSpec (`openspec`) - `coding`
-- v0 (`v0`) - `coding`
-- Bolt.new (`bolt`) - `coding`
-- Lovable (`lovable`) - `coding`
-- Continue (`continue`) - `coding`
-- CodeRabbit (`coderabbit`) - `coding`
-- Manus (`manus`) - `coding`
-- Dify (`dify`) - `coding`
-- LangChain (`langchain`) - `coding`
-- CrewAI (`crewai`) - `coding`
+- Perplexity (`perplexity`) - `model`
+- OpenRouter (`openrouter`) - `model`
+- Hugging Face (`huggingface`) - `model`
 - Midjourney (`midjourney`) - `media`
-- Stability AI (`stability-ai`) - `media`
-- Black Forest Labs / FLUX (`black-forest-labs`) - `media`
-- Ideogram (`ideogram`) - `media`
-- Adobe Firefly (`adobe-firefly`) - `media`
-- Leonardo AI (`leonardo-ai`) - `media`
-- Recraft (`recraft`) - `media`
-- Lovart (`lovart`) - `media`
-- OpenArt (`openart`) - `media`
-- ClipDrop (`clipdrop`) - `media`
-- ComfyUI (`comfyui`) - `media`
-- Civitai (`civitai`) - `media`
 - Suno (`suno`) - `media`
-- Udio (`udio`) - `media`
-- Google Flow Music (`google-flow-music`) - `media`
-- Mureka (`mureka`) - `media`
-- Treblo (`treblo`) - `media`
-- MusicGPT (`musicgpt`) - `media`
-- Tunee (`tunee`) - `media`
-- SOUNDRAW (`soundraw`) - `media`
-- Beatoven.ai (`beatoven`) - `media`
-- Loudly (`loudly`) - `media`
+- 302.AI (`302-ai`) - `model`
+- Adobe Firefly (`adobe-firefly`) - `media`
+- AIHubMix (`aihubmix`) - `model`
 - AIVA (`aiva`) - `media`
-- LoudMe (`loudme`) - `media`
-- Runway (`runway`) - `media`
-- Google Flow (`google-flow`) - `media`
-- Pika (`pika`) - `media`
-- Luma AI (`luma-ai`) - `media`
-- Dreamina (`dreamina`) - `media`
-- Hailuo AI (`hailuo-ai`) - `media`
-- Vidu (`vidu`) - `media`
-- PixVerse (`pixverse`) - `media`
-- Higgsfield (`higgsfield`) - `media`
-- Wan (`wan`) - `media`
-- OiiOii (`oiioii`) - `media`
-- TapNow (`tapnow`) - `media`
-- Krea (`krea`) - `media`
-- LTX Studio (`ltx-studio`) - `media`
-- SkyReels (`skyreels`) - `media`
-- InVideo (`invideo`) - `media`
-- TopView (`topview`) - `media`
-- DomoAI (`domoai`) - `media`
-- Flova (`flova`) - `media`
-- Viggle (`viggle`) - `media`
-- SeaArt AI (`seaart`) - `media`
-- Vidnoz (`vidnoz`) - `media`
-- HeyGen (`heygen`) - `media`
-- Synthesia (`synthesia`) - `media`
-- Descript (`descript`) - `media`
-- Phind (`phind`)
-- Gamma (`gamma`)
-- Perplexity (`perplexity`)
-- You.com (`you`)
-- Genspark (`genspark`)
-- Poe (`poe`)
-- Character.AI (`character-ai`)
-- Inflection / Pi (`inflection`)
-- DuckDuckGo AI (`duck-ai`)
-- Dia Browser (`dia-browser`)
-- ElevenLabs (`elevenlabs`) - `media`
-- Fish Audio (`fish-audio`) - `media`
-- Murf AI (`murf`) - `media`
-- DupDub (`dupdub`) - `media`
-- Rask AI (`rask`) - `media`
-- Cartesia (`cartesia`) - `media`
-- Deepgram (`deepgram`) - `media`
-- Speechify (`speechify`) - `media`
-- Dubverse (`dubverse`) - `media`
-- Noiz AI (`noiz`) - `media`
-- Typecast (`typecast`) - `media`
-- Google Cloud Text-to-Speech (`google-tts`) - `media`
+- Amazon Q Developer (`amazon-q`) - `coding`
+- AnythingLLM (`anythingllm`) - `model`
+- Arena / LMArena (`lmarena`) - `model`
+- Artificial Analysis (`artificial-analysis`)
+- Augment Code (`augment-code`) - `coding`
 - Azure Speech (`azure-speech`) - `media`
-- Otter.ai (`otter-ai`)
-- Grammarly (`grammarly`)
-- Jasper (`jasper`)
-- YouMind (`youmind`)
-- OpenClaw / ClawHub (`openclaw`)
-- Hermes Agent (`hermes-agent`)
+- Beatoven.ai (`beatoven`) - `media`
+- Black Forest Labs / FLUX (`black-forest-labs`) - `media`
+- Bolt.new (`bolt`) - `coding`
+- ByteDance AI / Trae / Coze / MarsCode / Dola / Cici (`bytedance-ai`) - `coding`
+- BytePlus ModelArk (`byteplus-ai`) - `model` `media`
+- Cartesia (`cartesia`) - `media`
+- Cerebras (`cerebras`) - `model`
+- Character.AI (`character-ai`)
+- Chutes (`chutes`) - `model`
+- Civitai (`civitai`) - `media`
+- Cline (`cline`) - `coding`
+- ClipDrop (`clipdrop`) - `media`
+- Cloudflare AI (`cloudflare-ai`) - `model`
+- CodeRabbit (`coderabbit`) - `coding`
+- Cohere (`cohere`) - `model`
+- ComfyUI (`comfyui`) - `media`
+- Command Code (`command-code`) - `coding`
+- Context7 (`context7`) - `coding`
+- Continue (`continue`) - `coding`
+- CrewAI (`crewai`) - `coding`
+- Deepgram (`deepgram`) - `media`
+- DeepInfra (`deepinfra`) - `model`
+- Descript (`descript`) - `media`
+- Devin / DeepWiki (`devin`) - `coding`
+- Dia Browser (`dia-browser`)
+- Dify (`dify`) - `coding`
+- DomoAI (`domoai`) - `media`
+- Dreamina (`dreamina`) - `media`
+- Dubverse (`dubverse`) - `media`
+- DuckDuckGo AI (`duck-ai`)
+- DupDub (`dupdub`) - `media`
 - Eigent (`eigent`)
+- ElevenLabs (`elevenlabs`) - `media`
+- Factory (`factory`) - `coding`
+- fal.ai (`fal`) - `model` `media`
+- Fireworks AI (`fireworks-ai`) - `model`
+- Fish Audio (`fish-audio`) - `media`
+- Flova (`flova`) - `media`
+- Gamma (`gamma`)
+- Genspark (`genspark`)
+- Google Cloud Text-to-Speech (`google-tts`) - `media`
+- Google Flow (`google-flow`) - `media`
+- Google Flow Music (`google-flow-music`) - `media`
+- Grammarly (`grammarly`)
+- Groq (`groq`) - `model`
+- H2O.ai (`h2o-ai`) - `model`
+- Hailuo AI (`hailuo-ai`) - `media`
+- HappyHorse / HappyWan (`happyhorse`) - `media`
+- Hermes Agent (`hermes-agent`)
+- HeyGen (`heygen`) - `media`
+- Higgsfield (`higgsfield`) - `media`
+- Ideogram (`ideogram`) - `media`
+- Inflection / Pi (`inflection`)
+- InVideo (`invideo`) - `media`
+- Jasper (`jasper`)
+- JetBrains AI / Grazie (`jetbrains-ai`) - `coding`
+- Kie.ai (`kie-ai`) - `model` `media`
+- Kilo (`kilo`) - `coding`
+- Kiro (`kiro`) - `coding`
+- Krea (`krea`) - `media`
+- LangChain (`langchain`) - `coding`
+- Leonardo AI (`leonardo-ai`) - `media`
+- LM Studio (`lmstudio`) - `model`
+- Loudly (`loudly`) - `media`
+- LoudMe (`loudme`) - `media`
+- Lovable (`lovable`) - `coding`
+- Lovart (`lovart`) - `media`
+- LTX Studio (`ltx-studio`) - `media`
+- Luma AI (`luma-ai`) - `media`
+- Magnific (`magnific`) - `media`
+- Manus (`manus`) - `coding`
+- Mistral AI / Le Chat (`mistral-ai`) - `model`
+- Mureka (`mureka`) - `media`
+- Murf AI (`murf`) - `media`
+- MusicGPT (`musicgpt`) - `media`
+- Noiz AI (`noiz`) - `media`
+- NovelAI (`novelai`) - `model` `media`
+- Novita AI (`novita-ai`) - `model`
+- NVIDIA NIM (`nvidia-nim`) - `model`
+- OiiOii (`oiioii`) - `media`
+- Ollama (`ollama`) - `model`
+- OpenArt (`openart`) - `media`
+- OpenClaw / ClawHub (`openclaw`)
+- OpenCode (`opencode`) - `coding`
+- OpenSpec (`openspec`) - `coding`
+- Otter.ai (`otter-ai`)
+- Phind (`phind`)
+- Pika (`pika`) - `media`
+- PixVerse (`pixverse`) - `media`
+- Plannotator (`plannotator`) - `coding`
+- Poe (`poe`) - `model`
+- Qoder (`qoder`) - `coding`
+- Rask AI (`rask`) - `media`
+- Recraft (`recraft`) - `media`
+- Replicate (`replicate`) - `model` `media`
+- Replit (`replit`) - `coding`
+- Runway (`runway`) - `media`
+- SeaArt AI (`seaart`) - `media`
+- SkyReels (`skyreels`) - `media`
+- SOUNDRAW (`soundraw`) - `media`
+- Sourcegraph / Amp / Cody (`sourcegraph`) - `coding`
+- Speechify (`speechify`) - `media`
+- Stability AI (`stability-ai`) - `media`
+- Synthesia (`synthesia`) - `media`
+- Tabnine (`tabnine`) - `coding`
+- TapNow (`tapnow`) - `media`
+- Together AI (`together-ai`) - `model`
+- TopView (`topview`) - `media`
+- Treblo (`treblo`) - `media`
+- Tripo (`tripo3d`) - `media`
+- Tunee (`tunee`) - `media`
+- Typecast (`typecast`) - `media`
+- Udio (`udio`) - `media`
+- v0 (`v0`) - `coding`
+- Vercel AI Gateway (`vercel-ai-gateway`) - `model`
+- Vidnoz (`vidnoz`) - `media`
+- Vidu (`vidu`) - `media`
+- Viggle (`viggle`) - `media`
+- Voyage AI (`voyage-ai`) - `model`
+- Wan (`wan`) - `media`
+- WaveSpeedAI (`wavespeed`) - `model` `media`
+- Windsurf / Codeium (`windsurf`) - `coding`
+- You.com (`you`) - `model`
+- YouMind (`youmind`)
+- Zed (`zed`) - `coding`
 
 </details>
 
@@ -216,49 +221,50 @@ rules:
 <summary>中国 AI 服务: <code>cn</code></summary>
 
 - DeepSeek (`deepseek`): 深度求索 - `model`
-- MiniMax (`minimax`): 稀宇科技 / 海螺 AI / 星野 - `model` `media`
+- Alibaba Cloud Model Studio / Qwen / Qoder China (`alibaba-ai`): 阿里云百炼 / 通义千问 / Qoder 国内版 - `coding` `model`
 - Moonshot AI / Kimi (`moonshot-ai`): 月之暗面 / Kimi - `coding` `model`
-- StepFun (`stepfun`): 阶跃星辰 - `model`
+- Volcengine Ark / Doubao (`volcengine-ai`): 火山引擎方舟 / 豆包 - `model` `media`
+- Tencent Hunyuan / Yuanbao / Yuanqi (`tencent-ai`): 腾讯混元 / 元宝 / 元器 - `model` `media`
+- MiniMax (`minimax`): 稀宇科技 / 海螺 AI / 星野 - `model` `media`
 - Zhipu AI / GLM (`zhipu-ai`): 智谱 AI / GLM - `model`
-- SiliconFlow (`siliconflow`): 硅基流动 - `model`
-- PPIO (`ppio`): 派欧云 - `model`
-- LongCat (`longcat`): 美团 LongCat - `coding` `model`
-- Tabbit (`tabbit`): 美团页问
-- Kling AI (`kling-ai`): 快手可灵 - `media`
+- Baidu Qianfan / ERNIE (`baidu-ai`): 百度千帆 / 文心一言 - `model`
+- ByteDance AI (China) / Trae / Coze / MarsCode (`bytedance-ai-cn`): 字节跳动 / Trae / 扣子 / MarsCode - `coding`
 - Jimeng AI (`jimeng`): 字节跳动即梦 AI - `media`
-- Vidu (China) (`vidu-cn`): 生数科技 Vidu - `media`
-- Wan (China) (`wan-cn`): 阿里通义万相 - `media`
-- Seko (`seko`): 商汤 Seko - `media`
-- TapNow (China) (`tapnow-cn`): TapNow 中国版 - `media`
-- LiblibAI / LibTV (`liblib`): 哩布哩布 AI / LibTV - `media`
-- Moyin (`moyin`): 魔音工坊 - `media`
-- iFLYTEK Voice (`iflytek-voice`): 讯飞智作 / 讯飞语音 - `media`
-- Peiyine (`peiyine`): 配音鹅 - `media`
-- Peiyin Shenqi (`peiyinshenqi`): 配音神器 - `media`
-- Mureka (China) (`mureka-cn`): Mureka 中国版 - `media`
+- Kling AI (`kling-ai`): 快手可灵 - `media`
+- Alibaba Cloud Speech (`alibaba-speech`): 阿里云智能语音交互 - `media`
+- Azure Speech (China) (`azure-speech-cn`): Azure 中国区语音 - `media`
+- Baichuan AI (`baichuan-ai`): 百川智能 - `model`
+- Baidu Miaoda (`miaoda`): 百度秒哒 - `coding`
+- Baidu Speech (`baidu-speech`): 百度智能云语音 - `media`
+- CodeBuddy / WorkBuddy (`codebuddy`): 腾讯代码助手 / WorkBuddy - `coding`
 - Haimian Music (`haimian`): 字节跳动海绵音乐 - `media`
+- HappyHorse (China) (`happyhorse-cn`): 快乐小马 / HappyWan 中国版 - `media`
+- Huawei Cloud MaaS (`huawei-maas`): 华为云 MaaS - `model`
+- iFLYTEK Spark / Astron (`iflytek`): 讯飞星火 / 星辰 - `coding` `model`
+- iFLYTEK Voice (`iflytek-voice`): 讯飞智作 / 讯飞语音 - `media`
+- LiblibAI / LibTV (`liblib`): 哩布哩布 AI / LibTV - `media`
+- LongCat (`longcat`): 美团 LongCat - `coding` `model`
+- Metaso (`metaso`): 秘塔 AI 搜索
+- ModelScope (`modelscope`): 魔搭社区 - `model`
+- Moyin (`moyin`): 魔音工坊 - `media`
+- Mureka (China) (`mureka-cn`): Mureka 中国版 - `media`
 - MusicBuddy (`musicbuddy`): 腾讯音乐智能创作平台 - `media`
 - NetEase Tianyin (`netease-tianyin`): 网易天音 / X Studio - `media`
-- Azure Speech (China) (`azure-speech-cn`): Azure 中国区语音 - `media`
-- Alibaba Cloud Speech (`alibaba-speech`): 阿里云智能语音交互 - `media`
-- Baidu Speech (`baidu-speech`): 百度智能云语音 - `media`
-- Tencent Cloud Speech (`tencent-speech`): 腾讯云语音合成 / 声音复刻 - `media`
+- Peiyin Shenqi (`peiyinshenqi`): 配音神器 - `media`
+- Peiyine (`peiyine`): 配音鹅 - `media`
+- PPIO (`ppio`): 派欧云 - `model`
 - RWKV (`rwkv`): RWKV 大模型 - `model`
-- Baidu Miaoda (`miaoda`): 百度秒哒 - `coding`
-- CodeBuddy / WorkBuddy (`codebuddy`): 腾讯代码助手 / WorkBuddy - `coding`
-- Baichuan AI (`baichuan-ai`): 百川智能 - `model`
-- Metaso (`metaso`): 秘塔 AI 搜索
+- Seko (`seko`): 商汤 Seko - `media`
 - SenseNova (`sensenova`): 商汤日日新 - `model`
-- Huawei Cloud MaaS (`huawei-maas`): 华为云 MaaS - `model`
-- Alibaba Cloud Model Studio / Qwen / Qoder China (`alibaba-ai`): 阿里云百炼 / 通义千问 / Qoder 国内版 - `coding` `model`
-- ModelScope (`modelscope`): 魔搭社区 - `model`
-- Baidu Qianfan / ERNIE (`baidu-ai`): 百度千帆 / 文心一言 - `model`
-- Youdao AI / Token Plan / QAnything (`youdao`): 网易有道模型服务 / 知识库问答 - `model`
-- iFLYTEK Spark / Astron (`iflytek`): 讯飞星火 / 星辰 - `coding` `model`
-- Tencent Hunyuan / Yuanbao / Yuanqi (`tencent-ai`): 腾讯混元 / 元宝 / 元器 - `model` `media`
-- Volcengine Ark / Doubao (`volcengine-ai`): 火山引擎方舟 / 豆包 - `model` `media`
-- ByteDance AI (China) / Trae / Coze / MarsCode (`bytedance-ai-cn`): 字节跳动 / Trae / 扣子 / MarsCode - `coding`
+- SiliconFlow (`siliconflow`): 硅基流动 - `model`
+- StepFun (`stepfun`): 阶跃星辰 - `model`
+- Tabbit (`tabbit`): 美团页问
+- TapNow (China) (`tapnow-cn`): TapNow 中国版 - `media`
+- Tencent Cloud Speech (`tencent-speech`): 腾讯云语音合成 / 声音复刻 - `media`
+- Vidu (China) (`vidu-cn`): 生数科技 Vidu - `media`
+- Wan (China) (`wan-cn`): 阿里通义万相 - `media`
 - Xiaomi AI / MiMo (`xiaomi-ai`): 小米 AI / MiMo - `model`
+- Youdao AI / Token Plan / QAnything (`youdao`): 网易有道模型服务 / 知识库问答 - `model`
 
 </details>
 

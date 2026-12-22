@@ -5,3 +5,6 @@
 payload:
   # Core
   - DOMAIN-SUFFIX,miaoda.cn
+
+  # Discovered
+  - DOMAIN-SUFFIX,appmiaoda.com

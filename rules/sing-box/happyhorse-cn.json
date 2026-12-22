@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "aorizon.cn",
+        "happyhorse.cn",
+        "happyshrimp.cn",
+        "happywan.cn",
+        "sleeplesshorizon.cn"
+      ]
+    }
+  ]
+}

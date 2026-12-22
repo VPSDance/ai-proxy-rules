@@ -1,0 +1,13 @@
+provider: happyhorse
+name: HappyHorse
+description: HappyHorse and HappyWan international video generation.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - happyhorse.com
+        - happywan.com

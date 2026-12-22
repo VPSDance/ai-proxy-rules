@@ -1,0 +1,12 @@
+provider: magnific
+name: Magnific
+description: Magnific image and video generation.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - magnific.com
+        # Legacy entry redirects to www.magnific.com.
+        - magnific.ai

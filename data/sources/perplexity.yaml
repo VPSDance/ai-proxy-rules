@@ -1,6 +1,8 @@
 provider: perplexity
 name: Perplexity
 description: Perplexity AI search.
+categories:
+  - model
 sources:
   - name: v2fly
     type: remote-text

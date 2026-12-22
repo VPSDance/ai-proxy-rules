@@ -1,0 +1,16 @@
+provider: happyhorse-cn
+name: HappyHorse (China)
+description: HappyHorse and HappyWan video generation in China.
+scope: cn
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - happyhorse.cn
+        - happywan.cn
+        # v2fly category-ai-cn groups these with HappyHorse, including cdn.aorizon.cn.
+        - aorizon.cn
+        - happyshrimp.cn
+        - sleeplesshorizon.cn

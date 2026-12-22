@@ -330,6 +330,9 @@ HOST-SUFFIX,opencode.ai,global-coding
 # OpenSpec / Core
 HOST-SUFFIX,openspec.dev,global-coding
 
+# Plannotator / Core
+HOST-SUFFIX,plannotator.ai,global-coding
+
 # Qoder / Core
 HOST-SUFFIX,qoder.com,global-coding
 
@@ -358,6 +361,15 @@ HOST-SUFFIX,codeium.com,global-coding
 HOST-SUFFIX,codeiumdata.com,global-coding
 HOST-SUFFIX,windsurf.build,global-coding
 HOST-SUFFIX,windsurf.com,global-coding
+
+# xAI / Core
+HOST-SUFFIX,grok.com,global-coding
+HOST-SUFFIX,grok.x.com,global-coding
+HOST-SUFFIX,grokbot.com,global-coding
+HOST-SUFFIX,grokipedia.com,global-coding
+HOST-SUFFIX,grokusercontent.com,global-coding
+HOST-SUFFIX,spacexsi.com,global-coding
+HOST-SUFFIX,x.ai,global-coding
 
 # Zed / Core
 HOST-SUFFIX,zed.dev,global-coding

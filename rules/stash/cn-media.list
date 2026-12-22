@@ -24,6 +24,13 @@ DOMAIN,tsn.baidu.com
 DOMAIN-SUFFIX,haimian.com
 DOMAIN-SUFFIX,haimianyinyue.com
 
+# HappyHorse (China) / Core
+DOMAIN-SUFFIX,aorizon.cn
+DOMAIN-SUFFIX,happyhorse.cn
+DOMAIN-SUFFIX,happyshrimp.cn
+DOMAIN-SUFFIX,happywan.cn
+DOMAIN-SUFFIX,sleeplesshorizon.cn
+
 # iFLYTEK Voice / Studio
 DOMAIN,avatarcdn.xfyousheng.com
 DOMAIN,openstorage.xfyousheng.com
@@ -204,6 +211,8 @@ DOMAIN,ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com
 
 # Volcengine AI / Discovered
 DOMAIN-SUFFIX,doubao-dev.com
+DOMAIN-SUFFIX,doubaoapps.com
+DOMAIN-SUFFIX,doubaocdn.com
 
 # Wan (China) / Core
 DOMAIN,cdn.wanx.aliyuncs.com

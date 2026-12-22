@@ -3,8 +3,15 @@ name: ComfyUI
 description: ComfyUI image generation workflow.
 categories:
   - media
+sources:
+  - name: v2fly
+    type: remote-text
+    url: https://cdn.jsdelivr.net/gh/v2fly/domain-list-community@master/data/comfy
+    parser: domain-list-community
+    importAsn: false
 groups:
   - name: Core
+    fromSource: true
     include:
       domainSuffix:
         - comfy.org

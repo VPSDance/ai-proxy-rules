@@ -67,6 +67,7 @@ DOMAIN-SUFFIX,trae.guru
 DOMAIN-SUFFIX,yoma.cn
 
 # ByteDance AI (China) / Discovered
+DOMAIN-SUFFIX,coze-dns-01.com
 DOMAIN-SUFFIX,coze.email
 DOMAIN-SUFFIX,coze.site
 DOMAIN-SUFFIX,cozetest.cn
@@ -106,6 +107,9 @@ DOMAIN-SUFFIX,longcat.com
 
 # Baidu Miaoda / Core
 DOMAIN-SUFFIX,miaoda.cn
+
+# Baidu Miaoda / Discovered
+DOMAIN-SUFFIX,appmiaoda.com
 
 # Moonshot AI / Core
 DOMAIN-SUFFIX,kimi.ai

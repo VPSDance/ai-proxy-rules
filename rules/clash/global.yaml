@@ -183,7 +183,9 @@ payload:
 
   # ComfyUI / Core
   - DOMAIN-SUFFIX,comfy.org
+  - DOMAIN-SUFFIX,comfyci.org
   - DOMAIN-SUFFIX,comfyregistry.org
+  - DOMAIN-SUFFIX,oystermercury.top
 
   # Command Code / Core
   - DOMAIN-SUFFIX,commandcode.ai
@@ -430,6 +432,10 @@ payload:
   # Hailuo AI / Core
   - DOMAIN-SUFFIX,hailuoai.video
 
+  # HappyHorse / Core
+  - DOMAIN-SUFFIX,happyhorse.com
+  - DOMAIN-SUFFIX,happywan.com
+
   # Hermes Agent / Core
   - DOMAIN-SUFFIX,hermes-agent.nousresearch.com
 
@@ -516,6 +522,10 @@ payload:
   - DOMAIN-SUFFIX,cdn-luma.com
   - DOMAIN-SUFFIX,lumalabs.ai
 
+  # Magnific / Core
+  - DOMAIN-SUFFIX,magnific.ai
+  - DOMAIN-SUFFIX,magnific.com
+
   # Manus / Core
   - DOMAIN-SUFFIX,manus.im
   - DOMAIN-SUFFIX,manuscdn.com
@@ -552,6 +562,9 @@ payload:
 
   # Noiz AI / Core
   - DOMAIN-SUFFIX,noiz.ai
+
+  # NovelAI / Core
+  - DOMAIN-SUFFIX,novelai.net
 
   # Novita AI / Core
   - DOMAIN-SUFFIX,novita.ai
@@ -666,6 +679,9 @@ payload:
   # PixVerse / Core
   - DOMAIN-SUFFIX,pixverse.ai
 
+  # Plannotator / Core
+  - DOMAIN-SUFFIX,plannotator.ai
+
   # Poe / Core
   - DOMAIN-SUFFIX,poe.com
   - DOMAIN-SUFFIX,poecdn.net
@@ -753,6 +769,9 @@ payload:
   - DOMAIN-SUFFIX,sonauto.ai
   - DOMAIN-SUFFIX,treblo.com
 
+  # Tripo / Core
+  - DOMAIN-SUFFIX,tripo3d.ai
+
   # Tunee / Core
   - DOMAIN-SUFFIX,tunee.ai
   - DOMAIN-SUFFIX,tunee.net
@@ -821,18 +840,12 @@ payload:
 
   # Discovered (global) / AI services
   - DOMAIN-SUFFIX,agentclientprotocol.com
-  - DOMAIN-SUFFIX,comfyci.org
   - DOMAIN-SUFFIX,dreamgen.com
-  - DOMAIN-SUFFIX,magnific.com
   - DOMAIN-SUFFIX,mozilla.ai
   - DOMAIN-SUFFIX,notegpt.io
-  - DOMAIN-SUFFIX,novelai.net
-  - DOMAIN-SUFFIX,oystermercury.top
-  - DOMAIN-SUFFIX,plannotator.ai
   - DOMAIN-SUFFIX,sider.ai
   - DOMAIN-SUFFIX,spicywriter.com
   - DOMAIN-SUFFIX,syntx.ai
   - DOMAIN-SUFFIX,talkai.info
-  - DOMAIN-SUFFIX,tripo3d.ai
   - DOMAIN-SUFFIX,typesafe.ai
   - DOMAIN-SUFFIX,undetectable.ai

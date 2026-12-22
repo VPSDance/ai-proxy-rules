@@ -2,7 +2,7 @@ import { mkdtemp, readFile, rm } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { describe, expect, it, vi } from "vitest";
-import { parseProvider } from "../scripts/data.js";
+import { aggregateProvidersByCategory, parseProvider } from "../scripts/data.js";
 import { readCatalog } from "../scripts/sync/catalog.js";
 import { applyDiscovery, readDiscovery, reconcile, refreshDiscovery } from "../scripts/sync/discovery.js";
 
@@ -177,6 +177,34 @@ describe("AI catalog discovery", () => {
     expect(global.rules.domainSuffix).toEqual(["coze.com"]);
     expect(extra.find((p) => p.scope === "global")?.rules.domainSuffix).toEqual(["copilot-stg.com", "latest.org"]);
     expect(extra.find((p) => p.scope === "cn")?.rules.domainSuffix).toEqual(["doubao-dev.com"]);
+  });
+
+  it("separates Doubao, Coze and Miaoda endpoints without widening hosts or matching lookalikes", () => {
+    const local = (config: string) => parseProvider("scope: cn\nname: Demo\n" + config, "demo.yaml");
+    const doubao = local("provider: ark\naliases: [doubao]\ncategories: [model, media]\nrules: {domainSuffix: [doubao.com]}");
+    const coze = local("provider: local\naliases: [coze-cn]\ncategories: [coding]\nrules: {domainSuffix: [coze.cn]}");
+    const miaoda = local("provider: miaoda\ncategories: [coding]\nrules: {domainSuffix: [miaoda.cn]}");
+    const global = parseProvider("provider: coze\nname: Coze\nrules: {domainSuffix: [coze.com]}", "global.yaml");
+    const providers = [doubao, coze, miaoda, global];
+    const snapshot = reconcile(undefined, catalogs(["+.coze-dns-99.com"], [
+      "+.doubaoapps.com", "+.doubaocdn.com", "img.doubaocdn2.com", "+.coze-dns-01.com",
+      "+.coze-dns-02.com", "+.appmiaoda.com", "+.doubaocdnother.com", "+.coze-dns-01.net"
+    ]), [], today);
+    const extra = applyDiscovery(providers, snapshot);
+    expect(doubao.rules.domain).toContain("img.doubaocdn2.com");
+    expect(doubao.rules.domainSuffix).not.toContain("doubaocdn2.com");
+    expect(coze.rules.domainSuffix).toEqual(expect.arrayContaining(["coze-dns-01.com", "coze-dns-02.com"]));
+    expect(miaoda.rules.domainSuffix).toContain("appmiaoda.com");
+    const targets = aggregateProvidersByCategory(providers, "cn");
+    const suffixes = (id: string) => targets.find((t) => t.id === id)!.rules.domainSuffix;
+    for (const id of ["cn-model", "cn-media"]) {
+      expect(suffixes(id)).toEqual(expect.arrayContaining(["doubaoapps.com", "doubaocdn.com"]));
+      expect(suffixes(id)).not.toContain("coze-dns-02.com");
+    }
+    expect(suffixes("cn-coding")).toEqual(expect.arrayContaining(["coze-dns-02.com", "appmiaoda.com"]));
+    expect(suffixes("cn-coding")).not.toContain("doubaocdn.com");
+    expect(extra.find((p) => p.scope === "cn")?.rules.domainSuffix).toEqual(["coze-dns-01.net", "doubaocdnother.com"]);
+    expect(extra.find((p) => p.scope === "global")?.rules.domainSuffix).toEqual(["coze-dns-99.com"]);
   });
 
   it("only assigns confirmed aliases in the right scope and keeps other discoveries regional", () => {

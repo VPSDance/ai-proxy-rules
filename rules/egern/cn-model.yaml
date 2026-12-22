@@ -73,6 +73,8 @@ domain_suffix_set:
   - "deepseeksvc.com"
   - "doubao-dev.com"
   - "doubao.com"
+  - "doubaoapps.com"
+  - "doubaocdn.com"
   - "eu-central-1.maas.aliyuncs.com"
   - "hailuoai.com"
   - "hunyuan.tencent.com"

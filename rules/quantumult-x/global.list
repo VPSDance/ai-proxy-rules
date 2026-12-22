@@ -174,7 +174,9 @@ HOST-SUFFIX,cohere.com,global
 
 # ComfyUI / Core
 HOST-SUFFIX,comfy.org,global
+HOST-SUFFIX,comfyci.org,global
 HOST-SUFFIX,comfyregistry.org,global
+HOST-SUFFIX,oystermercury.top,global
 
 # Command Code / Core
 HOST-SUFFIX,commandcode.ai,global
@@ -415,6 +417,10 @@ HOST-SUFFIX,h2o.ai,global
 # Hailuo AI / Core
 HOST-SUFFIX,hailuoai.video,global
 
+# HappyHorse / Core
+HOST-SUFFIX,happyhorse.com,global
+HOST-SUFFIX,happywan.com,global
+
 # Hermes Agent / Core
 HOST-SUFFIX,hermes-agent.nousresearch.com,global
 
@@ -501,6 +507,10 @@ HOST-SUFFIX,ltx.studio,global
 HOST-SUFFIX,cdn-luma.com,global
 HOST-SUFFIX,lumalabs.ai,global
 
+# Magnific / Core
+HOST-SUFFIX,magnific.ai,global
+HOST-SUFFIX,magnific.com,global
+
 # Manus / Core
 HOST-SUFFIX,manus.im,global
 HOST-SUFFIX,manuscdn.com,global
@@ -537,6 +547,9 @@ HOST-SUFFIX,musicgpt.com,global
 
 # Noiz AI / Core
 HOST-SUFFIX,noiz.ai,global
+
+# NovelAI / Core
+HOST-SUFFIX,novelai.net,global
 
 # Novita AI / Core
 HOST-SUFFIX,novita.ai,global
@@ -644,6 +657,9 @@ HOST-SUFFIX,pika.art,global
 # PixVerse / Core
 HOST-SUFFIX,pixverse.ai,global
 
+# Plannotator / Core
+HOST-SUFFIX,plannotator.ai,global
+
 # Poe / Core
 HOST-SUFFIX,poe.com,global
 HOST-SUFFIX,poecdn.net,global
@@ -731,6 +747,9 @@ HOST-SUFFIX,topviewai.app,global
 HOST-SUFFIX,sonauto.ai,global
 HOST-SUFFIX,treblo.com,global
 
+# Tripo / Core
+HOST-SUFFIX,tripo3d.ai,global
+
 # Tunee / Core
 HOST-SUFFIX,tunee.ai,global
 HOST-SUFFIX,tunee.net,global
@@ -796,18 +815,12 @@ HOST-SUFFIX,zed.dev,global
 
 # Discovered (global) / AI services
 HOST-SUFFIX,agentclientprotocol.com,global
-HOST-SUFFIX,comfyci.org,global
 HOST-SUFFIX,dreamgen.com,global
-HOST-SUFFIX,magnific.com,global
 HOST-SUFFIX,mozilla.ai,global
 HOST-SUFFIX,notegpt.io,global
-HOST-SUFFIX,novelai.net,global
-HOST-SUFFIX,oystermercury.top,global
-HOST-SUFFIX,plannotator.ai,global
 HOST-SUFFIX,sider.ai,global
 HOST-SUFFIX,spicywriter.com,global
 HOST-SUFFIX,syntx.ai,global
 HOST-SUFFIX,talkai.info,global
-HOST-SUFFIX,tripo3d.ai,global
 HOST-SUFFIX,typesafe.ai,global
 HOST-SUFFIX,undetectable.ai,global

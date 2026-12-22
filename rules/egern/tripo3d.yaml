@@ -1,0 +1,6 @@
+# AI Proxy Rules - Tripo
+# Tripo 3D generation studio and API.
+# https://github.com/VPSDance/ai-proxy-rules
+
+domain_suffix_set:
+  - "tripo3d.ai"

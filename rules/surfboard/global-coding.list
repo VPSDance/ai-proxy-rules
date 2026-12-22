@@ -328,6 +328,9 @@ DOMAIN-SUFFIX,opencode.ai
 # OpenSpec / Core
 DOMAIN-SUFFIX,openspec.dev
 
+# Plannotator / Core
+DOMAIN-SUFFIX,plannotator.ai
+
 # Qoder / Core
 DOMAIN-SUFFIX,qoder.com
 
@@ -356,6 +359,15 @@ DOMAIN-SUFFIX,codeium.com
 DOMAIN-SUFFIX,codeiumdata.com
 DOMAIN-SUFFIX,windsurf.build
 DOMAIN-SUFFIX,windsurf.com
+
+# xAI / Core
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,grok.x.com
+DOMAIN-SUFFIX,grokbot.com
+DOMAIN-SUFFIX,grokipedia.com
+DOMAIN-SUFFIX,grokusercontent.com
+DOMAIN-SUFFIX,spacexsi.com
+DOMAIN-SUFFIX,x.ai
 
 # Zed / Core
 DOMAIN-SUFFIX,zed.dev

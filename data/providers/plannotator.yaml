@@ -1,0 +1,12 @@
+provider: plannotator
+name: Plannotator
+description: Plan and code review for AI coding agents.
+categories:
+  - coding
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - plannotator.ai

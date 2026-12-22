@@ -18,3 +18,5 @@ payload:
 
   # Discovered
   - DOMAIN-SUFFIX,doubao-dev.com
+  - DOMAIN-SUFFIX,doubaoapps.com
+  - DOMAIN-SUFFIX,doubaocdn.com

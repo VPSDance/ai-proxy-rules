@@ -224,6 +224,7 @@ HOST-SUFFIX,trae.guru,all
 HOST-SUFFIX,yoma.cn,all
 
 # ByteDance AI (China) / Discovered
+HOST-SUFFIX,coze-dns-01.com,all
 HOST-SUFFIX,coze.email,all
 HOST-SUFFIX,coze.site,all
 HOST-SUFFIX,cozetest.cn,all
@@ -281,7 +282,9 @@ HOST-SUFFIX,cohere.com,all
 
 # ComfyUI / Core
 HOST-SUFFIX,comfy.org,all
+HOST-SUFFIX,comfyci.org,all
 HOST-SUFFIX,comfyregistry.org,all
+HOST-SUFFIX,oystermercury.top,all
 
 # Command Code / Core
 HOST-SUFFIX,commandcode.ai,all
@@ -530,6 +533,17 @@ HOST-SUFFIX,hailuoai.video,all
 HOST-SUFFIX,haimian.com,all
 HOST-SUFFIX,haimianyinyue.com,all
 
+# HappyHorse / Core
+HOST-SUFFIX,happyhorse.com,all
+HOST-SUFFIX,happywan.com,all
+
+# HappyHorse (China) / Core
+HOST-SUFFIX,aorizon.cn,all
+HOST-SUFFIX,happyhorse.cn,all
+HOST-SUFFIX,happyshrimp.cn,all
+HOST-SUFFIX,happywan.cn,all
+HOST-SUFFIX,sleeplesshorizon.cn,all
+
 # Hermes Agent / Core
 HOST-SUFFIX,hermes-agent.nousresearch.com,all
 
@@ -691,6 +705,10 @@ HOST-SUFFIX,ltx.studio,all
 HOST-SUFFIX,cdn-luma.com,all
 HOST-SUFFIX,lumalabs.ai,all
 
+# Magnific / Core
+HOST-SUFFIX,magnific.ai,all
+HOST-SUFFIX,magnific.com,all
+
 # Manus / Core
 HOST-SUFFIX,manus.im,all
 HOST-SUFFIX,manuscdn.com,all
@@ -715,6 +733,9 @@ HOST-SUFFIX,metaso.cn,all
 
 # Baidu Miaoda / Core
 HOST-SUFFIX,miaoda.cn,all
+
+# Baidu Miaoda / Discovered
+HOST-SUFFIX,appmiaoda.com,all
 
 # Midjourney / Core
 HOST-SUFFIX,midjourney.com,all
@@ -779,6 +800,9 @@ HOST-SUFFIX,music.126.net,all
 
 # Noiz AI / Core
 HOST-SUFFIX,noiz.ai,all
+
+# NovelAI / Core
+HOST-SUFFIX,novelai.net,all
 
 # Novita AI / Core
 HOST-SUFFIX,novita.ai,all
@@ -901,6 +925,9 @@ HOST-SUFFIX,pika.art,all
 
 # PixVerse / Core
 HOST-SUFFIX,pixverse.ai,all
+
+# Plannotator / Core
+HOST-SUFFIX,plannotator.ai,all
 
 # Poe / Core
 HOST-SUFFIX,poe.com,all
@@ -1072,6 +1099,9 @@ HOST-SUFFIX,topviewai.app,all
 HOST-SUFFIX,sonauto.ai,all
 HOST-SUFFIX,treblo.com,all
 
+# Tripo / Core
+HOST-SUFFIX,tripo3d.ai,all
+
 # Tunee / Core
 HOST-SUFFIX,tunee.ai,all
 HOST-SUFFIX,tunee.net,all
@@ -1118,6 +1148,8 @@ HOST,ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com,all
 
 # Volcengine AI / Discovered
 HOST-SUFFIX,doubao-dev.com,all
+HOST-SUFFIX,doubaoapps.com,all
+HOST-SUFFIX,doubaocdn.com,all
 
 # Voyage AI / Core
 HOST-SUFFIX,voyageai.com,all
@@ -1186,19 +1218,13 @@ HOST-SUFFIX,zhipucn.com,all
 
 # Discovered (global) / AI services
 HOST-SUFFIX,agentclientprotocol.com,all
-HOST-SUFFIX,comfyci.org,all
 HOST-SUFFIX,dreamgen.com,all
-HOST-SUFFIX,magnific.com,all
 HOST-SUFFIX,mozilla.ai,all
 HOST-SUFFIX,notegpt.io,all
-HOST-SUFFIX,novelai.net,all
-HOST-SUFFIX,oystermercury.top,all
-HOST-SUFFIX,plannotator.ai,all
 HOST-SUFFIX,sider.ai,all
 HOST-SUFFIX,spicywriter.com,all
 HOST-SUFFIX,syntx.ai,all
 HOST-SUFFIX,talkai.info,all
-HOST-SUFFIX,tripo3d.ai,all
 HOST-SUFFIX,typesafe.ai,all
 HOST-SUFFIX,undetectable.ai,all
 
@@ -1208,9 +1234,7 @@ HOST,cueme-api.quark.cn,all
 HOST-SUFFIX,ai-indeed.com,all
 HOST-SUFFIX,antafu.com,all
 HOST-SUFFIX,antaq.com,all
-HOST-SUFFIX,aorizon.cn,all
 HOST-SUFFIX,api-building.fun,all
-HOST-SUFFIX,appmiaoda.com,all
 HOST-SUFFIX,askdiandian.com,all
 HOST-SUFFIX,building.fun,all
 HOST-SUFFIX,butterfly-static.cn,all
@@ -1218,12 +1242,9 @@ HOST-SUFFIX,butterflyai.cn,all
 HOST-SUFFIX,chatterfly.cn,all
 HOST-SUFFIX,chatterflycdn.com,all
 HOST-SUFFIX,clawhub-mirror.com,all
-HOST-SUFFIX,coze-dns-01.com,all
 HOST-SUFFIX,cueme.cn,all
 HOST-SUFFIX,dbbuilding.fun,all
 HOST-SUFFIX,diandianlife.top,all
-HOST-SUFFIX,doubaoapps.com,all
-HOST-SUFFIX,doubaocdn.com,all
 HOST-SUFFIX,dui.ai,all
 HOST-SUFFIX,duiopen.com,all
 HOST-SUFFIX,dumate.cn,all
@@ -1231,8 +1252,6 @@ HOST-SUFFIX,favonis.cloud,all
 HOST-SUFFIX,favonis.com,all
 HOST-SUFFIX,favonis.space,all
 HOST-SUFFIX,faxingbao.com,all
-HOST-SUFFIX,happyhorse.cn,all
-HOST-SUFFIX,happyshrimp.cn,all
 HOST-SUFFIX,hi-butterfly.cn,all
 HOST-SUFFIX,hivoice.cn,all
 HOST-SUFFIX,instreet.com,all
@@ -1258,7 +1277,6 @@ HOST-SUFFIX,sensecore.cn,all
 HOST-SUFFIX,sensefoundry.cn,all
 HOST-SUFFIX,shunjing.xin,all
 HOST-SUFFIX,skillhub.cn,all
-HOST-SUFFIX,sleeplesshorizon.cn,all
 HOST-SUFFIX,tiangong.cn,all
 HOST-SUFFIX,unisound.com,all
 HOST-SUFFIX,xiaohuanxiong.com,all

@@ -144,6 +144,8 @@ DOMAIN,ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com
 
 # Volcengine AI / Discovered
 DOMAIN-SUFFIX,doubao-dev.com
+DOMAIN-SUFFIX,doubaoapps.com
+DOMAIN-SUFFIX,doubaocdn.com
 
 # Xiaomi AI / Core
 DOMAIN-SUFFIX,miaibox.com

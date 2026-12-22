@@ -303,6 +303,9 @@ DOMAIN-SUFFIX,kimi.com
 DOMAIN-SUFFIX,moonshot.ai
 DOMAIN-SUFFIX,moonshot.cn
 
+# NovelAI / Core
+DOMAIN-SUFFIX,novelai.net
+
 # Novita AI / Core
 DOMAIN-SUFFIX,novita.ai
 
@@ -371,6 +374,17 @@ DOMAIN-SUFFIX,turn.livekit.cloud
 # OpenRouter / Core
 DOMAIN-SUFFIX,openrouter.ai
 
+# Perplexity / Core
+DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
+DOMAIN,pplx-res.cloudinary.com
+DOMAIN-SUFFIX,perplexity.ai
+DOMAIN-SUFFIX,perplexity.com
+DOMAIN-SUFFIX,pplx.ai
+
+# Poe / Core
+DOMAIN-SUFFIX,poe.com
+DOMAIN-SUFFIX,poecdn.net
+
 # PPIO / Core
 DOMAIN-SUFFIX,ppio.cn
 DOMAIN-SUFFIX,ppio.com
@@ -426,6 +440,8 @@ DOMAIN,ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com
 
 # Volcengine AI / Discovered
 DOMAIN-SUFFIX,doubao-dev.com
+DOMAIN-SUFFIX,doubaoapps.com
+DOMAIN-SUFFIX,doubaocdn.com
 
 # Voyage AI / Core
 DOMAIN-SUFFIX,voyageai.com
@@ -433,12 +449,24 @@ DOMAIN-SUFFIX,voyageai.com
 # WaveSpeedAI / Core
 DOMAIN-SUFFIX,wavespeed.ai
 
+# xAI / Core
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,grok.x.com
+DOMAIN-SUFFIX,grokbot.com
+DOMAIN-SUFFIX,grokipedia.com
+DOMAIN-SUFFIX,grokusercontent.com
+DOMAIN-SUFFIX,spacexsi.com
+DOMAIN-SUFFIX,x.ai
+
 # Xiaomi AI / Core
 DOMAIN-SUFFIX,miaibox.com
 DOMAIN-SUFFIX,mimo.mi.com
 DOMAIN-SUFFIX,mimo.xiaomi.com
 DOMAIN-SUFFIX,xiaoaiassist.com
 DOMAIN-SUFFIX,xiaomimimo.com
+
+# You.com / Core
+DOMAIN-SUFFIX,you.com
 
 # Youdao AI / Core
 DOMAIN,ai.youdao.com

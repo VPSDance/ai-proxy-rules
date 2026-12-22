@@ -1,6 +1,8 @@
 provider: you
 name: You.com
 description: You.com AI search.
+categories:
+  - model
 groups:
   - name: Core
     include:

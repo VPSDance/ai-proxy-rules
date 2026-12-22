@@ -1,0 +1,10 @@
+# AI Proxy Rules - HappyHorse (China)
+# HappyHorse and HappyWan video generation in China.
+# https://github.com/VPSDance/ai-proxy-rules
+
+domain_suffix_set:
+  - "aorizon.cn"
+  - "happyhorse.cn"
+  - "happyshrimp.cn"
+  - "happywan.cn"
+  - "sleeplesshorizon.cn"

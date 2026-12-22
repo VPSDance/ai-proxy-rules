@@ -24,6 +24,13 @@ HOST,tsn.baidu.com,cn-media
 HOST-SUFFIX,haimian.com,cn-media
 HOST-SUFFIX,haimianyinyue.com,cn-media
 
+# HappyHorse (China) / Core
+HOST-SUFFIX,aorizon.cn,cn-media
+HOST-SUFFIX,happyhorse.cn,cn-media
+HOST-SUFFIX,happyshrimp.cn,cn-media
+HOST-SUFFIX,happywan.cn,cn-media
+HOST-SUFFIX,sleeplesshorizon.cn,cn-media
+
 # iFLYTEK Voice / Studio
 HOST,avatarcdn.xfyousheng.com,cn-media
 HOST,openstorage.xfyousheng.com,cn-media
@@ -204,6 +211,8 @@ HOST,ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com,cn-media
 
 # Volcengine AI / Discovered
 HOST-SUFFIX,doubao-dev.com,cn-media
+HOST-SUFFIX,doubaoapps.com,cn-media
+HOST-SUFFIX,doubaocdn.com,cn-media
 
 # Wan (China) / Core
 HOST,cdn.wanx.aliyuncs.com,cn-media

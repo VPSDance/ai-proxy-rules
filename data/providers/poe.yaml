@@ -1,7 +1,8 @@
 provider: poe
 name: Poe
 description: Poe AI chat.
-categories: []
+categories:
+  - model
 aliases: []
 allowDangerousDomainSuffix: []
 groups:

@@ -3,6 +3,7 @@
   "rules": [
     {
       "domain_suffix": [
+        "appmiaoda.com",
         "miaoda.cn"
       ]
     }

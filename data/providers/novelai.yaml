@@ -1,0 +1,13 @@
+provider: novelai
+name: NovelAI
+description: NovelAI story and image generation APIs.
+categories:
+  - model
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - novelai.net

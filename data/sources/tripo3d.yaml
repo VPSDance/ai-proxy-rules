@@ -1,0 +1,10 @@
+provider: tripo3d
+name: Tripo
+description: Tripo 3D generation studio and API.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - tripo3d.ai

@@ -1,6 +1,8 @@
 provider: poe
 name: Poe
 description: Poe AI chat.
+categories:
+  - model
 sources:
   - name: v2fly
     type: remote-text

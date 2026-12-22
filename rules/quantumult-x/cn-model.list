@@ -144,6 +144,8 @@ HOST,ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com,cn-model
 
 # Volcengine AI / Discovered
 HOST-SUFFIX,doubao-dev.com,cn-model
+HOST-SUFFIX,doubaoapps.com,cn-model
+HOST-SUFFIX,doubaocdn.com,cn-model
 
 # Xiaomi AI / Core
 HOST-SUFFIX,miaibox.com,cn-model

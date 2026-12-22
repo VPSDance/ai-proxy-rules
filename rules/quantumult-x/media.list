@@ -65,7 +65,9 @@ HOST-SUFFIX,clipdrop.co,media
 
 # ComfyUI / Core
 HOST-SUFFIX,comfy.org,media
+HOST-SUFFIX,comfyci.org,media
 HOST-SUFFIX,comfyregistry.org,media
+HOST-SUFFIX,oystermercury.top,media
 
 # Deepgram / Core
 HOST-SUFFIX,deepgram.com,media
@@ -149,6 +151,17 @@ HOST-SUFFIX,hailuoai.video,media
 # Haimian Music / Core
 HOST-SUFFIX,haimian.com,media
 HOST-SUFFIX,haimianyinyue.com,media
+
+# HappyHorse / Core
+HOST-SUFFIX,happyhorse.com,media
+HOST-SUFFIX,happywan.com,media
+
+# HappyHorse (China) / Core
+HOST-SUFFIX,aorizon.cn,media
+HOST-SUFFIX,happyhorse.cn,media
+HOST-SUFFIX,happyshrimp.cn,media
+HOST-SUFFIX,happywan.cn,media
+HOST-SUFFIX,sleeplesshorizon.cn,media
 
 # HeyGen / Core
 HOST-SUFFIX,heygen.ai,media
@@ -246,6 +259,10 @@ HOST-SUFFIX,ltx.studio,media
 HOST-SUFFIX,cdn-luma.com,media
 HOST-SUFFIX,lumalabs.ai,media
 
+# Magnific / Core
+HOST-SUFFIX,magnific.ai,media
+HOST-SUFFIX,magnific.com,media
+
 # Midjourney / Core
 HOST-SUFFIX,midjourney.com,media
 
@@ -295,6 +312,9 @@ HOST-SUFFIX,music.126.net,media
 
 # Noiz AI / Core
 HOST-SUFFIX,noiz.ai,media
+
+# NovelAI / Core
+HOST-SUFFIX,novelai.net,media
 
 # OiiOii / Core
 HOST,static-oiioii-sg.hogiai.cn,media
@@ -447,6 +467,9 @@ HOST-SUFFIX,topviewai.app,media
 HOST-SUFFIX,sonauto.ai,media
 HOST-SUFFIX,treblo.com,media
 
+# Tripo / Core
+HOST-SUFFIX,tripo3d.ai,media
+
 # Tunee / Core
 HOST-SUFFIX,tunee.ai,media
 HOST-SUFFIX,tunee.net,media
@@ -486,6 +509,8 @@ HOST,ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com,media
 
 # Volcengine AI / Discovered
 HOST-SUFFIX,doubao-dev.com,media
+HOST-SUFFIX,doubaoapps.com,media
+HOST-SUFFIX,doubaocdn.com,media
 
 # Wan / Core
 HOST,cdn.wanxai.com,media

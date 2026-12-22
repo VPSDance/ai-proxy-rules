@@ -10,4 +10,6 @@ groups:
     rules:
       domainSuffix:
         - comfy.org
+        - comfyci.org
         - comfyregistry.org
+        - oystermercury.top

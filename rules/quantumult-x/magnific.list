@@ -1,0 +1,7 @@
+# AI Proxy Rules - Magnific
+# Magnific image and video generation.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST-SUFFIX,magnific.ai,magnific
+HOST-SUFFIX,magnific.com,magnific

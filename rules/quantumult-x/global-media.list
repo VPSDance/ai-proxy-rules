@@ -47,7 +47,9 @@ HOST-SUFFIX,clipdrop.co,global-media
 
 # ComfyUI / Core
 HOST-SUFFIX,comfy.org,global-media
+HOST-SUFFIX,comfyci.org,global-media
 HOST-SUFFIX,comfyregistry.org,global-media
+HOST-SUFFIX,oystermercury.top,global-media
 
 # Deepgram / Core
 HOST-SUFFIX,deepgram.com,global-media
@@ -128,6 +130,10 @@ HOST,us-texttospeech.googleapis.com,global-media
 # Hailuo AI / Core
 HOST-SUFFIX,hailuoai.video,global-media
 
+# HappyHorse / Core
+HOST-SUFFIX,happyhorse.com,global-media
+HOST-SUFFIX,happywan.com,global-media
+
 # HeyGen / Core
 HOST-SUFFIX,heygen.ai,global-media
 HOST-SUFFIX,heygen.com,global-media
@@ -174,6 +180,10 @@ HOST-SUFFIX,ltx.studio,global-media
 HOST-SUFFIX,cdn-luma.com,global-media
 HOST-SUFFIX,lumalabs.ai,global-media
 
+# Magnific / Core
+HOST-SUFFIX,magnific.ai,global-media
+HOST-SUFFIX,magnific.com,global-media
+
 # Midjourney / Core
 HOST-SUFFIX,midjourney.com,global-media
 
@@ -188,6 +198,9 @@ HOST-SUFFIX,musicgpt.com,global-media
 
 # Noiz AI / Core
 HOST-SUFFIX,noiz.ai,global-media
+
+# NovelAI / Core
+HOST-SUFFIX,novelai.net,global-media
 
 # OiiOii / Core
 HOST,static-oiioii-sg.hogiai.cn,global-media
@@ -263,6 +276,9 @@ HOST-SUFFIX,topviewai.app,global-media
 # Treblo / Core
 HOST-SUFFIX,sonauto.ai,global-media
 HOST-SUFFIX,treblo.com,global-media
+
+# Tripo / Core
+HOST-SUFFIX,tripo3d.ai,global-media
 
 # Tunee / Core
 HOST-SUFFIX,tunee.ai,global-media

@@ -66,7 +66,9 @@ payload:
 
   # ComfyUI / Core
   - DOMAIN-SUFFIX,comfy.org
+  - DOMAIN-SUFFIX,comfyci.org
   - DOMAIN-SUFFIX,comfyregistry.org
+  - DOMAIN-SUFFIX,oystermercury.top
 
   # Deepgram / Core
   - DOMAIN-SUFFIX,deepgram.com
@@ -150,6 +152,17 @@ payload:
   # Haimian Music / Core
   - DOMAIN-SUFFIX,haimian.com
   - DOMAIN-SUFFIX,haimianyinyue.com
+
+  # HappyHorse / Core
+  - DOMAIN-SUFFIX,happyhorse.com
+  - DOMAIN-SUFFIX,happywan.com
+
+  # HappyHorse (China) / Core
+  - DOMAIN-SUFFIX,aorizon.cn
+  - DOMAIN-SUFFIX,happyhorse.cn
+  - DOMAIN-SUFFIX,happyshrimp.cn
+  - DOMAIN-SUFFIX,happywan.cn
+  - DOMAIN-SUFFIX,sleeplesshorizon.cn
 
   # HeyGen / Core
   - DOMAIN-SUFFIX,heygen.ai
@@ -247,6 +260,10 @@ payload:
   - DOMAIN-SUFFIX,cdn-luma.com
   - DOMAIN-SUFFIX,lumalabs.ai
 
+  # Magnific / Core
+  - DOMAIN-SUFFIX,magnific.ai
+  - DOMAIN-SUFFIX,magnific.com
+
   # Midjourney / Core
   - DOMAIN-SUFFIX,midjourney.com
 
@@ -296,6 +313,9 @@ payload:
 
   # Noiz AI / Core
   - DOMAIN-SUFFIX,noiz.ai
+
+  # NovelAI / Core
+  - DOMAIN-SUFFIX,novelai.net
 
   # OiiOii / Core
   - DOMAIN,static-oiioii-sg.hogiai.cn
@@ -448,6 +468,9 @@ payload:
   - DOMAIN-SUFFIX,sonauto.ai
   - DOMAIN-SUFFIX,treblo.com
 
+  # Tripo / Core
+  - DOMAIN-SUFFIX,tripo3d.ai
+
   # Tunee / Core
   - DOMAIN-SUFFIX,tunee.ai
   - DOMAIN-SUFFIX,tunee.net
@@ -487,6 +510,8 @@ payload:
 
   # Volcengine AI / Discovered
   - DOMAIN-SUFFIX,doubao-dev.com
+  - DOMAIN-SUFFIX,doubaoapps.com
+  - DOMAIN-SUFFIX,doubaocdn.com
 
   # Wan / Core
   - DOMAIN,cdn.wanxai.com

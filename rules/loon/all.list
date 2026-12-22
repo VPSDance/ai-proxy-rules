@@ -232,6 +232,7 @@ DOMAIN-SUFFIX,trae.guru
 DOMAIN-SUFFIX,yoma.cn
 
 # ByteDance AI (China) / Discovered
+DOMAIN-SUFFIX,coze-dns-01.com
 DOMAIN-SUFFIX,coze.email
 DOMAIN-SUFFIX,coze.site
 DOMAIN-SUFFIX,cozetest.cn
@@ -289,7 +290,9 @@ DOMAIN-SUFFIX,cohere.com
 
 # ComfyUI / Core
 DOMAIN-SUFFIX,comfy.org
+DOMAIN-SUFFIX,comfyci.org
 DOMAIN-SUFFIX,comfyregistry.org
+DOMAIN-SUFFIX,oystermercury.top
 
 # Command Code / Core
 DOMAIN-SUFFIX,commandcode.ai
@@ -544,6 +547,17 @@ DOMAIN-SUFFIX,hailuoai.video
 DOMAIN-SUFFIX,haimian.com
 DOMAIN-SUFFIX,haimianyinyue.com
 
+# HappyHorse / Core
+DOMAIN-SUFFIX,happyhorse.com
+DOMAIN-SUFFIX,happywan.com
+
+# HappyHorse (China) / Core
+DOMAIN-SUFFIX,aorizon.cn
+DOMAIN-SUFFIX,happyhorse.cn
+DOMAIN-SUFFIX,happyshrimp.cn
+DOMAIN-SUFFIX,happywan.cn
+DOMAIN-SUFFIX,sleeplesshorizon.cn
+
 # Hermes Agent / Core
 DOMAIN-SUFFIX,hermes-agent.nousresearch.com
 
@@ -705,6 +719,10 @@ DOMAIN-SUFFIX,ltx.studio
 DOMAIN-SUFFIX,cdn-luma.com
 DOMAIN-SUFFIX,lumalabs.ai
 
+# Magnific / Core
+DOMAIN-SUFFIX,magnific.ai
+DOMAIN-SUFFIX,magnific.com
+
 # Manus / Core
 DOMAIN-SUFFIX,manus.im
 DOMAIN-SUFFIX,manuscdn.com
@@ -729,6 +747,9 @@ DOMAIN-SUFFIX,metaso.cn
 
 # Baidu Miaoda / Core
 DOMAIN-SUFFIX,miaoda.cn
+
+# Baidu Miaoda / Discovered
+DOMAIN-SUFFIX,appmiaoda.com
 
 # Midjourney / Core
 DOMAIN-SUFFIX,midjourney.com
@@ -793,6 +814,9 @@ DOMAIN-SUFFIX,music.126.net
 
 # Noiz AI / Core
 DOMAIN-SUFFIX,noiz.ai
+
+# NovelAI / Core
+DOMAIN-SUFFIX,novelai.net
 
 # Novita AI / Core
 DOMAIN-SUFFIX,novita.ai
@@ -921,6 +945,9 @@ DOMAIN-SUFFIX,pika.art
 
 # PixVerse / Core
 DOMAIN-SUFFIX,pixverse.ai
+
+# Plannotator / Core
+DOMAIN-SUFFIX,plannotator.ai
 
 # Poe / Core
 DOMAIN-SUFFIX,poe.com
@@ -1092,6 +1119,9 @@ DOMAIN-SUFFIX,topviewai.app
 DOMAIN-SUFFIX,sonauto.ai
 DOMAIN-SUFFIX,treblo.com
 
+# Tripo / Core
+DOMAIN-SUFFIX,tripo3d.ai
+
 # Tunee / Core
 DOMAIN-SUFFIX,tunee.ai
 DOMAIN-SUFFIX,tunee.net
@@ -1138,6 +1168,8 @@ DOMAIN,ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com
 
 # Volcengine AI / Discovered
 DOMAIN-SUFFIX,doubao-dev.com
+DOMAIN-SUFFIX,doubaoapps.com
+DOMAIN-SUFFIX,doubaocdn.com
 
 # Voyage AI / Core
 DOMAIN-SUFFIX,voyageai.com
@@ -1209,19 +1241,13 @@ DOMAIN-SUFFIX,zhipucn.com
 
 # Discovered (global) / AI services
 DOMAIN-SUFFIX,agentclientprotocol.com
-DOMAIN-SUFFIX,comfyci.org
 DOMAIN-SUFFIX,dreamgen.com
-DOMAIN-SUFFIX,magnific.com
 DOMAIN-SUFFIX,mozilla.ai
 DOMAIN-SUFFIX,notegpt.io
-DOMAIN-SUFFIX,novelai.net
-DOMAIN-SUFFIX,oystermercury.top
-DOMAIN-SUFFIX,plannotator.ai
 DOMAIN-SUFFIX,sider.ai
 DOMAIN-SUFFIX,spicywriter.com
 DOMAIN-SUFFIX,syntx.ai
 DOMAIN-SUFFIX,talkai.info
-DOMAIN-SUFFIX,tripo3d.ai
 DOMAIN-SUFFIX,typesafe.ai
 DOMAIN-SUFFIX,undetectable.ai
 
@@ -1231,9 +1257,7 @@ DOMAIN,cueme-api.quark.cn
 DOMAIN-SUFFIX,ai-indeed.com
 DOMAIN-SUFFIX,antafu.com
 DOMAIN-SUFFIX,antaq.com
-DOMAIN-SUFFIX,aorizon.cn
 DOMAIN-SUFFIX,api-building.fun
-DOMAIN-SUFFIX,appmiaoda.com
 DOMAIN-SUFFIX,askdiandian.com
 DOMAIN-SUFFIX,building.fun
 DOMAIN-SUFFIX,butterfly-static.cn
@@ -1241,12 +1265,9 @@ DOMAIN-SUFFIX,butterflyai.cn
 DOMAIN-SUFFIX,chatterfly.cn
 DOMAIN-SUFFIX,chatterflycdn.com
 DOMAIN-SUFFIX,clawhub-mirror.com
-DOMAIN-SUFFIX,coze-dns-01.com
 DOMAIN-SUFFIX,cueme.cn
 DOMAIN-SUFFIX,dbbuilding.fun
 DOMAIN-SUFFIX,diandianlife.top
-DOMAIN-SUFFIX,doubaoapps.com
-DOMAIN-SUFFIX,doubaocdn.com
 DOMAIN-SUFFIX,dui.ai
 DOMAIN-SUFFIX,duiopen.com
 DOMAIN-SUFFIX,dumate.cn
@@ -1254,8 +1275,6 @@ DOMAIN-SUFFIX,favonis.cloud
 DOMAIN-SUFFIX,favonis.com
 DOMAIN-SUFFIX,favonis.space
 DOMAIN-SUFFIX,faxingbao.com
-DOMAIN-SUFFIX,happyhorse.cn
-DOMAIN-SUFFIX,happyshrimp.cn
 DOMAIN-SUFFIX,hi-butterfly.cn
 DOMAIN-SUFFIX,hivoice.cn
 DOMAIN-SUFFIX,instreet.com
@@ -1281,7 +1300,6 @@ DOMAIN-SUFFIX,sensecore.cn
 DOMAIN-SUFFIX,sensefoundry.cn
 DOMAIN-SUFFIX,shunjing.xin
 DOMAIN-SUFFIX,skillhub.cn
-DOMAIN-SUFFIX,sleeplesshorizon.cn
 DOMAIN-SUFFIX,tiangong.cn
 DOMAIN-SUFFIX,unisound.com
 DOMAIN-SUFFIX,xiaohuanxiong.com

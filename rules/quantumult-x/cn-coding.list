@@ -67,6 +67,7 @@ HOST-SUFFIX,trae.guru,cn-coding
 HOST-SUFFIX,yoma.cn,cn-coding
 
 # ByteDance AI (China) / Discovered
+HOST-SUFFIX,coze-dns-01.com,cn-coding
 HOST-SUFFIX,coze.email,cn-coding
 HOST-SUFFIX,coze.site,cn-coding
 HOST-SUFFIX,cozetest.cn,cn-coding
@@ -106,6 +107,9 @@ HOST-SUFFIX,longcat.com,cn-coding
 
 # Baidu Miaoda / Core
 HOST-SUFFIX,miaoda.cn,cn-coding
+
+# Baidu Miaoda / Discovered
+HOST-SUFFIX,appmiaoda.com,cn-coding
 
 # Moonshot AI / Core
 HOST-SUFFIX,kimi.ai,cn-coding

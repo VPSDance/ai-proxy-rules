@@ -158,6 +158,7 @@ HOST-SUFFIX,trae.guru,coding
 HOST-SUFFIX,yoma.cn,coding
 
 # ByteDance AI (China) / Discovered
+HOST-SUFFIX,coze-dns-01.com,coding
 HOST-SUFFIX,coze.email,coding
 HOST-SUFFIX,coze.site,coding
 HOST-SUFFIX,cozetest.cn,coding
@@ -374,6 +375,9 @@ HOST-SUFFIX,vibes.ai,coding
 # Baidu Miaoda / Core
 HOST-SUFFIX,miaoda.cn,coding
 
+# Baidu Miaoda / Discovered
+HOST-SUFFIX,appmiaoda.com,coding
+
 # Moonshot AI / Core
 HOST-SUFFIX,kimi.ai,coding
 HOST-SUFFIX,kimi.com,coding
@@ -441,6 +445,9 @@ HOST-SUFFIX,opencode.ai,coding
 # OpenSpec / Core
 HOST-SUFFIX,openspec.dev,coding
 
+# Plannotator / Core
+HOST-SUFFIX,plannotator.ai,coding
+
 # Qoder / Core
 HOST-SUFFIX,qoder.com,coding
 
@@ -469,6 +476,15 @@ HOST-SUFFIX,codeium.com,coding
 HOST-SUFFIX,codeiumdata.com,coding
 HOST-SUFFIX,windsurf.build,coding
 HOST-SUFFIX,windsurf.com,coding
+
+# xAI / Core
+HOST-SUFFIX,grok.com,coding
+HOST-SUFFIX,grok.x.com,coding
+HOST-SUFFIX,grokbot.com,coding
+HOST-SUFFIX,grokipedia.com,coding
+HOST-SUFFIX,grokusercontent.com,coding
+HOST-SUFFIX,spacexsi.com,coding
+HOST-SUFFIX,x.ai,coding
 
 # Zed / Core
 HOST-SUFFIX,zed.dev,coding

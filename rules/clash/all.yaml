@@ -233,6 +233,7 @@ payload:
   - DOMAIN-SUFFIX,yoma.cn
 
   # ByteDance AI (China) / Discovered
+  - DOMAIN-SUFFIX,coze-dns-01.com
   - DOMAIN-SUFFIX,coze.email
   - DOMAIN-SUFFIX,coze.site
   - DOMAIN-SUFFIX,cozetest.cn
@@ -290,7 +291,9 @@ payload:
 
   # ComfyUI / Core
   - DOMAIN-SUFFIX,comfy.org
+  - DOMAIN-SUFFIX,comfyci.org
   - DOMAIN-SUFFIX,comfyregistry.org
+  - DOMAIN-SUFFIX,oystermercury.top
 
   # Command Code / Core
   - DOMAIN-SUFFIX,commandcode.ai
@@ -545,6 +548,17 @@ payload:
   - DOMAIN-SUFFIX,haimian.com
   - DOMAIN-SUFFIX,haimianyinyue.com
 
+  # HappyHorse / Core
+  - DOMAIN-SUFFIX,happyhorse.com
+  - DOMAIN-SUFFIX,happywan.com
+
+  # HappyHorse (China) / Core
+  - DOMAIN-SUFFIX,aorizon.cn
+  - DOMAIN-SUFFIX,happyhorse.cn
+  - DOMAIN-SUFFIX,happyshrimp.cn
+  - DOMAIN-SUFFIX,happywan.cn
+  - DOMAIN-SUFFIX,sleeplesshorizon.cn
+
   # Hermes Agent / Core
   - DOMAIN-SUFFIX,hermes-agent.nousresearch.com
 
@@ -706,6 +720,10 @@ payload:
   - DOMAIN-SUFFIX,cdn-luma.com
   - DOMAIN-SUFFIX,lumalabs.ai
 
+  # Magnific / Core
+  - DOMAIN-SUFFIX,magnific.ai
+  - DOMAIN-SUFFIX,magnific.com
+
   # Manus / Core
   - DOMAIN-SUFFIX,manus.im
   - DOMAIN-SUFFIX,manuscdn.com
@@ -730,6 +748,9 @@ payload:
 
   # Baidu Miaoda / Core
   - DOMAIN-SUFFIX,miaoda.cn
+
+  # Baidu Miaoda / Discovered
+  - DOMAIN-SUFFIX,appmiaoda.com
 
   # Midjourney / Core
   - DOMAIN-SUFFIX,midjourney.com
@@ -794,6 +815,9 @@ payload:
 
   # Noiz AI / Core
   - DOMAIN-SUFFIX,noiz.ai
+
+  # NovelAI / Core
+  - DOMAIN-SUFFIX,novelai.net
 
   # Novita AI / Core
   - DOMAIN-SUFFIX,novita.ai
@@ -923,6 +947,9 @@ payload:
 
   # PixVerse / Core
   - DOMAIN-SUFFIX,pixverse.ai
+
+  # Plannotator / Core
+  - DOMAIN-SUFFIX,plannotator.ai
 
   # Poe / Core
   - DOMAIN-SUFFIX,poe.com
@@ -1094,6 +1121,9 @@ payload:
   - DOMAIN-SUFFIX,sonauto.ai
   - DOMAIN-SUFFIX,treblo.com
 
+  # Tripo / Core
+  - DOMAIN-SUFFIX,tripo3d.ai
+
   # Tunee / Core
   - DOMAIN-SUFFIX,tunee.ai
   - DOMAIN-SUFFIX,tunee.net
@@ -1140,6 +1170,8 @@ payload:
 
   # Volcengine AI / Discovered
   - DOMAIN-SUFFIX,doubao-dev.com
+  - DOMAIN-SUFFIX,doubaoapps.com
+  - DOMAIN-SUFFIX,doubaocdn.com
 
   # Voyage AI / Core
   - DOMAIN-SUFFIX,voyageai.com
@@ -1211,19 +1243,13 @@ payload:
 
   # Discovered (global) / AI services
   - DOMAIN-SUFFIX,agentclientprotocol.com
-  - DOMAIN-SUFFIX,comfyci.org
   - DOMAIN-SUFFIX,dreamgen.com
-  - DOMAIN-SUFFIX,magnific.com
   - DOMAIN-SUFFIX,mozilla.ai
   - DOMAIN-SUFFIX,notegpt.io
-  - DOMAIN-SUFFIX,novelai.net
-  - DOMAIN-SUFFIX,oystermercury.top
-  - DOMAIN-SUFFIX,plannotator.ai
   - DOMAIN-SUFFIX,sider.ai
   - DOMAIN-SUFFIX,spicywriter.com
   - DOMAIN-SUFFIX,syntx.ai
   - DOMAIN-SUFFIX,talkai.info
-  - DOMAIN-SUFFIX,tripo3d.ai
   - DOMAIN-SUFFIX,typesafe.ai
   - DOMAIN-SUFFIX,undetectable.ai
 
@@ -1233,9 +1259,7 @@ payload:
   - DOMAIN-SUFFIX,ai-indeed.com
   - DOMAIN-SUFFIX,antafu.com
   - DOMAIN-SUFFIX,antaq.com
-  - DOMAIN-SUFFIX,aorizon.cn
   - DOMAIN-SUFFIX,api-building.fun
-  - DOMAIN-SUFFIX,appmiaoda.com
   - DOMAIN-SUFFIX,askdiandian.com
   - DOMAIN-SUFFIX,building.fun
   - DOMAIN-SUFFIX,butterfly-static.cn
@@ -1243,12 +1267,9 @@ payload:
   - DOMAIN-SUFFIX,chatterfly.cn
   - DOMAIN-SUFFIX,chatterflycdn.com
   - DOMAIN-SUFFIX,clawhub-mirror.com
-  - DOMAIN-SUFFIX,coze-dns-01.com
   - DOMAIN-SUFFIX,cueme.cn
   - DOMAIN-SUFFIX,dbbuilding.fun
   - DOMAIN-SUFFIX,diandianlife.top
-  - DOMAIN-SUFFIX,doubaoapps.com
-  - DOMAIN-SUFFIX,doubaocdn.com
   - DOMAIN-SUFFIX,dui.ai
   - DOMAIN-SUFFIX,duiopen.com
   - DOMAIN-SUFFIX,dumate.cn
@@ -1256,8 +1277,6 @@ payload:
   - DOMAIN-SUFFIX,favonis.com
   - DOMAIN-SUFFIX,favonis.space
   - DOMAIN-SUFFIX,faxingbao.com
-  - DOMAIN-SUFFIX,happyhorse.cn
-  - DOMAIN-SUFFIX,happyshrimp.cn
   - DOMAIN-SUFFIX,hi-butterfly.cn
   - DOMAIN-SUFFIX,hivoice.cn
   - DOMAIN-SUFFIX,instreet.com
@@ -1283,7 +1302,6 @@ payload:
   - DOMAIN-SUFFIX,sensefoundry.cn
   - DOMAIN-SUFFIX,shunjing.xin
   - DOMAIN-SUFFIX,skillhub.cn
-  - DOMAIN-SUFFIX,sleeplesshorizon.cn
   - DOMAIN-SUFFIX,tiangong.cn
   - DOMAIN-SUFFIX,unisound.com
   - DOMAIN-SUFFIX,xiaohuanxiong.com

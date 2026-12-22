@@ -155,15 +155,21 @@ export async function refreshDiscovery(
   console.log(`[discovery] global: ${next.global.entries.length}, cn: ${next.cn.entries.length}`);
 }
 
-// Only attribute a label when both the provider metadata and an existing
-// suffix agree. Keep regional aliases such as coze-cn in their own scope.
-function owns(provider: ProviderSource, value: string): boolean {
-  const registered = parse(value).domainWithoutSuffix;
-  if (!registered) return false;
-  // v2fly data/doubao groups the cozetest*.cn family with Coze in China.
-  const label = provider.scope === "cn" && /^cozetest\d*\.cn$/.test(value)
-    ? "coze"
-    : registered.replace(/-(dev|stg|staging|test)\d*$/, "");
+function discoveryLabel(scope: ProviderScope, value: string): string | undefined {
+  const { domain, domainWithoutSuffix } = parse(value);
+  if (!domain || !domainWithoutSuffix) return;
+  if (scope === "cn") {
+    // v2fly data/doubao mixes Coze and Doubao. Match only their known families.
+    if (/^cozetest\d*\.cn$/.test(domain) || /^coze-dns-\d+\.com$/.test(domain)) return "coze";
+    if (/^doubao(?:apps|cdn)\d*\.com$/.test(domain)) return "doubao";
+    // v2fly category-ai-cn lists the app host alongside miaoda.cn.
+    if (domain === "appmiaoda.com") return "miaoda";
+  }
+  return domainWithoutSuffix.replace(/-(dev|stg|staging|test)\d*$/, "");
+}
+
+// Require both a provider name or alias and a matching curated suffix.
+function owns(provider: ProviderSource, label: string): boolean {
   const matches = provider.provider === label || provider.aliases?.includes(label) ||
     (provider.scope === "cn" && provider.aliases?.includes(label + "-cn"));
   if (!matches) return false;
@@ -179,7 +185,8 @@ export function applyDiscovery(providers: ProviderSource[], snapshot: Discovery)
     for (const entry of snapshot[scope].entries) {
       if (!eligible(entry, existing)) continue;
       const value = host(entry);
-      const owner = providers.find((p) => (p.scope ?? "global") === scope && owns(p, value));
+      const label = discoveryLabel(scope, value);
+      const owner = label && providers.find((p) => (p.scope ?? "global") === scope && owns(p, label));
       const rules = owner ? assigned.get(owner) ?? emptyRuleSet() : extra;
       rules[entry.startsWith("+.") ? "domainSuffix" : "domain"].push(value);
       if (owner) assigned.set(owner, rules);

@@ -27,6 +27,7 @@ payload:
   - DOMAIN-SUFFIX,yoma.cn
 
   # Discovered
+  - DOMAIN-SUFFIX,coze-dns-01.com
   - DOMAIN-SUFFIX,coze.email
   - DOMAIN-SUFFIX,coze.site
   - DOMAIN-SUFFIX,cozetest.cn

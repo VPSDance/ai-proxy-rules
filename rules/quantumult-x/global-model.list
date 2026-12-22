@@ -205,6 +205,9 @@ HOST-SUFFIX,vibes.ai,global-model
 # Mistral AI / Core
 HOST-SUFFIX,mistral.ai,global-model
 
+# NovelAI / Core
+HOST-SUFFIX,novelai.net,global-model
+
 # Novita AI / Core
 HOST-SUFFIX,novita.ai,global-model
 
@@ -274,6 +277,17 @@ HOST-SUFFIX,turn.livekit.cloud,global-model
 # OpenRouter / Core
 HOST-SUFFIX,openrouter.ai,global-model
 
+# Perplexity / Core
+HOST,ppl-ai-file-upload.s3.amazonaws.com,global-model
+HOST,pplx-res.cloudinary.com,global-model
+HOST-SUFFIX,perplexity.ai,global-model
+HOST-SUFFIX,perplexity.com,global-model
+HOST-SUFFIX,pplx.ai,global-model
+
+# Poe / Core
+HOST-SUFFIX,poe.com,global-model
+HOST-SUFFIX,poecdn.net,global-model
+
 # Replicate / Core
 HOST-SUFFIX,replicate.com,global-model
 HOST-SUFFIX,replicate.delivery,global-model
@@ -291,3 +305,15 @@ HOST-SUFFIX,voyageai.com,global-model
 
 # WaveSpeedAI / Core
 HOST-SUFFIX,wavespeed.ai,global-model
+
+# xAI / Core
+HOST-SUFFIX,grok.com,global-model
+HOST-SUFFIX,grok.x.com,global-model
+HOST-SUFFIX,grokbot.com,global-model
+HOST-SUFFIX,grokipedia.com,global-model
+HOST-SUFFIX,grokusercontent.com,global-model
+HOST-SUFFIX,spacexsi.com,global-model
+HOST-SUFFIX,x.ai,global-model
+
+# You.com / Core
+HOST-SUFFIX,you.com,global-model

@@ -94,6 +94,7 @@ HOST-SUFFIX,trae.guru,cn
 HOST-SUFFIX,yoma.cn,cn
 
 # ByteDance AI (China) / Discovered
+HOST-SUFFIX,coze-dns-01.com,cn
 HOST-SUFFIX,coze.email,cn
 HOST-SUFFIX,coze.site,cn
 HOST-SUFFIX,cozetest.cn,cn
@@ -116,6 +117,13 @@ HOST-SUFFIX,deepseeksvc.com,cn
 # Haimian Music / Core
 HOST-SUFFIX,haimian.com,cn
 HOST-SUFFIX,haimianyinyue.com,cn
+
+# HappyHorse (China) / Core
+HOST-SUFFIX,aorizon.cn,cn
+HOST-SUFFIX,happyhorse.cn,cn
+HOST-SUFFIX,happyshrimp.cn,cn
+HOST-SUFFIX,happywan.cn,cn
+HOST-SUFFIX,sleeplesshorizon.cn,cn
 
 # Huawei Cloud MaaS / Core
 HOST,api.modelarts-maas.com,cn
@@ -197,6 +205,9 @@ HOST-SUFFIX,metaso.cn,cn
 
 # Baidu Miaoda / Core
 HOST-SUFFIX,miaoda.cn,cn
+
+# Baidu Miaoda / Discovered
+HOST-SUFFIX,appmiaoda.com,cn
 
 # MiniMax / Core
 HOST,cdn.hailuo.ai,cn
@@ -362,6 +373,8 @@ HOST,ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com,cn
 
 # Volcengine AI / Discovered
 HOST-SUFFIX,doubao-dev.com,cn
+HOST-SUFFIX,doubaoapps.com,cn
+HOST-SUFFIX,doubaocdn.com,cn
 
 # Wan (China) / Core
 HOST,cdn.wanx.aliyuncs.com,cn
@@ -398,9 +411,7 @@ HOST,cueme-api.quark.cn,cn
 HOST-SUFFIX,ai-indeed.com,cn
 HOST-SUFFIX,antafu.com,cn
 HOST-SUFFIX,antaq.com,cn
-HOST-SUFFIX,aorizon.cn,cn
 HOST-SUFFIX,api-building.fun,cn
-HOST-SUFFIX,appmiaoda.com,cn
 HOST-SUFFIX,askdiandian.com,cn
 HOST-SUFFIX,building.fun,cn
 HOST-SUFFIX,butterfly-static.cn,cn
@@ -408,12 +419,9 @@ HOST-SUFFIX,butterflyai.cn,cn
 HOST-SUFFIX,chatterfly.cn,cn
 HOST-SUFFIX,chatterflycdn.com,cn
 HOST-SUFFIX,clawhub-mirror.com,cn
-HOST-SUFFIX,coze-dns-01.com,cn
 HOST-SUFFIX,cueme.cn,cn
 HOST-SUFFIX,dbbuilding.fun,cn
 HOST-SUFFIX,diandianlife.top,cn
-HOST-SUFFIX,doubaoapps.com,cn
-HOST-SUFFIX,doubaocdn.com,cn
 HOST-SUFFIX,dui.ai,cn
 HOST-SUFFIX,duiopen.com,cn
 HOST-SUFFIX,dumate.cn,cn
@@ -421,8 +429,6 @@ HOST-SUFFIX,favonis.cloud,cn
 HOST-SUFFIX,favonis.com,cn
 HOST-SUFFIX,favonis.space,cn
 HOST-SUFFIX,faxingbao.com,cn
-HOST-SUFFIX,happyhorse.cn,cn
-HOST-SUFFIX,happyshrimp.cn,cn
 HOST-SUFFIX,hi-butterfly.cn,cn
 HOST-SUFFIX,hivoice.cn,cn
 HOST-SUFFIX,instreet.com,cn
@@ -448,7 +454,6 @@ HOST-SUFFIX,sensecore.cn,cn
 HOST-SUFFIX,sensefoundry.cn,cn
 HOST-SUFFIX,shunjing.xin,cn
 HOST-SUFFIX,skillhub.cn,cn
-HOST-SUFFIX,sleeplesshorizon.cn,cn
 HOST-SUFFIX,tiangong.cn,cn
 HOST-SUFFIX,unisound.com,cn
 HOST-SUFFIX,xiaohuanxiong.com,cn

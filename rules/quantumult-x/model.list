@@ -304,6 +304,9 @@ HOST-SUFFIX,kimi.com,model
 HOST-SUFFIX,moonshot.ai,model
 HOST-SUFFIX,moonshot.cn,model
 
+# NovelAI / Core
+HOST-SUFFIX,novelai.net,model
+
 # Novita AI / Core
 HOST-SUFFIX,novita.ai,model
 
@@ -373,6 +376,17 @@ HOST-SUFFIX,turn.livekit.cloud,model
 # OpenRouter / Core
 HOST-SUFFIX,openrouter.ai,model
 
+# Perplexity / Core
+HOST,ppl-ai-file-upload.s3.amazonaws.com,model
+HOST,pplx-res.cloudinary.com,model
+HOST-SUFFIX,perplexity.ai,model
+HOST-SUFFIX,perplexity.com,model
+HOST-SUFFIX,pplx.ai,model
+
+# Poe / Core
+HOST-SUFFIX,poe.com,model
+HOST-SUFFIX,poecdn.net,model
+
 # PPIO / Core
 HOST-SUFFIX,ppio.cn,model
 HOST-SUFFIX,ppio.com,model
@@ -428,6 +442,8 @@ HOST,ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com,model
 
 # Volcengine AI / Discovered
 HOST-SUFFIX,doubao-dev.com,model
+HOST-SUFFIX,doubaoapps.com,model
+HOST-SUFFIX,doubaocdn.com,model
 
 # Voyage AI / Core
 HOST-SUFFIX,voyageai.com,model
@@ -435,12 +451,24 @@ HOST-SUFFIX,voyageai.com,model
 # WaveSpeedAI / Core
 HOST-SUFFIX,wavespeed.ai,model
 
+# xAI / Core
+HOST-SUFFIX,grok.com,model
+HOST-SUFFIX,grok.x.com,model
+HOST-SUFFIX,grokbot.com,model
+HOST-SUFFIX,grokipedia.com,model
+HOST-SUFFIX,grokusercontent.com,model
+HOST-SUFFIX,spacexsi.com,model
+HOST-SUFFIX,x.ai,model
+
 # Xiaomi AI / Core
 HOST-SUFFIX,miaibox.com,model
 HOST-SUFFIX,mimo.mi.com,model
 HOST-SUFFIX,mimo.xiaomi.com,model
 HOST-SUFFIX,xiaoaiassist.com,model
 HOST-SUFFIX,xiaomimimo.com,model
+
+# You.com / Core
+HOST-SUFFIX,you.com,model
 
 # Youdao AI / Core
 HOST,ai.youdao.com,model

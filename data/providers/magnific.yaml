@@ -1,0 +1,13 @@
+provider: magnific
+name: Magnific
+description: Magnific image and video generation.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - magnific.ai
+        - magnific.com

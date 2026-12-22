@@ -94,6 +94,7 @@ DOMAIN-SUFFIX,trae.guru
 DOMAIN-SUFFIX,yoma.cn
 
 # ByteDance AI (China) / Discovered
+DOMAIN-SUFFIX,coze-dns-01.com
 DOMAIN-SUFFIX,coze.email
 DOMAIN-SUFFIX,coze.site
 DOMAIN-SUFFIX,cozetest.cn
@@ -116,6 +117,13 @@ DOMAIN-SUFFIX,deepseeksvc.com
 # Haimian Music / Core
 DOMAIN-SUFFIX,haimian.com
 DOMAIN-SUFFIX,haimianyinyue.com
+
+# HappyHorse (China) / Core
+DOMAIN-SUFFIX,aorizon.cn
+DOMAIN-SUFFIX,happyhorse.cn
+DOMAIN-SUFFIX,happyshrimp.cn
+DOMAIN-SUFFIX,happywan.cn
+DOMAIN-SUFFIX,sleeplesshorizon.cn
 
 # Huawei Cloud MaaS / Core
 DOMAIN,api.modelarts-maas.com
@@ -197,6 +205,9 @@ DOMAIN-SUFFIX,metaso.cn
 
 # Baidu Miaoda / Core
 DOMAIN-SUFFIX,miaoda.cn
+
+# Baidu Miaoda / Discovered
+DOMAIN-SUFFIX,appmiaoda.com
 
 # MiniMax / Core
 DOMAIN,cdn.hailuo.ai
@@ -362,6 +373,8 @@ DOMAIN,ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com
 
 # Volcengine AI / Discovered
 DOMAIN-SUFFIX,doubao-dev.com
+DOMAIN-SUFFIX,doubaoapps.com
+DOMAIN-SUFFIX,doubaocdn.com
 
 # Wan (China) / Core
 DOMAIN,cdn.wanx.aliyuncs.com
@@ -398,9 +411,7 @@ DOMAIN,cueme-api.quark.cn
 DOMAIN-SUFFIX,ai-indeed.com
 DOMAIN-SUFFIX,antafu.com
 DOMAIN-SUFFIX,antaq.com
-DOMAIN-SUFFIX,aorizon.cn
 DOMAIN-SUFFIX,api-building.fun
-DOMAIN-SUFFIX,appmiaoda.com
 DOMAIN-SUFFIX,askdiandian.com
 DOMAIN-SUFFIX,building.fun
 DOMAIN-SUFFIX,butterfly-static.cn
@@ -408,12 +419,9 @@ DOMAIN-SUFFIX,butterflyai.cn
 DOMAIN-SUFFIX,chatterfly.cn
 DOMAIN-SUFFIX,chatterflycdn.com
 DOMAIN-SUFFIX,clawhub-mirror.com
-DOMAIN-SUFFIX,coze-dns-01.com
 DOMAIN-SUFFIX,cueme.cn
 DOMAIN-SUFFIX,dbbuilding.fun
 DOMAIN-SUFFIX,diandianlife.top
-DOMAIN-SUFFIX,doubaoapps.com
-DOMAIN-SUFFIX,doubaocdn.com
 DOMAIN-SUFFIX,dui.ai
 DOMAIN-SUFFIX,duiopen.com
 DOMAIN-SUFFIX,dumate.cn
@@ -421,8 +429,6 @@ DOMAIN-SUFFIX,favonis.cloud
 DOMAIN-SUFFIX,favonis.com
 DOMAIN-SUFFIX,favonis.space
 DOMAIN-SUFFIX,faxingbao.com
-DOMAIN-SUFFIX,happyhorse.cn
-DOMAIN-SUFFIX,happyshrimp.cn
 DOMAIN-SUFFIX,hi-butterfly.cn
 DOMAIN-SUFFIX,hivoice.cn
 DOMAIN-SUFFIX,instreet.com
@@ -448,7 +454,6 @@ DOMAIN-SUFFIX,sensecore.cn
 DOMAIN-SUFFIX,sensefoundry.cn
 DOMAIN-SUFFIX,shunjing.xin
 DOMAIN-SUFFIX,skillhub.cn
-DOMAIN-SUFFIX,sleeplesshorizon.cn
 DOMAIN-SUFFIX,tiangong.cn
 DOMAIN-SUFFIX,unisound.com
 DOMAIN-SUFFIX,xiaohuanxiong.com

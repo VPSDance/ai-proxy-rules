@@ -26,6 +26,7 @@ HOST-SUFFIX,trae.guru,bytedance-ai-cn
 HOST-SUFFIX,yoma.cn,bytedance-ai-cn
 
 # Discovered
+HOST-SUFFIX,coze-dns-01.com,bytedance-ai-cn
 HOST-SUFFIX,coze.email,bytedance-ai-cn
 HOST-SUFFIX,coze.site,bytedance-ai-cn
 HOST-SUFFIX,cozetest.cn,bytedance-ai-cn
