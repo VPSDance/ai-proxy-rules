@@ -295,6 +295,9 @@ payload:
   - DOMAIN-SUFFIX,elevenlabs.io
   - DOMAIN-SUFFIX,elevenlabsusercontent.com
 
+  # ElevenLabs / ElevenMusic
+  - DOMAIN-SUFFIX,elevenmusic.io
+
   # Factory / Core
   - DOMAIN-SUFFIX,factory.ai
 
@@ -387,6 +390,11 @@ payload:
 
   # Google Flow / Core
   - DOMAIN,labs.google
+
+  # Google Flow Music / Core
+  - DOMAIN-SUFFIX,flowmusic.app
+  - DOMAIN-SUFFIX,producer.ai
+  - DOMAIN-SUFFIX,riffusion.com
 
   # Google Cloud Text-to-Speech / Core
   - DOMAIN,asia-northeast1-texttospeech.googleapis.com
@@ -518,8 +526,14 @@ payload:
   # Mistral AI / Core
   - DOMAIN-SUFFIX,mistral.ai
 
+  # Mureka / Core
+  - DOMAIN-SUFFIX,mureka.ai
+
   # Murf AI / Core
   - DOMAIN-SUFFIX,murf.ai
+
+  # MusicGPT / Core
+  - DOMAIN-SUFFIX,musicgpt.com
 
   # Noiz AI / Core
   - DOMAIN-SUFFIX,noiz.ai
@@ -677,6 +691,9 @@ payload:
   # SkyReels / Core
   - DOMAIN-SUFFIX,skyreels.ai
 
+  # SOUNDRAW / Core
+  - DOMAIN-SUFFIX,soundraw.io
+
   # Sourcegraph / Core
   - DOMAIN-SUFFIX,ampcode.com
   - DOMAIN-SUFFIX,ampworkers.com
@@ -692,6 +709,7 @@ payload:
 
   # Stability AI / Core
   - DOMAIN-SUFFIX,stability.ai
+  - DOMAIN-SUFFIX,stableaudio.com
 
   # Suno / Core
   - DOMAIN-SUFFIX,suno.ai
@@ -715,6 +733,14 @@ payload:
   - DOMAIN,aigc.s3.amazonaws.com
   - DOMAIN-SUFFIX,topview.ai
   - DOMAIN-SUFFIX,topviewai.app
+
+  # Treblo / Core
+  - DOMAIN-SUFFIX,sonauto.ai
+  - DOMAIN-SUFFIX,treblo.com
+
+  # Tunee / Core
+  - DOMAIN-SUFFIX,tunee.ai
+  - DOMAIN-SUFFIX,tunee.net
 
   # Typecast / Core
   - DOMAIN-SUFFIX,typecast.ai

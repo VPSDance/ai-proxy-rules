@@ -1,6 +1,6 @@
 provider: elevenlabs
 name: ElevenLabs
-description: ElevenLabs voice AI services.
+description: ElevenLabs voice AI and ElevenMusic song generation.
 categories:
   - media
 aliases:
@@ -13,3 +13,7 @@ groups:
         - elevenlabs.com
         - elevenlabs.io
         - elevenlabsusercontent.com
+  - name: ElevenMusic
+    rules:
+      domainSuffix:
+        - elevenmusic.io

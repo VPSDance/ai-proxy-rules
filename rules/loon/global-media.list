@@ -76,6 +76,9 @@ DOMAIN-SUFFIX,elevenlabs.com
 DOMAIN-SUFFIX,elevenlabs.io
 DOMAIN-SUFFIX,elevenlabsusercontent.com
 
+# ElevenLabs / ElevenMusic
+DOMAIN-SUFFIX,elevenmusic.io
+
 # fal.ai / Core
 DOMAIN-SUFFIX,fal.ai
 DOMAIN-SUFFIX,fal.media
@@ -94,6 +97,11 @@ DOMAIN,labs.google
 DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
 DOMAIN-SUFFIX,flow.google
 DOMAIN-SUFFIX,flow.google.com
+
+# Google Flow Music / Core
+DOMAIN-SUFFIX,flowmusic.app
+DOMAIN-SUFFIX,producer.ai
+DOMAIN-SUFFIX,riffusion.com
 
 # Google Cloud Text-to-Speech / Core
 DOMAIN,asia-northeast1-texttospeech.googleapis.com
@@ -154,8 +162,14 @@ DOMAIN-SUFFIX,lumalabs.ai
 # Midjourney / Core
 DOMAIN-SUFFIX,midjourney.com
 
+# Mureka / Core
+DOMAIN-SUFFIX,mureka.ai
+
 # Murf AI / Core
 DOMAIN-SUFFIX,murf.ai
+
+# MusicGPT / Core
+DOMAIN-SUFFIX,musicgpt.com
 
 # Noiz AI / Core
 DOMAIN-SUFFIX,noiz.ai
@@ -201,6 +215,9 @@ DOMAIN-SUFFIX,seaart.me
 # SkyReels / Core
 DOMAIN-SUFFIX,skyreels.ai
 
+# SOUNDRAW / Core
+DOMAIN-SUFFIX,soundraw.io
+
 # Speechify / Core
 DOMAIN-SUFFIX,speechify.ai
 DOMAIN-SUFFIX,speechify.com
@@ -210,6 +227,7 @@ DOMAIN,us-central1-speechifymobile.cloudfunctions.net
 
 # Stability AI / Core
 DOMAIN-SUFFIX,stability.ai
+DOMAIN-SUFFIX,stableaudio.com
 
 # Suno / Core
 DOMAIN-SUFFIX,suno.ai
@@ -226,6 +244,14 @@ DOMAIN-SUFFIX,tapnow.plus
 DOMAIN,aigc.s3.amazonaws.com
 DOMAIN-SUFFIX,topview.ai
 DOMAIN-SUFFIX,topviewai.app
+
+# Treblo / Core
+DOMAIN-SUFFIX,sonauto.ai
+DOMAIN-SUFFIX,treblo.com
+
+# Tunee / Core
+DOMAIN-SUFFIX,tunee.ai
+DOMAIN-SUFFIX,tunee.net
 
 # Typecast / Core
 DOMAIN-SUFFIX,typecast.ai

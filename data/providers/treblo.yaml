@@ -1,0 +1,13 @@
+provider: treblo
+name: Treblo
+description: Treblo music generation, streaming API and legacy Sonauto links.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - sonauto.ai
+        - treblo.com

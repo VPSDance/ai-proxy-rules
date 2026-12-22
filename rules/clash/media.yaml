@@ -95,6 +95,9 @@ payload:
   - DOMAIN-SUFFIX,elevenlabs.io
   - DOMAIN-SUFFIX,elevenlabsusercontent.com
 
+  # ElevenLabs / ElevenMusic
+  - DOMAIN-SUFFIX,elevenmusic.io
+
   # fal.ai / Core
   - DOMAIN-SUFFIX,fal.ai
   - DOMAIN-SUFFIX,fal.media
@@ -114,6 +117,11 @@ payload:
   - DOMAIN-SUFFIX,flow.google
   - DOMAIN-SUFFIX,flow.google.com
 
+  # Google Flow Music / Core
+  - DOMAIN-SUFFIX,flowmusic.app
+  - DOMAIN-SUFFIX,producer.ai
+  - DOMAIN-SUFFIX,riffusion.com
+
   # Google Cloud Text-to-Speech / Core
   - DOMAIN,asia-northeast1-texttospeech.googleapis.com
   - DOMAIN,asia-southeast1-texttospeech.googleapis.com
@@ -129,6 +137,10 @@ payload:
 
   # Hailuo AI / Core
   - DOMAIN-SUFFIX,hailuoai.video
+
+  # Haimian Music / Core
+  - DOMAIN-SUFFIX,haimian.com
+  - DOMAIN-SUFFIX,haimianyinyue.com
 
   # HeyGen / Core
   - DOMAIN-SUFFIX,heygen.ai
@@ -238,8 +250,23 @@ payload:
   # Moyin / Resources
   - DOMAIN,tc-nj-backend-ms-pub-cdn.mobvoi.com
 
+  # Mureka / Core
+  - DOMAIN-SUFFIX,mureka.ai
+
+  # Mureka (China) / Core
+  - DOMAIN-SUFFIX,mureka.cn
+
   # Murf AI / Core
   - DOMAIN-SUFFIX,murf.ai
+
+  # MusicBuddy / Core
+  - DOMAIN-SUFFIX,musicbuddy.cn
+
+  # MusicBuddy / Resources
+  - DOMAIN,cdn-y.tencentmusic.com
+
+  # MusicGPT / Core
+  - DOMAIN-SUFFIX,musicgpt.com
 
   # Noiz AI / Core
   - DOMAIN-SUFFIX,noiz.ai
@@ -305,6 +332,9 @@ payload:
   # SkyReels / Core
   - DOMAIN-SUFFIX,skyreels.ai
 
+  # SOUNDRAW / Core
+  - DOMAIN-SUFFIX,soundraw.io
+
   # Speechify / Core
   - DOMAIN-SUFFIX,speechify.ai
   - DOMAIN-SUFFIX,speechify.com
@@ -314,6 +344,7 @@ payload:
 
   # Stability AI / Core
   - DOMAIN-SUFFIX,stability.ai
+  - DOMAIN-SUFFIX,stableaudio.com
 
   # Suno / Core
   - DOMAIN-SUFFIX,suno.ai
@@ -386,6 +417,14 @@ payload:
   - DOMAIN,aigc.s3.amazonaws.com
   - DOMAIN-SUFFIX,topview.ai
   - DOMAIN-SUFFIX,topviewai.app
+
+  # Treblo / Core
+  - DOMAIN-SUFFIX,sonauto.ai
+  - DOMAIN-SUFFIX,treblo.com
+
+  # Tunee / Core
+  - DOMAIN-SUFFIX,tunee.ai
+  - DOMAIN-SUFFIX,tunee.net
 
   # Typecast / Core
   - DOMAIN-SUFFIX,typecast.ai

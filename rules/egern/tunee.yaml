@@ -1,0 +1,7 @@
+# AI Proxy Rules - Tunee
+# Tunee AI music and music video creation.
+# https://github.com/VPSDance/ai-proxy-rules
+
+domain_suffix_set:
+  - "tunee.ai"
+  - "tunee.net"

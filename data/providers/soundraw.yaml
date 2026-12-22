@@ -1,0 +1,12 @@
+provider: soundraw
+name: SOUNDRAW
+description: SOUNDRAW music generation and soundtrack API.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - soundraw.io

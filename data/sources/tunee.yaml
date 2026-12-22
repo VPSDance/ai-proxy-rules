@@ -1,0 +1,12 @@
+provider: tunee
+name: Tunee
+description: Tunee AI music and music video creation.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - tunee.ai
+        # The app uses res-sg and media-sg for assets and media.
+        - tunee.net

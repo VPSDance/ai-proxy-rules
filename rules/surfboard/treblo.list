@@ -1,0 +1,7 @@
+# AI Proxy Rules - Treblo
+# Treblo music generation, streaming API and legacy Sonauto links.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+DOMAIN-SUFFIX,sonauto.ai
+DOMAIN-SUFFIX,treblo.com

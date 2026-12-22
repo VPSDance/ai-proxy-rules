@@ -1,0 +1,10 @@
+provider: mureka
+name: Mureka
+description: Mureka international song creation, API and media.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - mureka.ai

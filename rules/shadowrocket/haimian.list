@@ -1,0 +1,7 @@
+# AI Proxy Rules - Haimian Music
+# ByteDance Haimian AI song creation and covers.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+DOMAIN-SUFFIX,haimian.com
+DOMAIN-SUFFIX,haimianyinyue.com

@@ -394,6 +394,9 @@ HOST-SUFFIX,elevenlabs.com,all
 HOST-SUFFIX,elevenlabs.io,all
 HOST-SUFFIX,elevenlabsusercontent.com,all
 
+# ElevenLabs / ElevenMusic
+HOST-SUFFIX,elevenmusic.io,all
+
 # Factory / Core
 HOST-SUFFIX,factory.ai,all
 
@@ -484,6 +487,11 @@ HOST-SUFFIX,stitch.withgoogle.com,all
 # Google Flow / Core
 HOST,labs.google,all
 
+# Google Flow Music / Core
+HOST-SUFFIX,flowmusic.app,all
+HOST-SUFFIX,producer.ai,all
+HOST-SUFFIX,riffusion.com,all
+
 # Google Cloud Text-to-Speech / Core
 HOST,asia-northeast1-texttospeech.googleapis.com,all
 HOST,asia-southeast1-texttospeech.googleapis.com,all
@@ -508,6 +516,10 @@ HOST-SUFFIX,h2o.ai,all
 
 # Hailuo AI / Core
 HOST-SUFFIX,hailuoai.video,all
+
+# Haimian Music / Core
+HOST-SUFFIX,haimian.com,all
+HOST-SUFFIX,haimianyinyue.com,all
 
 # Hermes Agent / Core
 HOST-SUFFIX,hermes-agent.nousresearch.com,all
@@ -721,8 +733,23 @@ HOST-SUFFIX,moyin.com,all
 # Moyin / Resources
 HOST,tc-nj-backend-ms-pub-cdn.mobvoi.com,all
 
+# Mureka / Core
+HOST-SUFFIX,mureka.ai,all
+
+# Mureka (China) / Core
+HOST-SUFFIX,mureka.cn,all
+
 # Murf AI / Core
 HOST-SUFFIX,murf.ai,all
+
+# MusicBuddy / Core
+HOST-SUFFIX,musicbuddy.cn,all
+
+# MusicBuddy / Resources
+HOST,cdn-y.tencentmusic.com,all
+
+# MusicGPT / Core
+HOST-SUFFIX,musicgpt.com,all
 
 # Noiz AI / Core
 HOST-SUFFIX,noiz.ai,all
@@ -908,6 +935,9 @@ HOST-SUFFIX,siliconflow.com,all
 # SkyReels / Core
 HOST-SUFFIX,skyreels.ai,all
 
+# SOUNDRAW / Core
+HOST-SUFFIX,soundraw.io,all
+
 # Sourcegraph / Core
 HOST-SUFFIX,ampcode.com,all
 HOST-SUFFIX,ampworkers.com,all
@@ -923,6 +953,7 @@ HOST,us-central1-speechifymobile.cloudfunctions.net,all
 
 # Stability AI / Core
 HOST-SUFFIX,stability.ai,all
+HOST-SUFFIX,stableaudio.com,all
 
 # StepFun / Core
 HOST-SUFFIX,stepfun.ai,all
@@ -1010,6 +1041,14 @@ HOST-SUFFIX,together.xyz,all
 HOST,aigc.s3.amazonaws.com,all
 HOST-SUFFIX,topview.ai,all
 HOST-SUFFIX,topviewai.app,all
+
+# Treblo / Core
+HOST-SUFFIX,sonauto.ai,all
+HOST-SUFFIX,treblo.com,all
+
+# Tunee / Core
+HOST-SUFFIX,tunee.ai,all
+HOST-SUFFIX,tunee.net,all
 
 # Typecast / Core
 HOST-SUFFIX,typecast.ai,all

@@ -94,6 +94,9 @@ HOST-SUFFIX,elevenlabs.com,media
 HOST-SUFFIX,elevenlabs.io,media
 HOST-SUFFIX,elevenlabsusercontent.com,media
 
+# ElevenLabs / ElevenMusic
+HOST-SUFFIX,elevenmusic.io,media
+
 # fal.ai / Core
 HOST-SUFFIX,fal.ai,media
 HOST-SUFFIX,fal.media,media
@@ -113,6 +116,11 @@ HOST-SUFFIX,aisandbox-pa.googleapis.com,media
 HOST-SUFFIX,flow.google,media
 HOST-SUFFIX,flow.google.com,media
 
+# Google Flow Music / Core
+HOST-SUFFIX,flowmusic.app,media
+HOST-SUFFIX,producer.ai,media
+HOST-SUFFIX,riffusion.com,media
+
 # Google Cloud Text-to-Speech / Core
 HOST,asia-northeast1-texttospeech.googleapis.com,media
 HOST,asia-southeast1-texttospeech.googleapis.com,media
@@ -128,6 +136,10 @@ HOST,us-texttospeech.googleapis.com,media
 
 # Hailuo AI / Core
 HOST-SUFFIX,hailuoai.video,media
+
+# Haimian Music / Core
+HOST-SUFFIX,haimian.com,media
+HOST-SUFFIX,haimianyinyue.com,media
 
 # HeyGen / Core
 HOST-SUFFIX,heygen.ai,media
@@ -237,8 +249,23 @@ HOST-SUFFIX,moyin.com,media
 # Moyin / Resources
 HOST,tc-nj-backend-ms-pub-cdn.mobvoi.com,media
 
+# Mureka / Core
+HOST-SUFFIX,mureka.ai,media
+
+# Mureka (China) / Core
+HOST-SUFFIX,mureka.cn,media
+
 # Murf AI / Core
 HOST-SUFFIX,murf.ai,media
+
+# MusicBuddy / Core
+HOST-SUFFIX,musicbuddy.cn,media
+
+# MusicBuddy / Resources
+HOST,cdn-y.tencentmusic.com,media
+
+# MusicGPT / Core
+HOST-SUFFIX,musicgpt.com,media
 
 # Noiz AI / Core
 HOST-SUFFIX,noiz.ai,media
@@ -304,6 +331,9 @@ HOST-SUFFIX,seko.sensetime.com,media
 # SkyReels / Core
 HOST-SUFFIX,skyreels.ai,media
 
+# SOUNDRAW / Core
+HOST-SUFFIX,soundraw.io,media
+
 # Speechify / Core
 HOST-SUFFIX,speechify.ai,media
 HOST-SUFFIX,speechify.com,media
@@ -313,6 +343,7 @@ HOST,us-central1-speechifymobile.cloudfunctions.net,media
 
 # Stability AI / Core
 HOST-SUFFIX,stability.ai,media
+HOST-SUFFIX,stableaudio.com,media
 
 # Suno / Core
 HOST-SUFFIX,suno.ai,media
@@ -385,6 +416,14 @@ HOST,vrs.tencentcloudapi.com,media
 HOST,aigc.s3.amazonaws.com,media
 HOST-SUFFIX,topview.ai,media
 HOST-SUFFIX,topviewai.app,media
+
+# Treblo / Core
+HOST-SUFFIX,sonauto.ai,media
+HOST-SUFFIX,treblo.com,media
+
+# Tunee / Core
+HOST-SUFFIX,tunee.ai,media
+HOST-SUFFIX,tunee.net,media
 
 # Typecast / Core
 HOST-SUFFIX,typecast.ai,media

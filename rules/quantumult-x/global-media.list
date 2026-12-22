@@ -76,6 +76,9 @@ HOST-SUFFIX,elevenlabs.com,global-media
 HOST-SUFFIX,elevenlabs.io,global-media
 HOST-SUFFIX,elevenlabsusercontent.com,global-media
 
+# ElevenLabs / ElevenMusic
+HOST-SUFFIX,elevenmusic.io,global-media
+
 # fal.ai / Core
 HOST-SUFFIX,fal.ai,global-media
 HOST-SUFFIX,fal.media,global-media
@@ -94,6 +97,11 @@ HOST,labs.google,global-media
 HOST-SUFFIX,aisandbox-pa.googleapis.com,global-media
 HOST-SUFFIX,flow.google,global-media
 HOST-SUFFIX,flow.google.com,global-media
+
+# Google Flow Music / Core
+HOST-SUFFIX,flowmusic.app,global-media
+HOST-SUFFIX,producer.ai,global-media
+HOST-SUFFIX,riffusion.com,global-media
 
 # Google Cloud Text-to-Speech / Core
 HOST,asia-northeast1-texttospeech.googleapis.com,global-media
@@ -154,8 +162,14 @@ HOST-SUFFIX,lumalabs.ai,global-media
 # Midjourney / Core
 HOST-SUFFIX,midjourney.com,global-media
 
+# Mureka / Core
+HOST-SUFFIX,mureka.ai,global-media
+
 # Murf AI / Core
 HOST-SUFFIX,murf.ai,global-media
+
+# MusicGPT / Core
+HOST-SUFFIX,musicgpt.com,global-media
 
 # Noiz AI / Core
 HOST-SUFFIX,noiz.ai,global-media
@@ -201,6 +215,9 @@ HOST-SUFFIX,seaart.me,global-media
 # SkyReels / Core
 HOST-SUFFIX,skyreels.ai,global-media
 
+# SOUNDRAW / Core
+HOST-SUFFIX,soundraw.io,global-media
+
 # Speechify / Core
 HOST-SUFFIX,speechify.ai,global-media
 HOST-SUFFIX,speechify.com,global-media
@@ -210,6 +227,7 @@ HOST,us-central1-speechifymobile.cloudfunctions.net,global-media
 
 # Stability AI / Core
 HOST-SUFFIX,stability.ai,global-media
+HOST-SUFFIX,stableaudio.com,global-media
 
 # Suno / Core
 HOST-SUFFIX,suno.ai,global-media
@@ -226,6 +244,14 @@ HOST-SUFFIX,tapnow.plus,global-media
 HOST,aigc.s3.amazonaws.com,global-media
 HOST-SUFFIX,topview.ai,global-media
 HOST-SUFFIX,topviewai.app,global-media
+
+# Treblo / Core
+HOST-SUFFIX,sonauto.ai,global-media
+HOST-SUFFIX,treblo.com,global-media
+
+# Tunee / Core
+HOST-SUFFIX,tunee.ai,global-media
+HOST-SUFFIX,tunee.net,global-media
 
 # Typecast / Core
 HOST-SUFFIX,typecast.ai,global-media

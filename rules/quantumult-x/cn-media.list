@@ -20,6 +20,10 @@ HOST-SUFFIX,tts.speech.azure.cn,cn-media
 HOST,aip.baidubce.com,cn-media
 HOST,tsn.baidu.com,cn-media
 
+# Haimian Music / Core
+HOST-SUFFIX,haimian.com,cn-media
+HOST-SUFFIX,haimianyinyue.com,cn-media
+
 # iFLYTEK Voice / Studio
 HOST,avatarcdn.xfyousheng.com,cn-media
 HOST,openstorage.xfyousheng.com,cn-media
@@ -84,6 +88,15 @@ HOST-SUFFIX,moyin.com,cn-media
 
 # Moyin / Resources
 HOST,tc-nj-backend-ms-pub-cdn.mobvoi.com,cn-media
+
+# Mureka (China) / Core
+HOST-SUFFIX,mureka.cn,cn-media
+
+# MusicBuddy / Core
+HOST-SUFFIX,musicbuddy.cn,cn-media
+
+# MusicBuddy / Resources
+HOST,cdn-y.tencentmusic.com,cn-media
 
 # Peiyine / Core
 HOST-SUFFIX,peiyine.com,cn-media

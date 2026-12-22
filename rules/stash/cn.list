@@ -113,6 +113,10 @@ DOMAIN-SUFFIX,workbuddy.host
 DOMAIN-SUFFIX,deepseek.com
 DOMAIN-SUFFIX,deepseeksvc.com
 
+# Haimian Music / Core
+DOMAIN-SUFFIX,haimian.com
+DOMAIN-SUFFIX,haimianyinyue.com
+
 # Huawei Cloud MaaS / Core
 DOMAIN,api.modelarts-maas.com
 
@@ -219,6 +223,15 @@ DOMAIN-SUFFIX,moyin.com
 
 # Moyin / Resources
 DOMAIN,tc-nj-backend-ms-pub-cdn.mobvoi.com
+
+# Mureka (China) / Core
+DOMAIN-SUFFIX,mureka.cn
+
+# MusicBuddy / Core
+DOMAIN-SUFFIX,musicbuddy.cn
+
+# MusicBuddy / Resources
+DOMAIN,cdn-y.tencentmusic.com
 
 # Peiyine / Core
 DOMAIN-SUFFIX,peiyine.com

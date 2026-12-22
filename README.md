@@ -144,6 +144,12 @@ rules:
 - Civitai (`civitai`) - `media`
 - Suno (`suno`) - `media`
 - Udio (`udio`) - `media`
+- Google Flow Music (`google-flow-music`) - `media`
+- Mureka (`mureka`) - `media`
+- Treblo (`treblo`) - `media`
+- MusicGPT (`musicgpt`) - `media`
+- Tunee (`tunee`) - `media`
+- SOUNDRAW (`soundraw`) - `media`
 - Runway (`runway`) - `media`
 - Google Flow (`google-flow`) - `media`
 - Pika (`pika`) - `media`
@@ -225,6 +231,9 @@ rules:
 - iFLYTEK Voice (`iflytek-voice`): 讯飞智作 / 讯飞语音 - `media`
 - Peiyine (`peiyine`): 配音鹅 - `media`
 - Peiyin Shenqi (`peiyinshenqi`): 配音神器 - `media`
+- Mureka (China) (`mureka-cn`): Mureka 中国版 - `media`
+- Haimian Music (`haimian`): 字节跳动海绵音乐 - `media`
+- MusicBuddy (`musicbuddy`): 腾讯音乐智能创作平台 - `media`
 - Azure Speech (China) (`azure-speech-cn`): Azure 中国区语音 - `media`
 - Alibaba Cloud Speech (`alibaba-speech`): 阿里云智能语音交互 - `media`
 - Baidu Speech (`baidu-speech`): 百度智能云语音 - `media`

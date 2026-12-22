@@ -113,6 +113,10 @@ HOST-SUFFIX,workbuddy.host,cn
 HOST-SUFFIX,deepseek.com,cn
 HOST-SUFFIX,deepseeksvc.com,cn
 
+# Haimian Music / Core
+HOST-SUFFIX,haimian.com,cn
+HOST-SUFFIX,haimianyinyue.com,cn
+
 # Huawei Cloud MaaS / Core
 HOST,api.modelarts-maas.com,cn
 
@@ -219,6 +223,15 @@ HOST-SUFFIX,moyin.com,cn
 
 # Moyin / Resources
 HOST,tc-nj-backend-ms-pub-cdn.mobvoi.com,cn
+
+# Mureka (China) / Core
+HOST-SUFFIX,mureka.cn,cn
+
+# MusicBuddy / Core
+HOST-SUFFIX,musicbuddy.cn,cn
+
+# MusicBuddy / Resources
+HOST,cdn-y.tencentmusic.com,cn
 
 # Peiyine / Core
 HOST-SUFFIX,peiyine.com,cn

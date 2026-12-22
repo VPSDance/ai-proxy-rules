@@ -1,7 +1,7 @@
 # STATUS
 
 Last generated: 2026-12-22
-Providers: 172 · Provider rules: 753
+Providers: 181 · Provider rules: 770
 
 [Additional auto-discovered rules](data/providers/_discovery.json): 18 global · 70 cn
 
@@ -58,7 +58,7 @@ Providers: 172 · Provider rules: 753
 | DuckDuckGo AI | `duck-ai` | global | - | - | 1 | _handwritten_ |
 | DupDub | `dupdub` | global | media | - | 1 | _handwritten_ |
 | Eigent | `eigent` | global | - | - | 1 | _handwritten_ |
-| ElevenLabs | `elevenlabs` | global | media | eleven-labs | 3 | v2fly, fetched 2026-12-22 |
+| ElevenLabs | `elevenlabs` | global | media | eleven-labs | 4 | v2fly, fetched 2026-12-22 |
 | Factory | `factory` | global | coding | - | 1 | _handwritten_ |
 | fal.ai | `fal` | global | model, media | - | 4 | _handwritten_ |
 | Fireworks AI | `fireworks-ai` | global | model | - | 1 | _handwritten_ |
@@ -67,12 +67,14 @@ Providers: 172 · Provider rules: 753
 | Gamma | `gamma` | global | - | - | 1 | _handwritten_ |
 | Genspark | `genspark` | global | - | - | 1 | _handwritten_ |
 | Google AI | `google-ai` | global | coding, model | gemini, ai-studio, notebooklm, antigravity | 62 | v2fly, fetched 2026-12-22 |
+| Google Flow Music | `google-flow-music` | global | media | - | 3 | _handwritten_ |
 | Google Flow | `google-flow` | global | media | - | 5 | _handwritten_ |
 | Google Cloud Text-to-Speech | `google-tts` | global | media | - | 11 | _handwritten_ |
 | Grammarly | `grammarly` | global | - | - | 1 | _handwritten_ |
 | Groq | `groq` | global | model | - | 1 | v2fly, fetched 2026-12-22 |
 | H2O.ai | `h2o-ai` | global | model | - | 1 | _handwritten_ |
 | Hailuo AI | `hailuo-ai` | global | media | - | 1 | _handwritten_ |
+| Haimian Music | `haimian` | cn | media | - | 2 | _handwritten_ |
 | Hermes Agent | `hermes-agent` | global | - | - | 1 | _handwritten_ |
 | HeyGen | `heygen` | global | media | - | 2 | _handwritten_ |
 | Higgsfield | `higgsfield` | global | media | - | 2 | _handwritten_ |
@@ -111,7 +113,11 @@ Providers: 172 · Provider rules: 753
 | ModelScope | `modelscope` | cn | model | - | 3 | _handwritten_ |
 | Moonshot AI | `moonshot-ai` | cn | coding, model | kimi, kimi-code, moonshot | 4 | _handwritten_ |
 | Moyin | `moyin` | cn | media | - | 2 | _handwritten_ |
+| Mureka (China) | `mureka-cn` | cn | media | - | 1 | _handwritten_ |
+| Mureka | `mureka` | global | media | - | 1 | _handwritten_ |
 | Murf AI | `murf` | global | media | - | 1 | _handwritten_ |
+| MusicBuddy | `musicbuddy` | cn | media | - | 2 | _handwritten_ |
+| MusicGPT | `musicgpt` | global | media | - | 1 | _handwritten_ |
 | Noiz AI | `noiz` | global | media | - | 1 | _handwritten_ |
 | Novita AI | `novita-ai` | global | model | novita | 1 | _handwritten_ |
 | NVIDIA NIM | `nvidia-nim` | global | model | nim | 2 | _handwritten_ |
@@ -144,9 +150,10 @@ Providers: 172 · Provider rules: 753
 | SenseNova | `sensenova` | cn | model | - | 1 | _handwritten_ |
 | SiliconFlow | `siliconflow` | cn | model | - | 2 | _handwritten_ |
 | SkyReels | `skyreels` | global | media | - | 1 | _handwritten_ |
+| SOUNDRAW | `soundraw` | global | media | - | 1 | _handwritten_ |
 | Sourcegraph | `sourcegraph` | global | coding | cody, amp | 4 | _handwritten_ |
 | Speechify | `speechify` | global | media | - | 3 | _handwritten_ |
-| Stability AI | `stability-ai` | global | media | stable-diffusion | 1 | _handwritten_ |
+| Stability AI | `stability-ai` | global | media | stable-diffusion | 2 | _handwritten_ |
 | StepFun | `stepfun` | cn | model | - | 2 | _handwritten_ |
 | Suno | `suno` | global | media | - | 2 | _handwritten_ |
 | Synthesia | `synthesia` | global | media | - | 1 | _handwritten_ |
@@ -158,6 +165,8 @@ Providers: 172 · Provider rules: 753
 | Tencent Cloud Speech | `tencent-speech` | cn | media | - | 40 | _handwritten_ |
 | Together AI | `together-ai` | global | model | - | 2 | _handwritten_ |
 | TopView | `topview` | global | media | - | 3 | _handwritten_ |
+| Treblo | `treblo` | global | media | - | 2 | _handwritten_ |
+| Tunee | `tunee` | global | media | - | 2 | _handwritten_ |
 | Typecast | `typecast` | global | media | - | 1 | _handwritten_ |
 | Udio | `udio` | global | media | - | 1 | _handwritten_ |
 | v0 | `v0` | global | coding | vercel-v0 | 2 | _handwritten_ |

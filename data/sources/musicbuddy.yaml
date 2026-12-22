@@ -1,0 +1,16 @@
+provider: musicbuddy
+name: MusicBuddy
+description: Tencent Music song generation and arrangement.
+scope: cn
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - musicbuddy.cn
+  - name: Resources
+    include:
+      domain:
+        # www.musicbuddy.cn loads its studio scripts from /fe/musicbuddy/ on this shared CDN.
+        - cdn-y.tencentmusic.com

@@ -1,0 +1,10 @@
+# AI Proxy Rules - MusicBuddy
+# Tencent Music song generation and arrangement.
+# https://github.com/VPSDance/ai-proxy-rules
+
+payload:
+  # Core
+  - DOMAIN-SUFFIX,musicbuddy.cn
+
+  # Resources
+  - DOMAIN,cdn-y.tencentmusic.com

@@ -1,0 +1,8 @@
+# AI Proxy Rules - Google Flow Music
+# Google Flow Music song creation and legacy Producer.ai and Riffusion links.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST-SUFFIX,flowmusic.app,google-flow-music
+HOST-SUFFIX,producer.ai,google-flow-music
+HOST-SUFFIX,riffusion.com,google-flow-music

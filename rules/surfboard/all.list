@@ -393,6 +393,9 @@ DOMAIN-SUFFIX,elevenlabs.com
 DOMAIN-SUFFIX,elevenlabs.io
 DOMAIN-SUFFIX,elevenlabsusercontent.com
 
+# ElevenLabs / ElevenMusic
+DOMAIN-SUFFIX,elevenmusic.io
+
 # Factory / Core
 DOMAIN-SUFFIX,factory.ai
 
@@ -483,6 +486,11 @@ DOMAIN-SUFFIX,stitch.withgoogle.com
 # Google Flow / Core
 DOMAIN,labs.google
 
+# Google Flow Music / Core
+DOMAIN-SUFFIX,flowmusic.app
+DOMAIN-SUFFIX,producer.ai
+DOMAIN-SUFFIX,riffusion.com
+
 # Google Cloud Text-to-Speech / Core
 DOMAIN,asia-northeast1-texttospeech.googleapis.com
 DOMAIN,asia-southeast1-texttospeech.googleapis.com
@@ -507,6 +515,10 @@ DOMAIN-SUFFIX,h2o.ai
 
 # Hailuo AI / Core
 DOMAIN-SUFFIX,hailuoai.video
+
+# Haimian Music / Core
+DOMAIN-SUFFIX,haimian.com
+DOMAIN-SUFFIX,haimianyinyue.com
 
 # Hermes Agent / Core
 DOMAIN-SUFFIX,hermes-agent.nousresearch.com
@@ -720,8 +732,23 @@ DOMAIN-SUFFIX,moyin.com
 # Moyin / Resources
 DOMAIN,tc-nj-backend-ms-pub-cdn.mobvoi.com
 
+# Mureka / Core
+DOMAIN-SUFFIX,mureka.ai
+
+# Mureka (China) / Core
+DOMAIN-SUFFIX,mureka.cn
+
 # Murf AI / Core
 DOMAIN-SUFFIX,murf.ai
+
+# MusicBuddy / Core
+DOMAIN-SUFFIX,musicbuddy.cn
+
+# MusicBuddy / Resources
+DOMAIN,cdn-y.tencentmusic.com
+
+# MusicGPT / Core
+DOMAIN-SUFFIX,musicgpt.com
 
 # Noiz AI / Core
 DOMAIN-SUFFIX,noiz.ai
@@ -906,6 +933,9 @@ DOMAIN-SUFFIX,siliconflow.com
 # SkyReels / Core
 DOMAIN-SUFFIX,skyreels.ai
 
+# SOUNDRAW / Core
+DOMAIN-SUFFIX,soundraw.io
+
 # Sourcegraph / Core
 DOMAIN-SUFFIX,ampcode.com
 DOMAIN-SUFFIX,ampworkers.com
@@ -921,6 +951,7 @@ DOMAIN,us-central1-speechifymobile.cloudfunctions.net
 
 # Stability AI / Core
 DOMAIN-SUFFIX,stability.ai
+DOMAIN-SUFFIX,stableaudio.com
 
 # StepFun / Core
 DOMAIN-SUFFIX,stepfun.ai
@@ -1008,6 +1039,14 @@ DOMAIN-SUFFIX,together.xyz
 DOMAIN,aigc.s3.amazonaws.com
 DOMAIN-SUFFIX,topview.ai
 DOMAIN-SUFFIX,topviewai.app
+
+# Treblo / Core
+DOMAIN-SUFFIX,sonauto.ai
+DOMAIN-SUFFIX,treblo.com
+
+# Tunee / Core
+DOMAIN-SUFFIX,tunee.ai
+DOMAIN-SUFFIX,tunee.net
 
 # Typecast / Core
 DOMAIN-SUFFIX,typecast.ai

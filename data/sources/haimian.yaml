@@ -1,0 +1,13 @@
+provider: haimian
+name: Haimian Music
+description: ByteDance Haimian AI song creation and covers.
+scope: cn
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - haimian.com
+        # The legacy site redirects to Haimian and still serves scripts on lf-hm-scm.
+        - haimianyinyue.com

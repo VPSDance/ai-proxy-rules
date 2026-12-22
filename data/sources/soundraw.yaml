@@ -1,0 +1,10 @@
+provider: soundraw
+name: SOUNDRAW
+description: SOUNDRAW music generation and soundtrack API.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - soundraw.io

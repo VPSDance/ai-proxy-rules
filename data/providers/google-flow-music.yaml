@@ -1,0 +1,14 @@
+provider: google-flow-music
+name: Google Flow Music
+description: Google Flow Music song creation and legacy Producer.ai and Riffusion links.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - flowmusic.app
+        - producer.ai
+        - riffusion.com

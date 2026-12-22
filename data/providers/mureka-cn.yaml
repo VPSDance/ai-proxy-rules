@@ -1,0 +1,13 @@
+provider: mureka-cn
+name: Mureka (China)
+description: Mureka China song creation, API and media.
+scope: cn
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - mureka.cn

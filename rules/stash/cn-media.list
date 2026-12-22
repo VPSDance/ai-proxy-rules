@@ -20,6 +20,10 @@ DOMAIN-SUFFIX,tts.speech.azure.cn
 DOMAIN,aip.baidubce.com
 DOMAIN,tsn.baidu.com
 
+# Haimian Music / Core
+DOMAIN-SUFFIX,haimian.com
+DOMAIN-SUFFIX,haimianyinyue.com
+
 # iFLYTEK Voice / Studio
 DOMAIN,avatarcdn.xfyousheng.com
 DOMAIN,openstorage.xfyousheng.com
@@ -84,6 +88,15 @@ DOMAIN-SUFFIX,moyin.com
 
 # Moyin / Resources
 DOMAIN,tc-nj-backend-ms-pub-cdn.mobvoi.com
+
+# Mureka (China) / Core
+DOMAIN-SUFFIX,mureka.cn
+
+# MusicBuddy / Core
+DOMAIN-SUFFIX,musicbuddy.cn
+
+# MusicBuddy / Resources
+DOMAIN,cdn-y.tencentmusic.com
 
 # Peiyine / Core
 DOMAIN-SUFFIX,peiyine.com

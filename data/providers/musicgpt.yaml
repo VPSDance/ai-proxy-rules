@@ -1,0 +1,12 @@
+provider: musicgpt
+name: MusicGPT
+description: MusicGPT song generation, editing and audio delivery.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - musicgpt.com

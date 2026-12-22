@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "cdn-y.tencentmusic.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "musicbuddy.cn"
+      ]
+    }
+  ]
+}

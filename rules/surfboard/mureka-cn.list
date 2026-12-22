@@ -1,0 +1,6 @@
+# AI Proxy Rules - Mureka (China)
+# Mureka China song creation, API and media.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+DOMAIN-SUFFIX,mureka.cn

@@ -1,0 +1,13 @@
+provider: tunee
+name: Tunee
+description: Tunee AI music and music video creation.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - tunee.ai
+        - tunee.net

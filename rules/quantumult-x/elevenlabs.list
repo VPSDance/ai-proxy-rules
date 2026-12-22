@@ -1,8 +1,11 @@
 # AI Proxy Rules - ElevenLabs
-# ElevenLabs voice AI services.
+# ElevenLabs voice AI and ElevenMusic song generation.
 # https://github.com/VPSDance/ai-proxy-rules
 
 # Core
 HOST-SUFFIX,elevenlabs.com,elevenlabs
 HOST-SUFFIX,elevenlabs.io,elevenlabs
 HOST-SUFFIX,elevenlabsusercontent.com,elevenlabs
+
+# ElevenMusic
+HOST-SUFFIX,elevenmusic.io,elevenlabs

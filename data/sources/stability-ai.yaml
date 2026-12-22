@@ -1,6 +1,6 @@
 provider: stability-ai
 name: Stability AI
-description: Stability AI (Stable Diffusion).
+description: Stability AI services including Stable Diffusion and Stable Audio.
 categories:
   - media
 aliases:
@@ -10,3 +10,4 @@ groups:
     include:
       domainSuffix:
         - stability.ai
+        - stableaudio.com

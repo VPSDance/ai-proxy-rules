@@ -3,7 +3,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "stability.ai"
+        "stability.ai",
+        "stableaudio.com"
       ]
     }
   ]

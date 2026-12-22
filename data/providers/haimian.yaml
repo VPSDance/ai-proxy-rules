@@ -1,0 +1,14 @@
+provider: haimian
+name: Haimian Music
+description: ByteDance Haimian AI song creation and covers.
+scope: cn
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - haimian.com
+        - haimianyinyue.com
