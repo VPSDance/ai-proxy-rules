@@ -1,0 +1,13 @@
+provider: antafu
+name: Ant Afu
+description: Ant Afu health assistant and its former AQ entry point.
+scope: cn
+categories: []
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - antafu.com
+        - antaq.com

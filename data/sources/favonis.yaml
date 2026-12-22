@@ -1,0 +1,12 @@
+provider: favonis
+name: Favonis
+description: Favonis cloud agent, workspace previews, and published sites.
+scope: cn
+groups:
+  - name: Core
+    include:
+      # The official network guide includes preview (.cloud) and published (.space) sites.
+      domainSuffix:
+        - favonis.com
+        - favonis.cloud
+        - favonis.space

@@ -105,6 +105,10 @@ HOST-SUFFIX,longcat.ai,cn-coding
 HOST-SUFFIX,longcat.chat,cn-coding
 HOST-SUFFIX,longcat.com,cn-coding
 
+# MCP World / Core
+HOST,mcpworld.bdstatic.com,cn-coding
+HOST-SUFFIX,mcpworld.com,cn-coding
+
 # Baidu Miaoda / Core
 HOST-SUFFIX,miaoda.cn,cn-coding
 

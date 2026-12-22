@@ -1,0 +1,12 @@
+provider: dumate
+name: Baidu DuMate
+description: Baidu DuMate desktop AI assistant.
+scope: cn
+categories: []
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - dumate.cn

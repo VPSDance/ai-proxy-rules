@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "mirror-cn.clawhub.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "clawhub-mirror.com"
+      ]
+    }
+  ]
+}

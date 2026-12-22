@@ -1,0 +1,9 @@
+provider: dumate
+name: Baidu DuMate
+description: Baidu DuMate desktop AI assistant.
+scope: cn
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - dumate.cn

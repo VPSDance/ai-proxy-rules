@@ -1,0 +1,14 @@
+provider: aispeech
+name: AISpeech DUI
+description: AISpeech DUI voice interaction and speech synthesis platform.
+scope: cn
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - dui.ai
+        - duiopen.com

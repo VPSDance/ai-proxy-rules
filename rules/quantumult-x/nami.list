@@ -1,0 +1,10 @@
+# AI Proxy Rules - Nami AI
+# 360 Nami AI search and workspace.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST,ai.zhaomi.cn,nami
+HOST,qcdn.zhaomi.cn,nami
+HOST,qncdn-file.zhaomi.cn,nami
+HOST-SUFFIX,n.cn,nami
+HOST-SUFFIX,namiso.com,nami

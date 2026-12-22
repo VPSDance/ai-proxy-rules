@@ -1,0 +1,17 @@
+provider: nami
+name: Nami AI
+description: 360 Nami AI search and workspace.
+scope: cn
+categories: []
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domain:
+        - ai.zhaomi.cn
+        - qcdn.zhaomi.cn
+        - qncdn-file.zhaomi.cn
+      domainSuffix:
+        - n.cn
+        - namiso.com

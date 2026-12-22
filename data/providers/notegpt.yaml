@@ -1,0 +1,13 @@
+provider: notegpt
+name: NoteGPT
+description: NoteGPT assistant, transcription, and media generation.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - notegpt.io
+        - notegpt.jp

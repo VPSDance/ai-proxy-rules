@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "chatterfly.gtimg.com",
+        "chatterfly.tencent.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "chatterfly.cn",
+        "chatterflycdn.com"
+      ]
+    }
+  ]
+}

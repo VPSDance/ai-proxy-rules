@@ -1,0 +1,12 @@
+provider: acp
+name: Agent Client Protocol
+description: Agent Client Protocol documentation and editor registry.
+categories:
+  - coding
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - agentclientprotocol.com

@@ -1,0 +1,6 @@
+# AI Proxy Rules - TypeSafe
+# TypeSafe Jev inference API and console.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST-SUFFIX,typesafe.ai,typesafe

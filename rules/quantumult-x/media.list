@@ -6,6 +6,10 @@
 HOST-SUFFIX,firefly.adobe.com,media
 HOST-SUFFIX,firefly.adobe.io,media
 
+# AISpeech DUI / Core
+HOST-SUFFIX,dui.ai,media
+HOST-SUFFIX,duiopen.com,media
+
 # AIVA / Core
 HOST-SUFFIX,aiva.ai,media
 
@@ -313,6 +317,10 @@ HOST-SUFFIX,music.126.net,media
 # Noiz AI / Core
 HOST-SUFFIX,noiz.ai,media
 
+# NoteGPT / Core
+HOST-SUFFIX,notegpt.io,media
+HOST-SUFFIX,notegpt.jp,media
+
 # NovelAI / Core
 HOST-SUFFIX,novelai.net,media
 
@@ -374,6 +382,16 @@ HOST-SUFFIX,seaart.me,media
 HOST,seko-resource.sensetime.com,media
 HOST-SUFFIX,seko.sensetime.com,media
 
+# SenseAvatar / Core
+HOST,dwg-aigc-paas.oss-cn-hangzhou.aliyuncs.com,media
+HOST,senseavatar.sensetime.com,media
+HOST-SUFFIX,senseavatar.ai,media
+HOST-SUFFIX,senseavatar.com,media
+
+# Shunjing AI / Core
+HOST,shunjingai.oss-cn-chengdu.aliyuncs.com,media
+HOST-SUFFIX,shunjing.xin,media
+
 # SkyReels / Core
 HOST-SUFFIX,skyreels.ai,media
 
@@ -397,6 +415,9 @@ HOST-SUFFIX,suno.com,media
 
 # Synthesia / Core
 HOST-SUFFIX,synthesia.io,media
+
+# SYNTX / Core
+HOST-SUFFIX,syntx.ai,media
 
 # TapNow / Core
 HOST-SUFFIX,tapnow.ai,media
@@ -548,3 +569,6 @@ HOST-SUFFIX,us-east-1.maas.aliyuncs.com,media
 
 # WaveSpeedAI / Core
 HOST-SUFFIX,wavespeed.ai,media
+
+# Xinghui / Core
+HOST-SUFFIX,butterflyai.cn,media

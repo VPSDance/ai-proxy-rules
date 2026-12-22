@@ -4,5 +4,7 @@
 
 payload:
   # Core
+  - DOMAIN,clawhub.com
+  - DOMAIN,www.clawhub.com
   - DOMAIN-SUFFIX,clawhub.ai
   - DOMAIN-SUFFIX,openclaw.ai

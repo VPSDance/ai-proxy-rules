@@ -1,0 +1,9 @@
+# AI Proxy Rules - Favonis
+# Favonis cloud agent, workspace previews, and published sites.
+# https://github.com/VPSDance/ai-proxy-rules
+
+payload:
+  # Core
+  - DOMAIN-SUFFIX,favonis.cloud
+  - DOMAIN-SUFFIX,favonis.com
+  - DOMAIN-SUFFIX,favonis.space

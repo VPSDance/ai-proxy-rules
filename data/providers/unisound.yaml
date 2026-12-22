@@ -1,0 +1,14 @@
+provider: unisound
+name: Unisound
+description: Unisound voice AI and enterprise services.
+scope: cn
+categories: []
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - hivoice.cn
+        - unisound.com
+        - yunzhisheng.cn

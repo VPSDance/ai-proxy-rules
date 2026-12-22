@@ -3,6 +3,10 @@
 # https://github.com/VPSDance/ai-proxy-rules
 
 payload:
+  # AISpeech DUI / Core
+  - DOMAIN-SUFFIX,dui.ai
+  - DOMAIN-SUFFIX,duiopen.com
+
   # Alibaba Cloud Intelligent Speech Interaction / Speech Synthesis
   - DOMAIN,nls-gateway-cn-beijing.aliyuncs.com
   - DOMAIN,nls-gateway-cn-shanghai.aliyuncs.com
@@ -137,6 +141,16 @@ payload:
   - DOMAIN,seko-resource.sensetime.com
   - DOMAIN-SUFFIX,seko.sensetime.com
 
+  # SenseAvatar / Core
+  - DOMAIN,dwg-aigc-paas.oss-cn-hangzhou.aliyuncs.com
+  - DOMAIN,senseavatar.sensetime.com
+  - DOMAIN-SUFFIX,senseavatar.ai
+  - DOMAIN-SUFFIX,senseavatar.com
+
+  # Shunjing AI / Core
+  - DOMAIN,shunjingai.oss-cn-chengdu.aliyuncs.com
+  - DOMAIN-SUFFIX,shunjing.xin
+
   # TapNow (China) / Core
   - DOMAIN-SUFFIX,tapnow.top
 
@@ -244,3 +258,6 @@ payload:
   - DOMAIN-SUFFIX,cn-hongkong.maas.aliyuncs.com
   - DOMAIN-SUFFIX,eu-central-1.maas.aliyuncs.com
   - DOMAIN-SUFFIX,us-east-1.maas.aliyuncs.com
+
+  # Xinghui / Core
+  - DOMAIN-SUFFIX,butterflyai.cn

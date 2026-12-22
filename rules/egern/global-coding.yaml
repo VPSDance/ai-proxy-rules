@@ -91,6 +91,7 @@ domain_set:
   - "workos.imgix.net"
 domain_suffix_set:
   - "abtestvm-sg.bytedance.com"
+  - "agentclientprotocol.com"
   - "ai.com"
   - "ai.google.dev"
   - "ai.meta.com"

@@ -2,6 +2,9 @@
 # Aggregated coding AI provider rules.
 # https://github.com/VPSDance/ai-proxy-rules
 
+# Agent Client Protocol / Core
+HOST-SUFFIX,agentclientprotocol.com,coding
+
 # Alibaba AI / Core
 HOST,bailian.console.aliyun.com,coding
 HOST,qodercn-jb.oss-cn-hangzhou.aliyuncs.com,coding
@@ -356,6 +359,10 @@ HOST-SUFFIX,lovable.dev,coding
 # Manus / Core
 HOST-SUFFIX,manus.im,coding
 HOST-SUFFIX,manuscdn.com,coding
+
+# MCP World / Core
+HOST,mcpworld.bdstatic.com,coding
+HOST-SUFFIX,mcpworld.com,coding
 
 # Meta AI / Core
 HOST,ai.developer.meta.com,coding

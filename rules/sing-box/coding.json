@@ -84,6 +84,7 @@
         "maas-token-api-lac.xf-yun.com",
         "maas-token-api.cn-huabei-1.xf-yun.com",
         "maas.xfyun.cn",
+        "mcpworld.bdstatic.com",
         "notebooklm-pa.googleapis.com",
         "notebooklm.googleapis.com",
         "o207216.ingest.sentry.io",
@@ -127,6 +128,7 @@
     {
       "domain_suffix": [
         "abtestvm-sg.bytedance.com",
+        "agentclientprotocol.com",
         "ai.com",
         "ai.google.dev",
         "ai.meta.com",
@@ -283,6 +285,7 @@
         "mchost.guru",
         "mcprev.cn",
         "mcpservertest.online",
+        "mcpworld.com",
         "meta.ai",
         "metaaiusercontent.com",
         "metaaivm.com",

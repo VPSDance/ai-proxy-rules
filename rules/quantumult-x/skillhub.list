@@ -1,0 +1,9 @@
+# AI Proxy Rules - Tencent SkillHub
+# Tencent SkillHub registry, CLI installer, and skill icons.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST,skillhub-1388575217.cos.accelerate.myqcloud.com,skillhub
+HOST,skillhub-1388575217.cos.ap-guangzhou.myqcloud.com,skillhub
+HOST,skillhub.tencent.com,skillhub
+HOST-SUFFIX,skillhub.cn,skillhub

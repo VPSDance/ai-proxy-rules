@@ -5,6 +5,9 @@
 # 302.AI / Core
 HOST-SUFFIX,302.ai,global
 
+# Agent Client Protocol / Core
+HOST-SUFFIX,agentclientprotocol.com,global
+
 # Adobe Firefly / Core
 HOST-SUFFIX,firefly.adobe.com,global
 HOST-SUFFIX,firefly.adobe.io,global
@@ -548,6 +551,10 @@ HOST-SUFFIX,musicgpt.com,global
 # Noiz AI / Core
 HOST-SUFFIX,noiz.ai,global
 
+# NoteGPT / Core
+HOST-SUFFIX,notegpt.io,global
+HOST-SUFFIX,notegpt.jp,global
+
 # NovelAI / Core
 HOST-SUFFIX,novelai.net,global
 
@@ -626,6 +633,8 @@ HOST-SUFFIX,turn.livekit.cloud,global
 HOST-SUFFIX,openart.ai,global
 
 # OpenClaw / Core
+HOST,clawhub.com,global
+HOST,www.clawhub.com,global
 HOST-SUFFIX,clawhub.ai,global
 HOST-SUFFIX,openclaw.ai,global
 
@@ -697,6 +706,9 @@ HOST,runway-static-assets.s3.amazonaws.com,global
 HOST-SUFFIX,seaart.ai,global
 HOST-SUFFIX,seaart.me,global
 
+# Sider / Core
+HOST-SUFFIX,sider.ai,global
+
 # SkyReels / Core
 HOST-SUFFIX,skyreels.ai,global
 
@@ -727,6 +739,9 @@ HOST-SUFFIX,suno.com,global
 # Synthesia / Core
 HOST-SUFFIX,synthesia.io,global
 
+# SYNTX / Core
+HOST-SUFFIX,syntx.ai,global
+
 # Tabnine / Core
 HOST-SUFFIX,tabnine.com,global
 
@@ -756,6 +771,9 @@ HOST-SUFFIX,tunee.net,global
 
 # Typecast / Core
 HOST-SUFFIX,typecast.ai,global
+
+# TypeSafe / Core
+HOST-SUFFIX,typesafe.ai,global
 
 # Udio / Core
 HOST-SUFFIX,udio.com,global
@@ -814,13 +832,8 @@ HOST-SUFFIX,youmind.site,global
 HOST-SUFFIX,zed.dev,global
 
 # Discovered (global) / AI services
-HOST-SUFFIX,agentclientprotocol.com,global
 HOST-SUFFIX,dreamgen.com,global
 HOST-SUFFIX,mozilla.ai,global
-HOST-SUFFIX,notegpt.io,global
-HOST-SUFFIX,sider.ai,global
 HOST-SUFFIX,spicywriter.com,global
-HOST-SUFFIX,syntx.ai,global
 HOST-SUFFIX,talkai.info,global
-HOST-SUFFIX,typesafe.ai,global
 HOST-SUFFIX,undetectable.ai,global

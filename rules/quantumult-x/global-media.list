@@ -199,6 +199,10 @@ HOST-SUFFIX,musicgpt.com,global-media
 # Noiz AI / Core
 HOST-SUFFIX,noiz.ai,global-media
 
+# NoteGPT / Core
+HOST-SUFFIX,notegpt.io,global-media
+HOST-SUFFIX,notegpt.jp,global-media
+
 # NovelAI / Core
 HOST-SUFFIX,novelai.net,global-media
 
@@ -263,6 +267,9 @@ HOST-SUFFIX,suno.com,global-media
 
 # Synthesia / Core
 HOST-SUFFIX,synthesia.io,global-media
+
+# SYNTX / Core
+HOST-SUFFIX,syntx.ai,global-media
 
 # TapNow / Core
 HOST-SUFFIX,tapnow.ai,global-media

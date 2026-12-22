@@ -1,0 +1,16 @@
+provider: skillhub
+name: Tencent SkillHub
+description: Tencent SkillHub registry, CLI installer, and skill icons.
+scope: cn
+categories: []
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domain:
+        - skillhub-1388575217.cos.accelerate.myqcloud.com
+        - skillhub-1388575217.cos.ap-guangzhou.myqcloud.com
+        - skillhub.tencent.com
+      domainSuffix:
+        - skillhub.cn

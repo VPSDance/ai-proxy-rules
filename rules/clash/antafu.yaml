@@ -1,0 +1,8 @@
+# AI Proxy Rules - Ant Afu
+# Ant Afu health assistant and its former AQ entry point.
+# https://github.com/VPSDance/ai-proxy-rules
+
+payload:
+  # Core
+  - DOMAIN-SUFFIX,antafu.com
+  - DOMAIN-SUFFIX,antaq.com

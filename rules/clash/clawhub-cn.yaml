@@ -1,0 +1,8 @@
+# AI Proxy Rules - ClawHub (China)
+# ClawHub registry mirror for mainland China.
+# https://github.com/VPSDance/ai-proxy-rules
+
+payload:
+  # Core
+  - DOMAIN,mirror-cn.clawhub.com
+  - DOMAIN-SUFFIX,clawhub-mirror.com

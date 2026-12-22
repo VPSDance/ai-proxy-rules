@@ -6,6 +6,10 @@ aliases:
 groups:
   - name: Core
     include:
+      # The China mirror at mirror-cn.clawhub.com has a separate regional rule.
+      domain:
+        - clawhub.com
+        - www.clawhub.com
       domainSuffix:
         - clawhub.ai
         - openclaw.ai

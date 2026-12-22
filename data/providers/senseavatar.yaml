@@ -1,0 +1,17 @@
+provider: senseavatar
+name: SenseAvatar
+description: SenseTime digital avatars, AI voices, and video production.
+scope: cn
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domain:
+        - dwg-aigc-paas.oss-cn-hangzhou.aliyuncs.com
+        - senseavatar.sensetime.com
+      domainSuffix:
+        - senseavatar.ai
+        - senseavatar.com

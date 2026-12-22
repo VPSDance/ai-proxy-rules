@@ -2,6 +2,10 @@
 # Aggregated cn media AI provider rules.
 # https://github.com/VPSDance/ai-proxy-rules
 
+# AISpeech DUI / Core
+HOST-SUFFIX,dui.ai,cn-media
+HOST-SUFFIX,duiopen.com,cn-media
+
 # Alibaba Cloud Intelligent Speech Interaction / Speech Synthesis
 HOST,nls-gateway-cn-beijing.aliyuncs.com,cn-media
 HOST,nls-gateway-cn-shanghai.aliyuncs.com,cn-media
@@ -136,6 +140,16 @@ HOST,peiyinshenqi-1254161078.file.myqcloud.com,cn-media
 HOST,seko-resource.sensetime.com,cn-media
 HOST-SUFFIX,seko.sensetime.com,cn-media
 
+# SenseAvatar / Core
+HOST,dwg-aigc-paas.oss-cn-hangzhou.aliyuncs.com,cn-media
+HOST,senseavatar.sensetime.com,cn-media
+HOST-SUFFIX,senseavatar.ai,cn-media
+HOST-SUFFIX,senseavatar.com,cn-media
+
+# Shunjing AI / Core
+HOST,shunjingai.oss-cn-chengdu.aliyuncs.com,cn-media
+HOST-SUFFIX,shunjing.xin,cn-media
+
 # TapNow (China) / Core
 HOST-SUFFIX,tapnow.top,cn-media
 
@@ -243,3 +257,6 @@ HOST-SUFFIX,cn-beijing.maas.aliyuncs.com,cn-media
 HOST-SUFFIX,cn-hongkong.maas.aliyuncs.com,cn-media
 HOST-SUFFIX,eu-central-1.maas.aliyuncs.com,cn-media
 HOST-SUFFIX,us-east-1.maas.aliyuncs.com,cn-media
+
+# Xinghui / Core
+HOST-SUFFIX,butterflyai.cn,cn-media

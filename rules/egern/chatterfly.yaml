@@ -1,0 +1,10 @@
+# AI Proxy Rules - Chatterfly
+# Tencent Chatterfly and desktop downloads.
+# https://github.com/VPSDance/ai-proxy-rules
+
+domain_set:
+  - "chatterfly.gtimg.com"
+  - "chatterfly.tencent.com"
+domain_suffix_set:
+  - "chatterfly.cn"
+  - "chatterflycdn.com"

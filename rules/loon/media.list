@@ -6,6 +6,10 @@
 DOMAIN-SUFFIX,firefly.adobe.com
 DOMAIN-SUFFIX,firefly.adobe.io
 
+# AISpeech DUI / Core
+DOMAIN-SUFFIX,dui.ai
+DOMAIN-SUFFIX,duiopen.com
+
 # AIVA / Core
 DOMAIN-SUFFIX,aiva.ai
 
@@ -313,6 +317,10 @@ DOMAIN-SUFFIX,music.126.net
 # Noiz AI / Core
 DOMAIN-SUFFIX,noiz.ai
 
+# NoteGPT / Core
+DOMAIN-SUFFIX,notegpt.io
+DOMAIN-SUFFIX,notegpt.jp
+
 # NovelAI / Core
 DOMAIN-SUFFIX,novelai.net
 
@@ -374,6 +382,16 @@ DOMAIN-SUFFIX,seaart.me
 DOMAIN,seko-resource.sensetime.com
 DOMAIN-SUFFIX,seko.sensetime.com
 
+# SenseAvatar / Core
+DOMAIN,dwg-aigc-paas.oss-cn-hangzhou.aliyuncs.com
+DOMAIN,senseavatar.sensetime.com
+DOMAIN-SUFFIX,senseavatar.ai
+DOMAIN-SUFFIX,senseavatar.com
+
+# Shunjing AI / Core
+DOMAIN,shunjingai.oss-cn-chengdu.aliyuncs.com
+DOMAIN-SUFFIX,shunjing.xin
+
 # SkyReels / Core
 DOMAIN-SUFFIX,skyreels.ai
 
@@ -397,6 +415,9 @@ DOMAIN-SUFFIX,suno.com
 
 # Synthesia / Core
 DOMAIN-SUFFIX,synthesia.io
+
+# SYNTX / Core
+DOMAIN-SUFFIX,syntx.ai
 
 # TapNow / Core
 DOMAIN-SUFFIX,tapnow.ai
@@ -548,3 +569,6 @@ DOMAIN-SUFFIX,us-east-1.maas.aliyuncs.com
 
 # WaveSpeedAI / Core
 DOMAIN-SUFFIX,wavespeed.ai
+
+# Xinghui / Core
+DOMAIN-SUFFIX,butterflyai.cn

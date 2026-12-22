@@ -1,0 +1,14 @@
+provider: shunjing
+name: Shunjing AI
+description: Shunjing image and video tools and Photoshop plugin.
+scope: cn
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      # The official Photoshop plugin is distributed from this OSS bucket.
+      domain:
+        - shunjingai.oss-cn-chengdu.aliyuncs.com
+      domainSuffix:
+        - shunjing.xin

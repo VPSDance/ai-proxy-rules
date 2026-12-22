@@ -1,0 +1,6 @@
+# AI Proxy Rules - SYNTX
+# SYNTX multimodal creation platform.
+# https://github.com/VPSDance/ai-proxy-rules
+
+domain_suffix_set:
+  - "syntx.ai"

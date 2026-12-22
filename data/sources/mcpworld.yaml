@@ -1,0 +1,13 @@
+provider: mcpworld
+name: MCP World
+description: MCP server directory and frontend assets.
+scope: cn
+categories:
+  - coding
+groups:
+  - name: Core
+    include:
+      domain:
+        - mcpworld.bdstatic.com
+      domainSuffix:
+        - mcpworld.com

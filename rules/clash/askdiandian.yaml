@@ -1,0 +1,8 @@
+# AI Proxy Rules - Ask Diandian
+# Xiaohongshu Diandian AI search and assistant.
+# https://github.com/VPSDance/ai-proxy-rules
+
+payload:
+  # Core
+  - DOMAIN-SUFFIX,askdiandian.com
+  - DOMAIN-SUFFIX,diandianlife.top

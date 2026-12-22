@@ -2,6 +2,14 @@
 # Aggregated China AI provider rules.
 # https://github.com/VPSDance/ai-proxy-rules
 
+# AI Indeed / Core
+HOST-SUFFIX,ai-indeed.com,cn
+HOST-SUFFIX,soiawork.cn,cn
+
+# AISpeech DUI / Core
+HOST-SUFFIX,dui.ai,cn
+HOST-SUFFIX,duiopen.com,cn
+
 # Alibaba AI / Core
 HOST,bailian.console.aliyun.com,cn
 HOST,qodercn-jb.oss-cn-hangzhou.aliyuncs.com,cn
@@ -50,6 +58,14 @@ HOST,nls-gateway-cn-shenzhen.aliyuncs.com,cn
 
 # Alibaba Cloud Intelligent Speech Interaction / Authentication
 HOST,nls-meta.cn-shanghai.aliyuncs.com,cn
+
+# Ant Afu / Core
+HOST-SUFFIX,antafu.com,cn
+HOST-SUFFIX,antaq.com,cn
+
+# Ask Diandian / Core
+HOST-SUFFIX,askdiandian.com,cn
+HOST-SUFFIX,diandianlife.top,cn
 
 # Azure Speech (China) / Studio
 HOST,speech.azure.cn,cn
@@ -101,6 +117,16 @@ HOST-SUFFIX,cozetest.cn,cn
 HOST-SUFFIX,cozetest2.cn,cn
 HOST-SUFFIX,cozetest3.cn,cn
 
+# Chatterfly / Core
+HOST,chatterfly.gtimg.com,cn
+HOST,chatterfly.tencent.com,cn
+HOST-SUFFIX,chatterfly.cn,cn
+HOST-SUFFIX,chatterflycdn.com,cn
+
+# ClawHub (China) / Core
+HOST,mirror-cn.clawhub.com,cn
+HOST-SUFFIX,clawhub-mirror.com,cn
+
 # CodeBuddy / WorkBuddy / Core
 HOST-SUFFIX,codebuddy.ai,cn
 HOST-SUFFIX,codebuddy.cn,cn
@@ -113,6 +139,14 @@ HOST-SUFFIX,workbuddy.host,cn
 # DeepSeek / Core
 HOST-SUFFIX,deepseek.com,cn
 HOST-SUFFIX,deepseeksvc.com,cn
+
+# Baidu DuMate / Core
+HOST-SUFFIX,dumate.cn,cn
+
+# Favonis / Core
+HOST-SUFFIX,favonis.cloud,cn
+HOST-SUFFIX,favonis.com,cn
+HOST-SUFFIX,favonis.space,cn
 
 # Haimian Music / Core
 HOST-SUFFIX,haimian.com,cn
@@ -200,6 +234,10 @@ HOST-SUFFIX,longcat.ai,cn
 HOST-SUFFIX,longcat.chat,cn
 HOST-SUFFIX,longcat.com,cn
 
+# MCP World / Core
+HOST,mcpworld.bdstatic.com,cn
+HOST-SUFFIX,mcpworld.com,cn
+
 # Metaso / Core
 HOST-SUFFIX,metaso.cn,cn
 
@@ -244,6 +282,13 @@ HOST-SUFFIX,musicbuddy.cn,cn
 # MusicBuddy / Resources
 HOST-SUFFIX,tencentmusic.com,cn
 
+# Nami AI / Core
+HOST,ai.zhaomi.cn,cn
+HOST,qcdn.zhaomi.cn,cn
+HOST,qncdn-file.zhaomi.cn,cn
+HOST-SUFFIX,n.cn,cn
+HOST-SUFFIX,namiso.com,cn
+
 # NetEase Tianyin / Core
 HOST-SUFFIX,music.163.com,cn
 HOST-SUFFIX,tianyin.163.com,cn
@@ -283,12 +328,28 @@ HOST-SUFFIX,rwkv.com,cn
 HOST,seko-resource.sensetime.com,cn
 HOST-SUFFIX,seko.sensetime.com,cn
 
+# SenseAvatar / Core
+HOST,dwg-aigc-paas.oss-cn-hangzhou.aliyuncs.com,cn
+HOST,senseavatar.sensetime.com,cn
+HOST-SUFFIX,senseavatar.ai,cn
+HOST-SUFFIX,senseavatar.com,cn
+
 # SenseNova / Core
 HOST-SUFFIX,sensenova.cn,cn
+
+# Shunjing AI / Core
+HOST,shunjingai.oss-cn-chengdu.aliyuncs.com,cn
+HOST-SUFFIX,shunjing.xin,cn
 
 # SiliconFlow / Core
 HOST-SUFFIX,siliconflow.cn,cn
 HOST-SUFFIX,siliconflow.com,cn
+
+# Tencent SkillHub / Core
+HOST,skillhub-1388575217.cos.accelerate.myqcloud.com,cn
+HOST,skillhub-1388575217.cos.ap-guangzhou.myqcloud.com,cn
+HOST,skillhub.tencent.com,cn
+HOST-SUFFIX,skillhub.cn,cn
 
 # StepFun / Core
 HOST-SUFFIX,stepfun.ai,cn
@@ -354,6 +415,14 @@ HOST,vrs.na-siliconvalley.tencentcloudapi.com,cn
 HOST,vrs.sa-saopaulo.tencentcloudapi.com,cn
 HOST,vrs.tencentcloudapi.com,cn
 
+# Tiangong AI / Core
+HOST-SUFFIX,tiangong.cn,cn
+
+# Unisound / Core
+HOST-SUFFIX,hivoice.cn,cn
+HOST-SUFFIX,unisound.com,cn
+HOST-SUFFIX,yunzhisheng.cn,cn
+
 # Vidu (China) / Core
 HOST-SUFFIX,vidu.cn,cn
 HOST-SUFFIX,vidu.zone,cn
@@ -388,6 +457,9 @@ HOST-SUFFIX,mimo.xiaomi.com,cn
 HOST-SUFFIX,xiaoaiassist.com,cn
 HOST-SUFFIX,xiaomimimo.com,cn
 
+# Xinghui / Core
+HOST-SUFFIX,butterflyai.cn,cn
+
 # Youdao AI / Core
 HOST,ai.youdao.com,cn
 HOST,openapi.youdao.com,cn
@@ -406,41 +478,21 @@ HOST-SUFFIX,zhipuai.cn,cn
 HOST-SUFFIX,zhipucn.com,cn
 
 # Discovered (cn) / AI services
-HOST,ai.zhaomi.cn,cn
 HOST,cueme-api.quark.cn,cn
-HOST-SUFFIX,ai-indeed.com,cn
-HOST-SUFFIX,antafu.com,cn
-HOST-SUFFIX,antaq.com,cn
 HOST-SUFFIX,api-building.fun,cn
-HOST-SUFFIX,askdiandian.com,cn
 HOST-SUFFIX,building.fun,cn
 HOST-SUFFIX,butterfly-static.cn,cn
-HOST-SUFFIX,butterflyai.cn,cn
-HOST-SUFFIX,chatterfly.cn,cn
-HOST-SUFFIX,chatterflycdn.com,cn
-HOST-SUFFIX,clawhub-mirror.com,cn
 HOST-SUFFIX,cueme.cn,cn
 HOST-SUFFIX,dbbuilding.fun,cn
-HOST-SUFFIX,diandianlife.top,cn
-HOST-SUFFIX,dui.ai,cn
-HOST-SUFFIX,duiopen.com,cn
-HOST-SUFFIX,dumate.cn,cn
-HOST-SUFFIX,favonis.cloud,cn
-HOST-SUFFIX,favonis.com,cn
-HOST-SUFFIX,favonis.space,cn
 HOST-SUFFIX,faxingbao.com,cn
 HOST-SUFFIX,hi-butterfly.cn,cn
-HOST-SUFFIX,hivoice.cn,cn
 HOST-SUFFIX,instreet.com,cn
 HOST-SUFFIX,kakaxing.com,cn
 HOST-SUFFIX,linka2a.net,cn
 HOST-SUFFIX,maoxiangai.com,cn
-HOST-SUFFIX,mcpworld.com,cn
 HOST-SUFFIX,meta.law,cn
 HOST-SUFFIX,miaoyanai.com,cn
 HOST-SUFFIX,myparallelstory.com,cn
-HOST-SUFFIX,n.cn,cn
-HOST-SUFFIX,namiso.com,cn
 HOST-SUFFIX,nia-teams.com,cn
 HOST-SUFFIX,obriccloud.com,cn
 HOST-SUFFIX,obricclouddw.com,cn
@@ -449,15 +501,9 @@ HOST-SUFFIX,picpic-ai.cn,cn
 HOST-SUFFIX,pixeldance.com,cn
 HOST-SUFFIX,safeskill.cn,cn
 HOST-SUFFIX,senseaudio.cn,cn
-HOST-SUFFIX,senseavatar.com,cn
 HOST-SUFFIX,sensecore.cn,cn
 HOST-SUFFIX,sensefoundry.cn,cn
-HOST-SUFFIX,shunjing.xin,cn
-HOST-SUFFIX,skillhub.cn,cn
-HOST-SUFFIX,tiangong.cn,cn
-HOST-SUFFIX,unisound.com,cn
 HOST-SUFFIX,xiaohuanxiong.com,cn
 HOST-SUFFIX,xiezuocat.com,cn
-HOST-SUFFIX,yunzhisheng.cn,cn
 HOST-SUFFIX,yzsgo.com,cn
 HOST-SUFFIX,zhiexa.com,cn

@@ -2,6 +2,9 @@
 # Aggregated global coding AI provider rules.
 # https://github.com/VPSDance/ai-proxy-rules
 
+# Agent Client Protocol / Core
+HOST-SUFFIX,agentclientprotocol.com,global-coding
+
 # Amazon Q Developer / Core
 HOST,aws-language-servers.us-east-1.amazonaws.com,global-coding
 HOST,aws-toolkit-language-servers.amazonaws.com,global-coding

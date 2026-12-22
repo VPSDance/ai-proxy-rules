@@ -81,6 +81,7 @@ rules:
 - Suno (`suno`) - `media`
 - 302.AI (`302-ai`) - `model`
 - Adobe Firefly (`adobe-firefly`) - `media`
+- Agent Client Protocol / ACP (`acp`) - `coding`
 - AIHubMix (`aihubmix`) - `model`
 - AIVA (`aiva`) - `media`
 - Amazon Q Developer (`amazon-q`) - `coding`
@@ -165,6 +166,7 @@ rules:
 - Murf AI (`murf`) - `media`
 - MusicGPT (`musicgpt`) - `media`
 - Noiz AI (`noiz`) - `media`
+- NoteGPT (`notegpt`) - `media`
 - NovelAI (`novelai`) - `model` `media`
 - Novita AI (`novita-ai`) - `model`
 - NVIDIA NIM (`nvidia-nim`) - `model`
@@ -187,12 +189,14 @@ rules:
 - Replit (`replit`) - `coding`
 - Runway (`runway`) - `media`
 - SeaArt AI (`seaart`) - `media`
+- Sider (`sider`)
 - SkyReels (`skyreels`) - `media`
 - SOUNDRAW (`soundraw`) - `media`
 - Sourcegraph / Amp / Cody (`sourcegraph`) - `coding`
 - Speechify (`speechify`) - `media`
 - Stability AI (`stability-ai`) - `media`
 - Synthesia (`synthesia`) - `media`
+- SYNTX (`syntx`) - `media`
 - Tabnine (`tabnine`) - `coding`
 - TapNow (`tapnow`) - `media`
 - Together AI (`together-ai`) - `model`
@@ -201,6 +205,7 @@ rules:
 - Tripo (`tripo3d`) - `media`
 - Tunee (`tunee`) - `media`
 - Typecast (`typecast`) - `media`
+- TypeSafe / Jev (`typesafe`) - `model`
 - Udio (`udio`) - `media`
 - v0 (`v0`) - `coding`
 - Vercel AI Gateway (`vercel-ai-gateway`) - `model`
@@ -231,12 +236,20 @@ rules:
 - ByteDance AI (China) / Trae / Coze / MarsCode (`bytedance-ai-cn`): 字节跳动 / Trae / 扣子 / MarsCode - `coding`
 - Jimeng AI (`jimeng`): 字节跳动即梦 AI - `media`
 - Kling AI (`kling-ai`): 快手可灵 - `media`
+- AI Indeed / Soiawork (`ai-indeed`): 实在智能
+- AISpeech DUI (`aispeech`): 思必驰语音开放平台 - `media`
 - Alibaba Cloud Speech (`alibaba-speech`): 阿里云智能语音交互 - `media`
+- Ant Afu (`antafu`): 蚂蚁阿福
+- Ask Diandian (`askdiandian`): 小红书点点
 - Azure Speech (China) (`azure-speech-cn`): Azure 中国区语音 - `media`
 - Baichuan AI (`baichuan-ai`): 百川智能 - `model`
+- Baidu DuMate (`dumate`): 百度搭子
 - Baidu Miaoda (`miaoda`): 百度秒哒 - `coding`
 - Baidu Speech (`baidu-speech`): 百度智能云语音 - `media`
+- Chatterfly (`chatterfly`): 腾讯 Chatterfly
+- ClawHub (China) (`clawhub-cn`): ClawHub 中国镜像
 - CodeBuddy / WorkBuddy (`codebuddy`): 腾讯代码助手 / WorkBuddy - `coding`
+- Favonis (`favonis`): 云端通用智能体
 - Haimian Music (`haimian`): 字节跳动海绵音乐 - `media`
 - HappyHorse (China) (`happyhorse-cn`): 快乐小马 / HappyWan 中国版 - `media`
 - Huawei Cloud MaaS (`huawei-maas`): 华为云 MaaS - `model`
@@ -244,26 +257,34 @@ rules:
 - iFLYTEK Voice (`iflytek-voice`): 讯飞智作 / 讯飞语音 - `media`
 - LiblibAI / LibTV (`liblib`): 哩布哩布 AI / LibTV - `media`
 - LongCat (`longcat`): 美团 LongCat - `coding` `model`
+- MCP World (`mcpworld`): MCP 服务目录 - `coding`
 - Metaso (`metaso`): 秘塔 AI 搜索
 - ModelScope (`modelscope`): 魔搭社区 - `model`
 - Moyin (`moyin`): 魔音工坊 - `media`
 - Mureka (China) (`mureka-cn`): Mureka 中国版 - `media`
 - MusicBuddy (`musicbuddy`): 腾讯音乐智能创作平台 - `media`
+- Nami AI (`nami`): 360 纳米 AI
 - NetEase Tianyin (`netease-tianyin`): 网易天音 / X Studio - `media`
 - Peiyin Shenqi (`peiyinshenqi`): 配音神器 - `media`
 - Peiyine (`peiyine`): 配音鹅 - `media`
 - PPIO (`ppio`): 派欧云 - `model`
 - RWKV (`rwkv`): RWKV 大模型 - `model`
 - Seko (`seko`): 商汤 Seko - `media`
+- SenseAvatar (`senseavatar`): 商汤如影 - `media`
 - SenseNova (`sensenova`): 商汤日日新 - `model`
+- Shunjing AI (`shunjing`): 瞬境 AI - `media`
 - SiliconFlow (`siliconflow`): 硅基流动 - `model`
 - StepFun (`stepfun`): 阶跃星辰 - `model`
 - Tabbit (`tabbit`): 美团页问
 - TapNow (China) (`tapnow-cn`): TapNow 中国版 - `media`
 - Tencent Cloud Speech (`tencent-speech`): 腾讯云语音合成 / 声音复刻 - `media`
+- Tencent SkillHub (`skillhub`): 腾讯 SkillHub
+- Tiangong AI (`tiangong`): 天工 AI
+- Unisound (`unisound`): 云知声
 - Vidu (China) (`vidu-cn`): 生数科技 Vidu - `media`
 - Wan (China) (`wan-cn`): 阿里通义万相 - `media`
 - Xiaomi AI / MiMo (`xiaomi-ai`): 小米 AI / MiMo - `model`
+- Xinghui (`xinghui`): 星绘 - `media`
 - Youdao AI / Token Plan / QAnything (`youdao`): 网易有道模型服务 / 知识库问答 - `model`
 
 </details>

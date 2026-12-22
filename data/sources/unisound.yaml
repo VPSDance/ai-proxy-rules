@@ -1,0 +1,12 @@
+provider: unisound
+name: Unisound
+description: Unisound voice AI and enterprise services.
+scope: cn
+groups:
+  - name: Core
+    include:
+      # v2fly category-ai-cn also lists yunzhisheng.cn alongside the old Hivoice site.
+      domainSuffix:
+        - hivoice.cn
+        - unisound.com
+        - yunzhisheng.cn

@@ -2,6 +2,12 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "clawhub.com",
+        "www.clawhub.com"
+      ]
+    },
+    {
       "domain_suffix": [
         "clawhub.ai",
         "openclaw.ai"

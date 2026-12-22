@@ -106,6 +106,10 @@ payload:
   - DOMAIN-SUFFIX,longcat.chat
   - DOMAIN-SUFFIX,longcat.com
 
+  # MCP World / Core
+  - DOMAIN,mcpworld.bdstatic.com
+  - DOMAIN-SUFFIX,mcpworld.com
+
   # Baidu Miaoda / Core
   - DOMAIN-SUFFIX,miaoda.cn
 

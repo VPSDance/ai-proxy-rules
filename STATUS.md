@@ -1,22 +1,27 @@
 # STATUS
 
 Last generated: 2026-12-22
-Providers: 192 · Provider rules: 796
+Providers: 213 · Provider rules: 844
 
-[Additional auto-discovered rules](data/providers/_discovery.json): 12 global · 66 cn
+[Additional auto-discovered rules](data/providers/_discovery.json): 7 global · 40 cn
 
 | Provider | ID | Scope | Categories | Aliases | Rules | Sources |
 |---|---|---|---|---|---:|---|
 | 302.AI | `302-ai` | global | model | 302ai | 1 | _handwritten_ |
+| Agent Client Protocol | `acp` | global | coding | - | 1 | _handwritten_ |
 | Adobe Firefly | `adobe-firefly` | global | media | - | 2 | _handwritten_ |
+| AI Indeed | `ai-indeed` | cn | - | - | 2 | _handwritten_ |
 | AIHubMix | `aihubmix` | global | model | - | 2 | _handwritten_ |
+| AISpeech DUI | `aispeech` | cn | media | - | 2 | _handwritten_ |
 | AIVA | `aiva` | global | media | - | 1 | _handwritten_ |
 | Alibaba AI | `alibaba-ai` | cn | coding, model | bailian, dashscope, qoder-cn, qwen, tongyi | 37 | DashScope |
 | Alibaba Cloud Intelligent Speech Interaction | `alibaba-speech` | cn | media | - | 4 | _handwritten_ |
 | Amazon Q Developer | `amazon-q` | global | coding | q-developer | 15 | _handwritten_ |
+| Ant Afu | `antafu` | cn | - | - | 2 | _handwritten_ |
 | Anthropic | `anthropic` | global | coding, model | claude, claude-code | 50 | net-coffee, fetched 2026-12-22; xiaolai, fetched 2026-12-22; v2fly, fetched 2026-12-22 |
 | AnythingLLM | `anythingllm` | global | model | - | 1 | _handwritten_ |
 | Artificial Analysis | `artificial-analysis` | global | - | artificialanalysis | 1 | _handwritten_ |
+| Ask Diandian | `askdiandian` | cn | - | - | 2 | v2fly, fetched 2026-12-22 |
 | Augment Code | `augment-code` | global | coding | augment, auggie | 4 | _handwritten_ |
 | Azure Speech (China) | `azure-speech-cn` | cn | media | - | 2 | _handwritten_ |
 | Azure Speech | `azure-speech` | global | media | - | 6 | _handwritten_ |
@@ -32,8 +37,10 @@ Providers: 192 · Provider rules: 796
 | Cartesia | `cartesia` | global | media | - | 1 | _handwritten_ |
 | Cerebras | `cerebras` | global | model | - | 1 | v2fly, fetched 2026-12-22 |
 | Character.AI | `character-ai` | global | - | - | 1 | _handwritten_ |
+| Chatterfly | `chatterfly` | cn | - | - | 4 | _handwritten_ |
 | Chutes | `chutes` | global | model | - | 1 | _handwritten_ |
 | Civitai | `civitai` | global | media | - | 1 | _handwritten_ |
+| ClawHub (China) | `clawhub-cn` | cn | - | - | 2 | _handwritten_ |
 | Cline | `cline` | global | coding | - | 1 | _handwritten_ |
 | ClipDrop | `clipdrop` | global | media | - | 1 | _handwritten_ |
 | Cloudflare AI | `cloudflare-ai` | global | model | workers-ai, ai-gateway | 2 | _handwritten_ |
@@ -58,11 +65,13 @@ Providers: 192 · Provider rules: 796
 | Dreamina | `dreamina` | global | media | - | 10 | _handwritten_ |
 | Dubverse | `dubverse` | global | media | - | 1 | _handwritten_ |
 | DuckDuckGo AI | `duck-ai` | global | - | - | 1 | _handwritten_ |
+| Baidu DuMate | `dumate` | cn | - | - | 1 | _handwritten_ |
 | DupDub | `dupdub` | global | media | - | 1 | _handwritten_ |
 | Eigent | `eigent` | global | - | - | 1 | _handwritten_ |
 | ElevenLabs | `elevenlabs` | global | media | eleven-labs | 4 | v2fly, fetched 2026-12-22 |
 | Factory | `factory` | global | coding | - | 1 | _handwritten_ |
 | fal.ai | `fal` | global | model, media | - | 4 | _handwritten_ |
+| Favonis | `favonis` | cn | - | - | 3 | _handwritten_ |
 | Fireworks AI | `fireworks-ai` | global | model | - | 1 | _handwritten_ |
 | Fish Audio | `fish-audio` | global | media | - | 1 | _handwritten_ |
 | Flova | `flova` | global | media | - | 1 | _handwritten_ |
@@ -111,6 +120,7 @@ Providers: 192 · Provider rules: 796
 | Luma AI | `luma-ai` | global | media | dream-machine | 2 | _handwritten_ |
 | Magnific | `magnific` | global | media | - | 2 | _handwritten_ |
 | Manus | `manus` | global | coding | - | 2 | v2fly, fetched 2026-12-22 |
+| MCP World | `mcpworld` | cn | coding | - | 2 | _handwritten_ |
 | Meta AI | `meta-ai` | global | coding, model | llama, muse, muse-code, muse-spark | 13 | v2fly, fetched 2026-12-22; v2fly-meta-ai, fetched 2026-12-22 |
 | Metaso | `metaso` | cn | - | - | 1 | _handwritten_ |
 | Baidu Miaoda | `miaoda` | cn | coding | baidu-miaoda | 1 | _handwritten_ |
@@ -125,8 +135,10 @@ Providers: 192 · Provider rules: 796
 | Murf AI | `murf` | global | media | - | 1 | _handwritten_ |
 | MusicBuddy | `musicbuddy` | cn | media | - | 2 | _handwritten_ |
 | MusicGPT | `musicgpt` | global | media | - | 1 | _handwritten_ |
+| Nami AI | `nami` | cn | - | - | 5 | _handwritten_ |
 | NetEase Tianyin | `netease-tianyin` | cn | media | - | 7 | _handwritten_ |
 | Noiz AI | `noiz` | global | media | - | 1 | _handwritten_ |
+| NoteGPT | `notegpt` | global | media | - | 2 | _handwritten_ |
 | NovelAI | `novelai` | global | model, media | - | 1 | _handwritten_ |
 | Novita AI | `novita-ai` | global | model | novita | 1 | _handwritten_ |
 | NVIDIA NIM | `nvidia-nim` | global | model | nim | 2 | _handwritten_ |
@@ -134,7 +146,7 @@ Providers: 192 · Provider rules: 796
 | Ollama | `ollama` | global | model | - | 1 | _handwritten_ |
 | OpenAI | `openai` | global | coding, model | chatgpt, codex | 58 | v2fly, fetched 2026-12-22 |
 | OpenArt | `openart` | global | media | - | 1 | _handwritten_ |
-| OpenClaw | `openclaw` | global | - | clawhub | 2 | _handwritten_ |
+| OpenClaw | `openclaw` | global | - | clawhub | 4 | _handwritten_ |
 | OpenCode | `opencode` | global | coding | - | 1 | _handwritten_ |
 | OpenRouter | `openrouter` | global | model | - | 1 | _handwritten_ |
 | OpenSpec | `openspec` | global | coding | - | 1 | _handwritten_ |
@@ -157,8 +169,12 @@ Providers: 192 · Provider rules: 796
 | RWKV | `rwkv` | cn | model | - | 2 | _handwritten_ |
 | SeaArt AI | `seaart` | global | media | - | 2 | _handwritten_ |
 | Seko | `seko` | cn | media | - | 2 | _handwritten_ |
+| SenseAvatar | `senseavatar` | cn | media | - | 4 | _handwritten_ |
 | SenseNova | `sensenova` | cn | model | - | 1 | _handwritten_ |
+| Shunjing AI | `shunjing` | cn | media | - | 2 | _handwritten_ |
+| Sider | `sider` | global | - | - | 1 | _handwritten_ |
 | SiliconFlow | `siliconflow` | cn | model | - | 2 | _handwritten_ |
+| Tencent SkillHub | `skillhub` | cn | - | - | 4 | _handwritten_ |
 | SkyReels | `skyreels` | global | media | - | 1 | _handwritten_ |
 | SOUNDRAW | `soundraw` | global | media | - | 1 | _handwritten_ |
 | Sourcegraph | `sourcegraph` | global | coding | cody, amp | 4 | _handwritten_ |
@@ -167,19 +183,23 @@ Providers: 192 · Provider rules: 796
 | StepFun | `stepfun` | cn | model | - | 2 | _handwritten_ |
 | Suno | `suno` | global | media | - | 2 | _handwritten_ |
 | Synthesia | `synthesia` | global | media | - | 1 | _handwritten_ |
+| SYNTX | `syntx` | global | media | - | 1 | _handwritten_ |
 | Tabbit | `tabbit` | cn | - | - | 2 | _handwritten_ |
 | Tabnine | `tabnine` | global | coding | - | 1 | _handwritten_ |
 | TapNow (China) | `tapnow-cn` | cn | media | - | 1 | _handwritten_ |
 | TapNow | `tapnow` | global | media | - | 2 | _handwritten_ |
 | Tencent AI | `tencent-ai` | cn | model, media | hunyuan, tokenhub, yuanbao, yuanqi | 7 | _handwritten_ |
 | Tencent Cloud Speech | `tencent-speech` | cn | media | - | 40 | _handwritten_ |
+| Tiangong AI | `tiangong` | cn | - | - | 1 | _handwritten_ |
 | Together AI | `together-ai` | global | model | - | 2 | _handwritten_ |
 | TopView | `topview` | global | media | - | 3 | _handwritten_ |
 | Treblo | `treblo` | global | media | - | 2 | _handwritten_ |
 | Tripo | `tripo3d` | global | media | - | 1 | _handwritten_ |
 | Tunee | `tunee` | global | media | - | 2 | _handwritten_ |
 | Typecast | `typecast` | global | media | - | 1 | _handwritten_ |
+| TypeSafe | `typesafe` | global | model | - | 1 | _handwritten_ |
 | Udio | `udio` | global | media | - | 1 | _handwritten_ |
+| Unisound | `unisound` | cn | - | - | 3 | _handwritten_ |
 | v0 | `v0` | global | coding | vercel-v0 | 2 | _handwritten_ |
 | Vercel AI Gateway | `vercel-ai-gateway` | global | model | - | 1 | _handwritten_ |
 | Vidnoz | `vidnoz` | global | media | - | 1 | _handwritten_ |
@@ -194,6 +214,7 @@ Providers: 192 · Provider rules: 796
 | Windsurf | `windsurf` | global | coding | codeium | 7 | v2fly, fetched 2026-12-22 |
 | xAI | `x-ai` | global | coding, model | grok | 7 | v2fly, fetched 2026-12-22 |
 | Xiaomi AI | `xiaomi-ai` | cn | model | - | 5 | v2fly, fetched 2026-12-22 |
+| Xinghui | `xinghui` | cn | media | - | 1 | _handwritten_ |
 | You.com | `you` | global | model | - | 1 | _handwritten_ |
 | Youdao AI | `youdao` | cn | model | netease-youdao, qanything | 6 | _handwritten_ |
 | YouMind | `youmind` | global | - | - | 3 | _handwritten_ |

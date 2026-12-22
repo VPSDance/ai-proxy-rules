@@ -1,0 +1,14 @@
+provider: favonis
+name: Favonis
+description: Favonis cloud agent, workspace previews, and published sites.
+scope: cn
+categories: []
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - favonis.cloud
+        - favonis.com
+        - favonis.space

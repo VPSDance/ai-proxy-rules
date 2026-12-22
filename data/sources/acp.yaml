@@ -1,0 +1,10 @@
+provider: acp
+name: Agent Client Protocol
+description: Agent Client Protocol documentation and editor registry.
+categories:
+  - coding
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - agentclientprotocol.com

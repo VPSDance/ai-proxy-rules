@@ -438,6 +438,9 @@ DOMAIN-SUFFIX,yuanqi.tencent.com
 DOMAIN-SUFFIX,together.ai
 DOMAIN-SUFFIX,together.xyz
 
+# TypeSafe / Core
+DOMAIN-SUFFIX,typesafe.ai
+
 # Vercel AI Gateway / Core
 DOMAIN,ai-gateway.vercel.sh
 

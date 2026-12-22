@@ -1,0 +1,10 @@
+provider: typesafe
+name: TypeSafe
+description: TypeSafe Jev inference API and console.
+categories:
+  - model
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - typesafe.ai

@@ -1,0 +1,10 @@
+provider: syntx
+name: SYNTX
+description: SYNTX multimodal creation platform.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - syntx.ai

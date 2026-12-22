@@ -1,0 +1,7 @@
+# AI Proxy Rules - NoteGPT
+# NoteGPT assistant, transcription, and media generation.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+DOMAIN-SUFFIX,notegpt.io
+DOMAIN-SUFFIX,notegpt.jp

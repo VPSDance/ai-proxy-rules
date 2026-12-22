@@ -1,0 +1,7 @@
+# AI Proxy Rules - MCP World
+# MCP server directory and frontend assets.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST,mcpworld.bdstatic.com,mcpworld
+HOST-SUFFIX,mcpworld.com,mcpworld

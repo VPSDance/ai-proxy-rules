@@ -1,0 +1,7 @@
+# AI Proxy Rules - Shunjing AI
+# Shunjing image and video tools and Photoshop plugin.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+DOMAIN,shunjingai.oss-cn-chengdu.aliyuncs.com
+DOMAIN-SUFFIX,shunjing.xin

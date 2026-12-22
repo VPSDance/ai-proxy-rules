@@ -1,0 +1,11 @@
+provider: sider
+name: Sider
+description: Sider browser sidebar and AI assistant.
+categories: []
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - sider.ai

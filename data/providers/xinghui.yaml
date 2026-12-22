@@ -1,0 +1,13 @@
+provider: xinghui
+name: Xinghui
+description: Xinghui AI image creation.
+scope: cn
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - butterflyai.cn

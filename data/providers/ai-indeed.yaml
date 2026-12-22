@@ -1,0 +1,13 @@
+provider: ai-indeed
+name: AI Indeed
+description: AI Indeed enterprise agents and Soiawork.
+scope: cn
+categories: []
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - ai-indeed.com
+        - soiawork.cn

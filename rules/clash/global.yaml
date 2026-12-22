@@ -6,6 +6,9 @@ payload:
   # 302.AI / Core
   - DOMAIN-SUFFIX,302.ai
 
+  # Agent Client Protocol / Core
+  - DOMAIN-SUFFIX,agentclientprotocol.com
+
   # Adobe Firefly / Core
   - DOMAIN-SUFFIX,firefly.adobe.com
   - DOMAIN-SUFFIX,firefly.adobe.io
@@ -563,6 +566,10 @@ payload:
   # Noiz AI / Core
   - DOMAIN-SUFFIX,noiz.ai
 
+  # NoteGPT / Core
+  - DOMAIN-SUFFIX,notegpt.io
+  - DOMAIN-SUFFIX,notegpt.jp
+
   # NovelAI / Core
   - DOMAIN-SUFFIX,novelai.net
 
@@ -648,6 +655,8 @@ payload:
   - DOMAIN-SUFFIX,openart.ai
 
   # OpenClaw / Core
+  - DOMAIN,clawhub.com
+  - DOMAIN,www.clawhub.com
   - DOMAIN-SUFFIX,clawhub.ai
   - DOMAIN-SUFFIX,openclaw.ai
 
@@ -719,6 +728,9 @@ payload:
   - DOMAIN-SUFFIX,seaart.ai
   - DOMAIN-SUFFIX,seaart.me
 
+  # Sider / Core
+  - DOMAIN-SUFFIX,sider.ai
+
   # SkyReels / Core
   - DOMAIN-SUFFIX,skyreels.ai
 
@@ -749,6 +761,9 @@ payload:
   # Synthesia / Core
   - DOMAIN-SUFFIX,synthesia.io
 
+  # SYNTX / Core
+  - DOMAIN-SUFFIX,syntx.ai
+
   # Tabnine / Core
   - DOMAIN-SUFFIX,tabnine.com
 
@@ -778,6 +793,9 @@ payload:
 
   # Typecast / Core
   - DOMAIN-SUFFIX,typecast.ai
+
+  # TypeSafe / Core
+  - DOMAIN-SUFFIX,typesafe.ai
 
   # Udio / Core
   - DOMAIN-SUFFIX,udio.com
@@ -839,13 +857,8 @@ payload:
   - DOMAIN-SUFFIX,zed.dev
 
   # Discovered (global) / AI services
-  - DOMAIN-SUFFIX,agentclientprotocol.com
   - DOMAIN-SUFFIX,dreamgen.com
   - DOMAIN-SUFFIX,mozilla.ai
-  - DOMAIN-SUFFIX,notegpt.io
-  - DOMAIN-SUFFIX,sider.ai
   - DOMAIN-SUFFIX,spicywriter.com
-  - DOMAIN-SUFFIX,syntx.ai
   - DOMAIN-SUFFIX,talkai.info
-  - DOMAIN-SUFFIX,typesafe.ai
   - DOMAIN-SUFFIX,undetectable.ai

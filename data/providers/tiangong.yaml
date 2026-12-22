@@ -1,0 +1,12 @@
+provider: tiangong
+name: Tiangong AI
+description: Tiangong productivity and office agents.
+scope: cn
+categories: []
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - tiangong.cn

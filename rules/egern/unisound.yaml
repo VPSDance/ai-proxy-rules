@@ -1,0 +1,8 @@
+# AI Proxy Rules - Unisound
+# Unisound voice AI and enterprise services.
+# https://github.com/VPSDance/ai-proxy-rules
+
+domain_suffix_set:
+  - "hivoice.cn"
+  - "unisound.com"
+  - "yunzhisheng.cn"

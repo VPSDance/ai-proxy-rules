@@ -1,0 +1,9 @@
+# AI Proxy Rules - Chatterfly
+# Tencent Chatterfly and desktop downloads.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST,chatterfly.gtimg.com,chatterfly
+HOST,chatterfly.tencent.com,chatterfly
+HOST-SUFFIX,chatterfly.cn,chatterfly
+HOST-SUFFIX,chatterflycdn.com,chatterfly

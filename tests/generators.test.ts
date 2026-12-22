@@ -446,7 +446,7 @@ it("routes model APIs through both the combined and the correct regional subscri
     ...aggregateProvidersByCategory(providers, "global"),
     ...aggregateProvidersByCategory(providers, "cn")
   ];
-  const overseas = ["api.grok.com", "api.x.ai", "api.perplexity.ai", "api.poe.com", "api.you.com"];
+  const overseas = ["api.grok.com", "api.x.ai", "api.perplexity.ai", "api.poe.com", "api.typesafe.ai", "api.you.com"];
   const china = ["api.deepseek.com"];
   const missing = (id: string, hosts: string[]) => missingCoverage({ hosts }, targets.find((t) => t.id === id)!.rules);
   expect(missing("model", [...overseas, ...china])).toEqual([]);
@@ -454,4 +454,16 @@ it("routes model APIs through both the combined and the correct regional subscri
   expect(missing("cn-model", china)).toEqual([]);
   expect(missing("global-model", china)).toEqual(china);
   expect(missing("cn-model", overseas)).toEqual(overseas);
+});
+
+it("keeps the ClawHub China redirect and its destination out of overseas subscriptions", async () => {
+  const providers = await loadAllProviders("data/providers");
+  const global = aggregateProvidersByScope(providers, "global", "global", "Global", "");
+  const cn = aggregateProvidersByScope(providers, "cn", "cn", "China", "");
+  const registry = ["clawhub.ai", "clawhub.com", "www.clawhub.com"];
+  const mirror = ["mirror-cn.clawhub.com", "cn.clawhub-mirror.com"];
+  expect(missingCoverage({ hosts: registry }, global.rules)).toEqual([]);
+  expect(missingCoverage({ hosts: mirror }, cn.rules)).toEqual([]);
+  expect(missingCoverage({ hosts: registry }, cn.rules)).toEqual(registry);
+  expect(missingCoverage({ hosts: mirror }, global.rules)).toEqual(mirror);
 });

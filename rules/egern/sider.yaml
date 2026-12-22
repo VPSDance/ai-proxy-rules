@@ -1,0 +1,6 @@
+# AI Proxy Rules - Sider
+# Sider browser sidebar and AI assistant.
+# https://github.com/VPSDance/ai-proxy-rules
+
+domain_suffix_set:
+  - "sider.ai"

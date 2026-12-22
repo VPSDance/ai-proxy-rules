@@ -1,0 +1,9 @@
+# AI Proxy Rules - SenseAvatar
+# SenseTime digital avatars, AI voices, and video production.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST,dwg-aigc-paas.oss-cn-hangzhou.aliyuncs.com,senseavatar
+HOST,senseavatar.sensetime.com,senseavatar
+HOST-SUFFIX,senseavatar.ai,senseavatar
+HOST-SUFFIX,senseavatar.com,senseavatar

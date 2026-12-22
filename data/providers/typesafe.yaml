@@ -1,0 +1,12 @@
+provider: typesafe
+name: TypeSafe
+description: TypeSafe Jev inference API and console.
+categories:
+  - model
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - typesafe.ai

@@ -1,0 +1,13 @@
+provider: askdiandian
+name: Ask Diandian
+description: Xiaohongshu Diandian AI search and assistant.
+scope: cn
+categories: []
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - askdiandian.com
+        - diandianlife.top

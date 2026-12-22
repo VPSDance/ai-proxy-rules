@@ -1,0 +1,15 @@
+provider: shunjing
+name: Shunjing AI
+description: Shunjing image and video tools and Photoshop plugin.
+scope: cn
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domain:
+        - shunjingai.oss-cn-chengdu.aliyuncs.com
+      domainSuffix:
+        - shunjing.xin

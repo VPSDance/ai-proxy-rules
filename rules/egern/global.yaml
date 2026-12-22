@@ -44,6 +44,7 @@ domain_set:
   - "cdn.wanxai.com"
   - "cdn.workos.com"
   - "challenges.cloudflare.com"
+  - "clawhub.com"
   - "client-api.arkoselabs.com"
   - "client-telemetry.us-east-1.amazonaws.com"
   - "cloudaicompanion.googleapis.com"
@@ -136,6 +137,7 @@ domain_set:
   - "webchannel-alkalimakersuite-pa.clients.google.com"
   - "webchannel-alkalimakersuite-pa.clients6.google.com"
   - "workos.imgix.net"
+  - "www.clawhub.com"
 domain_suffix_set:
   - "302.ai"
   - "abtestvm-sg.bytedance.com"
@@ -363,6 +365,7 @@ domain_suffix_set:
   - "notebooklm.google"
   - "notebooklm.google.com"
   - "notegpt.io"
+  - "notegpt.jp"
   - "novelai.net"
   - "novita.ai"
   - "oaistatic.com"

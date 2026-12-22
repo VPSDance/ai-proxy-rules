@@ -43,6 +43,7 @@
         "cdn.wanxai.com",
         "cdn.workos.com",
         "challenges.cloudflare.com",
+        "clawhub.com",
         "client-api.arkoselabs.com",
         "client-telemetry.us-east-1.amazonaws.com",
         "cloudaicompanion.googleapis.com",
@@ -134,7 +135,8 @@
         "v16-cc.capcut.com",
         "webchannel-alkalimakersuite-pa.clients.google.com",
         "webchannel-alkalimakersuite-pa.clients6.google.com",
-        "workos.imgix.net"
+        "workos.imgix.net",
+        "www.clawhub.com"
       ]
     },
     {
@@ -365,6 +367,7 @@
         "notebooklm.google",
         "notebooklm.google.com",
         "notegpt.io",
+        "notegpt.jp",
         "novelai.net",
         "novita.ai",
         "oaistatic.com",

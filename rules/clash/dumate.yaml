@@ -1,0 +1,7 @@
+# AI Proxy Rules - Baidu DuMate
+# Baidu DuMate desktop AI assistant.
+# https://github.com/VPSDance/ai-proxy-rules
+
+payload:
+  # Core
+  - DOMAIN-SUFFIX,dumate.cn

@@ -1,0 +1,15 @@
+provider: nami
+name: Nami AI
+description: 360 Nami AI search and workspace.
+scope: cn
+groups:
+  - name: Core
+    include:
+      # Keep namiso.com for compatibility with the 360 group in v2fly category-ai-cn.
+      domain:
+        - ai.zhaomi.cn
+        - qcdn.zhaomi.cn
+        - qncdn-file.zhaomi.cn
+      domainSuffix:
+        - n.cn
+        - namiso.com

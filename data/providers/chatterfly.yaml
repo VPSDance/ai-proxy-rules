@@ -1,0 +1,16 @@
+provider: chatterfly
+name: Chatterfly
+description: Tencent Chatterfly and desktop downloads.
+scope: cn
+categories: []
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domain:
+        - chatterfly.gtimg.com
+        - chatterfly.tencent.com
+      domainSuffix:
+        - chatterfly.cn
+        - chatterflycdn.com

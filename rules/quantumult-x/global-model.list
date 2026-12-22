@@ -297,6 +297,9 @@ HOST-SUFFIX,replicateassets.com,global-model
 HOST-SUFFIX,together.ai,global-model
 HOST-SUFFIX,together.xyz,global-model
 
+# TypeSafe / Core
+HOST-SUFFIX,typesafe.ai,global-model
+
 # Vercel AI Gateway / Core
 HOST,ai-gateway.vercel.sh,global-model
 

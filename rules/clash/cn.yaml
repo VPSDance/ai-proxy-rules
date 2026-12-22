@@ -3,6 +3,14 @@
 # https://github.com/VPSDance/ai-proxy-rules
 
 payload:
+  # AI Indeed / Core
+  - DOMAIN-SUFFIX,ai-indeed.com
+  - DOMAIN-SUFFIX,soiawork.cn
+
+  # AISpeech DUI / Core
+  - DOMAIN-SUFFIX,dui.ai
+  - DOMAIN-SUFFIX,duiopen.com
+
   # Alibaba AI / Core
   - DOMAIN,bailian.console.aliyun.com
   - DOMAIN,qodercn-jb.oss-cn-hangzhou.aliyuncs.com
@@ -51,6 +59,14 @@ payload:
 
   # Alibaba Cloud Intelligent Speech Interaction / Authentication
   - DOMAIN,nls-meta.cn-shanghai.aliyuncs.com
+
+  # Ant Afu / Core
+  - DOMAIN-SUFFIX,antafu.com
+  - DOMAIN-SUFFIX,antaq.com
+
+  # Ask Diandian / Core
+  - DOMAIN-SUFFIX,askdiandian.com
+  - DOMAIN-SUFFIX,diandianlife.top
 
   # Azure Speech (China) / Studio
   - DOMAIN,speech.azure.cn
@@ -102,6 +118,16 @@ payload:
   - DOMAIN-SUFFIX,cozetest2.cn
   - DOMAIN-SUFFIX,cozetest3.cn
 
+  # Chatterfly / Core
+  - DOMAIN,chatterfly.gtimg.com
+  - DOMAIN,chatterfly.tencent.com
+  - DOMAIN-SUFFIX,chatterfly.cn
+  - DOMAIN-SUFFIX,chatterflycdn.com
+
+  # ClawHub (China) / Core
+  - DOMAIN,mirror-cn.clawhub.com
+  - DOMAIN-SUFFIX,clawhub-mirror.com
+
   # CodeBuddy / WorkBuddy / Core
   - DOMAIN-SUFFIX,codebuddy.ai
   - DOMAIN-SUFFIX,codebuddy.cn
@@ -114,6 +140,14 @@ payload:
   # DeepSeek / Core
   - DOMAIN-SUFFIX,deepseek.com
   - DOMAIN-SUFFIX,deepseeksvc.com
+
+  # Baidu DuMate / Core
+  - DOMAIN-SUFFIX,dumate.cn
+
+  # Favonis / Core
+  - DOMAIN-SUFFIX,favonis.cloud
+  - DOMAIN-SUFFIX,favonis.com
+  - DOMAIN-SUFFIX,favonis.space
 
   # Haimian Music / Core
   - DOMAIN-SUFFIX,haimian.com
@@ -201,6 +235,10 @@ payload:
   - DOMAIN-SUFFIX,longcat.chat
   - DOMAIN-SUFFIX,longcat.com
 
+  # MCP World / Core
+  - DOMAIN,mcpworld.bdstatic.com
+  - DOMAIN-SUFFIX,mcpworld.com
+
   # Metaso / Core
   - DOMAIN-SUFFIX,metaso.cn
 
@@ -245,6 +283,13 @@ payload:
   # MusicBuddy / Resources
   - DOMAIN-SUFFIX,tencentmusic.com
 
+  # Nami AI / Core
+  - DOMAIN,ai.zhaomi.cn
+  - DOMAIN,qcdn.zhaomi.cn
+  - DOMAIN,qncdn-file.zhaomi.cn
+  - DOMAIN-SUFFIX,n.cn
+  - DOMAIN-SUFFIX,namiso.com
+
   # NetEase Tianyin / Core
   - DOMAIN-SUFFIX,music.163.com
   - DOMAIN-SUFFIX,tianyin.163.com
@@ -284,12 +329,28 @@ payload:
   - DOMAIN,seko-resource.sensetime.com
   - DOMAIN-SUFFIX,seko.sensetime.com
 
+  # SenseAvatar / Core
+  - DOMAIN,dwg-aigc-paas.oss-cn-hangzhou.aliyuncs.com
+  - DOMAIN,senseavatar.sensetime.com
+  - DOMAIN-SUFFIX,senseavatar.ai
+  - DOMAIN-SUFFIX,senseavatar.com
+
   # SenseNova / Core
   - DOMAIN-SUFFIX,sensenova.cn
+
+  # Shunjing AI / Core
+  - DOMAIN,shunjingai.oss-cn-chengdu.aliyuncs.com
+  - DOMAIN-SUFFIX,shunjing.xin
 
   # SiliconFlow / Core
   - DOMAIN-SUFFIX,siliconflow.cn
   - DOMAIN-SUFFIX,siliconflow.com
+
+  # Tencent SkillHub / Core
+  - DOMAIN,skillhub-1388575217.cos.accelerate.myqcloud.com
+  - DOMAIN,skillhub-1388575217.cos.ap-guangzhou.myqcloud.com
+  - DOMAIN,skillhub.tencent.com
+  - DOMAIN-SUFFIX,skillhub.cn
 
   # StepFun / Core
   - DOMAIN-SUFFIX,stepfun.ai
@@ -355,6 +416,14 @@ payload:
   - DOMAIN,vrs.sa-saopaulo.tencentcloudapi.com
   - DOMAIN,vrs.tencentcloudapi.com
 
+  # Tiangong AI / Core
+  - DOMAIN-SUFFIX,tiangong.cn
+
+  # Unisound / Core
+  - DOMAIN-SUFFIX,hivoice.cn
+  - DOMAIN-SUFFIX,unisound.com
+  - DOMAIN-SUFFIX,yunzhisheng.cn
+
   # Vidu (China) / Core
   - DOMAIN-SUFFIX,vidu.cn
   - DOMAIN-SUFFIX,vidu.zone
@@ -389,6 +458,9 @@ payload:
   - DOMAIN-SUFFIX,xiaoaiassist.com
   - DOMAIN-SUFFIX,xiaomimimo.com
 
+  # Xinghui / Core
+  - DOMAIN-SUFFIX,butterflyai.cn
+
   # Youdao AI / Core
   - DOMAIN,ai.youdao.com
   - DOMAIN,openapi.youdao.com
@@ -407,41 +479,21 @@ payload:
   - DOMAIN-SUFFIX,zhipucn.com
 
   # Discovered (cn) / AI services
-  - DOMAIN,ai.zhaomi.cn
   - DOMAIN,cueme-api.quark.cn
-  - DOMAIN-SUFFIX,ai-indeed.com
-  - DOMAIN-SUFFIX,antafu.com
-  - DOMAIN-SUFFIX,antaq.com
   - DOMAIN-SUFFIX,api-building.fun
-  - DOMAIN-SUFFIX,askdiandian.com
   - DOMAIN-SUFFIX,building.fun
   - DOMAIN-SUFFIX,butterfly-static.cn
-  - DOMAIN-SUFFIX,butterflyai.cn
-  - DOMAIN-SUFFIX,chatterfly.cn
-  - DOMAIN-SUFFIX,chatterflycdn.com
-  - DOMAIN-SUFFIX,clawhub-mirror.com
   - DOMAIN-SUFFIX,cueme.cn
   - DOMAIN-SUFFIX,dbbuilding.fun
-  - DOMAIN-SUFFIX,diandianlife.top
-  - DOMAIN-SUFFIX,dui.ai
-  - DOMAIN-SUFFIX,duiopen.com
-  - DOMAIN-SUFFIX,dumate.cn
-  - DOMAIN-SUFFIX,favonis.cloud
-  - DOMAIN-SUFFIX,favonis.com
-  - DOMAIN-SUFFIX,favonis.space
   - DOMAIN-SUFFIX,faxingbao.com
   - DOMAIN-SUFFIX,hi-butterfly.cn
-  - DOMAIN-SUFFIX,hivoice.cn
   - DOMAIN-SUFFIX,instreet.com
   - DOMAIN-SUFFIX,kakaxing.com
   - DOMAIN-SUFFIX,linka2a.net
   - DOMAIN-SUFFIX,maoxiangai.com
-  - DOMAIN-SUFFIX,mcpworld.com
   - DOMAIN-SUFFIX,meta.law
   - DOMAIN-SUFFIX,miaoyanai.com
   - DOMAIN-SUFFIX,myparallelstory.com
-  - DOMAIN-SUFFIX,n.cn
-  - DOMAIN-SUFFIX,namiso.com
   - DOMAIN-SUFFIX,nia-teams.com
   - DOMAIN-SUFFIX,obriccloud.com
   - DOMAIN-SUFFIX,obricclouddw.com
@@ -450,15 +502,9 @@ payload:
   - DOMAIN-SUFFIX,pixeldance.com
   - DOMAIN-SUFFIX,safeskill.cn
   - DOMAIN-SUFFIX,senseaudio.cn
-  - DOMAIN-SUFFIX,senseavatar.com
   - DOMAIN-SUFFIX,sensecore.cn
   - DOMAIN-SUFFIX,sensefoundry.cn
-  - DOMAIN-SUFFIX,shunjing.xin
-  - DOMAIN-SUFFIX,skillhub.cn
-  - DOMAIN-SUFFIX,tiangong.cn
-  - DOMAIN-SUFFIX,unisound.com
   - DOMAIN-SUFFIX,xiaohuanxiong.com
   - DOMAIN-SUFFIX,xiezuocat.com
-  - DOMAIN-SUFFIX,yunzhisheng.cn
   - DOMAIN-SUFFIX,yzsgo.com
   - DOMAIN-SUFFIX,zhiexa.com

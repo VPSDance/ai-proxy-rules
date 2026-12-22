@@ -1,0 +1,16 @@
+provider: senseavatar
+name: SenseAvatar
+description: SenseTime digital avatars, AI voices, and video production.
+scope: cn
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      # The OSS bucket serves demo media on the official SenseAvatar website.
+      domain:
+        - dwg-aigc-paas.oss-cn-hangzhou.aliyuncs.com
+        - senseavatar.sensetime.com
+      domainSuffix:
+        - senseavatar.ai
+        - senseavatar.com

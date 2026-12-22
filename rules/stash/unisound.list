@@ -1,0 +1,8 @@
+# AI Proxy Rules - Unisound
+# Unisound voice AI and enterprise services.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+DOMAIN-SUFFIX,hivoice.cn
+DOMAIN-SUFFIX,unisound.com
+DOMAIN-SUFFIX,yunzhisheng.cn

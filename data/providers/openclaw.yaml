@@ -8,6 +8,9 @@ allowDangerousDomainSuffix: []
 groups:
   - name: Core
     rules:
+      domain:
+        - clawhub.com
+        - www.clawhub.com
       domainSuffix:
         - clawhub.ai
         - openclaw.ai

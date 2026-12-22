@@ -1,0 +1,14 @@
+provider: skillhub
+name: Tencent SkillHub
+description: Tencent SkillHub registry, CLI installer, and skill icons.
+scope: cn
+groups:
+  - name: Core
+    include:
+      # The Guangzhou COS host serves the CLI installer; the accelerated host serves icons.
+      domain:
+        - skillhub.tencent.com
+        - skillhub-1388575217.cos.ap-guangzhou.myqcloud.com
+        - skillhub-1388575217.cos.accelerate.myqcloud.com
+      domainSuffix:
+        - skillhub.cn

@@ -1,0 +1,17 @@
+provider: askdiandian
+name: Ask Diandian
+description: Xiaohongshu Diandian AI search and assistant.
+scope: cn
+sources:
+  - name: v2fly
+    type: remote-text
+    url: https://cdn.jsdelivr.net/gh/v2fly/domain-list-community@master/data/askdiandian
+    parser: domain-list-community
+    importAsn: false
+groups:
+  - name: Core
+    fromSource: true
+    include:
+      domainSuffix:
+        - askdiandian.com
+        - diandianlife.top

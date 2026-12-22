@@ -424,6 +424,9 @@ HOST-SUFFIX,yuanqi.tencent.com,model
 HOST-SUFFIX,together.ai,model
 HOST-SUFFIX,together.xyz,model
 
+# TypeSafe / Core
+HOST-SUFFIX,typesafe.ai,model
+
 # Vercel AI Gateway / Core
 HOST,ai-gateway.vercel.sh,model
 

@@ -1,0 +1,12 @@
+provider: clawhub-cn
+name: ClawHub (China)
+description: ClawHub registry mirror for mainland China.
+scope: cn
+groups:
+  - name: Core
+    include:
+      # OpenClaw clawhub/vercel.json redirects this host to cn.clawhub-mirror.com.
+      domain:
+        - mirror-cn.clawhub.com
+      domainSuffix:
+        - clawhub-mirror.com

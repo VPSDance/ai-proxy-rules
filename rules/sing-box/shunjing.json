@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "shunjingai.oss-cn-chengdu.aliyuncs.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "shunjing.xin"
+      ]
+    }
+  ]
+}

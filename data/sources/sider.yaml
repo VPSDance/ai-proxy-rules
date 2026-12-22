@@ -1,0 +1,8 @@
+provider: sider
+name: Sider
+description: Sider browser sidebar and AI assistant.
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - sider.ai

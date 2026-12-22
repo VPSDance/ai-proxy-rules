@@ -1,0 +1,14 @@
+provider: clawhub-cn
+name: ClawHub (China)
+description: ClawHub registry mirror for mainland China.
+scope: cn
+categories: []
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domain:
+        - mirror-cn.clawhub.com
+      domainSuffix:
+        - clawhub-mirror.com

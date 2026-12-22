@@ -1,0 +1,7 @@
+# AI Proxy Rules - AISpeech DUI
+# AISpeech DUI voice interaction and speech synthesis platform.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST-SUFFIX,dui.ai,aispeech
+HOST-SUFFIX,duiopen.com,aispeech
