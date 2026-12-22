@@ -3,6 +3,7 @@ name: Replicate
 description: Replicate model hosting, inference, and output delivery services.
 categories:
   - model
+  - media
 aliases: []
 allowDangerousDomainSuffix: []
 groups:
@@ -11,3 +12,4 @@ groups:
       domainSuffix:
         - replicate.com
         - replicate.delivery
+        - replicateassets.com

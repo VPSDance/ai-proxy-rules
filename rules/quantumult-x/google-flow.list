@@ -1,0 +1,10 @@
+# AI Proxy Rules - Google Flow
+# Google Flow video and image creation.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST,aisandbox-pa-webchannel.clients6.google.com,google-flow
+HOST,labs.google,google-flow
+HOST-SUFFIX,aisandbox-pa.googleapis.com,google-flow
+HOST-SUFFIX,flow.google,google-flow
+HOST-SUFFIX,flow.google.com,google-flow

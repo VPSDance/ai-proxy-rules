@@ -15,11 +15,7 @@ DOMAIN-SUFFIX,aihubmix.com
 
 # Alibaba AI / Core
 DOMAIN,bailian.console.aliyun.com
-DOMAIN,dashscope-intl.aliyuncs.com
-DOMAIN,dashscope.aliyuncs.com
 DOMAIN,qodercn-jb.oss-cn-hangzhou.aliyuncs.com
-DOMAIN,token-plan.ap-southeast-1.maas.aliyuncs.com
-DOMAIN,token-plan.cn-beijing.maas.aliyuncs.com
 DOMAIN,token-plan.maas.qianwenaiapi.com
 DOMAIN,token-plan.maas.qwencloudapi.com
 DOMAIN-SUFFIX,qianwen.aliyun.com
@@ -32,6 +28,31 @@ DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,tongyi.aliyun.com
 DOMAIN-SUFFIX,tongyi.com
+
+# Alibaba AI / DashScope
+DOMAIN,cn-hongkong.dashscope.aliyuncs.com
+DOMAIN,dashscope-a717.oss-accelerate.aliyuncs.com
+DOMAIN,dashscope-intl.aliyuncs.com
+DOMAIN,dashscope-result-bj.oss-accelerate.aliyuncs.com
+DOMAIN,dashscope-result-bj.oss-cn-beijing.aliyuncs.com
+DOMAIN,dashscope-result-cd.oss-cn-chengdu.aliyuncs.com
+DOMAIN,dashscope-result-gz.oss-cn-guangzhou.aliyuncs.com
+DOMAIN,dashscope-result-hy.oss-cn-heyuan.aliyuncs.com
+DOMAIN,dashscope-result-hz.oss-cn-hangzhou.aliyuncs.com
+DOMAIN,dashscope-result-sh.oss-accelerate.aliyuncs.com
+DOMAIN,dashscope-result-sh.oss-cn-shanghai.aliyuncs.com
+DOMAIN,dashscope-result-sz.oss-cn-shenzhen.aliyuncs.com
+DOMAIN,dashscope-result-wlcb-acdr-1.oss-cn-wulanchabu-acdr-1.aliyuncs.com
+DOMAIN,dashscope-result-wlcb.oss-cn-wulanchabu.aliyuncs.com
+DOMAIN,dashscope-result-zjk.oss-cn-zhangjiakou.aliyuncs.com
+DOMAIN,dashscope-us.aliyuncs.com
+DOMAIN,dashscope.aliyuncs.com
+DOMAIN-SUFFIX,ap-northeast-1.maas.aliyuncs.com
+DOMAIN-SUFFIX,ap-southeast-1.maas.aliyuncs.com
+DOMAIN-SUFFIX,cn-beijing.maas.aliyuncs.com
+DOMAIN-SUFFIX,cn-hongkong.maas.aliyuncs.com
+DOMAIN-SUFFIX,eu-central-1.maas.aliyuncs.com
+DOMAIN-SUFFIX,us-east-1.maas.aliyuncs.com
 
 # Amazon Q Developer / Core
 DOMAIN,aws-language-servers.us-east-1.amazonaws.com
@@ -170,6 +191,14 @@ DOMAIN-SUFFIX,coze.site
 DOMAIN-SUFFIX,cozetest.cn
 DOMAIN-SUFFIX,cozetest2.cn
 DOMAIN-SUFFIX,cozetest3.cn
+
+# BytePlus ModelArk / Core
+DOMAIN,ark.ap-southeast.bytepluses.com
+
+# BytePlus ModelArk / Generated Media
+DOMAIN,ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com
+DOMAIN,ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com
+DOMAIN,ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com
 
 # Cerebras / Core
 DOMAIN-SUFFIX,cerebras.ai
@@ -322,6 +351,12 @@ DOMAIN-SUFFIX,elevenlabsusercontent.com
 # Factory / Core
 DOMAIN-SUFFIX,factory.ai
 
+# fal.ai / Core
+DOMAIN-SUFFIX,fal.ai
+DOMAIN-SUFFIX,fal.media
+DOMAIN-SUFFIX,fal.run
+DOMAIN-SUFFIX,falrun.com
+
 # Fireworks AI / Core
 DOMAIN-SUFFIX,fireworks.ai
 
@@ -332,6 +367,7 @@ DOMAIN-SUFFIX,gamma.app
 DOMAIN-SUFFIX,genspark.ai
 
 # Google AI / Core
+DOMAIN,aisandbox-pa-webchannel.clients6.google.com
 DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,aistudio.google.com
@@ -393,6 +429,9 @@ DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
 DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
 
+# Google Flow / Core
+DOMAIN,labs.google
+
 # Grammarly / Core
 DOMAIN-SUFFIX,grammarly.com
 
@@ -409,6 +448,7 @@ DOMAIN-SUFFIX,hailuoai.video
 DOMAIN-SUFFIX,hermes-agent.nousresearch.com
 
 # HeyGen / Core
+DOMAIN-SUFFIX,heygen.ai
 DOMAIN-SUFFIX,heygen.com
 
 # Higgsfield / Core
@@ -477,6 +517,15 @@ DOMAIN,p9-dreamina-sign.byteimg.com
 DOMAIN,v3-artist.vlabvod.com
 DOMAIN,v6-artist.vlabvod.com
 
+# Kie.ai / Core
+DOMAIN-SUFFIX,kie.ai
+
+# Kie.ai / Resources
+DOMAIN,kieai.redpandaai.co
+DOMAIN,static.aiquickdraw.com
+DOMAIN,tempfile.aiquickdraw.com
+DOMAIN,tempfile.redpandaai.co
+
 # Kilo / Core
 DOMAIN-SUFFIX,kilo.ai
 DOMAIN-SUFFIX,kilo.codes
@@ -531,6 +580,7 @@ DOMAIN-SUFFIX,ltx.io
 DOMAIN-SUFFIX,ltx.studio
 
 # Luma AI / Core
+DOMAIN-SUFFIX,cdn-luma.com
 DOMAIN-SUFFIX,lumalabs.ai
 
 # Manus / Core
@@ -705,6 +755,7 @@ DOMAIN-SUFFIX,recraft.ai
 # Replicate / Core
 DOMAIN-SUFFIX,replicate.com
 DOMAIN-SUFFIX,replicate.delivery
+DOMAIN-SUFFIX,replicateassets.com
 
 # Replit / Core
 DOMAIN-SUFFIX,repl.co
@@ -716,6 +767,10 @@ DOMAIN-SUFFIX,replit.dev
 # Runway / Core
 DOMAIN-SUFFIX,runway.com
 DOMAIN-SUFFIX,runwayml.com
+
+# Runway / Resources
+DOMAIN,dnznrvs05pmza.cloudfront.net
+DOMAIN,runway-static-assets.s3.amazonaws.com
 
 # RWKV / Core
 DOMAIN-SUFFIX,rwkv.cn
@@ -804,6 +859,11 @@ DOMAIN-SUFFIX,vidu.zone
 DOMAIN,ark.cn-beijing.volces.com
 DOMAIN-SUFFIX,doubao.com
 
+# Volcengine AI / Generated Media
+DOMAIN,ark-acg-cn-beijing.tos-cn-beijing.volces.com
+DOMAIN,ark-content-generation-cn-beijing.tos-cn-beijing.volces.com
+DOMAIN,ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com
+
 # Volcengine AI / Discovered
 DOMAIN-SUFFIX,doubao-dev.com
 
@@ -818,6 +878,9 @@ DOMAIN-SUFFIX,wan.video
 DOMAIN,cdn.wanx.aliyuncs.com
 DOMAIN,wanx.biz.aliyun.com
 DOMAIN,wanxiang.aliyun.com
+
+# WaveSpeedAI / Core
+DOMAIN-SUFFIX,wavespeed.ai
 
 # Windsurf / Core
 DOMAIN-SUFFIX,codeium.com

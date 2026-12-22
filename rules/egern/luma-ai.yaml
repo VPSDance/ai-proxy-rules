@@ -3,4 +3,5 @@
 # https://github.com/VPSDance/ai-proxy-rules
 
 domain_suffix_set:
+  - "cdn-luma.com"
   - "lumalabs.ai"

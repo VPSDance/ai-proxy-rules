@@ -62,6 +62,14 @@ DOMAIN-KEYWORD,sift
 # AnythingLLM / Core
 DOMAIN-SUFFIX,anythingllm.com
 
+# BytePlus ModelArk / Core
+DOMAIN,ark.ap-southeast.bytepluses.com
+
+# BytePlus ModelArk / Generated Media
+DOMAIN,ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com
+DOMAIN,ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com
+DOMAIN,ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com
+
 # Cerebras / Core
 DOMAIN-SUFFIX,cerebras.ai
 
@@ -79,10 +87,17 @@ DOMAIN-SUFFIX,cohere.com
 # DeepInfra / Core
 DOMAIN-SUFFIX,deepinfra.com
 
+# fal.ai / Core
+DOMAIN-SUFFIX,fal.ai
+DOMAIN-SUFFIX,fal.media
+DOMAIN-SUFFIX,fal.run
+DOMAIN-SUFFIX,falrun.com
+
 # Fireworks AI / Core
 DOMAIN-SUFFIX,fireworks.ai
 
 # Google AI / Core
+DOMAIN,aisandbox-pa-webchannel.clients6.google.com
 DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,aistudio.google.com
@@ -154,6 +169,15 @@ DOMAIN-SUFFIX,h2o.ai
 DOMAIN-SUFFIX,hf.co
 DOMAIN-SUFFIX,hf.space
 DOMAIN-SUFFIX,huggingface.co
+
+# Kie.ai / Core
+DOMAIN-SUFFIX,kie.ai
+
+# Kie.ai / Resources
+DOMAIN,kieai.redpandaai.co
+DOMAIN,static.aiquickdraw.com
+DOMAIN,tempfile.aiquickdraw.com
+DOMAIN,tempfile.redpandaai.co
 
 # LMArena / Core
 DOMAIN-SUFFIX,arena.ai
@@ -251,6 +275,7 @@ DOMAIN-SUFFIX,openrouter.ai
 # Replicate / Core
 DOMAIN-SUFFIX,replicate.com
 DOMAIN-SUFFIX,replicate.delivery
+DOMAIN-SUFFIX,replicateassets.com
 
 # Together AI / Core
 DOMAIN-SUFFIX,together.ai
@@ -261,3 +286,6 @@ DOMAIN,ai-gateway.vercel.sh
 
 # Voyage AI / Core
 DOMAIN-SUFFIX,voyageai.com
+
+# WaveSpeedAI / Core
+DOMAIN-SUFFIX,wavespeed.ai

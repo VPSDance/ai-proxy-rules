@@ -1,0 +1,16 @@
+provider: google-flow
+name: Google Flow
+description: Google Flow video and image creation.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      # Only Flow endpoints belong in media, not the full Google AI catalog.
+      domainSuffix:
+        - aisandbox-pa.googleapis.com
+        - flow.google
+        - flow.google.com
+      domain:
+        - aisandbox-pa-webchannel.clients6.google.com
+        - labs.google

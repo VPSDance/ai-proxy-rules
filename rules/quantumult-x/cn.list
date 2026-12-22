@@ -4,11 +4,7 @@
 
 # Alibaba AI / Core
 HOST,bailian.console.aliyun.com,cn
-HOST,dashscope-intl.aliyuncs.com,cn
-HOST,dashscope.aliyuncs.com,cn
 HOST,qodercn-jb.oss-cn-hangzhou.aliyuncs.com,cn
-HOST,token-plan.ap-southeast-1.maas.aliyuncs.com,cn
-HOST,token-plan.cn-beijing.maas.aliyuncs.com,cn
 HOST,token-plan.maas.qianwenaiapi.com,cn
 HOST,token-plan.maas.qwencloudapi.com,cn
 HOST-SUFFIX,qianwen.aliyun.com,cn
@@ -21,6 +17,31 @@ HOST-SUFFIX,qwen.com,cn
 HOST-SUFFIX,qwenlm.ai,cn
 HOST-SUFFIX,tongyi.aliyun.com,cn
 HOST-SUFFIX,tongyi.com,cn
+
+# Alibaba AI / DashScope
+HOST,cn-hongkong.dashscope.aliyuncs.com,cn
+HOST,dashscope-a717.oss-accelerate.aliyuncs.com,cn
+HOST,dashscope-intl.aliyuncs.com,cn
+HOST,dashscope-result-bj.oss-accelerate.aliyuncs.com,cn
+HOST,dashscope-result-bj.oss-cn-beijing.aliyuncs.com,cn
+HOST,dashscope-result-cd.oss-cn-chengdu.aliyuncs.com,cn
+HOST,dashscope-result-gz.oss-cn-guangzhou.aliyuncs.com,cn
+HOST,dashscope-result-hy.oss-cn-heyuan.aliyuncs.com,cn
+HOST,dashscope-result-hz.oss-cn-hangzhou.aliyuncs.com,cn
+HOST,dashscope-result-sh.oss-accelerate.aliyuncs.com,cn
+HOST,dashscope-result-sh.oss-cn-shanghai.aliyuncs.com,cn
+HOST,dashscope-result-sz.oss-cn-shenzhen.aliyuncs.com,cn
+HOST,dashscope-result-wlcb-acdr-1.oss-cn-wulanchabu-acdr-1.aliyuncs.com,cn
+HOST,dashscope-result-wlcb.oss-cn-wulanchabu.aliyuncs.com,cn
+HOST,dashscope-result-zjk.oss-cn-zhangjiakou.aliyuncs.com,cn
+HOST,dashscope-us.aliyuncs.com,cn
+HOST,dashscope.aliyuncs.com,cn
+HOST-SUFFIX,ap-northeast-1.maas.aliyuncs.com,cn
+HOST-SUFFIX,ap-southeast-1.maas.aliyuncs.com,cn
+HOST-SUFFIX,cn-beijing.maas.aliyuncs.com,cn
+HOST-SUFFIX,cn-hongkong.maas.aliyuncs.com,cn
+HOST-SUFFIX,eu-central-1.maas.aliyuncs.com,cn
+HOST-SUFFIX,us-east-1.maas.aliyuncs.com,cn
 
 # Baichuan AI / Core
 HOST-SUFFIX,baichuan-ai.com,cn
@@ -204,6 +225,11 @@ HOST-SUFFIX,vidu.zone,cn
 # Volcengine AI / Core
 HOST,ark.cn-beijing.volces.com,cn
 HOST-SUFFIX,doubao.com,cn
+
+# Volcengine AI / Generated Media
+HOST,ark-acg-cn-beijing.tos-cn-beijing.volces.com,cn
+HOST,ark-content-generation-cn-beijing.tos-cn-beijing.volces.com,cn
+HOST,ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com,cn
 
 # Volcengine AI / Discovered
 HOST-SUFFIX,doubao-dev.com,cn

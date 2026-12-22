@@ -11,3 +11,8 @@ groups:
       domainSuffix:
         - runway.com
         - runwayml.com
+  - name: Resources
+    rules:
+      domain:
+        - dnznrvs05pmza.cloudfront.net
+        - runway-static-assets.s3.amazonaws.com

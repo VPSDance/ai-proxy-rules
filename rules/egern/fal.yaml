@@ -1,0 +1,9 @@
+# AI Proxy Rules - fal.ai
+# fal generative media APIs, inference queues and file delivery.
+# https://github.com/VPSDance/ai-proxy-rules
+
+domain_suffix_set:
+  - "fal.ai"
+  - "fal.media"
+  - "fal.run"
+  - "falrun.com"

@@ -4,4 +4,5 @@
 
 payload:
   # Core
+  - DOMAIN-SUFFIX,heygen.ai
   - DOMAIN-SUFFIX,heygen.com

@@ -1,0 +1,20 @@
+provider: byteplus-ai
+name: BytePlus ModelArk
+description: BytePlus ModelArk inference, Seedance video and Seedream image delivery.
+categories:
+  - model
+  - media
+aliases:
+  - modelark
+groups:
+  - name: Core
+    include:
+      domain:
+        - ark.ap-southeast.bytepluses.com
+  - name: Generated Media
+    include:
+      # Volcengine IGA AI acceleration guide: shared, Seedance and Seedream buckets.
+      domain:
+        - ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com
+        - ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com
+        - ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com

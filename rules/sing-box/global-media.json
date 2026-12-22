@@ -3,23 +3,37 @@
   "rules": [
     {
       "domain": [
+        "aisandbox-pa-webchannel.clients6.google.com",
+        "ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com",
+        "ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com",
+        "ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com",
+        "ark.ap-southeast.bytepluses.com",
         "cdn.wanxai.com",
         "commerce-api-sg.capcut.com",
+        "dnznrvs05pmza.cloudfront.net",
         "edit-api-sg.capcut.com",
         "frontier-sg.capcut.com",
         "images.higgs.ai",
+        "kieai.redpandaai.co",
+        "labs.google",
         "p16-dreamina-sign-sg.ibyteimg.com",
         "p16-seeyou-sg.ibyteimg.com",
         "p19-dreamina-sign-sg.ibyteimg.com",
+        "runway-static-assets.s3.amazonaws.com",
         "sf16-web-login-neutral.capcutstatic.com",
         "sf16-web-tos-buz.capcutstatic.com",
         "static-oiioii-sg.hogiai.cn",
+        "static.aiquickdraw.com",
+        "tempfile.aiquickdraw.com",
+        "tempfile.redpandaai.co",
         "v16-cc.capcut.com"
       ]
     },
     {
       "domain_suffix": [
+        "aisandbox-pa.googleapis.com",
         "bfl.ai",
+        "cdn-luma.com",
         "civitai.com",
         "clipdrop.co",
         "comfy.org",
@@ -29,13 +43,21 @@
         "elevenlabs.com",
         "elevenlabs.io",
         "elevenlabsusercontent.com",
+        "fal.ai",
+        "fal.media",
+        "fal.run",
+        "falrun.com",
         "firefly.adobe.com",
         "firefly.adobe.io",
+        "flow.google",
+        "flow.google.com",
         "hailuoai.video",
+        "heygen.ai",
         "heygen.com",
         "higgsfield.ai",
         "ideogram.ai",
         "invideo.io",
+        "kie.ai",
         "krea.ai",
         "leonardo.ai",
         "lovart.ai",
@@ -50,6 +72,9 @@
         "pika.art",
         "pixverse.ai",
         "recraft.ai",
+        "replicate.com",
+        "replicate.delivery",
+        "replicateassets.com",
         "runway.com",
         "runwayml.com",
         "skyreels.ai",
@@ -62,7 +87,8 @@
         "udio.com",
         "vidu.com",
         "vidu.studio",
-        "wan.video"
+        "wan.video",
+        "wavespeed.ai"
       ]
     }
   ]

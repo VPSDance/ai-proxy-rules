@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "fal.ai",
+        "fal.media",
+        "fal.run",
+        "falrun.com"
+      ]
+    }
+  ]
+}

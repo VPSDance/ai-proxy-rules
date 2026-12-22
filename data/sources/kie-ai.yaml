@@ -1,0 +1,19 @@
+provider: kie-ai
+name: Kie.ai
+description: Kie.ai generative media APIs, uploads and downloads.
+categories:
+  - model
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - kie.ai
+  - name: Resources
+    include:
+      # Kie File Upload API and Get Download URL use separate file hosts.
+      domain:
+        - kieai.redpandaai.co
+        - static.aiquickdraw.com
+        - tempfile.aiquickdraw.com
+        - tempfile.redpandaai.co

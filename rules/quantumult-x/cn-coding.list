@@ -4,11 +4,7 @@
 
 # Alibaba AI / Core
 HOST,bailian.console.aliyun.com,cn-coding
-HOST,dashscope-intl.aliyuncs.com,cn-coding
-HOST,dashscope.aliyuncs.com,cn-coding
 HOST,qodercn-jb.oss-cn-hangzhou.aliyuncs.com,cn-coding
-HOST,token-plan.ap-southeast-1.maas.aliyuncs.com,cn-coding
-HOST,token-plan.cn-beijing.maas.aliyuncs.com,cn-coding
 HOST,token-plan.maas.qianwenaiapi.com,cn-coding
 HOST,token-plan.maas.qwencloudapi.com,cn-coding
 HOST-SUFFIX,qianwen.aliyun.com,cn-coding
@@ -21,6 +17,31 @@ HOST-SUFFIX,qwen.com,cn-coding
 HOST-SUFFIX,qwenlm.ai,cn-coding
 HOST-SUFFIX,tongyi.aliyun.com,cn-coding
 HOST-SUFFIX,tongyi.com,cn-coding
+
+# Alibaba AI / DashScope
+HOST,cn-hongkong.dashscope.aliyuncs.com,cn-coding
+HOST,dashscope-a717.oss-accelerate.aliyuncs.com,cn-coding
+HOST,dashscope-intl.aliyuncs.com,cn-coding
+HOST,dashscope-result-bj.oss-accelerate.aliyuncs.com,cn-coding
+HOST,dashscope-result-bj.oss-cn-beijing.aliyuncs.com,cn-coding
+HOST,dashscope-result-cd.oss-cn-chengdu.aliyuncs.com,cn-coding
+HOST,dashscope-result-gz.oss-cn-guangzhou.aliyuncs.com,cn-coding
+HOST,dashscope-result-hy.oss-cn-heyuan.aliyuncs.com,cn-coding
+HOST,dashscope-result-hz.oss-cn-hangzhou.aliyuncs.com,cn-coding
+HOST,dashscope-result-sh.oss-accelerate.aliyuncs.com,cn-coding
+HOST,dashscope-result-sh.oss-cn-shanghai.aliyuncs.com,cn-coding
+HOST,dashscope-result-sz.oss-cn-shenzhen.aliyuncs.com,cn-coding
+HOST,dashscope-result-wlcb-acdr-1.oss-cn-wulanchabu-acdr-1.aliyuncs.com,cn-coding
+HOST,dashscope-result-wlcb.oss-cn-wulanchabu.aliyuncs.com,cn-coding
+HOST,dashscope-result-zjk.oss-cn-zhangjiakou.aliyuncs.com,cn-coding
+HOST,dashscope-us.aliyuncs.com,cn-coding
+HOST,dashscope.aliyuncs.com,cn-coding
+HOST-SUFFIX,ap-northeast-1.maas.aliyuncs.com,cn-coding
+HOST-SUFFIX,ap-southeast-1.maas.aliyuncs.com,cn-coding
+HOST-SUFFIX,cn-beijing.maas.aliyuncs.com,cn-coding
+HOST-SUFFIX,cn-hongkong.maas.aliyuncs.com,cn-coding
+HOST-SUFFIX,eu-central-1.maas.aliyuncs.com,cn-coding
+HOST-SUFFIX,us-east-1.maas.aliyuncs.com,cn-coding
 
 # ByteDance AI (China) / Core
 HOST-SUFFIX,coze.cn,cn-coding

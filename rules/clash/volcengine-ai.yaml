@@ -7,5 +7,10 @@ payload:
   - DOMAIN,ark.cn-beijing.volces.com
   - DOMAIN-SUFFIX,doubao.com
 
+  # Generated Media
+  - DOMAIN,ark-acg-cn-beijing.tos-cn-beijing.volces.com
+  - DOMAIN,ark-content-generation-cn-beijing.tos-cn-beijing.volces.com
+  - DOMAIN,ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com
+
   # Discovered
   - DOMAIN-SUFFIX,doubao-dev.com

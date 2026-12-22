@@ -6,3 +6,4 @@ payload:
   # Core
   - DOMAIN-SUFFIX,replicate.com
   - DOMAIN-SUFFIX,replicate.delivery
+  - DOMAIN-SUFFIX,replicateassets.com

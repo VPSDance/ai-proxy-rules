@@ -2,6 +2,12 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "dnznrvs05pmza.cloudfront.net",
+        "runway-static-assets.s3.amazonaws.com"
+      ]
+    },
+    {
       "domain_suffix": [
         "runway.com",
         "runwayml.com"

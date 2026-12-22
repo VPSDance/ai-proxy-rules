@@ -1,0 +1,9 @@
+# AI Proxy Rules - BytePlus ModelArk
+# BytePlus ModelArk inference, Seedance video and Seedream image delivery.
+# https://github.com/VPSDance/ai-proxy-rules
+
+domain_set:
+  - "ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com"
+  - "ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com"
+  - "ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com"
+  - "ark.ap-southeast.bytepluses.com"

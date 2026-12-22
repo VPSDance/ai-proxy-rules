@@ -11,16 +11,17 @@ aliases:
   - qoder-cn
   - qwen
   - tongyi
+sources:
+  - name: DashScope
+    type: local-text
+    path: shared/dashscope.list
+    parser: classical
 groups:
   - name: Core
     include:
       domain:
         - bailian.console.aliyun.com
-        - dashscope.aliyuncs.com
         - qodercn-jb.oss-cn-hangzhou.aliyuncs.com
-        - dashscope-intl.aliyuncs.com
-        - token-plan.ap-southeast-1.maas.aliyuncs.com
-        - token-plan.cn-beijing.maas.aliyuncs.com
         - token-plan.maas.qianwenaiapi.com
         - token-plan.maas.qwencloudapi.com
       domainSuffix:
@@ -35,3 +36,5 @@ groups:
         - qwenlm.ai
         - tongyi.aliyun.com
         - tongyi.com
+  - name: DashScope
+    fromSource: true

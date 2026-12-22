@@ -4,11 +4,7 @@
 
 # Alibaba AI / Core
 HOST,bailian.console.aliyun.com,coding
-HOST,dashscope-intl.aliyuncs.com,coding
-HOST,dashscope.aliyuncs.com,coding
 HOST,qodercn-jb.oss-cn-hangzhou.aliyuncs.com,coding
-HOST,token-plan.ap-southeast-1.maas.aliyuncs.com,coding
-HOST,token-plan.cn-beijing.maas.aliyuncs.com,coding
 HOST,token-plan.maas.qianwenaiapi.com,coding
 HOST,token-plan.maas.qwencloudapi.com,coding
 HOST-SUFFIX,qianwen.aliyun.com,coding
@@ -21,6 +17,31 @@ HOST-SUFFIX,qwen.com,coding
 HOST-SUFFIX,qwenlm.ai,coding
 HOST-SUFFIX,tongyi.aliyun.com,coding
 HOST-SUFFIX,tongyi.com,coding
+
+# Alibaba AI / DashScope
+HOST,cn-hongkong.dashscope.aliyuncs.com,coding
+HOST,dashscope-a717.oss-accelerate.aliyuncs.com,coding
+HOST,dashscope-intl.aliyuncs.com,coding
+HOST,dashscope-result-bj.oss-accelerate.aliyuncs.com,coding
+HOST,dashscope-result-bj.oss-cn-beijing.aliyuncs.com,coding
+HOST,dashscope-result-cd.oss-cn-chengdu.aliyuncs.com,coding
+HOST,dashscope-result-gz.oss-cn-guangzhou.aliyuncs.com,coding
+HOST,dashscope-result-hy.oss-cn-heyuan.aliyuncs.com,coding
+HOST,dashscope-result-hz.oss-cn-hangzhou.aliyuncs.com,coding
+HOST,dashscope-result-sh.oss-accelerate.aliyuncs.com,coding
+HOST,dashscope-result-sh.oss-cn-shanghai.aliyuncs.com,coding
+HOST,dashscope-result-sz.oss-cn-shenzhen.aliyuncs.com,coding
+HOST,dashscope-result-wlcb-acdr-1.oss-cn-wulanchabu-acdr-1.aliyuncs.com,coding
+HOST,dashscope-result-wlcb.oss-cn-wulanchabu.aliyuncs.com,coding
+HOST,dashscope-result-zjk.oss-cn-zhangjiakou.aliyuncs.com,coding
+HOST,dashscope-us.aliyuncs.com,coding
+HOST,dashscope.aliyuncs.com,coding
+HOST-SUFFIX,ap-northeast-1.maas.aliyuncs.com,coding
+HOST-SUFFIX,ap-southeast-1.maas.aliyuncs.com,coding
+HOST-SUFFIX,cn-beijing.maas.aliyuncs.com,coding
+HOST-SUFFIX,cn-hongkong.maas.aliyuncs.com,coding
+HOST-SUFFIX,eu-central-1.maas.aliyuncs.com,coding
+HOST-SUFFIX,us-east-1.maas.aliyuncs.com,coding
 
 # Amazon Q Developer / Core
 HOST,aws-language-servers.us-east-1.amazonaws.com,coding
@@ -229,6 +250,7 @@ HOST-SUFFIX,dify.ai,coding
 HOST-SUFFIX,factory.ai,coding
 
 # Google AI / Core
+HOST,aisandbox-pa-webchannel.clients6.google.com,coding
 HOST-SUFFIX,ai.google.dev,coding
 HOST-SUFFIX,ai.studio,coding
 HOST-SUFFIX,aistudio.google.com,coding

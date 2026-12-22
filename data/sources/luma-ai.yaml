@@ -9,4 +9,5 @@ groups:
   - name: Core
     include:
       domainSuffix:
+        - cdn-luma.com
         - lumalabs.ai

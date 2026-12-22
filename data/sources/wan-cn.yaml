@@ -4,6 +4,11 @@ description: Alibaba Wan video and image generation in China.
 scope: cn
 categories:
   - media
+sources:
+  - name: DashScope
+    type: local-text
+    path: shared/dashscope.list
+    parser: classical
 groups:
   - name: Core
     include:
@@ -12,3 +17,5 @@ groups:
         - cdn.wanx.aliyuncs.com
         - wanx.biz.aliyun.com
         - wanxiang.aliyun.com
+  - name: DashScope
+    fromSource: true

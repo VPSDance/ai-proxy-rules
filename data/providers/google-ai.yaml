@@ -13,6 +13,8 @@ allowDangerousDomainSuffix: []
 groups:
   - name: Core
     rules:
+      domain:
+        - aisandbox-pa-webchannel.clients6.google.com
       domainSuffix:
         - ai.google.dev
         - ai.studio

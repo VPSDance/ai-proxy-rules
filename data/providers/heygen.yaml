@@ -9,4 +9,5 @@ groups:
   - name: Core
     rules:
       domainSuffix:
+        - heygen.ai
         - heygen.com

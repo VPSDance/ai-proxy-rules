@@ -122,6 +122,14 @@ payload:
   - DOMAIN-SUFFIX,trae.ai
   - DOMAIN-SUFFIX,tron-sg.bytelemon.com
 
+  # BytePlus ModelArk / Core
+  - DOMAIN,ark.ap-southeast.bytepluses.com
+
+  # BytePlus ModelArk / Generated Media
+  - DOMAIN,ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com
+  - DOMAIN,ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com
+  - DOMAIN,ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com
+
   # Cerebras / Core
   - DOMAIN-SUFFIX,cerebras.ai
 
@@ -263,6 +271,12 @@ payload:
   # Factory / Core
   - DOMAIN-SUFFIX,factory.ai
 
+  # fal.ai / Core
+  - DOMAIN-SUFFIX,fal.ai
+  - DOMAIN-SUFFIX,fal.media
+  - DOMAIN-SUFFIX,fal.run
+  - DOMAIN-SUFFIX,falrun.com
+
   # Fireworks AI / Core
   - DOMAIN-SUFFIX,fireworks.ai
 
@@ -273,6 +287,7 @@ payload:
   - DOMAIN-SUFFIX,genspark.ai
 
   # Google AI / Core
+  - DOMAIN,aisandbox-pa-webchannel.clients6.google.com
   - DOMAIN-SUFFIX,ai.google.dev
   - DOMAIN-SUFFIX,ai.studio
   - DOMAIN-SUFFIX,aistudio.google.com
@@ -337,6 +352,9 @@ payload:
   - DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
   - DOMAIN-SUFFIX,stitch.withgoogle.com
 
+  # Google Flow / Core
+  - DOMAIN,labs.google
+
   # Grammarly / Core
   - DOMAIN-SUFFIX,grammarly.com
 
@@ -353,6 +371,7 @@ payload:
   - DOMAIN-SUFFIX,hermes-agent.nousresearch.com
 
   # HeyGen / Core
+  - DOMAIN-SUFFIX,heygen.ai
   - DOMAIN-SUFFIX,heygen.com
 
   # Higgsfield / Core
@@ -381,6 +400,15 @@ payload:
   - DOMAIN-SUFFIX,grazie.ai
   - DOMAIN-SUFFIX,grazie.aws.intellij.net
   - DOMAIN-SUFFIX,jetbrains.ai
+
+  # Kie.ai / Core
+  - DOMAIN-SUFFIX,kie.ai
+
+  # Kie.ai / Resources
+  - DOMAIN,kieai.redpandaai.co
+  - DOMAIN,static.aiquickdraw.com
+  - DOMAIN,tempfile.aiquickdraw.com
+  - DOMAIN,tempfile.redpandaai.co
 
   # Kilo / Core
   - DOMAIN-SUFFIX,kilo.ai
@@ -416,6 +444,7 @@ payload:
   - DOMAIN-SUFFIX,ltx.studio
 
   # Luma AI / Core
+  - DOMAIN-SUFFIX,cdn-luma.com
   - DOMAIN-SUFFIX,lumalabs.ai
 
   # Manus / Core
@@ -569,6 +598,7 @@ payload:
   # Replicate / Core
   - DOMAIN-SUFFIX,replicate.com
   - DOMAIN-SUFFIX,replicate.delivery
+  - DOMAIN-SUFFIX,replicateassets.com
 
   # Replit / Core
   - DOMAIN-SUFFIX,repl.co
@@ -580,6 +610,10 @@ payload:
   # Runway / Core
   - DOMAIN-SUFFIX,runway.com
   - DOMAIN-SUFFIX,runwayml.com
+
+  # Runway / Resources
+  - DOMAIN,dnznrvs05pmza.cloudfront.net
+  - DOMAIN,runway-static-assets.s3.amazonaws.com
 
   # SkyReels / Core
   - DOMAIN-SUFFIX,skyreels.ai
@@ -631,6 +665,9 @@ payload:
   # Wan / Core
   - DOMAIN,cdn.wanxai.com
   - DOMAIN-SUFFIX,wan.video
+
+  # WaveSpeedAI / Core
+  - DOMAIN-SUFFIX,wavespeed.ai
 
   # Windsurf / Core
   - DOMAIN-SUFFIX,codeium.com

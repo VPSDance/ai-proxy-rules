@@ -63,6 +63,14 @@ HOST-KEYWORD,sift,global-model
 # AnythingLLM / Core
 HOST-SUFFIX,anythingllm.com,global-model
 
+# BytePlus ModelArk / Core
+HOST,ark.ap-southeast.bytepluses.com,global-model
+
+# BytePlus ModelArk / Generated Media
+HOST,ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com,global-model
+HOST,ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com,global-model
+HOST,ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com,global-model
+
 # Cerebras / Core
 HOST-SUFFIX,cerebras.ai,global-model
 
@@ -80,10 +88,17 @@ HOST-SUFFIX,cohere.com,global-model
 # DeepInfra / Core
 HOST-SUFFIX,deepinfra.com,global-model
 
+# fal.ai / Core
+HOST-SUFFIX,fal.ai,global-model
+HOST-SUFFIX,fal.media,global-model
+HOST-SUFFIX,fal.run,global-model
+HOST-SUFFIX,falrun.com,global-model
+
 # Fireworks AI / Core
 HOST-SUFFIX,fireworks.ai,global-model
 
 # Google AI / Core
+HOST,aisandbox-pa-webchannel.clients6.google.com,global-model
 HOST-SUFFIX,ai.google.dev,global-model
 HOST-SUFFIX,ai.studio,global-model
 HOST-SUFFIX,aistudio.google.com,global-model
@@ -155,6 +170,15 @@ HOST-SUFFIX,h2o.ai,global-model
 HOST-SUFFIX,hf.co,global-model
 HOST-SUFFIX,hf.space,global-model
 HOST-SUFFIX,huggingface.co,global-model
+
+# Kie.ai / Core
+HOST-SUFFIX,kie.ai,global-model
+
+# Kie.ai / Resources
+HOST,kieai.redpandaai.co,global-model
+HOST,static.aiquickdraw.com,global-model
+HOST,tempfile.aiquickdraw.com,global-model
+HOST,tempfile.redpandaai.co,global-model
 
 # LMArena / Core
 HOST-SUFFIX,arena.ai,global-model
@@ -253,6 +277,7 @@ HOST-SUFFIX,openrouter.ai,global-model
 # Replicate / Core
 HOST-SUFFIX,replicate.com,global-model
 HOST-SUFFIX,replicate.delivery,global-model
+HOST-SUFFIX,replicateassets.com,global-model
 
 # Together AI / Core
 HOST-SUFFIX,together.ai,global-model
@@ -263,3 +288,6 @@ HOST,ai-gateway.vercel.sh,global-model
 
 # Voyage AI / Core
 HOST-SUFFIX,voyageai.com,global-model
+
+# WaveSpeedAI / Core
+HOST-SUFFIX,wavespeed.ai,global-model

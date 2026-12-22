@@ -9,6 +9,14 @@ HOST-SUFFIX,firefly.adobe.io,global-media
 # Black Forest Labs / Core
 HOST-SUFFIX,bfl.ai,global-media
 
+# BytePlus ModelArk / Core
+HOST,ark.ap-southeast.bytepluses.com,global-media
+
+# BytePlus ModelArk / Generated Media
+HOST,ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com,global-media
+HOST,ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com,global-media
+HOST,ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com,global-media
+
 # Civitai / Core
 HOST-SUFFIX,civitai.com,global-media
 
@@ -41,10 +49,24 @@ HOST-SUFFIX,elevenlabs.com,global-media
 HOST-SUFFIX,elevenlabs.io,global-media
 HOST-SUFFIX,elevenlabsusercontent.com,global-media
 
+# fal.ai / Core
+HOST-SUFFIX,fal.ai,global-media
+HOST-SUFFIX,fal.media,global-media
+HOST-SUFFIX,fal.run,global-media
+HOST-SUFFIX,falrun.com,global-media
+
+# Google Flow / Core
+HOST,aisandbox-pa-webchannel.clients6.google.com,global-media
+HOST,labs.google,global-media
+HOST-SUFFIX,aisandbox-pa.googleapis.com,global-media
+HOST-SUFFIX,flow.google,global-media
+HOST-SUFFIX,flow.google.com,global-media
+
 # Hailuo AI / Core
 HOST-SUFFIX,hailuoai.video,global-media
 
 # HeyGen / Core
+HOST-SUFFIX,heygen.ai,global-media
 HOST-SUFFIX,heygen.com,global-media
 
 # Higgsfield / Core
@@ -56,6 +78,15 @@ HOST-SUFFIX,ideogram.ai,global-media
 
 # InVideo / Core
 HOST-SUFFIX,invideo.io,global-media
+
+# Kie.ai / Core
+HOST-SUFFIX,kie.ai,global-media
+
+# Kie.ai / Resources
+HOST,kieai.redpandaai.co,global-media
+HOST,static.aiquickdraw.com,global-media
+HOST,tempfile.aiquickdraw.com,global-media
+HOST,tempfile.redpandaai.co,global-media
 
 # Krea / Core
 HOST-SUFFIX,krea.ai,global-media
@@ -71,6 +102,7 @@ HOST-SUFFIX,ltx.io,global-media
 HOST-SUFFIX,ltx.studio,global-media
 
 # Luma AI / Core
+HOST-SUFFIX,cdn-luma.com,global-media
 HOST-SUFFIX,lumalabs.ai,global-media
 
 # Midjourney / Core
@@ -94,9 +126,18 @@ HOST-SUFFIX,pixverse.ai,global-media
 # Recraft / Core
 HOST-SUFFIX,recraft.ai,global-media
 
+# Replicate / Core
+HOST-SUFFIX,replicate.com,global-media
+HOST-SUFFIX,replicate.delivery,global-media
+HOST-SUFFIX,replicateassets.com,global-media
+
 # Runway / Core
 HOST-SUFFIX,runway.com,global-media
 HOST-SUFFIX,runwayml.com,global-media
+
+# Runway / Resources
+HOST,dnznrvs05pmza.cloudfront.net,global-media
+HOST,runway-static-assets.s3.amazonaws.com,global-media
 
 # SkyReels / Core
 HOST-SUFFIX,skyreels.ai,global-media
@@ -125,3 +166,6 @@ HOST-SUFFIX,vidu.studio,global-media
 # Wan / Core
 HOST,cdn.wanxai.com,global-media
 HOST-SUFFIX,wan.video,global-media
+
+# WaveSpeedAI / Core
+HOST-SUFFIX,wavespeed.ai,global-media

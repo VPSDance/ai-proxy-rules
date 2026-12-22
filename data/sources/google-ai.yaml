@@ -18,6 +18,8 @@ sources:
 groups:
   - name: Core
     include:
+      domain:
+        - aisandbox-pa-webchannel.clients6.google.com
       domainSuffix:
         - ai.google.dev
         - ai.studio

@@ -5,3 +5,7 @@
 # Core
 HOST-SUFFIX,runway.com,runway
 HOST-SUFFIX,runwayml.com,runway
+
+# Resources
+HOST,dnznrvs05pmza.cloudfront.net,runway
+HOST,runway-static-assets.s3.amazonaws.com,runway

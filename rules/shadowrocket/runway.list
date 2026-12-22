@@ -5,3 +5,7 @@
 # Core
 DOMAIN-SUFFIX,runway.com
 DOMAIN-SUFFIX,runwayml.com
+
+# Resources
+DOMAIN,dnznrvs05pmza.cloudfront.net
+DOMAIN,runway-static-assets.s3.amazonaws.com

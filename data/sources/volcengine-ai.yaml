@@ -4,6 +4,7 @@ description: Volcengine Ark and Doubao AI platform services.
 scope: cn
 categories:
   - model
+  - media
 aliases:
   - ark
   - doubao
@@ -15,3 +16,10 @@ groups:
       domainSuffix:
         # v2fly/domain-list-community category-ai-cn includes the Doubao provider data.
         - doubao.com
+  - name: Generated Media
+    include:
+      # Volcengine IGA AI acceleration guide: shared, Seedance and Seedream buckets.
+      domain:
+        - ark-acg-cn-beijing.tos-cn-beijing.volces.com
+        - ark-content-generation-cn-beijing.tos-cn-beijing.volces.com
+        - ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com

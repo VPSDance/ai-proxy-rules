@@ -10,6 +10,14 @@ payload:
   # Black Forest Labs / Core
   - DOMAIN-SUFFIX,bfl.ai
 
+  # BytePlus ModelArk / Core
+  - DOMAIN,ark.ap-southeast.bytepluses.com
+
+  # BytePlus ModelArk / Generated Media
+  - DOMAIN,ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com
+  - DOMAIN,ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com
+  - DOMAIN,ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com
+
   # Civitai / Core
   - DOMAIN-SUFFIX,civitai.com
 
@@ -42,10 +50,24 @@ payload:
   - DOMAIN-SUFFIX,elevenlabs.io
   - DOMAIN-SUFFIX,elevenlabsusercontent.com
 
+  # fal.ai / Core
+  - DOMAIN-SUFFIX,fal.ai
+  - DOMAIN-SUFFIX,fal.media
+  - DOMAIN-SUFFIX,fal.run
+  - DOMAIN-SUFFIX,falrun.com
+
+  # Google Flow / Core
+  - DOMAIN,aisandbox-pa-webchannel.clients6.google.com
+  - DOMAIN,labs.google
+  - DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
+  - DOMAIN-SUFFIX,flow.google
+  - DOMAIN-SUFFIX,flow.google.com
+
   # Hailuo AI / Core
   - DOMAIN-SUFFIX,hailuoai.video
 
   # HeyGen / Core
+  - DOMAIN-SUFFIX,heygen.ai
   - DOMAIN-SUFFIX,heygen.com
 
   # Higgsfield / Core
@@ -77,6 +99,15 @@ payload:
   - DOMAIN,v3-artist.vlabvod.com
   - DOMAIN,v6-artist.vlabvod.com
 
+  # Kie.ai / Core
+  - DOMAIN-SUFFIX,kie.ai
+
+  # Kie.ai / Resources
+  - DOMAIN,kieai.redpandaai.co
+  - DOMAIN,static.aiquickdraw.com
+  - DOMAIN,tempfile.aiquickdraw.com
+  - DOMAIN,tempfile.redpandaai.co
+
   # Kling AI / Core
   - DOMAIN-SUFFIX,kechuangai.com
   - DOMAIN-SUFFIX,kling-ai.com
@@ -106,6 +137,7 @@ payload:
   - DOMAIN-SUFFIX,ltx.studio
 
   # Luma AI / Core
+  - DOMAIN-SUFFIX,cdn-luma.com
   - DOMAIN-SUFFIX,lumalabs.ai
 
   # Midjourney / Core
@@ -137,9 +169,18 @@ payload:
   # Recraft / Core
   - DOMAIN-SUFFIX,recraft.ai
 
+  # Replicate / Core
+  - DOMAIN-SUFFIX,replicate.com
+  - DOMAIN-SUFFIX,replicate.delivery
+  - DOMAIN-SUFFIX,replicateassets.com
+
   # Runway / Core
   - DOMAIN-SUFFIX,runway.com
   - DOMAIN-SUFFIX,runwayml.com
+
+  # Runway / Resources
+  - DOMAIN,dnznrvs05pmza.cloudfront.net
+  - DOMAIN,runway-static-assets.s3.amazonaws.com
 
   # Seko / Core
   - DOMAIN,seko-resource.sensetime.com
@@ -185,6 +226,18 @@ payload:
   - DOMAIN-SUFFIX,vidu.cn
   - DOMAIN-SUFFIX,vidu.zone
 
+  # Volcengine AI / Core
+  - DOMAIN,ark.cn-beijing.volces.com
+  - DOMAIN-SUFFIX,doubao.com
+
+  # Volcengine AI / Generated Media
+  - DOMAIN,ark-acg-cn-beijing.tos-cn-beijing.volces.com
+  - DOMAIN,ark-content-generation-cn-beijing.tos-cn-beijing.volces.com
+  - DOMAIN,ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com
+
+  # Volcengine AI / Discovered
+  - DOMAIN-SUFFIX,doubao-dev.com
+
   # Wan / Core
   - DOMAIN,cdn.wanxai.com
   - DOMAIN-SUFFIX,wan.video
@@ -193,3 +246,31 @@ payload:
   - DOMAIN,cdn.wanx.aliyuncs.com
   - DOMAIN,wanx.biz.aliyun.com
   - DOMAIN,wanxiang.aliyun.com
+
+  # Wan (China) / DashScope
+  - DOMAIN,cn-hongkong.dashscope.aliyuncs.com
+  - DOMAIN,dashscope-a717.oss-accelerate.aliyuncs.com
+  - DOMAIN,dashscope-intl.aliyuncs.com
+  - DOMAIN,dashscope-result-bj.oss-accelerate.aliyuncs.com
+  - DOMAIN,dashscope-result-bj.oss-cn-beijing.aliyuncs.com
+  - DOMAIN,dashscope-result-cd.oss-cn-chengdu.aliyuncs.com
+  - DOMAIN,dashscope-result-gz.oss-cn-guangzhou.aliyuncs.com
+  - DOMAIN,dashscope-result-hy.oss-cn-heyuan.aliyuncs.com
+  - DOMAIN,dashscope-result-hz.oss-cn-hangzhou.aliyuncs.com
+  - DOMAIN,dashscope-result-sh.oss-accelerate.aliyuncs.com
+  - DOMAIN,dashscope-result-sh.oss-cn-shanghai.aliyuncs.com
+  - DOMAIN,dashscope-result-sz.oss-cn-shenzhen.aliyuncs.com
+  - DOMAIN,dashscope-result-wlcb-acdr-1.oss-cn-wulanchabu-acdr-1.aliyuncs.com
+  - DOMAIN,dashscope-result-wlcb.oss-cn-wulanchabu.aliyuncs.com
+  - DOMAIN,dashscope-result-zjk.oss-cn-zhangjiakou.aliyuncs.com
+  - DOMAIN,dashscope-us.aliyuncs.com
+  - DOMAIN,dashscope.aliyuncs.com
+  - DOMAIN-SUFFIX,ap-northeast-1.maas.aliyuncs.com
+  - DOMAIN-SUFFIX,ap-southeast-1.maas.aliyuncs.com
+  - DOMAIN-SUFFIX,cn-beijing.maas.aliyuncs.com
+  - DOMAIN-SUFFIX,cn-hongkong.maas.aliyuncs.com
+  - DOMAIN-SUFFIX,eu-central-1.maas.aliyuncs.com
+  - DOMAIN-SUFFIX,us-east-1.maas.aliyuncs.com
+
+  # WaveSpeedAI / Core
+  - DOMAIN-SUFFIX,wavespeed.ai

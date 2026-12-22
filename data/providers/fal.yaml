@@ -1,0 +1,16 @@
+provider: fal
+name: fal.ai
+description: fal generative media APIs, inference queues and file delivery.
+categories:
+  - model
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - fal.ai
+        - fal.media
+        - fal.run
+        - falrun.com

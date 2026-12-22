@@ -7,4 +7,5 @@ groups:
   - name: Core
     include:
       domainSuffix:
+        - heygen.ai
         - heygen.com

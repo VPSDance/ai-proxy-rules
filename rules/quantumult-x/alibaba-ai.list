@@ -4,11 +4,7 @@
 
 # Core
 HOST,bailian.console.aliyun.com,alibaba-ai
-HOST,dashscope-intl.aliyuncs.com,alibaba-ai
-HOST,dashscope.aliyuncs.com,alibaba-ai
 HOST,qodercn-jb.oss-cn-hangzhou.aliyuncs.com,alibaba-ai
-HOST,token-plan.ap-southeast-1.maas.aliyuncs.com,alibaba-ai
-HOST,token-plan.cn-beijing.maas.aliyuncs.com,alibaba-ai
 HOST,token-plan.maas.qianwenaiapi.com,alibaba-ai
 HOST,token-plan.maas.qwencloudapi.com,alibaba-ai
 HOST-SUFFIX,qianwen.aliyun.com,alibaba-ai
@@ -21,3 +17,28 @@ HOST-SUFFIX,qwen.com,alibaba-ai
 HOST-SUFFIX,qwenlm.ai,alibaba-ai
 HOST-SUFFIX,tongyi.aliyun.com,alibaba-ai
 HOST-SUFFIX,tongyi.com,alibaba-ai
+
+# DashScope
+HOST,cn-hongkong.dashscope.aliyuncs.com,alibaba-ai
+HOST,dashscope-a717.oss-accelerate.aliyuncs.com,alibaba-ai
+HOST,dashscope-intl.aliyuncs.com,alibaba-ai
+HOST,dashscope-result-bj.oss-accelerate.aliyuncs.com,alibaba-ai
+HOST,dashscope-result-bj.oss-cn-beijing.aliyuncs.com,alibaba-ai
+HOST,dashscope-result-cd.oss-cn-chengdu.aliyuncs.com,alibaba-ai
+HOST,dashscope-result-gz.oss-cn-guangzhou.aliyuncs.com,alibaba-ai
+HOST,dashscope-result-hy.oss-cn-heyuan.aliyuncs.com,alibaba-ai
+HOST,dashscope-result-hz.oss-cn-hangzhou.aliyuncs.com,alibaba-ai
+HOST,dashscope-result-sh.oss-accelerate.aliyuncs.com,alibaba-ai
+HOST,dashscope-result-sh.oss-cn-shanghai.aliyuncs.com,alibaba-ai
+HOST,dashscope-result-sz.oss-cn-shenzhen.aliyuncs.com,alibaba-ai
+HOST,dashscope-result-wlcb-acdr-1.oss-cn-wulanchabu-acdr-1.aliyuncs.com,alibaba-ai
+HOST,dashscope-result-wlcb.oss-cn-wulanchabu.aliyuncs.com,alibaba-ai
+HOST,dashscope-result-zjk.oss-cn-zhangjiakou.aliyuncs.com,alibaba-ai
+HOST,dashscope-us.aliyuncs.com,alibaba-ai
+HOST,dashscope.aliyuncs.com,alibaba-ai
+HOST-SUFFIX,ap-northeast-1.maas.aliyuncs.com,alibaba-ai
+HOST-SUFFIX,ap-southeast-1.maas.aliyuncs.com,alibaba-ai
+HOST-SUFFIX,cn-beijing.maas.aliyuncs.com,alibaba-ai
+HOST-SUFFIX,cn-hongkong.maas.aliyuncs.com,alibaba-ai
+HOST-SUFFIX,eu-central-1.maas.aliyuncs.com,alibaba-ai
+HOST-SUFFIX,us-east-1.maas.aliyuncs.com,alibaba-ai

@@ -3,6 +3,7 @@
   "rules": [
     {
       "domain_suffix": [
+        "heygen.ai",
         "heygen.com"
       ]
     }

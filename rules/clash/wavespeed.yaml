@@ -1,0 +1,7 @@
+# AI Proxy Rules - WaveSpeedAI
+# WaveSpeedAI image, video and audio generation APIs.
+# https://github.com/VPSDance/ai-proxy-rules
+
+payload:
+  # Core
+  - DOMAIN-SUFFIX,wavespeed.ai

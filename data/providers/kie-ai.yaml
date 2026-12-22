@@ -1,0 +1,20 @@
+provider: kie-ai
+name: Kie.ai
+description: Kie.ai generative media APIs, uploads and downloads.
+categories:
+  - model
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - kie.ai
+  - name: Resources
+    rules:
+      domain:
+        - kieai.redpandaai.co
+        - static.aiquickdraw.com
+        - tempfile.aiquickdraw.com
+        - tempfile.redpandaai.co

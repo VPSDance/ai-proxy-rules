@@ -11,11 +11,7 @@ HOST-SUFFIX,aihubmix.com,model
 
 # Alibaba AI / Core
 HOST,bailian.console.aliyun.com,model
-HOST,dashscope-intl.aliyuncs.com,model
-HOST,dashscope.aliyuncs.com,model
 HOST,qodercn-jb.oss-cn-hangzhou.aliyuncs.com,model
-HOST,token-plan.ap-southeast-1.maas.aliyuncs.com,model
-HOST,token-plan.cn-beijing.maas.aliyuncs.com,model
 HOST,token-plan.maas.qianwenaiapi.com,model
 HOST,token-plan.maas.qwencloudapi.com,model
 HOST-SUFFIX,qianwen.aliyun.com,model
@@ -28,6 +24,31 @@ HOST-SUFFIX,qwen.com,model
 HOST-SUFFIX,qwenlm.ai,model
 HOST-SUFFIX,tongyi.aliyun.com,model
 HOST-SUFFIX,tongyi.com,model
+
+# Alibaba AI / DashScope
+HOST,cn-hongkong.dashscope.aliyuncs.com,model
+HOST,dashscope-a717.oss-accelerate.aliyuncs.com,model
+HOST,dashscope-intl.aliyuncs.com,model
+HOST,dashscope-result-bj.oss-accelerate.aliyuncs.com,model
+HOST,dashscope-result-bj.oss-cn-beijing.aliyuncs.com,model
+HOST,dashscope-result-cd.oss-cn-chengdu.aliyuncs.com,model
+HOST,dashscope-result-gz.oss-cn-guangzhou.aliyuncs.com,model
+HOST,dashscope-result-hy.oss-cn-heyuan.aliyuncs.com,model
+HOST,dashscope-result-hz.oss-cn-hangzhou.aliyuncs.com,model
+HOST,dashscope-result-sh.oss-accelerate.aliyuncs.com,model
+HOST,dashscope-result-sh.oss-cn-shanghai.aliyuncs.com,model
+HOST,dashscope-result-sz.oss-cn-shenzhen.aliyuncs.com,model
+HOST,dashscope-result-wlcb-acdr-1.oss-cn-wulanchabu-acdr-1.aliyuncs.com,model
+HOST,dashscope-result-wlcb.oss-cn-wulanchabu.aliyuncs.com,model
+HOST,dashscope-result-zjk.oss-cn-zhangjiakou.aliyuncs.com,model
+HOST,dashscope-us.aliyuncs.com,model
+HOST,dashscope.aliyuncs.com,model
+HOST-SUFFIX,ap-northeast-1.maas.aliyuncs.com,model
+HOST-SUFFIX,ap-southeast-1.maas.aliyuncs.com,model
+HOST-SUFFIX,cn-beijing.maas.aliyuncs.com,model
+HOST-SUFFIX,cn-hongkong.maas.aliyuncs.com,model
+HOST-SUFFIX,eu-central-1.maas.aliyuncs.com,model
+HOST-SUFFIX,us-east-1.maas.aliyuncs.com,model
 
 # Anthropic / Core
 HOST-SUFFIX,anthropic.com,model
@@ -92,6 +113,14 @@ HOST,qianfan.baidubce.com,model
 HOST,wenxin.baidu.com,model
 HOST,yiyan.baidu.com,model
 
+# BytePlus ModelArk / Core
+HOST,ark.ap-southeast.bytepluses.com,model
+
+# BytePlus ModelArk / Generated Media
+HOST,ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com,model
+HOST,ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com,model
+HOST,ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com,model
+
 # Cerebras / Core
 HOST-SUFFIX,cerebras.ai,model
 
@@ -113,10 +142,17 @@ HOST-SUFFIX,deepinfra.com,model
 HOST-SUFFIX,deepseek.com,model
 HOST-SUFFIX,deepseeksvc.com,model
 
+# fal.ai / Core
+HOST-SUFFIX,fal.ai,model
+HOST-SUFFIX,fal.media,model
+HOST-SUFFIX,fal.run,model
+HOST-SUFFIX,falrun.com,model
+
 # Fireworks AI / Core
 HOST-SUFFIX,fireworks.ai,model
 
 # Google AI / Core
+HOST,aisandbox-pa-webchannel.clients6.google.com,model
 HOST-SUFFIX,ai.google.dev,model
 HOST-SUFFIX,ai.studio,model
 HOST-SUFFIX,aistudio.google.com,model
@@ -208,6 +244,15 @@ HOST,xinghuo.xfyun.cn,model
 # iFLYTEK AI / Authentication
 HOST,console.xfyun.cn,model
 HOST,sso.xfyun.cn,model
+
+# Kie.ai / Core
+HOST-SUFFIX,kie.ai,model
+
+# Kie.ai / Resources
+HOST,kieai.redpandaai.co,model
+HOST,static.aiquickdraw.com,model
+HOST,tempfile.aiquickdraw.com,model
+HOST,tempfile.redpandaai.co,model
 
 # LMArena / Core
 HOST-SUFFIX,arena.ai,model
@@ -334,6 +379,7 @@ HOST-SUFFIX,ppio.com,model
 # Replicate / Core
 HOST-SUFFIX,replicate.com,model
 HOST-SUFFIX,replicate.delivery,model
+HOST-SUFFIX,replicateassets.com,model
 
 # RWKV / Core
 HOST-SUFFIX,rwkv.cn,model
@@ -370,11 +416,19 @@ HOST,ai-gateway.vercel.sh,model
 HOST,ark.cn-beijing.volces.com,model
 HOST-SUFFIX,doubao.com,model
 
+# Volcengine AI / Generated Media
+HOST,ark-acg-cn-beijing.tos-cn-beijing.volces.com,model
+HOST,ark-content-generation-cn-beijing.tos-cn-beijing.volces.com,model
+HOST,ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com,model
+
 # Volcengine AI / Discovered
 HOST-SUFFIX,doubao-dev.com,model
 
 # Voyage AI / Core
 HOST-SUFFIX,voyageai.com,model
+
+# WaveSpeedAI / Core
+HOST-SUFFIX,wavespeed.ai,model
 
 # Xiaomi AI / Core
 HOST-SUFFIX,miaibox.com,model

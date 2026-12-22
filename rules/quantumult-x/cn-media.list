@@ -64,7 +64,44 @@ HOST-SUFFIX,yuanqi.tencent.com,cn-media
 HOST-SUFFIX,vidu.cn,cn-media
 HOST-SUFFIX,vidu.zone,cn-media
 
+# Volcengine AI / Core
+HOST,ark.cn-beijing.volces.com,cn-media
+HOST-SUFFIX,doubao.com,cn-media
+
+# Volcengine AI / Generated Media
+HOST,ark-acg-cn-beijing.tos-cn-beijing.volces.com,cn-media
+HOST,ark-content-generation-cn-beijing.tos-cn-beijing.volces.com,cn-media
+HOST,ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com,cn-media
+
+# Volcengine AI / Discovered
+HOST-SUFFIX,doubao-dev.com,cn-media
+
 # Wan (China) / Core
 HOST,cdn.wanx.aliyuncs.com,cn-media
 HOST,wanx.biz.aliyun.com,cn-media
 HOST,wanxiang.aliyun.com,cn-media
+
+# Wan (China) / DashScope
+HOST,cn-hongkong.dashscope.aliyuncs.com,cn-media
+HOST,dashscope-a717.oss-accelerate.aliyuncs.com,cn-media
+HOST,dashscope-intl.aliyuncs.com,cn-media
+HOST,dashscope-result-bj.oss-accelerate.aliyuncs.com,cn-media
+HOST,dashscope-result-bj.oss-cn-beijing.aliyuncs.com,cn-media
+HOST,dashscope-result-cd.oss-cn-chengdu.aliyuncs.com,cn-media
+HOST,dashscope-result-gz.oss-cn-guangzhou.aliyuncs.com,cn-media
+HOST,dashscope-result-hy.oss-cn-heyuan.aliyuncs.com,cn-media
+HOST,dashscope-result-hz.oss-cn-hangzhou.aliyuncs.com,cn-media
+HOST,dashscope-result-sh.oss-accelerate.aliyuncs.com,cn-media
+HOST,dashscope-result-sh.oss-cn-shanghai.aliyuncs.com,cn-media
+HOST,dashscope-result-sz.oss-cn-shenzhen.aliyuncs.com,cn-media
+HOST,dashscope-result-wlcb-acdr-1.oss-cn-wulanchabu-acdr-1.aliyuncs.com,cn-media
+HOST,dashscope-result-wlcb.oss-cn-wulanchabu.aliyuncs.com,cn-media
+HOST,dashscope-result-zjk.oss-cn-zhangjiakou.aliyuncs.com,cn-media
+HOST,dashscope-us.aliyuncs.com,cn-media
+HOST,dashscope.aliyuncs.com,cn-media
+HOST-SUFFIX,ap-northeast-1.maas.aliyuncs.com,cn-media
+HOST-SUFFIX,ap-southeast-1.maas.aliyuncs.com,cn-media
+HOST-SUFFIX,cn-beijing.maas.aliyuncs.com,cn-media
+HOST-SUFFIX,cn-hongkong.maas.aliyuncs.com,cn-media
+HOST-SUFFIX,eu-central-1.maas.aliyuncs.com,cn-media
+HOST-SUFFIX,us-east-1.maas.aliyuncs.com,cn-media

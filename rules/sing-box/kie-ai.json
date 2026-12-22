@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "kieai.redpandaai.co",
+        "static.aiquickdraw.com",
+        "tempfile.aiquickdraw.com",
+        "tempfile.redpandaai.co"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "kie.ai"
+      ]
+    }
+  ]
+}

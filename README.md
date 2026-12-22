@@ -88,7 +88,11 @@ rules:
 - Together AI (`together-ai`) - `model`
 - Fireworks AI (`fireworks-ai`) - `model`
 - Novita AI (`novita-ai`) - `model`
-- Replicate (`replicate`) - `model`
+- Replicate (`replicate`) - `model` `media`
+- fal.ai (`fal`) - `model` `media`
+- WaveSpeedAI (`wavespeed`) - `model` `media`
+- BytePlus ModelArk (`byteplus-ai`) - `model` `media`
+- Kie.ai (`kie-ai`) - `model` `media`
 - DeepInfra (`deepinfra`) - `model`
 - Cerebras (`cerebras`) - `model`
 - Chutes (`chutes`) - `model`
@@ -141,6 +145,7 @@ rules:
 - Suno (`suno`) - `media`
 - Udio (`udio`) - `media`
 - Runway (`runway`) - `media`
+- Google Flow (`google-flow`) - `media`
 - Pika (`pika`) - `media`
 - Luma AI (`luma-ai`) - `media`
 - Dreamina (`dreamina`) - `media`
@@ -211,7 +216,7 @@ rules:
 - Youdao AI / Token Plan / QAnything (`youdao`): 网易有道模型服务 / 知识库问答 - `model`
 - iFLYTEK Spark / Astron (`iflytek`): 讯飞星火 / 星辰 - `coding` `model`
 - Tencent Hunyuan / Yuanbao / Yuanqi (`tencent-ai`): 腾讯混元 / 元宝 / 元器 - `model` `media`
-- Volcengine Ark / Doubao (`volcengine-ai`): 火山引擎方舟 / 豆包 - `model`
+- Volcengine Ark / Doubao (`volcengine-ai`): 火山引擎方舟 / 豆包 - `model` `media`
 - ByteDance AI (China) / Trae / Coze / MarsCode (`bytedance-ai-cn`): 字节跳动 / Trae / 扣子 / MarsCode - `coding`
 - Xiaomi AI / MiMo (`xiaomi-ai`): 小米 AI / MiMo - `model`
 

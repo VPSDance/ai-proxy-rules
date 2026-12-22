@@ -4,6 +4,7 @@ description: Volcengine Ark and Doubao AI platform services.
 scope: cn
 categories:
   - model
+  - media
 aliases:
   - ark
   - doubao
@@ -15,3 +16,9 @@ groups:
         - ark.cn-beijing.volces.com
       domainSuffix:
         - doubao.com
+  - name: Generated Media
+    rules:
+      domain:
+        - ark-acg-cn-beijing.tos-cn-beijing.volces.com
+        - ark-content-generation-cn-beijing.tos-cn-beijing.volces.com
+        - ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com

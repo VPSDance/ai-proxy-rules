@@ -3,6 +3,9 @@
 # https://github.com/VPSDance/ai-proxy-rules
 
 domain_set:
+  - "ark-acg-cn-beijing.tos-cn-beijing.volces.com"
+  - "ark-content-generation-cn-beijing.tos-cn-beijing.volces.com"
+  - "ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com"
   - "ark.cn-beijing.volces.com"
 domain_suffix_set:
   - "doubao-dev.com"

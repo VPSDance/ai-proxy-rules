@@ -1,0 +1,12 @@
+# AI Proxy Rules - Kie.ai
+# Kie.ai generative media APIs, uploads and downloads.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST-SUFFIX,kie.ai,kie-ai
+
+# Resources
+HOST,kieai.redpandaai.co,kie-ai
+HOST,static.aiquickdraw.com,kie-ai
+HOST,tempfile.aiquickdraw.com,kie-ai
+HOST,tempfile.redpandaai.co,kie-ai

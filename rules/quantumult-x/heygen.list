@@ -3,4 +3,5 @@
 # https://github.com/VPSDance/ai-proxy-rules
 
 # Core
+HOST-SUFFIX,heygen.ai,heygen
 HOST-SUFFIX,heygen.com,heygen

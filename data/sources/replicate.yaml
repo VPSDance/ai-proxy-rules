@@ -3,9 +3,11 @@ name: Replicate
 description: Replicate model hosting, inference, and output delivery services.
 categories:
   - model
+  - media
 groups:
   - name: Core
     include:
       domainSuffix:
         - replicate.com
         - replicate.delivery
+        - replicateassets.com

@@ -1,0 +1,9 @@
+# AI Proxy Rules - fal.ai
+# fal generative media APIs, inference queues and file delivery.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST-SUFFIX,fal.ai,fal
+HOST-SUFFIX,fal.media,fal
+HOST-SUFFIX,fal.run,fal
+HOST-SUFFIX,falrun.com,fal

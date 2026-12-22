@@ -10,6 +10,14 @@ payload:
   # Black Forest Labs / Core
   - DOMAIN-SUFFIX,bfl.ai
 
+  # BytePlus ModelArk / Core
+  - DOMAIN,ark.ap-southeast.bytepluses.com
+
+  # BytePlus ModelArk / Generated Media
+  - DOMAIN,ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com
+  - DOMAIN,ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com
+  - DOMAIN,ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com
+
   # Civitai / Core
   - DOMAIN-SUFFIX,civitai.com
 
@@ -42,10 +50,24 @@ payload:
   - DOMAIN-SUFFIX,elevenlabs.io
   - DOMAIN-SUFFIX,elevenlabsusercontent.com
 
+  # fal.ai / Core
+  - DOMAIN-SUFFIX,fal.ai
+  - DOMAIN-SUFFIX,fal.media
+  - DOMAIN-SUFFIX,fal.run
+  - DOMAIN-SUFFIX,falrun.com
+
+  # Google Flow / Core
+  - DOMAIN,aisandbox-pa-webchannel.clients6.google.com
+  - DOMAIN,labs.google
+  - DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
+  - DOMAIN-SUFFIX,flow.google
+  - DOMAIN-SUFFIX,flow.google.com
+
   # Hailuo AI / Core
   - DOMAIN-SUFFIX,hailuoai.video
 
   # HeyGen / Core
+  - DOMAIN-SUFFIX,heygen.ai
   - DOMAIN-SUFFIX,heygen.com
 
   # Higgsfield / Core
@@ -57,6 +79,15 @@ payload:
 
   # InVideo / Core
   - DOMAIN-SUFFIX,invideo.io
+
+  # Kie.ai / Core
+  - DOMAIN-SUFFIX,kie.ai
+
+  # Kie.ai / Resources
+  - DOMAIN,kieai.redpandaai.co
+  - DOMAIN,static.aiquickdraw.com
+  - DOMAIN,tempfile.aiquickdraw.com
+  - DOMAIN,tempfile.redpandaai.co
 
   # Krea / Core
   - DOMAIN-SUFFIX,krea.ai
@@ -72,6 +103,7 @@ payload:
   - DOMAIN-SUFFIX,ltx.studio
 
   # Luma AI / Core
+  - DOMAIN-SUFFIX,cdn-luma.com
   - DOMAIN-SUFFIX,lumalabs.ai
 
   # Midjourney / Core
@@ -95,9 +127,18 @@ payload:
   # Recraft / Core
   - DOMAIN-SUFFIX,recraft.ai
 
+  # Replicate / Core
+  - DOMAIN-SUFFIX,replicate.com
+  - DOMAIN-SUFFIX,replicate.delivery
+  - DOMAIN-SUFFIX,replicateassets.com
+
   # Runway / Core
   - DOMAIN-SUFFIX,runway.com
   - DOMAIN-SUFFIX,runwayml.com
+
+  # Runway / Resources
+  - DOMAIN,dnznrvs05pmza.cloudfront.net
+  - DOMAIN,runway-static-assets.s3.amazonaws.com
 
   # SkyReels / Core
   - DOMAIN-SUFFIX,skyreels.ai
@@ -126,3 +167,6 @@ payload:
   # Wan / Core
   - DOMAIN,cdn.wanxai.com
   - DOMAIN-SUFFIX,wan.video
+
+  # WaveSpeedAI / Core
+  - DOMAIN-SUFFIX,wavespeed.ai

@@ -1,0 +1,17 @@
+provider: google-flow
+name: Google Flow
+description: Google Flow video and image creation.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domain:
+        - aisandbox-pa-webchannel.clients6.google.com
+        - labs.google
+      domainSuffix:
+        - aisandbox-pa.googleapis.com
+        - flow.google
+        - flow.google.com

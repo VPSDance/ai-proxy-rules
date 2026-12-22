@@ -9,6 +9,14 @@ HOST-SUFFIX,firefly.adobe.io,media
 # Black Forest Labs / Core
 HOST-SUFFIX,bfl.ai,media
 
+# BytePlus ModelArk / Core
+HOST,ark.ap-southeast.bytepluses.com,media
+
+# BytePlus ModelArk / Generated Media
+HOST,ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com,media
+HOST,ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com,media
+HOST,ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com,media
+
 # Civitai / Core
 HOST-SUFFIX,civitai.com,media
 
@@ -41,10 +49,24 @@ HOST-SUFFIX,elevenlabs.com,media
 HOST-SUFFIX,elevenlabs.io,media
 HOST-SUFFIX,elevenlabsusercontent.com,media
 
+# fal.ai / Core
+HOST-SUFFIX,fal.ai,media
+HOST-SUFFIX,fal.media,media
+HOST-SUFFIX,fal.run,media
+HOST-SUFFIX,falrun.com,media
+
+# Google Flow / Core
+HOST,aisandbox-pa-webchannel.clients6.google.com,media
+HOST,labs.google,media
+HOST-SUFFIX,aisandbox-pa.googleapis.com,media
+HOST-SUFFIX,flow.google,media
+HOST-SUFFIX,flow.google.com,media
+
 # Hailuo AI / Core
 HOST-SUFFIX,hailuoai.video,media
 
 # HeyGen / Core
+HOST-SUFFIX,heygen.ai,media
 HOST-SUFFIX,heygen.com,media
 
 # Higgsfield / Core
@@ -76,6 +98,15 @@ HOST,p9-dreamina-sign.byteimg.com,media
 HOST,v3-artist.vlabvod.com,media
 HOST,v6-artist.vlabvod.com,media
 
+# Kie.ai / Core
+HOST-SUFFIX,kie.ai,media
+
+# Kie.ai / Resources
+HOST,kieai.redpandaai.co,media
+HOST,static.aiquickdraw.com,media
+HOST,tempfile.aiquickdraw.com,media
+HOST,tempfile.redpandaai.co,media
+
 # Kling AI / Core
 HOST-SUFFIX,kechuangai.com,media
 HOST-SUFFIX,kling-ai.com,media
@@ -105,6 +136,7 @@ HOST-SUFFIX,ltx.io,media
 HOST-SUFFIX,ltx.studio,media
 
 # Luma AI / Core
+HOST-SUFFIX,cdn-luma.com,media
 HOST-SUFFIX,lumalabs.ai,media
 
 # Midjourney / Core
@@ -136,9 +168,18 @@ HOST-SUFFIX,pixverse.ai,media
 # Recraft / Core
 HOST-SUFFIX,recraft.ai,media
 
+# Replicate / Core
+HOST-SUFFIX,replicate.com,media
+HOST-SUFFIX,replicate.delivery,media
+HOST-SUFFIX,replicateassets.com,media
+
 # Runway / Core
 HOST-SUFFIX,runway.com,media
 HOST-SUFFIX,runwayml.com,media
+
+# Runway / Resources
+HOST,dnznrvs05pmza.cloudfront.net,media
+HOST,runway-static-assets.s3.amazonaws.com,media
 
 # Seko / Core
 HOST,seko-resource.sensetime.com,media
@@ -184,6 +225,18 @@ HOST-SUFFIX,vidu.studio,media
 HOST-SUFFIX,vidu.cn,media
 HOST-SUFFIX,vidu.zone,media
 
+# Volcengine AI / Core
+HOST,ark.cn-beijing.volces.com,media
+HOST-SUFFIX,doubao.com,media
+
+# Volcengine AI / Generated Media
+HOST,ark-acg-cn-beijing.tos-cn-beijing.volces.com,media
+HOST,ark-content-generation-cn-beijing.tos-cn-beijing.volces.com,media
+HOST,ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com,media
+
+# Volcengine AI / Discovered
+HOST-SUFFIX,doubao-dev.com,media
+
 # Wan / Core
 HOST,cdn.wanxai.com,media
 HOST-SUFFIX,wan.video,media
@@ -192,3 +245,31 @@ HOST-SUFFIX,wan.video,media
 HOST,cdn.wanx.aliyuncs.com,media
 HOST,wanx.biz.aliyun.com,media
 HOST,wanxiang.aliyun.com,media
+
+# Wan (China) / DashScope
+HOST,cn-hongkong.dashscope.aliyuncs.com,media
+HOST,dashscope-a717.oss-accelerate.aliyuncs.com,media
+HOST,dashscope-intl.aliyuncs.com,media
+HOST,dashscope-result-bj.oss-accelerate.aliyuncs.com,media
+HOST,dashscope-result-bj.oss-cn-beijing.aliyuncs.com,media
+HOST,dashscope-result-cd.oss-cn-chengdu.aliyuncs.com,media
+HOST,dashscope-result-gz.oss-cn-guangzhou.aliyuncs.com,media
+HOST,dashscope-result-hy.oss-cn-heyuan.aliyuncs.com,media
+HOST,dashscope-result-hz.oss-cn-hangzhou.aliyuncs.com,media
+HOST,dashscope-result-sh.oss-accelerate.aliyuncs.com,media
+HOST,dashscope-result-sh.oss-cn-shanghai.aliyuncs.com,media
+HOST,dashscope-result-sz.oss-cn-shenzhen.aliyuncs.com,media
+HOST,dashscope-result-wlcb-acdr-1.oss-cn-wulanchabu-acdr-1.aliyuncs.com,media
+HOST,dashscope-result-wlcb.oss-cn-wulanchabu.aliyuncs.com,media
+HOST,dashscope-result-zjk.oss-cn-zhangjiakou.aliyuncs.com,media
+HOST,dashscope-us.aliyuncs.com,media
+HOST,dashscope.aliyuncs.com,media
+HOST-SUFFIX,ap-northeast-1.maas.aliyuncs.com,media
+HOST-SUFFIX,ap-southeast-1.maas.aliyuncs.com,media
+HOST-SUFFIX,cn-beijing.maas.aliyuncs.com,media
+HOST-SUFFIX,cn-hongkong.maas.aliyuncs.com,media
+HOST-SUFFIX,eu-central-1.maas.aliyuncs.com,media
+HOST-SUFFIX,us-east-1.maas.aliyuncs.com,media
+
+# WaveSpeedAI / Core
+HOST-SUFFIX,wavespeed.ai,media

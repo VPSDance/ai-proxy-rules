@@ -9,3 +9,9 @@ groups:
       domainSuffix:
         - runway.com
         - runwayml.com
+  - name: Resources
+    include:
+      # Runway Dev /assets/outputs and runway.com reference these shared-cloud hosts.
+      domain:
+        - dnznrvs05pmza.cloudfront.net
+        - runway-static-assets.s3.amazonaws.com

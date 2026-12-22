@@ -10,4 +10,5 @@ groups:
   - name: Core
     rules:
       domainSuffix:
+        - cdn-luma.com
         - lumalabs.ai

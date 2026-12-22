@@ -1,0 +1,13 @@
+provider: wavespeed
+name: WaveSpeedAI
+description: WaveSpeedAI image, video and audio generation APIs.
+categories:
+  - model
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - wavespeed.ai

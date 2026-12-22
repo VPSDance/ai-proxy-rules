@@ -1,0 +1,15 @@
+provider: fal
+name: fal.ai
+description: fal generative media APIs, inference queues and file delivery.
+categories:
+  - model
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - fal.ai
+        - fal.media
+        - fal.run
+        # fal Model APIs reliability guide: backup for fal.run and queue.fal.run.
+        - falrun.com

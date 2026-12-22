@@ -1,7 +1,7 @@
 # STATUS
 
 Last generated: 2026-12-22
-Providers: 141 · Provider rules: 572
+Providers: 146 · Provider rules: 642
 
 [Additional auto-discovered rules](data/providers/_discovery.json): 18 global · 70 cn
 
@@ -10,7 +10,7 @@ Providers: 141 · Provider rules: 572
 | 302.AI | `302-ai` | global | model | 302ai | 1 | _handwritten_ |
 | Adobe Firefly | `adobe-firefly` | global | media | - | 2 | _handwritten_ |
 | AIHubMix | `aihubmix` | global | model | - | 2 | _handwritten_ |
-| Alibaba AI | `alibaba-ai` | cn | coding, model | bailian, dashscope, qoder-cn, qwen, tongyi | 18 | _handwritten_ |
+| Alibaba AI | `alibaba-ai` | cn | coding, model | bailian, dashscope, qoder-cn, qwen, tongyi | 37 | DashScope |
 | Amazon Q Developer | `amazon-q` | global | coding | q-developer | 15 | _handwritten_ |
 | Anthropic | `anthropic` | global | coding, model | claude, claude-code | 50 | net-coffee, fetched 2026-12-22; xiaolai, fetched 2026-12-22; v2fly, fetched 2026-12-22 |
 | AnythingLLM | `anythingllm` | global | model | - | 1 | _handwritten_ |
@@ -22,6 +22,7 @@ Providers: 141 · Provider rules: 572
 | Bolt.new | `bolt` | global | coding | - | 1 | _handwritten_ |
 | ByteDance AI (China) | `bytedance-ai-cn` | cn | coding | trae-cn, coze-cn, marscode-cn | 21 | v2fly-trae, fetched 2026-12-22 |
 | ByteDance AI | `bytedance-ai` | global | coding | trae, coze, marscode, cici, dola | 15 | v2fly-dola, fetched 2026-12-22; skywalkerji, fetched 2026-12-22 |
+| BytePlus ModelArk | `byteplus-ai` | global | model, media | modelark | 4 | _handwritten_ |
 | Cerebras | `cerebras` | global | model | - | 1 | v2fly, fetched 2026-12-22 |
 | Character.AI | `character-ai` | global | - | - | 1 | _handwritten_ |
 | Chutes | `chutes` | global | model | - | 1 | _handwritten_ |
@@ -50,16 +51,18 @@ Providers: 141 · Provider rules: 572
 | Eigent | `eigent` | global | - | - | 1 | _handwritten_ |
 | ElevenLabs | `elevenlabs` | global | media | eleven-labs | 3 | v2fly, fetched 2026-12-22 |
 | Factory | `factory` | global | coding | - | 1 | _handwritten_ |
+| fal.ai | `fal` | global | model, media | - | 4 | _handwritten_ |
 | Fireworks AI | `fireworks-ai` | global | model | - | 1 | _handwritten_ |
 | Gamma | `gamma` | global | - | - | 1 | _handwritten_ |
 | Genspark | `genspark` | global | - | - | 1 | _handwritten_ |
-| Google AI | `google-ai` | global | coding, model | gemini, ai-studio, notebooklm, antigravity | 61 | v2fly, fetched 2026-12-22 |
+| Google AI | `google-ai` | global | coding, model | gemini, ai-studio, notebooklm, antigravity | 62 | v2fly, fetched 2026-12-22 |
+| Google Flow | `google-flow` | global | media | - | 5 | _handwritten_ |
 | Grammarly | `grammarly` | global | - | - | 1 | _handwritten_ |
 | Groq | `groq` | global | model | - | 1 | v2fly, fetched 2026-12-22 |
 | H2O.ai | `h2o-ai` | global | model | - | 1 | _handwritten_ |
 | Hailuo AI | `hailuo-ai` | global | media | - | 1 | _handwritten_ |
 | Hermes Agent | `hermes-agent` | global | - | - | 1 | _handwritten_ |
-| HeyGen | `heygen` | global | media | - | 1 | _handwritten_ |
+| HeyGen | `heygen` | global | media | - | 2 | _handwritten_ |
 | Higgsfield | `higgsfield` | global | media | - | 2 | _handwritten_ |
 | Huawei Cloud MaaS | `huawei-maas` | cn | model | modelarts-maas | 1 | _handwritten_ |
 | Hugging Face | `huggingface` | global | model | hugging-face | 3 | v2fly, fetched 2026-12-22 |
@@ -70,6 +73,7 @@ Providers: 141 · Provider rules: 572
 | Jasper | `jasper` | global | - | - | 1 | _handwritten_ |
 | JetBrains AI | `jetbrains-ai` | global | coding | grazie, junie | 3 | v2fly, fetched 2026-12-22 |
 | Jimeng AI | `jimeng` | cn | media | - | 15 | _handwritten_ |
+| Kie.ai | `kie-ai` | global | model, media | - | 5 | _handwritten_ |
 | Kilo | `kilo` | global | coding | kilo-code | 2 | _handwritten_ |
 | Kiro | `kiro` | global | coding | - | 3 | _handwritten_ |
 | Kling AI | `kling-ai` | cn | media | kling, klingai | 4 | _handwritten_ |
@@ -83,7 +87,7 @@ Providers: 141 · Provider rules: 572
 | Lovable | `lovable` | global | coding | - | 1 | _handwritten_ |
 | Lovart | `lovart` | global | media | - | 1 | _handwritten_ |
 | LTX Studio | `ltx-studio` | global | media | - | 2 | _handwritten_ |
-| Luma AI | `luma-ai` | global | media | dream-machine | 1 | _handwritten_ |
+| Luma AI | `luma-ai` | global | media | dream-machine | 2 | _handwritten_ |
 | Manus | `manus` | global | coding | - | 2 | v2fly, fetched 2026-12-22 |
 | Meta AI | `meta-ai` | global | coding, model | llama, muse, muse-code, muse-spark | 13 | v2fly, fetched 2026-12-22; v2fly-meta-ai, fetched 2026-12-22 |
 | Metaso | `metaso` | cn | - | - | 1 | _handwritten_ |
@@ -112,9 +116,9 @@ Providers: 141 · Provider rules: 572
 | PPIO | `ppio` | cn | model | - | 2 | _handwritten_ |
 | Qoder | `qoder` | global | coding | - | 1 | _handwritten_ |
 | Recraft | `recraft` | global | media | - | 1 | _handwritten_ |
-| Replicate | `replicate` | global | model | - | 2 | _handwritten_ |
+| Replicate | `replicate` | global | model, media | - | 3 | _handwritten_ |
 | Replit | `replit` | global | coding | - | 5 | _handwritten_ |
-| Runway | `runway` | global | media | - | 2 | _handwritten_ |
+| Runway | `runway` | global | media | - | 4 | _handwritten_ |
 | RWKV | `rwkv` | cn | model | - | 2 | _handwritten_ |
 | Seko | `seko` | cn | media | - | 2 | _handwritten_ |
 | SenseNova | `sensenova` | cn | model | - | 1 | _handwritten_ |
@@ -136,10 +140,11 @@ Providers: 141 · Provider rules: 572
 | Vercel AI Gateway | `vercel-ai-gateway` | global | model | - | 1 | _handwritten_ |
 | Vidu (China) | `vidu-cn` | cn | media | - | 2 | _handwritten_ |
 | Vidu | `vidu` | global | media | - | 2 | _handwritten_ |
-| Volcengine AI | `volcengine-ai` | cn | model | ark, doubao | 2 | _handwritten_ |
+| Volcengine AI | `volcengine-ai` | cn | model, media | ark, doubao | 5 | _handwritten_ |
 | Voyage AI | `voyage-ai` | global | model | voyageai | 1 | _handwritten_ |
-| Wan (China) | `wan-cn` | cn | media | - | 3 | _handwritten_ |
+| Wan (China) | `wan-cn` | cn | media | - | 26 | DashScope |
 | Wan | `wan` | global | media | - | 2 | _handwritten_ |
+| WaveSpeedAI | `wavespeed` | global | model, media | - | 1 | _handwritten_ |
 | Windsurf | `windsurf` | global | coding | codeium | 7 | v2fly, fetched 2026-12-22 |
 | xAI | `x-ai` | global | - | grok | 7 | v2fly, fetched 2026-12-22 |
 | Xiaomi AI | `xiaomi-ai` | cn | model | - | 5 | v2fly, fetched 2026-12-22 |

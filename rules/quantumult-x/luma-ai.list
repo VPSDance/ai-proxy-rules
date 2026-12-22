@@ -3,4 +3,5 @@
 # https://github.com/VPSDance/ai-proxy-rules
 
 # Core
+HOST-SUFFIX,cdn-luma.com,luma-ai
 HOST-SUFFIX,lumalabs.ai,luma-ai

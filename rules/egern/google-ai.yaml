@@ -5,6 +5,7 @@
 domain_set:
   - "aicode.clients.google.com"
   - "aicode.clients6.google.com"
+  - "aisandbox-pa-webchannel.clients6.google.com"
   - "alkalicore-pa.clients.google.com"
   - "alkalicore-pa.clients6.google.com"
   - "alkalimakersuite-pa.clients.google.com"

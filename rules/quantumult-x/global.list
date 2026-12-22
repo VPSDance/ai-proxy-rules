@@ -113,6 +113,14 @@ HOST-SUFFIX,trae-api-sg.mchost.guru,global
 HOST-SUFFIX,trae.ai,global
 HOST-SUFFIX,tron-sg.bytelemon.com,global
 
+# BytePlus ModelArk / Core
+HOST,ark.ap-southeast.bytepluses.com,global
+
+# BytePlus ModelArk / Generated Media
+HOST,ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com,global
+HOST,ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com,global
+HOST,ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com,global
+
 # Cerebras / Core
 HOST-SUFFIX,cerebras.ai,global
 
@@ -251,6 +259,12 @@ HOST-SUFFIX,elevenlabsusercontent.com,global
 # Factory / Core
 HOST-SUFFIX,factory.ai,global
 
+# fal.ai / Core
+HOST-SUFFIX,fal.ai,global
+HOST-SUFFIX,fal.media,global
+HOST-SUFFIX,fal.run,global
+HOST-SUFFIX,falrun.com,global
+
 # Fireworks AI / Core
 HOST-SUFFIX,fireworks.ai,global
 
@@ -261,6 +275,7 @@ HOST-SUFFIX,gamma.app,global
 HOST-SUFFIX,genspark.ai,global
 
 # Google AI / Core
+HOST,aisandbox-pa-webchannel.clients6.google.com,global
 HOST-SUFFIX,ai.google.dev,global
 HOST-SUFFIX,ai.studio,global
 HOST-SUFFIX,aistudio.google.com,global
@@ -322,6 +337,9 @@ HOST-SUFFIX,proactivebackend-pa.googleapis.com,global
 HOST-SUFFIX,robinfrontend-pa.googleapis.com,global
 HOST-SUFFIX,stitch.withgoogle.com,global
 
+# Google Flow / Core
+HOST,labs.google,global
+
 # Grammarly / Core
 HOST-SUFFIX,grammarly.com,global
 
@@ -338,6 +356,7 @@ HOST-SUFFIX,hailuoai.video,global
 HOST-SUFFIX,hermes-agent.nousresearch.com,global
 
 # HeyGen / Core
+HOST-SUFFIX,heygen.ai,global
 HOST-SUFFIX,heygen.com,global
 
 # Higgsfield / Core
@@ -366,6 +385,15 @@ HOST-SUFFIX,jasper.ai,global
 HOST-SUFFIX,grazie.ai,global
 HOST-SUFFIX,grazie.aws.intellij.net,global
 HOST-SUFFIX,jetbrains.ai,global
+
+# Kie.ai / Core
+HOST-SUFFIX,kie.ai,global
+
+# Kie.ai / Resources
+HOST,kieai.redpandaai.co,global
+HOST,static.aiquickdraw.com,global
+HOST,tempfile.aiquickdraw.com,global
+HOST,tempfile.redpandaai.co,global
 
 # Kilo / Core
 HOST-SUFFIX,kilo.ai,global
@@ -401,6 +429,7 @@ HOST-SUFFIX,ltx.io,global
 HOST-SUFFIX,ltx.studio,global
 
 # Luma AI / Core
+HOST-SUFFIX,cdn-luma.com,global
 HOST-SUFFIX,lumalabs.ai,global
 
 # Manus / Core
@@ -547,6 +576,7 @@ HOST-SUFFIX,recraft.ai,global
 # Replicate / Core
 HOST-SUFFIX,replicate.com,global
 HOST-SUFFIX,replicate.delivery,global
+HOST-SUFFIX,replicateassets.com,global
 
 # Replit / Core
 HOST-SUFFIX,repl.co,global
@@ -558,6 +588,10 @@ HOST-SUFFIX,replit.dev,global
 # Runway / Core
 HOST-SUFFIX,runway.com,global
 HOST-SUFFIX,runwayml.com,global
+
+# Runway / Resources
+HOST,dnznrvs05pmza.cloudfront.net,global
+HOST,runway-static-assets.s3.amazonaws.com,global
 
 # SkyReels / Core
 HOST-SUFFIX,skyreels.ai,global
@@ -609,6 +643,9 @@ HOST-SUFFIX,voyageai.com,global
 # Wan / Core
 HOST,cdn.wanxai.com,global
 HOST-SUFFIX,wan.video,global
+
+# WaveSpeedAI / Core
+HOST-SUFFIX,wavespeed.ai,global
 
 # Windsurf / Core
 HOST-SUFFIX,codeium.com,global

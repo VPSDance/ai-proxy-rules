@@ -5,11 +5,7 @@
 payload:
   # Core
   - DOMAIN,bailian.console.aliyun.com
-  - DOMAIN,dashscope-intl.aliyuncs.com
-  - DOMAIN,dashscope.aliyuncs.com
   - DOMAIN,qodercn-jb.oss-cn-hangzhou.aliyuncs.com
-  - DOMAIN,token-plan.ap-southeast-1.maas.aliyuncs.com
-  - DOMAIN,token-plan.cn-beijing.maas.aliyuncs.com
   - DOMAIN,token-plan.maas.qianwenaiapi.com
   - DOMAIN,token-plan.maas.qwencloudapi.com
   - DOMAIN-SUFFIX,qianwen.aliyun.com
@@ -22,3 +18,28 @@ payload:
   - DOMAIN-SUFFIX,qwenlm.ai
   - DOMAIN-SUFFIX,tongyi.aliyun.com
   - DOMAIN-SUFFIX,tongyi.com
+
+  # DashScope
+  - DOMAIN,cn-hongkong.dashscope.aliyuncs.com
+  - DOMAIN,dashscope-a717.oss-accelerate.aliyuncs.com
+  - DOMAIN,dashscope-intl.aliyuncs.com
+  - DOMAIN,dashscope-result-bj.oss-accelerate.aliyuncs.com
+  - DOMAIN,dashscope-result-bj.oss-cn-beijing.aliyuncs.com
+  - DOMAIN,dashscope-result-cd.oss-cn-chengdu.aliyuncs.com
+  - DOMAIN,dashscope-result-gz.oss-cn-guangzhou.aliyuncs.com
+  - DOMAIN,dashscope-result-hy.oss-cn-heyuan.aliyuncs.com
+  - DOMAIN,dashscope-result-hz.oss-cn-hangzhou.aliyuncs.com
+  - DOMAIN,dashscope-result-sh.oss-accelerate.aliyuncs.com
+  - DOMAIN,dashscope-result-sh.oss-cn-shanghai.aliyuncs.com
+  - DOMAIN,dashscope-result-sz.oss-cn-shenzhen.aliyuncs.com
+  - DOMAIN,dashscope-result-wlcb-acdr-1.oss-cn-wulanchabu-acdr-1.aliyuncs.com
+  - DOMAIN,dashscope-result-wlcb.oss-cn-wulanchabu.aliyuncs.com
+  - DOMAIN,dashscope-result-zjk.oss-cn-zhangjiakou.aliyuncs.com
+  - DOMAIN,dashscope-us.aliyuncs.com
+  - DOMAIN,dashscope.aliyuncs.com
+  - DOMAIN-SUFFIX,ap-northeast-1.maas.aliyuncs.com
+  - DOMAIN-SUFFIX,ap-southeast-1.maas.aliyuncs.com
+  - DOMAIN-SUFFIX,cn-beijing.maas.aliyuncs.com
+  - DOMAIN-SUFFIX,cn-hongkong.maas.aliyuncs.com
+  - DOMAIN-SUFFIX,eu-central-1.maas.aliyuncs.com
+  - DOMAIN-SUFFIX,us-east-1.maas.aliyuncs.com
