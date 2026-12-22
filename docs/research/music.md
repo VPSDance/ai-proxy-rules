@@ -25,7 +25,7 @@
 | 海外 | SOUNDRAW：`soundraw.io` | [官网](https://soundraw.io/)从 `cdn.soundraw.io` 加载曲风试听 MP3，另有[音乐生成 API](https://soundraw.io/api)。 |
 | 中国 | Mureka 中国版：`mureka.cn` | [创作页](https://www.mureka.cn/create)引用 `static-web.mureka.cn`、`static-cos.mureka.cn`；[中文文档](https://platform.mureka.cn/docs/cn/quickstart.html)的歌曲生成接口为 `api.mureka.cn`。 |
 | 中国 | 海绵音乐：`haimian.com`、`haimianyinyue.com` | [创作页](https://www.haimian.com/create)从 `lf-hm-scm.haimianyinyue.com` 加载前端脚本；[旧入口](https://www.haimianyinyue.com/)跳转到主站。 |
-| 中国 | 腾讯音乐 MusicBuddy：`musicbuddy.cn` | [官网](https://www.musicbuddy.cn/)加载 `cdn-y.tencentmusic.com/fe/musicbuddy/` 下的工作台脚本。建议另精确收录该 CDN 主机，它也承载其他腾讯音乐资源，不扩大到整个 `tencentmusic.com`。 |
+| 中国 | 腾讯音乐 MusicBuddy：`musicbuddy.cn` | [官网](https://www.musicbuddy.cn/)从 `cdn-y.tencentmusic.com` 加载工作台脚本，`h5.tencentmusic.com` 提供海报，`cdn-tmelivesit.tencentmusic.com` 提供 Aegis 监控脚本。采用 `tencentmusic.com` 后缀统一覆盖，也会匹配腾讯音乐官网等其他站点。 |
 
 ## 第二批：配乐与其他创作工具
 

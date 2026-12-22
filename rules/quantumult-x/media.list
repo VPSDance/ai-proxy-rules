@@ -262,7 +262,7 @@ HOST-SUFFIX,murf.ai,media
 HOST-SUFFIX,musicbuddy.cn,media
 
 # MusicBuddy / Resources
-HOST,cdn-y.tencentmusic.com,media
+HOST-SUFFIX,tencentmusic.com,media
 
 # MusicGPT / Core
 HOST-SUFFIX,musicgpt.com,media

@@ -761,7 +761,7 @@ payload:
   - DOMAIN-SUFFIX,musicbuddy.cn
 
   # MusicBuddy / Resources
-  - DOMAIN,cdn-y.tencentmusic.com
+  - DOMAIN-SUFFIX,tencentmusic.com
 
   # MusicGPT / Core
   - DOMAIN-SUFFIX,musicgpt.com

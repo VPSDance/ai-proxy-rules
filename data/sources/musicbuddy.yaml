@@ -11,6 +11,6 @@ groups:
         - musicbuddy.cn
   - name: Resources
     include:
-      domain:
-        # www.musicbuddy.cn loads its studio scripts from /fe/musicbuddy/ on this shared CDN.
-        - cdn-y.tencentmusic.com
+      domainSuffix:
+        # MusicBuddy loads studio scripts, artwork and the Aegis SDK from different subdomains.
+        - tencentmusic.com

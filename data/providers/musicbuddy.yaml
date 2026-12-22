@@ -13,5 +13,5 @@ groups:
         - musicbuddy.cn
   - name: Resources
     rules:
-      domain:
-        - cdn-y.tencentmusic.com
+      domainSuffix:
+        - tencentmusic.com

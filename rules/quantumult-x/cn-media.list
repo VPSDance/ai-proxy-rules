@@ -96,7 +96,7 @@ HOST-SUFFIX,mureka.cn,cn-media
 HOST-SUFFIX,musicbuddy.cn,cn-media
 
 # MusicBuddy / Resources
-HOST,cdn-y.tencentmusic.com,cn-media
+HOST-SUFFIX,tencentmusic.com,cn-media
 
 # Peiyine / Core
 HOST-SUFFIX,peiyine.com,cn-media

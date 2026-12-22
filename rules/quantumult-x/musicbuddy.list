@@ -6,4 +6,4 @@
 HOST-SUFFIX,musicbuddy.cn,musicbuddy
 
 # Resources
-HOST,cdn-y.tencentmusic.com,musicbuddy
+HOST-SUFFIX,tencentmusic.com,musicbuddy

@@ -96,7 +96,7 @@ DOMAIN-SUFFIX,mureka.cn
 DOMAIN-SUFFIX,musicbuddy.cn
 
 # MusicBuddy / Resources
-DOMAIN,cdn-y.tencentmusic.com
+DOMAIN-SUFFIX,tencentmusic.com
 
 # Peiyine / Core
 DOMAIN-SUFFIX,peiyine.com

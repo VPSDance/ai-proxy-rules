@@ -746,7 +746,7 @@ HOST-SUFFIX,murf.ai,all
 HOST-SUFFIX,musicbuddy.cn,all
 
 # MusicBuddy / Resources
-HOST,cdn-y.tencentmusic.com,all
+HOST-SUFFIX,tencentmusic.com,all
 
 # MusicGPT / Core
 HOST-SUFFIX,musicgpt.com,all
