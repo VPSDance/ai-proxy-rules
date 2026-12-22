@@ -7,10 +7,8 @@ domain_set:
   - "anthropic-com.ghost.io"
   - "anthropic.auth0.com"
   - "anthropic.com.cdn.cloudflare.net"
-  - "browser-intake-us5-datadoghq.com"
   - "cdn.growthbook.io"
   - "cdn.usefathom.com"
-  - "http-intake.logs.us5.datadoghq.com"
   - "servd-anthropic-website.b-cdn.net"
   - "storage.googleapis.com"
 domain_suffix_set:
@@ -44,7 +42,6 @@ domain_suffix_set:
   - "modelcontextprotocol.net"
   - "modelcontextprotocol.org"
   - "muthos.com"
-  - "sentry.io"
   - "sillylittleguy.org"
   - "statsigapi.net"
 domain_keyword_set:

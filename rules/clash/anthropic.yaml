@@ -37,10 +37,8 @@ payload:
   - DOMAIN,anthropic-com.ghost.io
   - DOMAIN,anthropic.auth0.com
   - DOMAIN,anthropic.com.cdn.cloudflare.net
-  - DOMAIN,browser-intake-us5-datadoghq.com
   - DOMAIN,cdn.growthbook.io
   - DOMAIN,cdn.usefathom.com
-  - DOMAIN,http-intake.logs.us5.datadoghq.com
   - DOMAIN,servd-anthropic-website.b-cdn.net
   - DOMAIN,storage.googleapis.com
   - DOMAIN-SUFFIX,ant.dev
@@ -55,7 +53,6 @@ payload:
   - DOMAIN-SUFFIX,lcicollections.org
   - DOMAIN-SUFFIX,mcpservertest.online
   - DOMAIN-SUFFIX,muthos.com
-  - DOMAIN-SUFFIX,sentry.io
   - DOMAIN-SUFFIX,sillylittleguy.org
   - DOMAIN-SUFFIX,statsigapi.net
   - DOMAIN-KEYWORD,datadog

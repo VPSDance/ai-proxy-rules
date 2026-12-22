@@ -2,7 +2,7 @@ import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { parse } from "tldts";
 import { z } from "zod";
-import { dangerousDomainSuffixes } from "../checks/guard.js";
+import { dangerousDomainSuffixes } from "../checks/conflicts.js";
 import { emptyRuleSet, isDomainCoveredBySuffix, mergeRuleSets } from "../rules.js";
 import { providerScopes, type ProviderScope, type ProviderSource, type RuleSet } from "../types.js";
 import { readCatalog, type Catalog } from "./catalog.js";

@@ -17,6 +17,81 @@ describe("guard", () => {
     await rm(dir, { recursive: true, force: true });
   });
 
+  async function checkRouting(sources: Record<string, object>) {
+    for (const [provider, config] of Object.entries(sources)) {
+      await writeFile(path.join(dir, provider + ".yaml"), JSON.stringify({ provider, name: provider, ...config }), "utf8");
+    }
+    return evaluateGuard({ input: dir, threshold: 30, ref: "HEAD", getFileAtRef: async () => null });
+  }
+
+  it("reports overlapping telemetry without blocking same-region coverage", async () => {
+    const shared = { domain: ["challenges.cloudflare.com"], domainSuffix: ["intercom.io"] };
+    const openai = { rules: { ...shared, domain: [...shared.domain, "o33249.ingest.us.sentry.io", "browser-intake-datadoghq.com"] } };
+    const clean = await checkRouting({ openai, anthropic: { rules: shared } });
+    expect(clean.ok).toBe(true);
+    expect(clean.domainOverlaps).toEqual([]);
+    const wide = await checkRouting({ openai, anthropic: { rules: {
+      ...shared, domainSuffix: ["ingest.us.sentry.io"], domainKeyword: ["DataDog"]
+    } } });
+    expect(wide.ok).toBe(true);
+    expect(wide.domainOverlaps).toEqual(expect.arrayContaining([
+      expect.stringContaining("anthropic DOMAIN-SUFFIX,ingest.us.sentry.io also matches openai: o33249.ingest.us.sentry.io"),
+      expect.stringContaining("anthropic DOMAIN-KEYWORD,DataDog also matches openai: browser-intake-datadoghq.com")
+    ]));
+  });
+
+  it("rejects replacing a service's exact telemetry host with shared platform rules", async () => {
+    const host = "events.shared.example";
+    await writeFile(path.join(dir, "demo.yaml"), JSON.stringify({
+      provider: "demo", name: "Demo", rules: { domainSuffix: ["shared.example"], domainKeyword: ["events"] }
+    }), "utf8");
+    const result = await evaluateGuard({
+      input: dir, threshold: 30, ref: "HEAD", getFileAtRef: async () => null,
+      requiredCoverage: { demo: { hosts: [], exactHosts: [host] } }
+    });
+    expect(result.ok).toBe(false);
+    expect(result.coverageFailures).toEqual([{ provider: "demo", missing: ["DOMAIN," + host] }]);
+  });
+
+  it("protects telemetry fallbacks even when all known hosts still match", async () => {
+    const host = "http-intake.logs.us5.datadoghq.com";
+    await writeFile(path.join(dir, "demo.yaml"), JSON.stringify({
+      provider: "demo", name: "Demo", rules: { domain: [host] }
+    }), "utf8");
+    const result = await evaluateGuard({
+      input: dir, threshold: 30, ref: "HEAD", getFileAtRef: async () => null,
+      requiredCoverage: { demo: { hosts: [host], domainKeyword: ["datadog"] } }
+    });
+    expect(result.ok).toBe(false);
+    expect(result.coverageFailures).toEqual([{ provider: "demo", missing: ["DOMAIN-KEYWORD,datadog"] }]);
+  });
+
+  it("only permits the documented Trae suffix pair, not other hosts, owners or duplicate regional rules", async () => {
+    const parent = { scope: "cn", rules: { domainSuffix: ["mchost.guru"] } };
+    const sg = { rules: { domainSuffix: ["trae-api-sg.mchost.guru"] } };
+    const pair = { "bytedance-ai-cn": parent, "bytedance-ai": sg };
+    expect((await checkRouting(pair)).ok).toBe(true);
+    const result = await checkRouting({ ...pair, another: { rules: {
+      domain: ["api.mchost.guru", "notmchost.guru"], domainSuffix: ["mchost.guru", "trae-api-sg.mchost.guru"]
+    } } });
+    expect(result.ok).toBe(false);
+    const regional = result.domainConflicts.filter((message) => message.includes("cross-region"));
+    expect(regional).toHaveLength(3);
+    expect(regional.join(" ")).not.toContain("notmchost.guru");
+  });
+
+  it("checks same-host regional collisions and keyword conflicts with discovered domains", async () => {
+    const global = { catalogSize: 100, entries: ["telemetry.example.com"], missingSince: {} };
+    await writeFile(path.join(dir, "_discovery.json"), JSON.stringify({ global, cn: { ...global, entries: [] } }), "utf8");
+    const result = await checkRouting({
+      alpha: { scope: "cn", rules: { domain: ["api.example.org"], domainKeyword: ["telemetry"] } },
+      beta: { rules: { domain: ["api.example.org"] } }
+    });
+    expect(result.ok).toBe(false);
+    expect(result.domainConflicts).toHaveLength(2);
+    expect(result.domainConflicts.join(" ")).toContain("global-discovered telemetry.example.com");
+  });
+
   it("counts every rule type across all groups", () => {
     const text = `
 provider: demo

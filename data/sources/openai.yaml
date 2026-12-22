@@ -74,9 +74,14 @@ groups:
       domain:
         - api.statsig.com
         - js.stripe.com
-        # OpenAI's network allowlist names this host separately from the v2fly intake host.
-        # https://help.openai.com/en/articles/9247338
+        # Keep standalone coverage if v2fly drops or retags telemetry.
+        # Sources: docs/research/datadog.md and docs/research/sentry.md.
+        - browser-intake-datadoghq.com
         - rum.browser-intake-datadoghq.com
+        - o207216.ingest.sentry.io
+        - o207216.ingest.us.sentry.io
+        - o33249.ingest.sentry.io
+        - o33249.ingest.us.sentry.io
       domainSuffix:
         - intercom.io
         - intercomcdn.com

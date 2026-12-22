@@ -27,4 +27,6 @@ groups:
         - cozefn.cn
         - cozeide.cn
         - cozesdk.com
+        # v2fly/trae: keep other subdomains covered after the overseas API rule.
+        - mchost.guru
     fromSource: true

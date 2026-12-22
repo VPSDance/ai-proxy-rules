@@ -2,6 +2,7 @@
 import { Command } from "commander";
 import { evaluateGuard } from "./checks/guard.js";
 import { criticalCoverage } from "./checks/coverage.js";
+import { reportSyncIssue } from "./sync/report.js";
 
 interface GuardOptions {
   input: string;
@@ -13,7 +14,7 @@ const program = new Command();
 
 program
   .name("guard-provider-data")
-  .description("Check critical coverage, broad suffixes and unexpected rule count drops.")
+  .description("Check critical coverage, domain conflicts, broad suffixes and unexpected rule count drops.")
   .option("-i, --input <dir>", "provider data directory", "data/providers")
   .option("-t, --threshold <pct>", "fail when a provider loses more than this percent of rules", "30")
   .option("-r, --ref <ref>", "git ref to compare against", "HEAD")
@@ -65,9 +66,18 @@ async function guard(options: GuardOptions): Promise<void> {
     }
   }
 
+  for (const overlap of result.domainOverlaps) {
+    console.log(`[guard] Shared coverage: ${overlap}`);
+  }
+
+  for (const conflict of result.domainConflicts) {
+    reportSyncIssue(`[guard] ${conflict}`, "error");
+  }
+
   if (!result.ok) {
     throw new Error(
-      `Guard failed: ${result.failures.length} count drops, ${result.dangerousSuffixFailures.length} broad suffix violations, ${result.coverageFailures.length} providers missing critical coverage.`
+      `Guard failed: ${result.failures.length} count drops, ${result.dangerousSuffixFailures.length} broad suffix violations, ` +
+      `${result.coverageFailures.length} providers missing critical coverage, ${result.domainConflicts.length} domain conflicts.`
     );
   }
 }

@@ -29,6 +29,8 @@ groups:
         - coze.com
         - dola.com
         - marscode.com
+        # SkywalkerJi/Trae: match the overseas API before v2fly's China parent suffix.
+        - trae-api-sg.mchost.guru
         - trae.ai
     fromSource: true
 patch:

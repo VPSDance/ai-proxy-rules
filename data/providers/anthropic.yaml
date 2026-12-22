@@ -50,10 +50,8 @@ groups:
         - anthropic-com.ghost.io
         - anthropic.auth0.com
         - anthropic.com.cdn.cloudflare.net
-        - browser-intake-us5-datadoghq.com
         - cdn.growthbook.io
         - cdn.usefathom.com
-        - http-intake.logs.us5.datadoghq.com
         - servd-anthropic-website.b-cdn.net
         - storage.googleapis.com
       domainSuffix:
@@ -69,7 +67,6 @@ groups:
         - lcicollections.org
         - mcpservertest.online
         - muthos.com
-        - sentry.io
         - sillylittleguy.org
         - statsigapi.net
       domainKeyword:

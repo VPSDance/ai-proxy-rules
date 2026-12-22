@@ -48,10 +48,8 @@ IP-ASN,399358,global-coding,no-resolve
 HOST,anthropic-com.ghost.io,global-coding
 HOST,anthropic.auth0.com,global-coding
 HOST,anthropic.com.cdn.cloudflare.net,global-coding
-HOST,browser-intake-us5-datadoghq.com,global-coding
 HOST,cdn.growthbook.io,global-coding
 HOST,cdn.usefathom.com,global-coding
-HOST,http-intake.logs.us5.datadoghq.com,global-coding
 HOST,servd-anthropic-website.b-cdn.net,global-coding
 HOST,storage.googleapis.com,global-coding
 HOST-SUFFIX,ant.dev,global-coding
@@ -66,7 +64,6 @@ HOST-SUFFIX,lcicat.org,global-coding
 HOST-SUFFIX,lcicollections.org,global-coding
 HOST-SUFFIX,mcpservertest.online,global-coding
 HOST-SUFFIX,muthos.com,global-coding
-HOST-SUFFIX,sentry.io,global-coding
 HOST-SUFFIX,sillylittleguy.org,global-coding
 HOST-SUFFIX,statsigapi.net,global-coding
 HOST-KEYWORD,datadog,global-coding

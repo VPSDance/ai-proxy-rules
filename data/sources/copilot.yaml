@@ -47,6 +47,8 @@ groups:
         - assets.msn.com
         - bing-shopping.microsoft-falcon.io
         - challenges.cloudflare.com
+        # v2fly/github-copilot lists this endpoint separately from client telemetry.
+        - copilot-telemetry-service.githubusercontent.com
         - default.exp-tas.com
         - edgeservices.bing.com
         - gateway.bingviz.microsoft.net

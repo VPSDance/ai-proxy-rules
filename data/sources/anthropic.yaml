@@ -83,7 +83,9 @@ groups:
         - sillylittleguy.org
         - statsigapi.net
       domainKeyword:
-        # Keep net-coffee's broader Sentry coverage; Claude may use Sentry subdomains beyond sentry.io.
+        # Keep telemetry coverage when clients change intake hosts or regions.
+        # These shared fallbacks can also match other services.
+        - datadog
         - sentry
     fromSource: true
 patch:
@@ -96,7 +98,13 @@ patch:
       - downloads.claude.ai
       - mcp.anthropic.com
       - workbench.anthropic.com
+      # Covered by the telemetry keywords above (see docs/research/).
+      - browser-intake-us5-datadoghq.com
+      - http-intake.logs.us5.datadoghq.com
+      - o1158394.ingest.us.sentry.io
     domainSuffix:
+      # Also covered by the sentry keyword.
+      - sentry.io
       # Not Anthropic-specific.
       - time.apple.com
     ipCidr6:
