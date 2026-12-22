@@ -1,0 +1,15 @@
+provider: topview
+name: TopView
+description: TopView video production, short dramas and media APIs.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domain:
+        - aigc.s3.amazonaws.com
+      domainSuffix:
+        - topview.ai
+        - topviewai.app

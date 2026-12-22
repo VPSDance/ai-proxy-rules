@@ -1,0 +1,12 @@
+provider: vidnoz
+name: Vidnoz
+description: Vidnoz AI avatars, video creation and translation.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - vidnoz.com

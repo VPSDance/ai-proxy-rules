@@ -324,6 +324,11 @@ HOST-SUFFIX,diabrowser.engineering,all
 # Dify / Core
 HOST-SUFFIX,dify.ai,all
 
+# DomoAI / Core
+HOST,img-1336283408.cos.accelerate.myqcloud.com,all
+HOST-SUFFIX,domoai.app,all
+HOST-SUFFIX,domoai.com,all
+
 # Dreamina / Core
 HOST-SUFFIX,dreamina.capcut.com,all
 
@@ -360,6 +365,9 @@ HOST-SUFFIX,falrun.com,all
 
 # Fireworks AI / Core
 HOST-SUFFIX,fireworks.ai,all
+
+# Flova / Core
+HOST-SUFFIX,flova.ai,all
 
 # Gamma / Core
 HOST-SUFFIX,gamma.app,all
@@ -778,6 +786,10 @@ HOST,runway-static-assets.s3.amazonaws.com,all
 HOST-SUFFIX,rwkv.cn,all
 HOST-SUFFIX,rwkv.com,all
 
+# SeaArt AI / Core
+HOST-SUFFIX,seaart.ai,all
+HOST-SUFFIX,seaart.me,all
+
 # Seko / Core
 HOST,seko-resource.sensetime.com,all
 HOST-SUFFIX,seko.sensetime.com,all
@@ -839,6 +851,11 @@ HOST-SUFFIX,yuanqi.tencent.com,all
 HOST-SUFFIX,together.ai,all
 HOST-SUFFIX,together.xyz,all
 
+# TopView / Core
+HOST,aigc.s3.amazonaws.com,all
+HOST-SUFFIX,topview.ai,all
+HOST-SUFFIX,topviewai.app,all
+
 # Udio / Core
 HOST-SUFFIX,udio.com,all
 
@@ -849,6 +866,9 @@ HOST-SUFFIX,v0.dev,all
 # Vercel AI Gateway / Core
 HOST,ai-gateway.vercel.sh,all
 
+# Vidnoz / Core
+HOST-SUFFIX,vidnoz.com,all
+
 # Vidu / Core
 HOST-SUFFIX,vidu.com,all
 HOST-SUFFIX,vidu.studio,all
@@ -856,6 +876,9 @@ HOST-SUFFIX,vidu.studio,all
 # Vidu (China) / Core
 HOST-SUFFIX,vidu.cn,all
 HOST-SUFFIX,vidu.zone,all
+
+# Viggle / Core
+HOST-SUFFIX,viggle.ai,all
 
 # Volcengine AI / Core
 HOST,ark.cn-beijing.volces.com,all

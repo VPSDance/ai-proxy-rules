@@ -1,0 +1,15 @@
+provider: domoai
+name: DomoAI
+description: DomoAI video generation, animation and developer APIs.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domain:
+        - img-1336283408.cos.accelerate.myqcloud.com
+      domainSuffix:
+        - domoai.app
+        - domoai.com

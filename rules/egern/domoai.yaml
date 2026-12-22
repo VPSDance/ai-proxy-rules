@@ -1,0 +1,9 @@
+# AI Proxy Rules - DomoAI
+# DomoAI video generation, animation and developer APIs.
+# https://github.com/VPSDance/ai-proxy-rules
+
+domain_set:
+  - "img-1336283408.cos.accelerate.myqcloud.com"
+domain_suffix_set:
+  - "domoai.app"
+  - "domoai.com"

@@ -1,0 +1,9 @@
+# AI Proxy Rules - TopView
+# TopView video production, short dramas and media APIs.
+# https://github.com/VPSDance/ai-proxy-rules
+
+domain_set:
+  - "aigc.s3.amazonaws.com"
+domain_suffix_set:
+  - "topview.ai"
+  - "topviewai.app"

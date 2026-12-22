@@ -231,6 +231,11 @@ HOST-SUFFIX,diabrowser.engineering,global
 # Dify / Core
 HOST-SUFFIX,dify.ai,global
 
+# DomoAI / Core
+HOST,img-1336283408.cos.accelerate.myqcloud.com,global
+HOST-SUFFIX,domoai.app,global
+HOST-SUFFIX,domoai.com,global
+
 # Dreamina / Core
 HOST-SUFFIX,dreamina.capcut.com,global
 
@@ -267,6 +272,9 @@ HOST-SUFFIX,falrun.com,global
 
 # Fireworks AI / Core
 HOST-SUFFIX,fireworks.ai,global
+
+# Flova / Core
+HOST-SUFFIX,flova.ai,global
 
 # Gamma / Core
 HOST-SUFFIX,gamma.app,global
@@ -593,6 +601,10 @@ HOST-SUFFIX,runwayml.com,global
 HOST,dnznrvs05pmza.cloudfront.net,global
 HOST,runway-static-assets.s3.amazonaws.com,global
 
+# SeaArt AI / Core
+HOST-SUFFIX,seaart.ai,global
+HOST-SUFFIX,seaart.me,global
+
 # SkyReels / Core
 HOST-SUFFIX,skyreels.ai,global
 
@@ -623,6 +635,11 @@ HOST-SUFFIX,tapnow.plus,global
 HOST-SUFFIX,together.ai,global
 HOST-SUFFIX,together.xyz,global
 
+# TopView / Core
+HOST,aigc.s3.amazonaws.com,global
+HOST-SUFFIX,topview.ai,global
+HOST-SUFFIX,topviewai.app,global
+
 # Udio / Core
 HOST-SUFFIX,udio.com,global
 
@@ -633,9 +650,15 @@ HOST-SUFFIX,v0.dev,global
 # Vercel AI Gateway / Core
 HOST,ai-gateway.vercel.sh,global
 
+# Vidnoz / Core
+HOST-SUFFIX,vidnoz.com,global
+
 # Vidu / Core
 HOST-SUFFIX,vidu.com,global
 HOST-SUFFIX,vidu.studio,global
+
+# Viggle / Core
+HOST-SUFFIX,viggle.ai,global
 
 # Voyage AI / Core
 HOST-SUFFIX,voyageai.com,global

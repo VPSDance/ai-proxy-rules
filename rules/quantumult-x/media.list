@@ -30,6 +30,11 @@ HOST-SUFFIX,comfyregistry.org,media
 # Descript / Core
 HOST-SUFFIX,descript.com,media
 
+# DomoAI / Core
+HOST,img-1336283408.cos.accelerate.myqcloud.com,media
+HOST-SUFFIX,domoai.app,media
+HOST-SUFFIX,domoai.com,media
+
 # Dreamina / Core
 HOST-SUFFIX,dreamina.capcut.com,media
 
@@ -54,6 +59,9 @@ HOST-SUFFIX,fal.ai,media
 HOST-SUFFIX,fal.media,media
 HOST-SUFFIX,fal.run,media
 HOST-SUFFIX,falrun.com,media
+
+# Flova / Core
+HOST-SUFFIX,flova.ai,media
 
 # Google Flow / Core
 HOST,aisandbox-pa-webchannel.clients6.google.com,media
@@ -181,6 +189,10 @@ HOST-SUFFIX,runwayml.com,media
 HOST,dnznrvs05pmza.cloudfront.net,media
 HOST,runway-static-assets.s3.amazonaws.com,media
 
+# SeaArt AI / Core
+HOST-SUFFIX,seaart.ai,media
+HOST-SUFFIX,seaart.me,media
+
 # Seko / Core
 HOST,seko-resource.sensetime.com,media
 HOST-SUFFIX,seko.sensetime.com,media
@@ -214,8 +226,16 @@ HOST-SUFFIX,hunyuan.tencent.com,media
 HOST-SUFFIX,yuanbao.tencent.com,media
 HOST-SUFFIX,yuanqi.tencent.com,media
 
+# TopView / Core
+HOST,aigc.s3.amazonaws.com,media
+HOST-SUFFIX,topview.ai,media
+HOST-SUFFIX,topviewai.app,media
+
 # Udio / Core
 HOST-SUFFIX,udio.com,media
+
+# Vidnoz / Core
+HOST-SUFFIX,vidnoz.com,media
 
 # Vidu / Core
 HOST-SUFFIX,vidu.com,media
@@ -224,6 +244,9 @@ HOST-SUFFIX,vidu.studio,media
 # Vidu (China) / Core
 HOST-SUFFIX,vidu.cn,media
 HOST-SUFFIX,vidu.zone,media
+
+# Viggle / Core
+HOST-SUFFIX,viggle.ai,media
 
 # Volcengine AI / Core
 HOST,ark.cn-beijing.volces.com,media

@@ -243,6 +243,11 @@ payload:
   # Dify / Core
   - DOMAIN-SUFFIX,dify.ai
 
+  # DomoAI / Core
+  - DOMAIN,img-1336283408.cos.accelerate.myqcloud.com
+  - DOMAIN-SUFFIX,domoai.app
+  - DOMAIN-SUFFIX,domoai.com
+
   # Dreamina / Core
   - DOMAIN-SUFFIX,dreamina.capcut.com
 
@@ -279,6 +284,9 @@ payload:
 
   # Fireworks AI / Core
   - DOMAIN-SUFFIX,fireworks.ai
+
+  # Flova / Core
+  - DOMAIN-SUFFIX,flova.ai
 
   # Gamma / Core
   - DOMAIN-SUFFIX,gamma.app
@@ -615,6 +623,10 @@ payload:
   - DOMAIN,dnznrvs05pmza.cloudfront.net
   - DOMAIN,runway-static-assets.s3.amazonaws.com
 
+  # SeaArt AI / Core
+  - DOMAIN-SUFFIX,seaart.ai
+  - DOMAIN-SUFFIX,seaart.me
+
   # SkyReels / Core
   - DOMAIN-SUFFIX,skyreels.ai
 
@@ -645,6 +657,11 @@ payload:
   - DOMAIN-SUFFIX,together.ai
   - DOMAIN-SUFFIX,together.xyz
 
+  # TopView / Core
+  - DOMAIN,aigc.s3.amazonaws.com
+  - DOMAIN-SUFFIX,topview.ai
+  - DOMAIN-SUFFIX,topviewai.app
+
   # Udio / Core
   - DOMAIN-SUFFIX,udio.com
 
@@ -655,9 +672,15 @@ payload:
   # Vercel AI Gateway / Core
   - DOMAIN,ai-gateway.vercel.sh
 
+  # Vidnoz / Core
+  - DOMAIN-SUFFIX,vidnoz.com
+
   # Vidu / Core
   - DOMAIN-SUFFIX,vidu.com
   - DOMAIN-SUFFIX,vidu.studio
+
+  # Viggle / Core
+  - DOMAIN-SUFFIX,viggle.ai
 
   # Voyage AI / Core
   - DOMAIN-SUFFIX,voyageai.com

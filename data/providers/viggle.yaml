@@ -1,0 +1,12 @@
+provider: viggle
+name: Viggle
+description: Viggle character animation, motion transfer and video APIs.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - viggle.ai

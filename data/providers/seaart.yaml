@@ -1,0 +1,13 @@
+provider: seaart
+name: SeaArt AI
+description: SeaArt image and video creation, community and media delivery.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - seaart.ai
+        - seaart.me

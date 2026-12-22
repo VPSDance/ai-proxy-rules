@@ -1,0 +1,14 @@
+provider: topview
+name: TopView
+description: TopView video production, short dramas and media APIs.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - topview.ai
+        - topviewai.app
+      # TopView documents this upload bucket at docs.topview.ai/reference/upload_file_to_s3.
+      domain:
+        - aigc.s3.amazonaws.com

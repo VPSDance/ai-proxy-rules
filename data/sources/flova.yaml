@@ -1,0 +1,10 @@
+provider: flova
+name: Flova
+description: Flova AI video creation workspace and CLI.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - flova.ai

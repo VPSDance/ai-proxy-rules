@@ -1,0 +1,7 @@
+# AI Proxy Rules - Flova
+# Flova AI video creation workspace and CLI.
+# https://github.com/VPSDance/ai-proxy-rules
+
+payload:
+  # Core
+  - DOMAIN-SUFFIX,flova.ai

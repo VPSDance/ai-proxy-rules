@@ -160,6 +160,12 @@ rules:
 - LTX Studio (`ltx-studio`) - `media`
 - SkyReels (`skyreels`) - `media`
 - InVideo (`invideo`) - `media`
+- TopView (`topview`) - `media`
+- DomoAI (`domoai`) - `media`
+- Flova (`flova`) - `media`
+- Viggle (`viggle`) - `media`
+- SeaArt AI (`seaart`) - `media`
+- Vidnoz (`vidnoz`) - `media`
 - HeyGen (`heygen`) - `media`
 - Synthesia (`synthesia`) - `media`
 - Descript (`descript`) - `media`

@@ -1,0 +1,6 @@
+# AI Proxy Rules - Flova
+# Flova AI video creation workspace and CLI.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST-SUFFIX,flova.ai,flova

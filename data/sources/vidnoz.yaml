@@ -1,0 +1,10 @@
+provider: vidnoz
+name: Vidnoz
+description: Vidnoz AI avatars, video creation and translation.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - vidnoz.com

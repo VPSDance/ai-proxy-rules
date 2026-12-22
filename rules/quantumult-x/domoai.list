@@ -1,0 +1,8 @@
+# AI Proxy Rules - DomoAI
+# DomoAI video generation, animation and developer APIs.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST,img-1336283408.cos.accelerate.myqcloud.com,domoai
+HOST-SUFFIX,domoai.app,domoai
+HOST-SUFFIX,domoai.com,domoai

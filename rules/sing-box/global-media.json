@@ -3,6 +3,7 @@
   "rules": [
     {
       "domain": [
+        "aigc.s3.amazonaws.com",
         "aisandbox-pa-webchannel.clients6.google.com",
         "ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com",
         "ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com",
@@ -14,6 +15,7 @@
         "edit-api-sg.capcut.com",
         "frontier-sg.capcut.com",
         "images.higgs.ai",
+        "img-1336283408.cos.accelerate.myqcloud.com",
         "kieai.redpandaai.co",
         "labs.google",
         "p16-dreamina-sign-sg.ibyteimg.com",
@@ -39,6 +41,8 @@
         "comfy.org",
         "comfyregistry.org",
         "descript.com",
+        "domoai.app",
+        "domoai.com",
         "dreamina.capcut.com",
         "elevenlabs.com",
         "elevenlabs.io",
@@ -49,6 +53,7 @@
         "falrun.com",
         "firefly.adobe.com",
         "firefly.adobe.io",
+        "flova.ai",
         "flow.google",
         "flow.google.com",
         "hailuoai.video",
@@ -77,6 +82,8 @@
         "replicateassets.com",
         "runway.com",
         "runwayml.com",
+        "seaart.ai",
+        "seaart.me",
         "skyreels.ai",
         "stability.ai",
         "suno.ai",
@@ -84,9 +91,13 @@
         "synthesia.io",
         "tapnow.ai",
         "tapnow.plus",
+        "topview.ai",
+        "topviewai.app",
         "udio.com",
+        "vidnoz.com",
         "vidu.com",
         "vidu.studio",
+        "viggle.ai",
         "wan.video",
         "wavespeed.ai"
       ]

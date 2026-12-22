@@ -1,7 +1,7 @@
 # STATUS
 
 Last generated: 2026-12-22
-Providers: 146 · Provider rules: 642
+Providers: 152 · Provider rules: 653
 
 [Additional auto-discovered rules](data/providers/_discovery.json): 18 global · 70 cn
 
@@ -46,6 +46,7 @@ Providers: 146 · Provider rules: 642
 | Devin | `devin` | global | coding | deepwiki | 2 | _handwritten_ |
 | Dia Browser | `dia-browser` | global | - | - | 2 | _handwritten_ |
 | Dify | `dify` | global | coding | - | 1 | _handwritten_ |
+| DomoAI | `domoai` | global | media | - | 3 | _handwritten_ |
 | Dreamina | `dreamina` | global | media | - | 10 | _handwritten_ |
 | DuckDuckGo AI | `duck-ai` | global | - | - | 1 | _handwritten_ |
 | Eigent | `eigent` | global | - | - | 1 | _handwritten_ |
@@ -53,6 +54,7 @@ Providers: 146 · Provider rules: 642
 | Factory | `factory` | global | coding | - | 1 | _handwritten_ |
 | fal.ai | `fal` | global | model, media | - | 4 | _handwritten_ |
 | Fireworks AI | `fireworks-ai` | global | model | - | 1 | _handwritten_ |
+| Flova | `flova` | global | media | - | 1 | _handwritten_ |
 | Gamma | `gamma` | global | - | - | 1 | _handwritten_ |
 | Genspark | `genspark` | global | - | - | 1 | _handwritten_ |
 | Google AI | `google-ai` | global | coding, model | gemini, ai-studio, notebooklm, antigravity | 62 | v2fly, fetched 2026-12-22 |
@@ -120,6 +122,7 @@ Providers: 146 · Provider rules: 642
 | Replit | `replit` | global | coding | - | 5 | _handwritten_ |
 | Runway | `runway` | global | media | - | 4 | _handwritten_ |
 | RWKV | `rwkv` | cn | model | - | 2 | _handwritten_ |
+| SeaArt AI | `seaart` | global | media | - | 2 | _handwritten_ |
 | Seko | `seko` | cn | media | - | 2 | _handwritten_ |
 | SenseNova | `sensenova` | cn | model | - | 1 | _handwritten_ |
 | SiliconFlow | `siliconflow` | cn | model | - | 2 | _handwritten_ |
@@ -135,11 +138,14 @@ Providers: 146 · Provider rules: 642
 | TapNow | `tapnow` | global | media | - | 2 | _handwritten_ |
 | Tencent AI | `tencent-ai` | cn | model, media | hunyuan, tokenhub, yuanbao, yuanqi | 7 | _handwritten_ |
 | Together AI | `together-ai` | global | model | - | 2 | _handwritten_ |
+| TopView | `topview` | global | media | - | 3 | _handwritten_ |
 | Udio | `udio` | global | media | - | 1 | _handwritten_ |
 | v0 | `v0` | global | coding | vercel-v0 | 2 | _handwritten_ |
 | Vercel AI Gateway | `vercel-ai-gateway` | global | model | - | 1 | _handwritten_ |
+| Vidnoz | `vidnoz` | global | media | - | 1 | _handwritten_ |
 | Vidu (China) | `vidu-cn` | cn | media | - | 2 | _handwritten_ |
 | Vidu | `vidu` | global | media | - | 2 | _handwritten_ |
+| Viggle | `viggle` | global | media | - | 1 | _handwritten_ |
 | Volcengine AI | `volcengine-ai` | cn | model, media | ark, doubao | 5 | _handwritten_ |
 | Voyage AI | `voyage-ai` | global | model | voyageai | 1 | _handwritten_ |
 | Wan (China) | `wan-cn` | cn | media | - | 26 | DashScope |

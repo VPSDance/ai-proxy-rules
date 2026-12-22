@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "img-1336283408.cos.accelerate.myqcloud.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "domoai.app",
+        "domoai.com"
+      ]
+    }
+  ]
+}

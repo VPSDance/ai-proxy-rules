@@ -1,0 +1,7 @@
+# AI Proxy Rules - SeaArt AI
+# SeaArt image and video creation, community and media delivery.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST-SUFFIX,seaart.ai,seaart
+HOST-SUFFIX,seaart.me,seaart
