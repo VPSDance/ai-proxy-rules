@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "cdn.wanxai.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "wan.video"
+      ]
+    }
+  ]
+}

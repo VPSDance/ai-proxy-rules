@@ -1,0 +1,10 @@
+provider: pixverse
+name: PixVerse
+description: PixVerse video generation, editing and API.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - pixverse.ai

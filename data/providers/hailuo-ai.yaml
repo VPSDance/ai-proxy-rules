@@ -1,0 +1,12 @@
+provider: hailuo-ai
+name: Hailuo AI
+description: MiniMax Hailuo international video generation.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - hailuoai.video

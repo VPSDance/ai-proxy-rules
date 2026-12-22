@@ -1,0 +1,13 @@
+provider: tapnow
+name: TapNow
+description: TapNow international creative workspace and media.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - tapnow.ai
+        - tapnow.plus

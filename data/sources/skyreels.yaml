@@ -1,0 +1,10 @@
+provider: skyreels
+name: SkyReels
+description: SkyReels video and short drama creation.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - skyreels.ai

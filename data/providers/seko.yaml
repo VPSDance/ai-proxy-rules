@@ -1,0 +1,15 @@
+provider: seko
+name: Seko
+description: SenseTime Seko short drama and animation production.
+scope: cn
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domain:
+        - seko-resource.sensetime.com
+      domainSuffix:
+        - seko.sensetime.com

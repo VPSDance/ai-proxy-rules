@@ -1,0 +1,13 @@
+provider: vidu
+name: Vidu
+description: Vidu international video creation, API and media.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - vidu.com
+        - vidu.studio

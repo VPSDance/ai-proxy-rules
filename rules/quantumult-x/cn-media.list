@@ -2,6 +2,25 @@
 # Aggregated cn media AI provider rules.
 # https://github.com/VPSDance/ai-proxy-rules
 
+# Jimeng AI / Core
+HOST-SUFFIX,jimeng.jianying.com,cn-media
+
+# Jimeng AI / Resources
+HOST,frontier.jianying.com,cn-media
+HOST,lf3-lv-buz.vlabstatic.com,cn-media
+HOST,p11-artist-safe-sign.byteimg.com,cn-media
+HOST,p11-dreamina-safe-sign.byteimg.com,cn-media
+HOST,p11-seeyou-cn.byteimg.com,cn-media
+HOST,p26-artist-safe-sign.byteimg.com,cn-media
+HOST,p26-dreamina-safe-sign.byteimg.com,cn-media
+HOST,p26-dreamina-sign.byteimg.com,cn-media
+HOST,p3-artist-safe-sign.byteimg.com,cn-media
+HOST,p3-dreamina-safe-sign.byteimg.com,cn-media
+HOST,p3-dreamina-sign.byteimg.com,cn-media
+HOST,p9-dreamina-sign.byteimg.com,cn-media
+HOST,v3-artist.vlabvod.com,cn-media
+HOST,v6-artist.vlabvod.com,cn-media
+
 # Kling AI / Core
 HOST-SUFFIX,kechuangai.com,cn-media
 HOST-SUFFIX,kling-ai.com,cn-media
@@ -25,6 +44,13 @@ HOST-SUFFIX,minimax.io,cn-media
 HOST-SUFFIX,minimaxi.com,cn-media
 HOST-SUFFIX,xingyeai.com,cn-media
 
+# Seko / Core
+HOST,seko-resource.sensetime.com,cn-media
+HOST-SUFFIX,seko.sensetime.com,cn-media
+
+# TapNow (China) / Core
+HOST-SUFFIX,tapnow.top,cn-media
+
 # Tencent AI / Core
 HOST,api.hunyuan.cloud.tencent.com,cn-media
 HOST,hunyuan.tencentcloudapi.com,cn-media
@@ -33,3 +59,12 @@ HOST,tokenhub.tencentmaas.com,cn-media
 HOST-SUFFIX,hunyuan.tencent.com,cn-media
 HOST-SUFFIX,yuanbao.tencent.com,cn-media
 HOST-SUFFIX,yuanqi.tencent.com,cn-media
+
+# Vidu (China) / Core
+HOST-SUFFIX,vidu.cn,cn-media
+HOST-SUFFIX,vidu.zone,cn-media
+
+# Wan (China) / Core
+HOST,cdn.wanx.aliyuncs.com,cn-media
+HOST,wanx.biz.aliyun.com,cn-media
+HOST,wanxiang.aliyun.com,cn-media

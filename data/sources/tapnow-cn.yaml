@@ -1,0 +1,12 @@
+provider: tapnow-cn
+name: TapNow (China)
+description: TapNow creative workspace in China.
+scope: cn
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      # Preserve the China entry from v2fly category-ai-cn separately from tapnow.ai.
+      domainSuffix:
+        - tapnow.top

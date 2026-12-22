@@ -1,0 +1,13 @@
+provider: ltx-studio
+name: LTX Studio
+description: LTX Studio video production and LTX API.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - ltx.io
+        - ltx.studio

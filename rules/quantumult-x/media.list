@@ -22,22 +22,68 @@ HOST-SUFFIX,comfyregistry.org,media
 # Descript / Core
 HOST-SUFFIX,descript.com,media
 
+# Dreamina / Core
+HOST-SUFFIX,dreamina.capcut.com,media
+
+# Dreamina / Resources
+HOST,commerce-api-sg.capcut.com,media
+HOST,edit-api-sg.capcut.com,media
+HOST,frontier-sg.capcut.com,media
+HOST,p16-dreamina-sign-sg.ibyteimg.com,media
+HOST,p16-seeyou-sg.ibyteimg.com,media
+HOST,p19-dreamina-sign-sg.ibyteimg.com,media
+HOST,sf16-web-login-neutral.capcutstatic.com,media
+HOST,sf16-web-tos-buz.capcutstatic.com,media
+HOST,v16-cc.capcut.com,media
+
 # ElevenLabs / Core
 HOST-SUFFIX,elevenlabs.com,media
 HOST-SUFFIX,elevenlabs.io,media
 HOST-SUFFIX,elevenlabsusercontent.com,media
 
+# Hailuo AI / Core
+HOST-SUFFIX,hailuoai.video,media
+
 # HeyGen / Core
 HOST-SUFFIX,heygen.com,media
 
+# Higgsfield / Core
+HOST,images.higgs.ai,media
+HOST-SUFFIX,higgsfield.ai,media
+
 # Ideogram / Core
 HOST-SUFFIX,ideogram.ai,media
+
+# InVideo / Core
+HOST-SUFFIX,invideo.io,media
+
+# Jimeng AI / Core
+HOST-SUFFIX,jimeng.jianying.com,media
+
+# Jimeng AI / Resources
+HOST,frontier.jianying.com,media
+HOST,lf3-lv-buz.vlabstatic.com,media
+HOST,p11-artist-safe-sign.byteimg.com,media
+HOST,p11-dreamina-safe-sign.byteimg.com,media
+HOST,p11-seeyou-cn.byteimg.com,media
+HOST,p26-artist-safe-sign.byteimg.com,media
+HOST,p26-dreamina-safe-sign.byteimg.com,media
+HOST,p26-dreamina-sign.byteimg.com,media
+HOST,p3-artist-safe-sign.byteimg.com,media
+HOST,p3-dreamina-safe-sign.byteimg.com,media
+HOST,p3-dreamina-sign.byteimg.com,media
+HOST,p9-dreamina-sign.byteimg.com,media
+HOST,v3-artist.vlabvod.com,media
+HOST,v6-artist.vlabvod.com,media
 
 # Kling AI / Core
 HOST-SUFFIX,kechuangai.com,media
 HOST-SUFFIX,kling-ai.com,media
 HOST-SUFFIX,kling.ai,media
 HOST-SUFFIX,klingai.com,media
+
+# Krea / Core
+HOST-SUFFIX,krea.ai,media
 
 # Leonardo AI / Core
 HOST-SUFFIX,leonardo.ai,media
@@ -54,6 +100,10 @@ HOST,liblibai-web-static.liblib.cloud,media
 # Lovart / Core
 HOST-SUFFIX,lovart.ai,media
 
+# LTX Studio / Core
+HOST-SUFFIX,ltx.io,media
+HOST-SUFFIX,ltx.studio,media
+
 # Luma AI / Core
 HOST-SUFFIX,lumalabs.ai,media
 
@@ -68,11 +118,20 @@ HOST-SUFFIX,minimax.io,media
 HOST-SUFFIX,minimaxi.com,media
 HOST-SUFFIX,xingyeai.com,media
 
+# OiiOii / Core
+HOST,static-oiioii-sg.hogiai.cn,media
+HOST-SUFFIX,oiioii.ai,media
+HOST-SUFFIX,oiioii.art,media
+HOST-SUFFIX,oiioii.tv,media
+
 # OpenArt / Core
 HOST-SUFFIX,openart.ai,media
 
 # Pika / Core
 HOST-SUFFIX,pika.art,media
+
+# PixVerse / Core
+HOST-SUFFIX,pixverse.ai,media
 
 # Recraft / Core
 HOST-SUFFIX,recraft.ai,media
@@ -80,6 +139,13 @@ HOST-SUFFIX,recraft.ai,media
 # Runway / Core
 HOST-SUFFIX,runway.com,media
 HOST-SUFFIX,runwayml.com,media
+
+# Seko / Core
+HOST,seko-resource.sensetime.com,media
+HOST-SUFFIX,seko.sensetime.com,media
+
+# SkyReels / Core
+HOST-SUFFIX,skyreels.ai,media
 
 # Stability AI / Core
 HOST-SUFFIX,stability.ai,media
@@ -90,6 +156,13 @@ HOST-SUFFIX,suno.com,media
 
 # Synthesia / Core
 HOST-SUFFIX,synthesia.io,media
+
+# TapNow / Core
+HOST-SUFFIX,tapnow.ai,media
+HOST-SUFFIX,tapnow.plus,media
+
+# TapNow (China) / Core
+HOST-SUFFIX,tapnow.top,media
 
 # Tencent AI / Core
 HOST,api.hunyuan.cloud.tencent.com,media
@@ -102,3 +175,20 @@ HOST-SUFFIX,yuanqi.tencent.com,media
 
 # Udio / Core
 HOST-SUFFIX,udio.com,media
+
+# Vidu / Core
+HOST-SUFFIX,vidu.com,media
+HOST-SUFFIX,vidu.studio,media
+
+# Vidu (China) / Core
+HOST-SUFFIX,vidu.cn,media
+HOST-SUFFIX,vidu.zone,media
+
+# Wan / Core
+HOST,cdn.wanxai.com,media
+HOST-SUFFIX,wan.video,media
+
+# Wan (China) / Core
+HOST,cdn.wanx.aliyuncs.com,media
+HOST,wanx.biz.aliyun.com,media
+HOST,wanxiang.aliyun.com,media

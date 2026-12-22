@@ -1,0 +1,14 @@
+provider: higgsfield
+name: Higgsfield
+description: Higgsfield AI filmmaking and short drama production.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domain:
+        - images.higgs.ai
+      domainSuffix:
+        - higgsfield.ai

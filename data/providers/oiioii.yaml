@@ -1,0 +1,16 @@
+provider: oiioii
+name: OiiOii
+description: OiiOii animation and short film creation.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domain:
+        - static-oiioii-sg.hogiai.cn
+      domainSuffix:
+        - oiioii.ai
+        - oiioii.art
+        - oiioii.tv

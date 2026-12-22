@@ -94,6 +94,25 @@ HOST,xinghuo.xfyun.cn,cn
 HOST,console.xfyun.cn,cn
 HOST,sso.xfyun.cn,cn
 
+# Jimeng AI / Core
+HOST-SUFFIX,jimeng.jianying.com,cn
+
+# Jimeng AI / Resources
+HOST,frontier.jianying.com,cn
+HOST,lf3-lv-buz.vlabstatic.com,cn
+HOST,p11-artist-safe-sign.byteimg.com,cn
+HOST,p11-dreamina-safe-sign.byteimg.com,cn
+HOST,p11-seeyou-cn.byteimg.com,cn
+HOST,p26-artist-safe-sign.byteimg.com,cn
+HOST,p26-dreamina-safe-sign.byteimg.com,cn
+HOST,p26-dreamina-sign.byteimg.com,cn
+HOST,p3-artist-safe-sign.byteimg.com,cn
+HOST,p3-dreamina-safe-sign.byteimg.com,cn
+HOST,p3-dreamina-sign.byteimg.com,cn
+HOST,p9-dreamina-sign.byteimg.com,cn
+HOST,v3-artist.vlabvod.com,cn
+HOST,v6-artist.vlabvod.com,cn
+
 # Kling AI / Core
 HOST-SUFFIX,kechuangai.com,cn
 HOST-SUFFIX,kling-ai.com,cn
@@ -147,6 +166,10 @@ HOST-SUFFIX,ppio.com,cn
 HOST-SUFFIX,rwkv.cn,cn
 HOST-SUFFIX,rwkv.com,cn
 
+# Seko / Core
+HOST,seko-resource.sensetime.com,cn
+HOST-SUFFIX,seko.sensetime.com,cn
+
 # SenseNova / Core
 HOST-SUFFIX,sensenova.cn,cn
 
@@ -162,6 +185,9 @@ HOST-SUFFIX,stepfun.com,cn
 HOST-SUFFIX,tabbit.ai,cn
 HOST-SUFFIX,tabbit.com,cn
 
+# TapNow (China) / Core
+HOST-SUFFIX,tapnow.top,cn
+
 # Tencent AI / Core
 HOST,api.hunyuan.cloud.tencent.com,cn
 HOST,hunyuan.tencentcloudapi.com,cn
@@ -171,12 +197,21 @@ HOST-SUFFIX,hunyuan.tencent.com,cn
 HOST-SUFFIX,yuanbao.tencent.com,cn
 HOST-SUFFIX,yuanqi.tencent.com,cn
 
+# Vidu (China) / Core
+HOST-SUFFIX,vidu.cn,cn
+HOST-SUFFIX,vidu.zone,cn
+
 # Volcengine AI / Core
 HOST,ark.cn-beijing.volces.com,cn
 HOST-SUFFIX,doubao.com,cn
 
 # Volcengine AI / Discovered
 HOST-SUFFIX,doubao-dev.com,cn
+
+# Wan (China) / Core
+HOST,cdn.wanx.aliyuncs.com,cn
+HOST,wanx.biz.aliyun.com,cn
+HOST,wanxiang.aliyun.com,cn
 
 # Xiaomi AI / Core
 HOST-SUFFIX,miaibox.com,cn
@@ -259,7 +294,6 @@ HOST-SUFFIX,sensefoundry.cn,cn
 HOST-SUFFIX,shunjing.xin,cn
 HOST-SUFFIX,skillhub.cn,cn
 HOST-SUFFIX,sleeplesshorizon.cn,cn
-HOST-SUFFIX,tapnow.top,cn
 HOST-SUFFIX,tiangong.cn,cn
 HOST-SUFFIX,unisound.com,cn
 HOST-SUFFIX,xiaohuanxiong.com,cn

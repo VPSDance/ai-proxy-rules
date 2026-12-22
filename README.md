@@ -143,6 +143,18 @@ rules:
 - Runway (`runway`) - `media`
 - Pika (`pika`) - `media`
 - Luma AI (`luma-ai`) - `media`
+- Dreamina (`dreamina`) - `media`
+- Hailuo AI (`hailuo-ai`) - `media`
+- Vidu (`vidu`) - `media`
+- PixVerse (`pixverse`) - `media`
+- Higgsfield (`higgsfield`) - `media`
+- Wan (`wan`) - `media`
+- OiiOii (`oiioii`) - `media`
+- TapNow (`tapnow`) - `media`
+- Krea (`krea`) - `media`
+- LTX Studio (`ltx-studio`) - `media`
+- SkyReels (`skyreels`) - `media`
+- InVideo (`invideo`) - `media`
 - HeyGen (`heygen`) - `media`
 - Synthesia (`synthesia`) - `media`
 - Descript (`descript`) - `media`
@@ -180,6 +192,11 @@ rules:
 - LongCat (`longcat`): 美团 LongCat - `coding` `model`
 - Tabbit (`tabbit`): 美团页问
 - Kling AI (`kling-ai`): 快手可灵 - `media`
+- Jimeng AI (`jimeng`): 字节跳动即梦 AI - `media`
+- Vidu (China) (`vidu-cn`): 生数科技 Vidu - `media`
+- Wan (China) (`wan-cn`): 阿里通义万相 - `media`
+- Seko (`seko`): 商汤 Seko - `media`
+- TapNow (China) (`tapnow-cn`): TapNow 中国版 - `media`
 - LiblibAI / LibTV (`liblib`): 哩布哩布 AI / LibTV - `media`
 - RWKV (`rwkv`): RWKV 大模型 - `model`
 - Baidu Miaoda (`miaoda`): 百度秒哒 - `coding`

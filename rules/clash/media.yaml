@@ -23,22 +23,68 @@ payload:
   # Descript / Core
   - DOMAIN-SUFFIX,descript.com
 
+  # Dreamina / Core
+  - DOMAIN-SUFFIX,dreamina.capcut.com
+
+  # Dreamina / Resources
+  - DOMAIN,commerce-api-sg.capcut.com
+  - DOMAIN,edit-api-sg.capcut.com
+  - DOMAIN,frontier-sg.capcut.com
+  - DOMAIN,p16-dreamina-sign-sg.ibyteimg.com
+  - DOMAIN,p16-seeyou-sg.ibyteimg.com
+  - DOMAIN,p19-dreamina-sign-sg.ibyteimg.com
+  - DOMAIN,sf16-web-login-neutral.capcutstatic.com
+  - DOMAIN,sf16-web-tos-buz.capcutstatic.com
+  - DOMAIN,v16-cc.capcut.com
+
   # ElevenLabs / Core
   - DOMAIN-SUFFIX,elevenlabs.com
   - DOMAIN-SUFFIX,elevenlabs.io
   - DOMAIN-SUFFIX,elevenlabsusercontent.com
 
+  # Hailuo AI / Core
+  - DOMAIN-SUFFIX,hailuoai.video
+
   # HeyGen / Core
   - DOMAIN-SUFFIX,heygen.com
 
+  # Higgsfield / Core
+  - DOMAIN,images.higgs.ai
+  - DOMAIN-SUFFIX,higgsfield.ai
+
   # Ideogram / Core
   - DOMAIN-SUFFIX,ideogram.ai
+
+  # InVideo / Core
+  - DOMAIN-SUFFIX,invideo.io
+
+  # Jimeng AI / Core
+  - DOMAIN-SUFFIX,jimeng.jianying.com
+
+  # Jimeng AI / Resources
+  - DOMAIN,frontier.jianying.com
+  - DOMAIN,lf3-lv-buz.vlabstatic.com
+  - DOMAIN,p11-artist-safe-sign.byteimg.com
+  - DOMAIN,p11-dreamina-safe-sign.byteimg.com
+  - DOMAIN,p11-seeyou-cn.byteimg.com
+  - DOMAIN,p26-artist-safe-sign.byteimg.com
+  - DOMAIN,p26-dreamina-safe-sign.byteimg.com
+  - DOMAIN,p26-dreamina-sign.byteimg.com
+  - DOMAIN,p3-artist-safe-sign.byteimg.com
+  - DOMAIN,p3-dreamina-safe-sign.byteimg.com
+  - DOMAIN,p3-dreamina-sign.byteimg.com
+  - DOMAIN,p9-dreamina-sign.byteimg.com
+  - DOMAIN,v3-artist.vlabvod.com
+  - DOMAIN,v6-artist.vlabvod.com
 
   # Kling AI / Core
   - DOMAIN-SUFFIX,kechuangai.com
   - DOMAIN-SUFFIX,kling-ai.com
   - DOMAIN-SUFFIX,kling.ai
   - DOMAIN-SUFFIX,klingai.com
+
+  # Krea / Core
+  - DOMAIN-SUFFIX,krea.ai
 
   # Leonardo AI / Core
   - DOMAIN-SUFFIX,leonardo.ai
@@ -55,6 +101,10 @@ payload:
   # Lovart / Core
   - DOMAIN-SUFFIX,lovart.ai
 
+  # LTX Studio / Core
+  - DOMAIN-SUFFIX,ltx.io
+  - DOMAIN-SUFFIX,ltx.studio
+
   # Luma AI / Core
   - DOMAIN-SUFFIX,lumalabs.ai
 
@@ -69,11 +119,20 @@ payload:
   - DOMAIN-SUFFIX,minimaxi.com
   - DOMAIN-SUFFIX,xingyeai.com
 
+  # OiiOii / Core
+  - DOMAIN,static-oiioii-sg.hogiai.cn
+  - DOMAIN-SUFFIX,oiioii.ai
+  - DOMAIN-SUFFIX,oiioii.art
+  - DOMAIN-SUFFIX,oiioii.tv
+
   # OpenArt / Core
   - DOMAIN-SUFFIX,openart.ai
 
   # Pika / Core
   - DOMAIN-SUFFIX,pika.art
+
+  # PixVerse / Core
+  - DOMAIN-SUFFIX,pixverse.ai
 
   # Recraft / Core
   - DOMAIN-SUFFIX,recraft.ai
@@ -81,6 +140,13 @@ payload:
   # Runway / Core
   - DOMAIN-SUFFIX,runway.com
   - DOMAIN-SUFFIX,runwayml.com
+
+  # Seko / Core
+  - DOMAIN,seko-resource.sensetime.com
+  - DOMAIN-SUFFIX,seko.sensetime.com
+
+  # SkyReels / Core
+  - DOMAIN-SUFFIX,skyreels.ai
 
   # Stability AI / Core
   - DOMAIN-SUFFIX,stability.ai
@@ -91,6 +157,13 @@ payload:
 
   # Synthesia / Core
   - DOMAIN-SUFFIX,synthesia.io
+
+  # TapNow / Core
+  - DOMAIN-SUFFIX,tapnow.ai
+  - DOMAIN-SUFFIX,tapnow.plus
+
+  # TapNow (China) / Core
+  - DOMAIN-SUFFIX,tapnow.top
 
   # Tencent AI / Core
   - DOMAIN,api.hunyuan.cloud.tencent.com
@@ -103,3 +176,20 @@ payload:
 
   # Udio / Core
   - DOMAIN-SUFFIX,udio.com
+
+  # Vidu / Core
+  - DOMAIN-SUFFIX,vidu.com
+  - DOMAIN-SUFFIX,vidu.studio
+
+  # Vidu (China) / Core
+  - DOMAIN-SUFFIX,vidu.cn
+  - DOMAIN-SUFFIX,vidu.zone
+
+  # Wan / Core
+  - DOMAIN,cdn.wanxai.com
+  - DOMAIN-SUFFIX,wan.video
+
+  # Wan (China) / Core
+  - DOMAIN,cdn.wanx.aliyuncs.com
+  - DOMAIN,wanx.biz.aliyun.com
+  - DOMAIN,wanxiang.aliyun.com

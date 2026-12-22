@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "seko-resource.sensetime.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "seko.sensetime.com"
+      ]
+    }
+  ]
+}

@@ -235,6 +235,20 @@ payload:
   # Dify / Core
   - DOMAIN-SUFFIX,dify.ai
 
+  # Dreamina / Core
+  - DOMAIN-SUFFIX,dreamina.capcut.com
+
+  # Dreamina / Resources
+  - DOMAIN,commerce-api-sg.capcut.com
+  - DOMAIN,edit-api-sg.capcut.com
+  - DOMAIN,frontier-sg.capcut.com
+  - DOMAIN,p16-dreamina-sign-sg.ibyteimg.com
+  - DOMAIN,p16-seeyou-sg.ibyteimg.com
+  - DOMAIN,p19-dreamina-sign-sg.ibyteimg.com
+  - DOMAIN,sf16-web-login-neutral.capcutstatic.com
+  - DOMAIN,sf16-web-tos-buz.capcutstatic.com
+  - DOMAIN,v16-cc.capcut.com
+
   # DuckDuckGo AI / Core
   - DOMAIN-SUFFIX,duck.ai
 
@@ -332,11 +346,18 @@ payload:
   # H2O.ai / Core
   - DOMAIN-SUFFIX,h2o.ai
 
+  # Hailuo AI / Core
+  - DOMAIN-SUFFIX,hailuoai.video
+
   # Hermes Agent / Core
   - DOMAIN-SUFFIX,hermes-agent.nousresearch.com
 
   # HeyGen / Core
   - DOMAIN-SUFFIX,heygen.com
+
+  # Higgsfield / Core
+  - DOMAIN,images.higgs.ai
+  - DOMAIN-SUFFIX,higgsfield.ai
 
   # Hugging Face / Core
   - DOMAIN-SUFFIX,hf.co
@@ -349,6 +370,9 @@ payload:
   # Inflection / Pi / Core
   - DOMAIN-SUFFIX,inflection.ai
   - DOMAIN-SUFFIX,pi.ai
+
+  # InVideo / Core
+  - DOMAIN-SUFFIX,invideo.io
 
   # Jasper / Core
   - DOMAIN-SUFFIX,jasper.ai
@@ -364,6 +388,9 @@ payload:
 
   # Kiro / Core
   - DOMAIN-SUFFIX,kiro.dev
+
+  # Krea / Core
+  - DOMAIN-SUFFIX,krea.ai
 
   # LangChain / Core
   - DOMAIN-SUFFIX,langchain.com
@@ -383,6 +410,10 @@ payload:
 
   # Lovart / Core
   - DOMAIN-SUFFIX,lovart.ai
+
+  # LTX Studio / Core
+  - DOMAIN-SUFFIX,ltx.io
+  - DOMAIN-SUFFIX,ltx.studio
 
   # Luma AI / Core
   - DOMAIN-SUFFIX,lumalabs.ai
@@ -418,6 +449,12 @@ payload:
   # NVIDIA NIM / Core
   - DOMAIN,build.nvidia.com
   - DOMAIN,integrate.api.nvidia.com
+
+  # OiiOii / Core
+  - DOMAIN,static-oiioii-sg.hogiai.cn
+  - DOMAIN-SUFFIX,oiioii.ai
+  - DOMAIN-SUFFIX,oiioii.art
+  - DOMAIN-SUFFIX,oiioii.tv
 
   # Ollama / Core
   - DOMAIN-SUFFIX,ollama.com
@@ -516,6 +553,9 @@ payload:
   # Pika / Core
   - DOMAIN-SUFFIX,pika.art
 
+  # PixVerse / Core
+  - DOMAIN-SUFFIX,pixverse.ai
+
   # Poe / Core
   - DOMAIN-SUFFIX,poe.com
   - DOMAIN-SUFFIX,poecdn.net
@@ -541,6 +581,9 @@ payload:
   - DOMAIN-SUFFIX,runway.com
   - DOMAIN-SUFFIX,runwayml.com
 
+  # SkyReels / Core
+  - DOMAIN-SUFFIX,skyreels.ai
+
   # Sourcegraph / Core
   - DOMAIN-SUFFIX,ampcode.com
   - DOMAIN-SUFFIX,ampworkers.com
@@ -560,6 +603,10 @@ payload:
   # Tabnine / Core
   - DOMAIN-SUFFIX,tabnine.com
 
+  # TapNow / Core
+  - DOMAIN-SUFFIX,tapnow.ai
+  - DOMAIN-SUFFIX,tapnow.plus
+
   # Together AI / Core
   - DOMAIN-SUFFIX,together.ai
   - DOMAIN-SUFFIX,together.xyz
@@ -574,8 +621,16 @@ payload:
   # Vercel AI Gateway / Core
   - DOMAIN,ai-gateway.vercel.sh
 
+  # Vidu / Core
+  - DOMAIN-SUFFIX,vidu.com
+  - DOMAIN-SUFFIX,vidu.studio
+
   # Voyage AI / Core
   - DOMAIN-SUFFIX,voyageai.com
+
+  # Wan / Core
+  - DOMAIN,cdn.wanxai.com
+  - DOMAIN-SUFFIX,wan.video
 
   # Windsurf / Core
   - DOMAIN-SUFFIX,codeium.com
@@ -620,7 +675,6 @@ payload:
   - DOMAIN-SUFFIX,spicywriter.com
   - DOMAIN-SUFFIX,syntx.ai
   - DOMAIN-SUFFIX,talkai.info
-  - DOMAIN-SUFFIX,tapnow.ai
   - DOMAIN-SUFFIX,tripo3d.ai
   - DOMAIN-SUFFIX,typesafe.ai
   - DOMAIN-SUFFIX,undetectable.ai

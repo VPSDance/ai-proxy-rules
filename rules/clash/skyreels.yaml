@@ -1,0 +1,7 @@
+# AI Proxy Rules - SkyReels
+# SkyReels video and short drama creation.
+# https://github.com/VPSDance/ai-proxy-rules
+
+payload:
+  # Core
+  - DOMAIN-SUFFIX,skyreels.ai

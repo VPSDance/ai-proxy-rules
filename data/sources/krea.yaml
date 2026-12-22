@@ -1,0 +1,10 @@
+provider: krea
+name: Krea
+description: Krea image and video generation and editing.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - krea.ai

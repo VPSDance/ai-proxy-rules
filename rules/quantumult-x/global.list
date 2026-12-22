@@ -223,6 +223,20 @@ HOST-SUFFIX,diabrowser.engineering,global
 # Dify / Core
 HOST-SUFFIX,dify.ai,global
 
+# Dreamina / Core
+HOST-SUFFIX,dreamina.capcut.com,global
+
+# Dreamina / Resources
+HOST,commerce-api-sg.capcut.com,global
+HOST,edit-api-sg.capcut.com,global
+HOST,frontier-sg.capcut.com,global
+HOST,p16-dreamina-sign-sg.ibyteimg.com,global
+HOST,p16-seeyou-sg.ibyteimg.com,global
+HOST,p19-dreamina-sign-sg.ibyteimg.com,global
+HOST,sf16-web-login-neutral.capcutstatic.com,global
+HOST,sf16-web-tos-buz.capcutstatic.com,global
+HOST,v16-cc.capcut.com,global
+
 # DuckDuckGo AI / Core
 HOST-SUFFIX,duck.ai,global
 
@@ -317,11 +331,18 @@ HOST-SUFFIX,groq.com,global
 # H2O.ai / Core
 HOST-SUFFIX,h2o.ai,global
 
+# Hailuo AI / Core
+HOST-SUFFIX,hailuoai.video,global
+
 # Hermes Agent / Core
 HOST-SUFFIX,hermes-agent.nousresearch.com,global
 
 # HeyGen / Core
 HOST-SUFFIX,heygen.com,global
+
+# Higgsfield / Core
+HOST,images.higgs.ai,global
+HOST-SUFFIX,higgsfield.ai,global
 
 # Hugging Face / Core
 HOST-SUFFIX,hf.co,global
@@ -334,6 +355,9 @@ HOST-SUFFIX,ideogram.ai,global
 # Inflection / Pi / Core
 HOST-SUFFIX,inflection.ai,global
 HOST-SUFFIX,pi.ai,global
+
+# InVideo / Core
+HOST-SUFFIX,invideo.io,global
 
 # Jasper / Core
 HOST-SUFFIX,jasper.ai,global
@@ -349,6 +373,9 @@ HOST-SUFFIX,kilo.codes,global
 
 # Kiro / Core
 HOST-SUFFIX,kiro.dev,global
+
+# Krea / Core
+HOST-SUFFIX,krea.ai,global
 
 # LangChain / Core
 HOST-SUFFIX,langchain.com,global
@@ -368,6 +395,10 @@ HOST-SUFFIX,lovable.dev,global
 
 # Lovart / Core
 HOST-SUFFIX,lovart.ai,global
+
+# LTX Studio / Core
+HOST-SUFFIX,ltx.io,global
+HOST-SUFFIX,ltx.studio,global
 
 # Luma AI / Core
 HOST-SUFFIX,lumalabs.ai,global
@@ -403,6 +434,12 @@ HOST-SUFFIX,novita.ai,global
 # NVIDIA NIM / Core
 HOST,build.nvidia.com,global
 HOST,integrate.api.nvidia.com,global
+
+# OiiOii / Core
+HOST,static-oiioii-sg.hogiai.cn,global
+HOST-SUFFIX,oiioii.ai,global
+HOST-SUFFIX,oiioii.art,global
+HOST-SUFFIX,oiioii.tv,global
 
 # Ollama / Core
 HOST-SUFFIX,ollama.com,global
@@ -494,6 +531,9 @@ HOST-SUFFIX,phind.com,global
 # Pika / Core
 HOST-SUFFIX,pika.art,global
 
+# PixVerse / Core
+HOST-SUFFIX,pixverse.ai,global
+
 # Poe / Core
 HOST-SUFFIX,poe.com,global
 HOST-SUFFIX,poecdn.net,global
@@ -519,6 +559,9 @@ HOST-SUFFIX,replit.dev,global
 HOST-SUFFIX,runway.com,global
 HOST-SUFFIX,runwayml.com,global
 
+# SkyReels / Core
+HOST-SUFFIX,skyreels.ai,global
+
 # Sourcegraph / Core
 HOST-SUFFIX,ampcode.com,global
 HOST-SUFFIX,ampworkers.com,global
@@ -538,6 +581,10 @@ HOST-SUFFIX,synthesia.io,global
 # Tabnine / Core
 HOST-SUFFIX,tabnine.com,global
 
+# TapNow / Core
+HOST-SUFFIX,tapnow.ai,global
+HOST-SUFFIX,tapnow.plus,global
+
 # Together AI / Core
 HOST-SUFFIX,together.ai,global
 HOST-SUFFIX,together.xyz,global
@@ -552,8 +599,16 @@ HOST-SUFFIX,v0.dev,global
 # Vercel AI Gateway / Core
 HOST,ai-gateway.vercel.sh,global
 
+# Vidu / Core
+HOST-SUFFIX,vidu.com,global
+HOST-SUFFIX,vidu.studio,global
+
 # Voyage AI / Core
 HOST-SUFFIX,voyageai.com,global
+
+# Wan / Core
+HOST,cdn.wanxai.com,global
+HOST-SUFFIX,wan.video,global
 
 # Windsurf / Core
 HOST-SUFFIX,codeium.com,global
@@ -595,7 +650,6 @@ HOST-SUFFIX,sider.ai,global
 HOST-SUFFIX,spicywriter.com,global
 HOST-SUFFIX,syntx.ai,global
 HOST-SUFFIX,talkai.info,global
-HOST-SUFFIX,tapnow.ai,global
 HOST-SUFFIX,tripo3d.ai,global
 HOST-SUFFIX,typesafe.ai,global
 HOST-SUFFIX,undetectable.ai,global

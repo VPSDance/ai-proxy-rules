@@ -1,0 +1,8 @@
+# AI Proxy Rules - Wan
+# Wan international video and image generation.
+# https://github.com/VPSDance/ai-proxy-rules
+
+domain_set:
+  - "cdn.wanxai.com"
+domain_suffix_set:
+  - "wan.video"

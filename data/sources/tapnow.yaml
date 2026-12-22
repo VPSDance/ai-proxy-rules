@@ -1,0 +1,11 @@
+provider: tapnow
+name: TapNow
+description: TapNow international creative workspace and media.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - tapnow.ai
+        - tapnow.plus

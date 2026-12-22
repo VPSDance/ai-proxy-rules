@@ -295,6 +295,20 @@ HOST-SUFFIX,diabrowser.engineering,all
 # Dify / Core
 HOST-SUFFIX,dify.ai,all
 
+# Dreamina / Core
+HOST-SUFFIX,dreamina.capcut.com,all
+
+# Dreamina / Resources
+HOST,commerce-api-sg.capcut.com,all
+HOST,edit-api-sg.capcut.com,all
+HOST,frontier-sg.capcut.com,all
+HOST,p16-dreamina-sign-sg.ibyteimg.com,all
+HOST,p16-seeyou-sg.ibyteimg.com,all
+HOST,p19-dreamina-sign-sg.ibyteimg.com,all
+HOST,sf16-web-login-neutral.capcutstatic.com,all
+HOST,sf16-web-tos-buz.capcutstatic.com,all
+HOST,v16-cc.capcut.com,all
+
 # DuckDuckGo AI / Core
 HOST-SUFFIX,duck.ai,all
 
@@ -389,11 +403,18 @@ HOST-SUFFIX,groq.com,all
 # H2O.ai / Core
 HOST-SUFFIX,h2o.ai,all
 
+# Hailuo AI / Core
+HOST-SUFFIX,hailuoai.video,all
+
 # Hermes Agent / Core
 HOST-SUFFIX,hermes-agent.nousresearch.com,all
 
 # HeyGen / Core
 HOST-SUFFIX,heygen.com,all
+
+# Higgsfield / Core
+HOST,images.higgs.ai,all
+HOST-SUFFIX,higgsfield.ai,all
 
 # Huawei Cloud MaaS / Core
 HOST,api.modelarts-maas.com,all
@@ -427,6 +448,9 @@ HOST,sso.xfyun.cn,all
 HOST-SUFFIX,inflection.ai,all
 HOST-SUFFIX,pi.ai,all
 
+# InVideo / Core
+HOST-SUFFIX,invideo.io,all
+
 # Jasper / Core
 HOST-SUFFIX,jasper.ai,all
 
@@ -434,6 +458,25 @@ HOST-SUFFIX,jasper.ai,all
 HOST-SUFFIX,grazie.ai,all
 HOST-SUFFIX,grazie.aws.intellij.net,all
 HOST-SUFFIX,jetbrains.ai,all
+
+# Jimeng AI / Core
+HOST-SUFFIX,jimeng.jianying.com,all
+
+# Jimeng AI / Resources
+HOST,frontier.jianying.com,all
+HOST,lf3-lv-buz.vlabstatic.com,all
+HOST,p11-artist-safe-sign.byteimg.com,all
+HOST,p11-dreamina-safe-sign.byteimg.com,all
+HOST,p11-seeyou-cn.byteimg.com,all
+HOST,p26-artist-safe-sign.byteimg.com,all
+HOST,p26-dreamina-safe-sign.byteimg.com,all
+HOST,p26-dreamina-sign.byteimg.com,all
+HOST,p3-artist-safe-sign.byteimg.com,all
+HOST,p3-dreamina-safe-sign.byteimg.com,all
+HOST,p3-dreamina-sign.byteimg.com,all
+HOST,p9-dreamina-sign.byteimg.com,all
+HOST,v3-artist.vlabvod.com,all
+HOST,v6-artist.vlabvod.com,all
 
 # Kilo / Core
 HOST-SUFFIX,kilo.ai,all
@@ -447,6 +490,9 @@ HOST-SUFFIX,kechuangai.com,all
 HOST-SUFFIX,kling-ai.com,all
 HOST-SUFFIX,kling.ai,all
 HOST-SUFFIX,klingai.com,all
+
+# Krea / Core
+HOST-SUFFIX,krea.ai,all
 
 # LangChain / Core
 HOST-SUFFIX,langchain.com,all
@@ -480,6 +526,10 @@ HOST-SUFFIX,lovable.dev,all
 
 # Lovart / Core
 HOST-SUFFIX,lovart.ai,all
+
+# LTX Studio / Core
+HOST-SUFFIX,ltx.io,all
+HOST-SUFFIX,ltx.studio,all
 
 # Luma AI / Core
 HOST-SUFFIX,lumalabs.ai,all
@@ -540,6 +590,12 @@ HOST-SUFFIX,novita.ai,all
 # NVIDIA NIM / Core
 HOST,build.nvidia.com,all
 HOST,integrate.api.nvidia.com,all
+
+# OiiOii / Core
+HOST,static-oiioii-sg.hogiai.cn,all
+HOST-SUFFIX,oiioii.ai,all
+HOST-SUFFIX,oiioii.art,all
+HOST-SUFFIX,oiioii.tv,all
 
 # Ollama / Core
 HOST-SUFFIX,ollama.com,all
@@ -631,6 +687,9 @@ HOST-SUFFIX,phind.com,all
 # Pika / Core
 HOST-SUFFIX,pika.art,all
 
+# PixVerse / Core
+HOST-SUFFIX,pixverse.ai,all
+
 # Poe / Core
 HOST-SUFFIX,poe.com,all
 HOST-SUFFIX,poecdn.net,all
@@ -664,12 +723,19 @@ HOST-SUFFIX,runwayml.com,all
 HOST-SUFFIX,rwkv.cn,all
 HOST-SUFFIX,rwkv.com,all
 
+# Seko / Core
+HOST,seko-resource.sensetime.com,all
+HOST-SUFFIX,seko.sensetime.com,all
+
 # SenseNova / Core
 HOST-SUFFIX,sensenova.cn,all
 
 # SiliconFlow / Core
 HOST-SUFFIX,siliconflow.cn,all
 HOST-SUFFIX,siliconflow.com,all
+
+# SkyReels / Core
+HOST-SUFFIX,skyreels.ai,all
 
 # Sourcegraph / Core
 HOST-SUFFIX,ampcode.com,all
@@ -698,6 +764,13 @@ HOST-SUFFIX,tabbit.com,all
 # Tabnine / Core
 HOST-SUFFIX,tabnine.com,all
 
+# TapNow / Core
+HOST-SUFFIX,tapnow.ai,all
+HOST-SUFFIX,tapnow.plus,all
+
+# TapNow (China) / Core
+HOST-SUFFIX,tapnow.top,all
+
 # Tencent AI / Core
 HOST,api.hunyuan.cloud.tencent.com,all
 HOST,hunyuan.tencentcloudapi.com,all
@@ -721,6 +794,14 @@ HOST-SUFFIX,v0.dev,all
 # Vercel AI Gateway / Core
 HOST,ai-gateway.vercel.sh,all
 
+# Vidu / Core
+HOST-SUFFIX,vidu.com,all
+HOST-SUFFIX,vidu.studio,all
+
+# Vidu (China) / Core
+HOST-SUFFIX,vidu.cn,all
+HOST-SUFFIX,vidu.zone,all
+
 # Volcengine AI / Core
 HOST,ark.cn-beijing.volces.com,all
 HOST-SUFFIX,doubao.com,all
@@ -730,6 +811,15 @@ HOST-SUFFIX,doubao-dev.com,all
 
 # Voyage AI / Core
 HOST-SUFFIX,voyageai.com,all
+
+# Wan / Core
+HOST,cdn.wanxai.com,all
+HOST-SUFFIX,wan.video,all
+
+# Wan (China) / Core
+HOST,cdn.wanx.aliyuncs.com,all
+HOST,wanx.biz.aliyun.com,all
+HOST,wanxiang.aliyun.com,all
 
 # Windsurf / Core
 HOST-SUFFIX,codeium.com,all
@@ -795,7 +885,6 @@ HOST-SUFFIX,sider.ai,all
 HOST-SUFFIX,spicywriter.com,all
 HOST-SUFFIX,syntx.ai,all
 HOST-SUFFIX,talkai.info,all
-HOST-SUFFIX,tapnow.ai,all
 HOST-SUFFIX,tripo3d.ai,all
 HOST-SUFFIX,typesafe.ai,all
 HOST-SUFFIX,undetectable.ai,all
@@ -857,7 +946,6 @@ HOST-SUFFIX,sensefoundry.cn,all
 HOST-SUFFIX,shunjing.xin,all
 HOST-SUFFIX,skillhub.cn,all
 HOST-SUFFIX,sleeplesshorizon.cn,all
-HOST-SUFFIX,tapnow.top,all
 HOST-SUFFIX,tiangong.cn,all
 HOST-SUFFIX,unisound.com,all
 HOST-SUFFIX,xiaohuanxiong.com,all

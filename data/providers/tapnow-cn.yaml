@@ -1,0 +1,13 @@
+provider: tapnow-cn
+name: TapNow (China)
+description: TapNow creative workspace in China.
+scope: cn
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - tapnow.top

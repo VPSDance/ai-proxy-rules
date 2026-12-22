@@ -1,0 +1,18 @@
+# AI Proxy Rules - Dreamina
+# ByteDance Dreamina video and image creation with Seedance.
+# https://github.com/VPSDance/ai-proxy-rules
+
+payload:
+  # Core
+  - DOMAIN-SUFFIX,dreamina.capcut.com
+
+  # Resources
+  - DOMAIN,commerce-api-sg.capcut.com
+  - DOMAIN,edit-api-sg.capcut.com
+  - DOMAIN,frontier-sg.capcut.com
+  - DOMAIN,p16-dreamina-sign-sg.ibyteimg.com
+  - DOMAIN,p16-seeyou-sg.ibyteimg.com
+  - DOMAIN,p19-dreamina-sign-sg.ibyteimg.com
+  - DOMAIN,sf16-web-login-neutral.capcutstatic.com
+  - DOMAIN,sf16-web-tos-buz.capcutstatic.com
+  - DOMAIN,v16-cc.capcut.com

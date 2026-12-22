@@ -1,0 +1,10 @@
+# AI Proxy Rules - OiiOii
+# OiiOii animation and short film creation.
+# https://github.com/VPSDance/ai-proxy-rules
+
+payload:
+  # Core
+  - DOMAIN,static-oiioii-sg.hogiai.cn
+  - DOMAIN-SUFFIX,oiioii.ai
+  - DOMAIN-SUFFIX,oiioii.art
+  - DOMAIN-SUFFIX,oiioii.tv

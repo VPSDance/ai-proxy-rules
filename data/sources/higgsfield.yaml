@@ -1,0 +1,13 @@
+provider: higgsfield
+name: Higgsfield
+description: Higgsfield AI filmmaking and short drama production.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - higgsfield.ai
+      # Image delivery host referenced by the Higgsfield studio.
+      domain:
+        - images.higgs.ai

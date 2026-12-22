@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "static-oiioii-sg.hogiai.cn"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "oiioii.ai",
+        "oiioii.art",
+        "oiioii.tv"
+      ]
+    }
+  ]
+}

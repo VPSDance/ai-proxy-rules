@@ -22,16 +22,43 @@ HOST-SUFFIX,comfyregistry.org,global-media
 # Descript / Core
 HOST-SUFFIX,descript.com,global-media
 
+# Dreamina / Core
+HOST-SUFFIX,dreamina.capcut.com,global-media
+
+# Dreamina / Resources
+HOST,commerce-api-sg.capcut.com,global-media
+HOST,edit-api-sg.capcut.com,global-media
+HOST,frontier-sg.capcut.com,global-media
+HOST,p16-dreamina-sign-sg.ibyteimg.com,global-media
+HOST,p16-seeyou-sg.ibyteimg.com,global-media
+HOST,p19-dreamina-sign-sg.ibyteimg.com,global-media
+HOST,sf16-web-login-neutral.capcutstatic.com,global-media
+HOST,sf16-web-tos-buz.capcutstatic.com,global-media
+HOST,v16-cc.capcut.com,global-media
+
 # ElevenLabs / Core
 HOST-SUFFIX,elevenlabs.com,global-media
 HOST-SUFFIX,elevenlabs.io,global-media
 HOST-SUFFIX,elevenlabsusercontent.com,global-media
 
+# Hailuo AI / Core
+HOST-SUFFIX,hailuoai.video,global-media
+
 # HeyGen / Core
 HOST-SUFFIX,heygen.com,global-media
 
+# Higgsfield / Core
+HOST,images.higgs.ai,global-media
+HOST-SUFFIX,higgsfield.ai,global-media
+
 # Ideogram / Core
 HOST-SUFFIX,ideogram.ai,global-media
+
+# InVideo / Core
+HOST-SUFFIX,invideo.io,global-media
+
+# Krea / Core
+HOST-SUFFIX,krea.ai,global-media
 
 # Leonardo AI / Core
 HOST-SUFFIX,leonardo.ai,global-media
@@ -39,11 +66,21 @@ HOST-SUFFIX,leonardo.ai,global-media
 # Lovart / Core
 HOST-SUFFIX,lovart.ai,global-media
 
+# LTX Studio / Core
+HOST-SUFFIX,ltx.io,global-media
+HOST-SUFFIX,ltx.studio,global-media
+
 # Luma AI / Core
 HOST-SUFFIX,lumalabs.ai,global-media
 
 # Midjourney / Core
 HOST-SUFFIX,midjourney.com,global-media
+
+# OiiOii / Core
+HOST,static-oiioii-sg.hogiai.cn,global-media
+HOST-SUFFIX,oiioii.ai,global-media
+HOST-SUFFIX,oiioii.art,global-media
+HOST-SUFFIX,oiioii.tv,global-media
 
 # OpenArt / Core
 HOST-SUFFIX,openart.ai,global-media
@@ -51,12 +88,18 @@ HOST-SUFFIX,openart.ai,global-media
 # Pika / Core
 HOST-SUFFIX,pika.art,global-media
 
+# PixVerse / Core
+HOST-SUFFIX,pixverse.ai,global-media
+
 # Recraft / Core
 HOST-SUFFIX,recraft.ai,global-media
 
 # Runway / Core
 HOST-SUFFIX,runway.com,global-media
 HOST-SUFFIX,runwayml.com,global-media
+
+# SkyReels / Core
+HOST-SUFFIX,skyreels.ai,global-media
 
 # Stability AI / Core
 HOST-SUFFIX,stability.ai,global-media
@@ -68,5 +111,17 @@ HOST-SUFFIX,suno.com,global-media
 # Synthesia / Core
 HOST-SUFFIX,synthesia.io,global-media
 
+# TapNow / Core
+HOST-SUFFIX,tapnow.ai,global-media
+HOST-SUFFIX,tapnow.plus,global-media
+
 # Udio / Core
 HOST-SUFFIX,udio.com,global-media
+
+# Vidu / Core
+HOST-SUFFIX,vidu.com,global-media
+HOST-SUFFIX,vidu.studio,global-media
+
+# Wan / Core
+HOST,cdn.wanxai.com,global-media
+HOST-SUFFIX,wan.video,global-media

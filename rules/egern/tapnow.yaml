@@ -1,0 +1,7 @@
+# AI Proxy Rules - TapNow
+# TapNow international creative workspace and media.
+# https://github.com/VPSDance/ai-proxy-rules
+
+domain_suffix_set:
+  - "tapnow.ai"
+  - "tapnow.plus"

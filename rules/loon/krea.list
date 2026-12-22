@@ -1,0 +1,6 @@
+# AI Proxy Rules - Krea
+# Krea image and video generation and editing.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+DOMAIN-SUFFIX,krea.ai

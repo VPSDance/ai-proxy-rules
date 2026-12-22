@@ -1,9 +1,9 @@
 # STATUS
 
 Last generated: 2026-12-22
-Providers: 124 · Provider rules: 520
+Providers: 141 · Provider rules: 572
 
-[Additional auto-discovered rules](data/providers/_discovery.json): 19 global · 71 cn
+[Additional auto-discovered rules](data/providers/_discovery.json): 18 global · 70 cn
 
 | Provider | ID | Scope | Categories | Aliases | Rules | Sources |
 |---|---|---|---|---|---:|---|
@@ -45,6 +45,7 @@ Providers: 124 · Provider rules: 520
 | Devin | `devin` | global | coding | deepwiki | 2 | _handwritten_ |
 | Dia Browser | `dia-browser` | global | - | - | 2 | _handwritten_ |
 | Dify | `dify` | global | coding | - | 1 | _handwritten_ |
+| Dreamina | `dreamina` | global | media | - | 10 | _handwritten_ |
 | DuckDuckGo AI | `duck-ai` | global | - | - | 1 | _handwritten_ |
 | Eigent | `eigent` | global | - | - | 1 | _handwritten_ |
 | ElevenLabs | `elevenlabs` | global | media | eleven-labs | 3 | v2fly, fetched 2026-12-22 |
@@ -56,18 +57,23 @@ Providers: 124 · Provider rules: 520
 | Grammarly | `grammarly` | global | - | - | 1 | _handwritten_ |
 | Groq | `groq` | global | model | - | 1 | v2fly, fetched 2026-12-22 |
 | H2O.ai | `h2o-ai` | global | model | - | 1 | _handwritten_ |
+| Hailuo AI | `hailuo-ai` | global | media | - | 1 | _handwritten_ |
 | Hermes Agent | `hermes-agent` | global | - | - | 1 | _handwritten_ |
 | HeyGen | `heygen` | global | media | - | 1 | _handwritten_ |
+| Higgsfield | `higgsfield` | global | media | - | 2 | _handwritten_ |
 | Huawei Cloud MaaS | `huawei-maas` | cn | model | modelarts-maas | 1 | _handwritten_ |
 | Hugging Face | `huggingface` | global | model | hugging-face | 3 | v2fly, fetched 2026-12-22 |
 | Ideogram | `ideogram` | global | media | - | 1 | _handwritten_ |
 | iFLYTEK AI | `iflytek` | cn | coding, model | xinghuo, xingchen, astron | 13 | _handwritten_ |
 | Inflection / Pi | `inflection` | global | - | pi | 2 | _handwritten_ |
+| InVideo | `invideo` | global | media | - | 1 | _handwritten_ |
 | Jasper | `jasper` | global | - | - | 1 | _handwritten_ |
 | JetBrains AI | `jetbrains-ai` | global | coding | grazie, junie | 3 | v2fly, fetched 2026-12-22 |
+| Jimeng AI | `jimeng` | cn | media | - | 15 | _handwritten_ |
 | Kilo | `kilo` | global | coding | kilo-code | 2 | _handwritten_ |
 | Kiro | `kiro` | global | coding | - | 3 | _handwritten_ |
 | Kling AI | `kling-ai` | cn | media | kling, klingai | 4 | _handwritten_ |
+| Krea | `krea` | global | media | - | 1 | _handwritten_ |
 | LangChain | `langchain` | global | coding | - | 1 | _handwritten_ |
 | Leonardo AI | `leonardo-ai` | global | media | - | 1 | _handwritten_ |
 | LiblibAI / LibTV | `liblib` | cn | media | liblibai, libtv | 5 | _handwritten_ |
@@ -76,6 +82,7 @@ Providers: 124 · Provider rules: 520
 | LongCat | `longcat` | cn | coding, model | meituan-longcat | 3 | _handwritten_ |
 | Lovable | `lovable` | global | coding | - | 1 | _handwritten_ |
 | Lovart | `lovart` | global | media | - | 1 | _handwritten_ |
+| LTX Studio | `ltx-studio` | global | media | - | 2 | _handwritten_ |
 | Luma AI | `luma-ai` | global | media | dream-machine | 1 | _handwritten_ |
 | Manus | `manus` | global | coding | - | 2 | v2fly, fetched 2026-12-22 |
 | Meta AI | `meta-ai` | global | coding, model | llama, muse, muse-code, muse-spark | 13 | v2fly, fetched 2026-12-22; v2fly-meta-ai, fetched 2026-12-22 |
@@ -88,6 +95,7 @@ Providers: 124 · Provider rules: 520
 | Moonshot AI | `moonshot-ai` | cn | coding, model | kimi, kimi-code, moonshot | 4 | _handwritten_ |
 | Novita AI | `novita-ai` | global | model | novita | 1 | _handwritten_ |
 | NVIDIA NIM | `nvidia-nim` | global | model | nim | 2 | _handwritten_ |
+| OiiOii | `oiioii` | global | media | - | 4 | _handwritten_ |
 | Ollama | `ollama` | global | model | - | 1 | _handwritten_ |
 | OpenAI | `openai` | global | coding, model | chatgpt, codex | 58 | v2fly, fetched 2026-12-22 |
 | OpenArt | `openart` | global | media | - | 1 | _handwritten_ |
@@ -99,6 +107,7 @@ Providers: 124 · Provider rules: 520
 | Perplexity | `perplexity` | global | - | - | 5 | v2fly, fetched 2026-12-22 |
 | Phind | `phind` | global | - | - | 1 | _handwritten_ |
 | Pika | `pika` | global | media | - | 1 | _handwritten_ |
+| PixVerse | `pixverse` | global | media | - | 1 | _handwritten_ |
 | Poe | `poe` | global | - | - | 2 | v2fly, fetched 2026-12-22 |
 | PPIO | `ppio` | cn | model | - | 2 | _handwritten_ |
 | Qoder | `qoder` | global | coding | - | 1 | _handwritten_ |
@@ -107,8 +116,10 @@ Providers: 124 · Provider rules: 520
 | Replit | `replit` | global | coding | - | 5 | _handwritten_ |
 | Runway | `runway` | global | media | - | 2 | _handwritten_ |
 | RWKV | `rwkv` | cn | model | - | 2 | _handwritten_ |
+| Seko | `seko` | cn | media | - | 2 | _handwritten_ |
 | SenseNova | `sensenova` | cn | model | - | 1 | _handwritten_ |
 | SiliconFlow | `siliconflow` | cn | model | - | 2 | _handwritten_ |
+| SkyReels | `skyreels` | global | media | - | 1 | _handwritten_ |
 | Sourcegraph | `sourcegraph` | global | coding | cody, amp | 4 | _handwritten_ |
 | Stability AI | `stability-ai` | global | media | stable-diffusion | 1 | _handwritten_ |
 | StepFun | `stepfun` | cn | model | - | 2 | _handwritten_ |
@@ -116,13 +127,19 @@ Providers: 124 · Provider rules: 520
 | Synthesia | `synthesia` | global | media | - | 1 | _handwritten_ |
 | Tabbit | `tabbit` | cn | - | - | 2 | _handwritten_ |
 | Tabnine | `tabnine` | global | coding | - | 1 | _handwritten_ |
+| TapNow (China) | `tapnow-cn` | cn | media | - | 1 | _handwritten_ |
+| TapNow | `tapnow` | global | media | - | 2 | _handwritten_ |
 | Tencent AI | `tencent-ai` | cn | model, media | hunyuan, tokenhub, yuanbao, yuanqi | 7 | _handwritten_ |
 | Together AI | `together-ai` | global | model | - | 2 | _handwritten_ |
 | Udio | `udio` | global | media | - | 1 | _handwritten_ |
 | v0 | `v0` | global | coding | vercel-v0 | 2 | _handwritten_ |
 | Vercel AI Gateway | `vercel-ai-gateway` | global | model | - | 1 | _handwritten_ |
+| Vidu (China) | `vidu-cn` | cn | media | - | 2 | _handwritten_ |
+| Vidu | `vidu` | global | media | - | 2 | _handwritten_ |
 | Volcengine AI | `volcengine-ai` | cn | model | ark, doubao | 2 | _handwritten_ |
 | Voyage AI | `voyage-ai` | global | model | voyageai | 1 | _handwritten_ |
+| Wan (China) | `wan-cn` | cn | media | - | 3 | _handwritten_ |
+| Wan | `wan` | global | media | - | 2 | _handwritten_ |
 | Windsurf | `windsurf` | global | coding | codeium | 7 | v2fly, fetched 2026-12-22 |
 | xAI | `x-ai` | global | - | grok | 7 | v2fly, fetched 2026-12-22 |
 | Xiaomi AI | `xiaomi-ai` | cn | model | - | 5 | v2fly, fetched 2026-12-22 |

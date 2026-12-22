@@ -1,0 +1,8 @@
+# AI Proxy Rules - Seko
+# SenseTime Seko short drama and animation production.
+# https://github.com/VPSDance/ai-proxy-rules
+
+domain_set:
+  - "seko-resource.sensetime.com"
+domain_suffix_set:
+  - "seko.sensetime.com"

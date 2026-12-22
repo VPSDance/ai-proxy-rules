@@ -1,0 +1,8 @@
+# AI Proxy Rules - Vidu (China)
+# Vidu China video creation, API and media.
+# https://github.com/VPSDance/ai-proxy-rules
+
+payload:
+  # Core
+  - DOMAIN-SUFFIX,vidu.cn
+  - DOMAIN-SUFFIX,vidu.zone

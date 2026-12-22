@@ -94,6 +94,25 @@ DOMAIN,xinghuo.xfyun.cn
 DOMAIN,console.xfyun.cn
 DOMAIN,sso.xfyun.cn
 
+# Jimeng AI / Core
+DOMAIN-SUFFIX,jimeng.jianying.com
+
+# Jimeng AI / Resources
+DOMAIN,frontier.jianying.com
+DOMAIN,lf3-lv-buz.vlabstatic.com
+DOMAIN,p11-artist-safe-sign.byteimg.com
+DOMAIN,p11-dreamina-safe-sign.byteimg.com
+DOMAIN,p11-seeyou-cn.byteimg.com
+DOMAIN,p26-artist-safe-sign.byteimg.com
+DOMAIN,p26-dreamina-safe-sign.byteimg.com
+DOMAIN,p26-dreamina-sign.byteimg.com
+DOMAIN,p3-artist-safe-sign.byteimg.com
+DOMAIN,p3-dreamina-safe-sign.byteimg.com
+DOMAIN,p3-dreamina-sign.byteimg.com
+DOMAIN,p9-dreamina-sign.byteimg.com
+DOMAIN,v3-artist.vlabvod.com
+DOMAIN,v6-artist.vlabvod.com
+
 # Kling AI / Core
 DOMAIN-SUFFIX,kechuangai.com
 DOMAIN-SUFFIX,kling-ai.com
@@ -147,6 +166,10 @@ DOMAIN-SUFFIX,ppio.com
 DOMAIN-SUFFIX,rwkv.cn
 DOMAIN-SUFFIX,rwkv.com
 
+# Seko / Core
+DOMAIN,seko-resource.sensetime.com
+DOMAIN-SUFFIX,seko.sensetime.com
+
 # SenseNova / Core
 DOMAIN-SUFFIX,sensenova.cn
 
@@ -162,6 +185,9 @@ DOMAIN-SUFFIX,stepfun.com
 DOMAIN-SUFFIX,tabbit.ai
 DOMAIN-SUFFIX,tabbit.com
 
+# TapNow (China) / Core
+DOMAIN-SUFFIX,tapnow.top
+
 # Tencent AI / Core
 DOMAIN,api.hunyuan.cloud.tencent.com
 DOMAIN,hunyuan.tencentcloudapi.com
@@ -171,12 +197,21 @@ DOMAIN-SUFFIX,hunyuan.tencent.com
 DOMAIN-SUFFIX,yuanbao.tencent.com
 DOMAIN-SUFFIX,yuanqi.tencent.com
 
+# Vidu (China) / Core
+DOMAIN-SUFFIX,vidu.cn
+DOMAIN-SUFFIX,vidu.zone
+
 # Volcengine AI / Core
 DOMAIN,ark.cn-beijing.volces.com
 DOMAIN-SUFFIX,doubao.com
 
 # Volcengine AI / Discovered
 DOMAIN-SUFFIX,doubao-dev.com
+
+# Wan (China) / Core
+DOMAIN,cdn.wanx.aliyuncs.com
+DOMAIN,wanx.biz.aliyun.com
+DOMAIN,wanxiang.aliyun.com
 
 # Xiaomi AI / Core
 DOMAIN-SUFFIX,miaibox.com
@@ -259,7 +294,6 @@ DOMAIN-SUFFIX,sensefoundry.cn
 DOMAIN-SUFFIX,shunjing.xin
 DOMAIN-SUFFIX,skillhub.cn
 DOMAIN-SUFFIX,sleeplesshorizon.cn
-DOMAIN-SUFFIX,tapnow.top
 DOMAIN-SUFFIX,tiangong.cn
 DOMAIN-SUFFIX,unisound.com
 DOMAIN-SUFFIX,xiaohuanxiong.com

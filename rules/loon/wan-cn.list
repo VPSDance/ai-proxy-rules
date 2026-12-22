@@ -1,0 +1,8 @@
+# AI Proxy Rules - Wan (China)
+# Alibaba Wan video and image generation in China.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+DOMAIN,cdn.wanx.aliyuncs.com
+DOMAIN,wanx.biz.aliyun.com
+DOMAIN,wanxiang.aliyun.com

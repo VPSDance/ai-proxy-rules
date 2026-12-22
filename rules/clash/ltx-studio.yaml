@@ -1,0 +1,8 @@
+# AI Proxy Rules - LTX Studio
+# LTX Studio video production and LTX API.
+# https://github.com/VPSDance/ai-proxy-rules
+
+payload:
+  # Core
+  - DOMAIN-SUFFIX,ltx.io
+  - DOMAIN-SUFFIX,ltx.studio

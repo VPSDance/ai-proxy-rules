@@ -1,0 +1,15 @@
+provider: oiioii
+name: OiiOii
+description: OiiOii animation and short film creation.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - oiioii.ai
+        - oiioii.art
+        - oiioii.tv
+      # All three OiiOii apps reference this static asset host.
+      domain:
+        - static-oiioii-sg.hogiai.cn

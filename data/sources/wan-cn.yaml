@@ -1,0 +1,14 @@
+provider: wan-cn
+name: Wan (China)
+description: Alibaba Wan video and image generation in China.
+scope: cn
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      # wanxiang.aliyun.com redirects to the Wan page on the shared Tongyi site.
+      domain:
+        - cdn.wanx.aliyuncs.com
+        - wanx.biz.aliyun.com
+        - wanxiang.aliyun.com

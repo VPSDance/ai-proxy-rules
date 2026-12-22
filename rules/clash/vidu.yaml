@@ -1,0 +1,8 @@
+# AI Proxy Rules - Vidu
+# Vidu international video creation, API and media.
+# https://github.com/VPSDance/ai-proxy-rules
+
+payload:
+  # Core
+  - DOMAIN-SUFFIX,vidu.com
+  - DOMAIN-SUFFIX,vidu.studio

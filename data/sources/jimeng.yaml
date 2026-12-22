@@ -1,0 +1,29 @@
+provider: jimeng
+name: Jimeng AI
+description: ByteDance Jimeng video and image creation with Seedance.
+scope: cn
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - jimeng.jianying.com
+  - name: Resources
+    include:
+      # Jimeng /ai-tool/home references these Jianying and ByteDance hosts.
+      domain:
+        - frontier.jianying.com
+        - lf3-lv-buz.vlabstatic.com
+        - p3-artist-safe-sign.byteimg.com
+        - p3-dreamina-safe-sign.byteimg.com
+        - p3-dreamina-sign.byteimg.com
+        - p9-dreamina-sign.byteimg.com
+        - p11-artist-safe-sign.byteimg.com
+        - p11-dreamina-safe-sign.byteimg.com
+        - p11-seeyou-cn.byteimg.com
+        - p26-artist-safe-sign.byteimg.com
+        - p26-dreamina-safe-sign.byteimg.com
+        - p26-dreamina-sign.byteimg.com
+        - v3-artist.vlabvod.com
+        - v6-artist.vlabvod.com

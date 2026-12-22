@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "cdn.wanx.aliyuncs.com",
+        "wanx.biz.aliyun.com",
+        "wanxiang.aliyun.com"
+      ]
+    }
+  ]
+}

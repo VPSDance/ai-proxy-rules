@@ -1,0 +1,12 @@
+provider: vidu-cn
+name: Vidu (China)
+description: Vidu China video creation, API and media.
+scope: cn
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - vidu.cn
+        - vidu.zone

@@ -1,0 +1,6 @@
+# AI Proxy Rules - TapNow (China)
+# TapNow creative workspace in China.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST-SUFFIX,tapnow.top,tapnow-cn

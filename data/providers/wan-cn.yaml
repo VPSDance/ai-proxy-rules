@@ -1,0 +1,15 @@
+provider: wan-cn
+name: Wan (China)
+description: Alibaba Wan video and image generation in China.
+scope: cn
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domain:
+        - cdn.wanx.aliyuncs.com
+        - wanx.biz.aliyun.com
+        - wanxiang.aliyun.com

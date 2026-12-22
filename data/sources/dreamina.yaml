@@ -1,0 +1,23 @@
+provider: dreamina
+name: Dreamina
+description: ByteDance Dreamina video and image creation with Seedance.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - dreamina.capcut.com
+  - name: Resources
+    include:
+      # Dreamina /ai-tool/home uses these CapCut APIs and media hosts.
+      domain:
+        - commerce-api-sg.capcut.com
+        - edit-api-sg.capcut.com
+        - frontier-sg.capcut.com
+        - p16-dreamina-sign-sg.ibyteimg.com
+        - p16-seeyou-sg.ibyteimg.com
+        - p19-dreamina-sign-sg.ibyteimg.com
+        - sf16-web-login-neutral.capcutstatic.com
+        - sf16-web-tos-buz.capcutstatic.com
+        - v16-cc.capcut.com

@@ -1,0 +1,12 @@
+provider: invideo
+name: InVideo
+description: InVideo AI video creation and editing.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - invideo.io

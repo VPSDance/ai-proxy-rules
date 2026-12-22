@@ -1,0 +1,6 @@
+# AI Proxy Rules - InVideo
+# InVideo AI video creation and editing.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+DOMAIN-SUFFIX,invideo.io

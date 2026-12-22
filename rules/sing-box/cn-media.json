@@ -4,18 +4,37 @@
     {
       "domain": [
         "api.hunyuan.cloud.tencent.com",
+        "cdn.wanx.aliyuncs.com",
         "filecdn.minimax.chat",
+        "frontier.jianying.com",
         "hunyuan.tencentcloudapi.com",
+        "lf3-lv-buz.vlabstatic.com",
         "liblibai-online.liblib.cloud",
         "liblibai-web-static.liblib.cloud",
+        "p11-artist-safe-sign.byteimg.com",
+        "p11-dreamina-safe-sign.byteimg.com",
+        "p11-seeyou-cn.byteimg.com",
+        "p26-artist-safe-sign.byteimg.com",
+        "p26-dreamina-safe-sign.byteimg.com",
+        "p26-dreamina-sign.byteimg.com",
+        "p3-artist-safe-sign.byteimg.com",
+        "p3-dreamina-safe-sign.byteimg.com",
+        "p3-dreamina-sign.byteimg.com",
+        "p9-dreamina-sign.byteimg.com",
+        "seko-resource.sensetime.com",
         "tokenhub-intl.tencentmaas.com",
-        "tokenhub.tencentmaas.com"
+        "tokenhub.tencentmaas.com",
+        "v3-artist.vlabvod.com",
+        "v6-artist.vlabvod.com",
+        "wanx.biz.aliyun.com",
+        "wanxiang.aliyun.com"
       ]
     },
     {
       "domain_suffix": [
         "hailuoai.com",
         "hunyuan.tencent.com",
+        "jimeng.jianying.com",
         "kechuangai.com",
         "kling-ai.com",
         "kling.ai",
@@ -26,6 +45,10 @@
         "minimax.cn",
         "minimax.io",
         "minimaxi.com",
+        "seko.sensetime.com",
+        "tapnow.top",
+        "vidu.cn",
+        "vidu.zone",
         "xingyeai.com",
         "yuanbao.tencent.com",
         "yuanqi.tencent.com"

@@ -1,0 +1,12 @@
+provider: wan
+name: Wan
+description: Wan international video and image generation.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - wan.video
+      domain:
+        - cdn.wanxai.com

@@ -1,0 +1,12 @@
+provider: skyreels
+name: SkyReels
+description: SkyReels video and short drama creation.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - skyreels.ai

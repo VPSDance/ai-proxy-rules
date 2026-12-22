@@ -1,0 +1,11 @@
+provider: ltx-studio
+name: LTX Studio
+description: LTX Studio video production and LTX API.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - ltx.io
+        - ltx.studio

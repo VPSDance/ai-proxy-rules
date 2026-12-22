@@ -22,16 +22,43 @@ DOMAIN-SUFFIX,comfyregistry.org
 # Descript / Core
 DOMAIN-SUFFIX,descript.com
 
+# Dreamina / Core
+DOMAIN-SUFFIX,dreamina.capcut.com
+
+# Dreamina / Resources
+DOMAIN,commerce-api-sg.capcut.com
+DOMAIN,edit-api-sg.capcut.com
+DOMAIN,frontier-sg.capcut.com
+DOMAIN,p16-dreamina-sign-sg.ibyteimg.com
+DOMAIN,p16-seeyou-sg.ibyteimg.com
+DOMAIN,p19-dreamina-sign-sg.ibyteimg.com
+DOMAIN,sf16-web-login-neutral.capcutstatic.com
+DOMAIN,sf16-web-tos-buz.capcutstatic.com
+DOMAIN,v16-cc.capcut.com
+
 # ElevenLabs / Core
 DOMAIN-SUFFIX,elevenlabs.com
 DOMAIN-SUFFIX,elevenlabs.io
 DOMAIN-SUFFIX,elevenlabsusercontent.com
 
+# Hailuo AI / Core
+DOMAIN-SUFFIX,hailuoai.video
+
 # HeyGen / Core
 DOMAIN-SUFFIX,heygen.com
 
+# Higgsfield / Core
+DOMAIN,images.higgs.ai
+DOMAIN-SUFFIX,higgsfield.ai
+
 # Ideogram / Core
 DOMAIN-SUFFIX,ideogram.ai
+
+# InVideo / Core
+DOMAIN-SUFFIX,invideo.io
+
+# Krea / Core
+DOMAIN-SUFFIX,krea.ai
 
 # Leonardo AI / Core
 DOMAIN-SUFFIX,leonardo.ai
@@ -39,11 +66,21 @@ DOMAIN-SUFFIX,leonardo.ai
 # Lovart / Core
 DOMAIN-SUFFIX,lovart.ai
 
+# LTX Studio / Core
+DOMAIN-SUFFIX,ltx.io
+DOMAIN-SUFFIX,ltx.studio
+
 # Luma AI / Core
 DOMAIN-SUFFIX,lumalabs.ai
 
 # Midjourney / Core
 DOMAIN-SUFFIX,midjourney.com
+
+# OiiOii / Core
+DOMAIN,static-oiioii-sg.hogiai.cn
+DOMAIN-SUFFIX,oiioii.ai
+DOMAIN-SUFFIX,oiioii.art
+DOMAIN-SUFFIX,oiioii.tv
 
 # OpenArt / Core
 DOMAIN-SUFFIX,openart.ai
@@ -51,12 +88,18 @@ DOMAIN-SUFFIX,openart.ai
 # Pika / Core
 DOMAIN-SUFFIX,pika.art
 
+# PixVerse / Core
+DOMAIN-SUFFIX,pixverse.ai
+
 # Recraft / Core
 DOMAIN-SUFFIX,recraft.ai
 
 # Runway / Core
 DOMAIN-SUFFIX,runway.com
 DOMAIN-SUFFIX,runwayml.com
+
+# SkyReels / Core
+DOMAIN-SUFFIX,skyreels.ai
 
 # Stability AI / Core
 DOMAIN-SUFFIX,stability.ai
@@ -68,5 +111,17 @@ DOMAIN-SUFFIX,suno.com
 # Synthesia / Core
 DOMAIN-SUFFIX,synthesia.io
 
+# TapNow / Core
+DOMAIN-SUFFIX,tapnow.ai
+DOMAIN-SUFFIX,tapnow.plus
+
 # Udio / Core
 DOMAIN-SUFFIX,udio.com
+
+# Vidu / Core
+DOMAIN-SUFFIX,vidu.com
+DOMAIN-SUFFIX,vidu.studio
+
+# Wan / Core
+DOMAIN,cdn.wanxai.com
+DOMAIN-SUFFIX,wan.video
