@@ -3,6 +3,7 @@
 # https://github.com/VPSDance/ai-proxy-rules
 
 # Core
+HOST,cdn.hailuo.ai,minimax
 HOST,filecdn.minimax.chat,minimax
 HOST-SUFFIX,hailuoai.com,minimax
 HOST-SUFFIX,minimax.cn,minimax

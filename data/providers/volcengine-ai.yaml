@@ -16,6 +16,11 @@ groups:
         - ark.cn-beijing.volces.com
       domainSuffix:
         - doubao.com
+  - name: Doubao Voice
+    rules:
+      domain:
+        - openspeech.bytedance.com
+        - voice.cn-beijing.volces.com
   - name: Generated Media
     rules:
       domain:

@@ -1,0 +1,16 @@
+provider: moyin
+name: Moyin
+description: Moyin voiceovers for short videos and audiobooks.
+scope: cn
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - moyin.com
+  - name: Resources
+    include:
+      domain:
+        # www.moyin.com loads scripts and styles from /moyingongfang-prd/.
+        - tc-nj-backend-ms-pub-cdn.mobvoi.com

@@ -357,6 +357,9 @@ DOMAIN,v16-cc.capcut.com
 # DuckDuckGo AI / Core
 DOMAIN-SUFFIX,duck.ai
 
+# DupDub / Core
+DOMAIN-SUFFIX,dupdub.com
+
 # Eigent / Core
 DOMAIN-SUFFIX,eigent.ai
 
@@ -376,6 +379,9 @@ DOMAIN-SUFFIX,falrun.com
 
 # Fireworks AI / Core
 DOMAIN-SUFFIX,fireworks.ai
+
+# Fish Audio / Core
+DOMAIN-SUFFIX,fish.audio
 
 # Flova / Core
 DOMAIN-SUFFIX,flova.ai
@@ -506,6 +512,22 @@ DOMAIN,xinghuo.xfyun.cn
 DOMAIN,console.xfyun.cn
 DOMAIN,sso.xfyun.cn
 
+# iFLYTEK Voice / Studio
+DOMAIN,avatarcdn.xfyousheng.com
+DOMAIN,openstorage.xfyousheng.com
+DOMAIN,peiyin.xunfei.cn
+DOMAIN,static-openstorage.xfyousheng.com
+
+# iFLYTEK Voice / Speech Synthesis
+DOMAIN,api-dx.xf-yun.com
+DOMAIN,cbm01.cn-huabei-1.xf-yun.com
+DOMAIN,tts-api.xfyun.cn
+
+# iFLYTEK Voice / Voice Cloning
+DOMAIN,avatar-hci.xfyousheng.com
+DOMAIN,cn-huabei-1.xf-yun.com
+DOMAIN,opentrain.xfyousheng.com
+
 # Inflection / Pi / Core
 DOMAIN-SUFFIX,inflection.ai
 DOMAIN-SUFFIX,pi.ai
@@ -635,6 +657,7 @@ DOMAIN-SUFFIX,miaoda.cn
 DOMAIN-SUFFIX,midjourney.com
 
 # MiniMax / Core
+DOMAIN,cdn.hailuo.ai
 DOMAIN,filecdn.minimax.chat
 DOMAIN-SUFFIX,hailuoai.com
 DOMAIN-SUFFIX,minimax.cn
@@ -655,6 +678,15 @@ DOMAIN-SUFFIX,kimi.ai
 DOMAIN-SUFFIX,kimi.com
 DOMAIN-SUFFIX,moonshot.ai
 DOMAIN-SUFFIX,moonshot.cn
+
+# Moyin / Core
+DOMAIN-SUFFIX,moyin.com
+
+# Moyin / Resources
+DOMAIN,tc-nj-backend-ms-pub-cdn.mobvoi.com
+
+# Murf AI / Core
+DOMAIN-SUFFIX,murf.ai
 
 # Novita AI / Core
 DOMAIN-SUFFIX,novita.ai
@@ -778,6 +810,9 @@ DOMAIN-SUFFIX,ppio.com
 
 # Qoder / Core
 DOMAIN-SUFFIX,qoder.com
+
+# Rask AI / Core
+DOMAIN-SUFFIX,rask.ai
 
 # Recraft / Core
 DOMAIN-SUFFIX,recraft.ai
@@ -903,6 +938,10 @@ DOMAIN-SUFFIX,viggle.ai
 # Volcengine AI / Core
 DOMAIN,ark.cn-beijing.volces.com
 DOMAIN-SUFFIX,doubao.com
+
+# Volcengine AI / Doubao Voice
+DOMAIN,openspeech.bytedance.com
+DOMAIN,voice.cn-beijing.volces.com
 
 # Volcengine AI / Generated Media
 DOMAIN,ark-acg-cn-beijing.tos-cn-beijing.volces.com

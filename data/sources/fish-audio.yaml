@@ -1,0 +1,10 @@
+provider: fish-audio
+name: Fish Audio
+description: Fish Audio text-to-speech and instant voice cloning.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - fish.audio

@@ -49,6 +49,9 @@ DOMAIN,sf16-web-login-neutral.capcutstatic.com
 DOMAIN,sf16-web-tos-buz.capcutstatic.com
 DOMAIN,v16-cc.capcut.com
 
+# DupDub / Core
+DOMAIN-SUFFIX,dupdub.com
+
 # ElevenLabs / Core
 DOMAIN-SUFFIX,elevenlabs.com
 DOMAIN-SUFFIX,elevenlabs.io
@@ -59,6 +62,9 @@ DOMAIN-SUFFIX,fal.ai
 DOMAIN-SUFFIX,fal.media
 DOMAIN-SUFFIX,fal.run
 DOMAIN-SUFFIX,falrun.com
+
+# Fish Audio / Core
+DOMAIN-SUFFIX,fish.audio
 
 # Flova / Core
 DOMAIN-SUFFIX,flova.ai
@@ -83,6 +89,22 @@ DOMAIN-SUFFIX,higgsfield.ai
 
 # Ideogram / Core
 DOMAIN-SUFFIX,ideogram.ai
+
+# iFLYTEK Voice / Studio
+DOMAIN,avatarcdn.xfyousheng.com
+DOMAIN,openstorage.xfyousheng.com
+DOMAIN,peiyin.xunfei.cn
+DOMAIN,static-openstorage.xfyousheng.com
+
+# iFLYTEK Voice / Speech Synthesis
+DOMAIN,api-dx.xf-yun.com
+DOMAIN,cbm01.cn-huabei-1.xf-yun.com
+DOMAIN,tts-api.xfyun.cn
+
+# iFLYTEK Voice / Voice Cloning
+DOMAIN,avatar-hci.xfyousheng.com
+DOMAIN,cn-huabei-1.xf-yun.com
+DOMAIN,opentrain.xfyousheng.com
 
 # InVideo / Core
 DOMAIN-SUFFIX,invideo.io
@@ -151,12 +173,22 @@ DOMAIN-SUFFIX,lumalabs.ai
 DOMAIN-SUFFIX,midjourney.com
 
 # MiniMax / Core
+DOMAIN,cdn.hailuo.ai
 DOMAIN,filecdn.minimax.chat
 DOMAIN-SUFFIX,hailuoai.com
 DOMAIN-SUFFIX,minimax.cn
 DOMAIN-SUFFIX,minimax.io
 DOMAIN-SUFFIX,minimaxi.com
 DOMAIN-SUFFIX,xingyeai.com
+
+# Moyin / Core
+DOMAIN-SUFFIX,moyin.com
+
+# Moyin / Resources
+DOMAIN,tc-nj-backend-ms-pub-cdn.mobvoi.com
+
+# Murf AI / Core
+DOMAIN-SUFFIX,murf.ai
 
 # OiiOii / Core
 DOMAIN,static-oiioii-sg.hogiai.cn
@@ -172,6 +204,9 @@ DOMAIN-SUFFIX,pika.art
 
 # PixVerse / Core
 DOMAIN-SUFFIX,pixverse.ai
+
+# Rask AI / Core
+DOMAIN-SUFFIX,rask.ai
 
 # Recraft / Core
 DOMAIN-SUFFIX,recraft.ai
@@ -251,6 +286,10 @@ DOMAIN-SUFFIX,viggle.ai
 # Volcengine AI / Core
 DOMAIN,ark.cn-beijing.volces.com
 DOMAIN-SUFFIX,doubao.com
+
+# Volcengine AI / Doubao Voice
+DOMAIN,openspeech.bytedance.com
+DOMAIN,voice.cn-beijing.volces.com
 
 # Volcengine AI / Generated Media
 DOMAIN,ark-acg-cn-beijing.tos-cn-beijing.volces.com

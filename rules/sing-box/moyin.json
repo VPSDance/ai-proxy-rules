@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "tc-nj-backend-ms-pub-cdn.mobvoi.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "moyin.com"
+      ]
+    }
+  ]
+}

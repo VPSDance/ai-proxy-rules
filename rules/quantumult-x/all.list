@@ -346,6 +346,9 @@ HOST,v16-cc.capcut.com,all
 # DuckDuckGo AI / Core
 HOST-SUFFIX,duck.ai,all
 
+# DupDub / Core
+HOST-SUFFIX,dupdub.com,all
+
 # Eigent / Core
 HOST-SUFFIX,eigent.ai,all
 
@@ -365,6 +368,9 @@ HOST-SUFFIX,falrun.com,all
 
 # Fireworks AI / Core
 HOST-SUFFIX,fireworks.ai,all
+
+# Fish Audio / Core
+HOST-SUFFIX,fish.audio,all
 
 # Flova / Core
 HOST-SUFFIX,flova.ai,all
@@ -491,6 +497,22 @@ HOST,xinghuo.xfyun.cn,all
 # iFLYTEK AI / Authentication
 HOST,console.xfyun.cn,all
 HOST,sso.xfyun.cn,all
+
+# iFLYTEK Voice / Studio
+HOST,avatarcdn.xfyousheng.com,all
+HOST,openstorage.xfyousheng.com,all
+HOST,peiyin.xunfei.cn,all
+HOST,static-openstorage.xfyousheng.com,all
+
+# iFLYTEK Voice / Speech Synthesis
+HOST,api-dx.xf-yun.com,all
+HOST,cbm01.cn-huabei-1.xf-yun.com,all
+HOST,tts-api.xfyun.cn,all
+
+# iFLYTEK Voice / Voice Cloning
+HOST,avatar-hci.xfyousheng.com,all
+HOST,cn-huabei-1.xf-yun.com,all
+HOST,opentrain.xfyousheng.com,all
 
 # Inflection / Pi / Core
 HOST-SUFFIX,inflection.ai,all
@@ -621,6 +643,7 @@ HOST-SUFFIX,miaoda.cn,all
 HOST-SUFFIX,midjourney.com,all
 
 # MiniMax / Core
+HOST,cdn.hailuo.ai,all
 HOST,filecdn.minimax.chat,all
 HOST-SUFFIX,hailuoai.com,all
 HOST-SUFFIX,minimax.cn,all
@@ -641,6 +664,15 @@ HOST-SUFFIX,kimi.ai,all
 HOST-SUFFIX,kimi.com,all
 HOST-SUFFIX,moonshot.ai,all
 HOST-SUFFIX,moonshot.cn,all
+
+# Moyin / Core
+HOST-SUFFIX,moyin.com,all
+
+# Moyin / Resources
+HOST,tc-nj-backend-ms-pub-cdn.mobvoi.com,all
+
+# Murf AI / Core
+HOST-SUFFIX,murf.ai,all
 
 # Novita AI / Core
 HOST-SUFFIX,novita.ai,all
@@ -758,6 +790,9 @@ HOST-SUFFIX,ppio.com,all
 
 # Qoder / Core
 HOST-SUFFIX,qoder.com,all
+
+# Rask AI / Core
+HOST-SUFFIX,rask.ai,all
 
 # Recraft / Core
 HOST-SUFFIX,recraft.ai,all
@@ -883,6 +918,10 @@ HOST-SUFFIX,viggle.ai,all
 # Volcengine AI / Core
 HOST,ark.cn-beijing.volces.com,all
 HOST-SUFFIX,doubao.com,all
+
+# Volcengine AI / Doubao Voice
+HOST,openspeech.bytedance.com,all
+HOST,voice.cn-beijing.volces.com,all
 
 # Volcengine AI / Generated Media
 HOST,ark-acg-cn-beijing.tos-cn-beijing.volces.com,all

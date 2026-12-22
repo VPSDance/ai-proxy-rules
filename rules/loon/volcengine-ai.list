@@ -6,6 +6,10 @@
 DOMAIN,ark.cn-beijing.volces.com
 DOMAIN-SUFFIX,doubao.com
 
+# Doubao Voice
+DOMAIN,openspeech.bytedance.com
+DOMAIN,voice.cn-beijing.volces.com
+
 # Generated Media
 DOMAIN,ark-acg-cn-beijing.tos-cn-beijing.volces.com
 DOMAIN,ark-content-generation-cn-beijing.tos-cn-beijing.volces.com

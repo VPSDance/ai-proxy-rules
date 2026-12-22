@@ -1,0 +1,12 @@
+provider: dupdub
+name: DupDub
+description: DupDub voice cloning, video translation and dubbing.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - dupdub.com

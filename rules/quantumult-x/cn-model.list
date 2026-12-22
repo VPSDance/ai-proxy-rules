@@ -82,6 +82,7 @@ HOST-SUFFIX,longcat.chat,cn-model
 HOST-SUFFIX,longcat.com,cn-model
 
 # MiniMax / Core
+HOST,cdn.hailuo.ai,cn-model
 HOST,filecdn.minimax.chat,cn-model
 HOST-SUFFIX,hailuoai.com,cn-model
 HOST-SUFFIX,minimax.cn,cn-model
@@ -131,6 +132,10 @@ HOST-SUFFIX,yuanqi.tencent.com,cn-model
 # Volcengine AI / Core
 HOST,ark.cn-beijing.volces.com,cn-model
 HOST-SUFFIX,doubao.com,cn-model
+
+# Volcengine AI / Doubao Voice
+HOST,openspeech.bytedance.com,cn-model
+HOST,voice.cn-beijing.volces.com,cn-model
 
 # Volcengine AI / Generated Media
 HOST,ark-acg-cn-beijing.tos-cn-beijing.volces.com,cn-model

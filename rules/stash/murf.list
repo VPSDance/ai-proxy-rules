@@ -1,0 +1,6 @@
+# AI Proxy Rules - Murf AI
+# Murf AI voiceovers, streaming speech synthesis and dubbing.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+DOMAIN-SUFFIX,murf.ai

@@ -1,0 +1,10 @@
+provider: rask
+name: Rask AI
+description: Rask AI video localization and dubbing.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - rask.ai

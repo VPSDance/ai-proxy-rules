@@ -252,6 +252,9 @@ DOMAIN,v16-cc.capcut.com
 # DuckDuckGo AI / Core
 DOMAIN-SUFFIX,duck.ai
 
+# DupDub / Core
+DOMAIN-SUFFIX,dupdub.com
+
 # Eigent / Core
 DOMAIN-SUFFIX,eigent.ai
 
@@ -271,6 +274,9 @@ DOMAIN-SUFFIX,falrun.com
 
 # Fireworks AI / Core
 DOMAIN-SUFFIX,fireworks.ai
+
+# Fish Audio / Core
+DOMAIN-SUFFIX,fish.audio
 
 # Flova / Core
 DOMAIN-SUFFIX,flova.ai
@@ -464,6 +470,9 @@ DOMAIN-SUFFIX,midjourney.com
 # Mistral AI / Core
 DOMAIN-SUFFIX,mistral.ai
 
+# Murf AI / Core
+DOMAIN-SUFFIX,murf.ai
+
 # Novita AI / Core
 DOMAIN-SUFFIX,novita.ai
 
@@ -575,6 +584,9 @@ DOMAIN-SUFFIX,poecdn.net
 
 # Qoder / Core
 DOMAIN-SUFFIX,qoder.com
+
+# Rask AI / Core
+DOMAIN-SUFFIX,rask.ai
 
 # Recraft / Core
 DOMAIN-SUFFIX,recraft.ai

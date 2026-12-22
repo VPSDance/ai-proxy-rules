@@ -1,0 +1,28 @@
+provider: iflytek-voice
+name: iFLYTEK Voice
+description: iFLYTEK voiceover studio, speech synthesis and voice cloning.
+scope: cn
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Studio
+    rules:
+      domain:
+        - avatarcdn.xfyousheng.com
+        - openstorage.xfyousheng.com
+        - peiyin.xunfei.cn
+        - static-openstorage.xfyousheng.com
+  - name: Speech Synthesis
+    rules:
+      domain:
+        - api-dx.xf-yun.com
+        - cbm01.cn-huabei-1.xf-yun.com
+        - tts-api.xfyun.cn
+  - name: Voice Cloning
+    rules:
+      domain:
+        - avatar-hci.xfyousheng.com
+        - cn-huabei-1.xf-yun.com
+        - opentrain.xfyousheng.com

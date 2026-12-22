@@ -253,6 +253,9 @@ HOST,v16-cc.capcut.com,global
 # DuckDuckGo AI / Core
 HOST-SUFFIX,duck.ai,global
 
+# DupDub / Core
+HOST-SUFFIX,dupdub.com,global
+
 # Eigent / Core
 HOST-SUFFIX,eigent.ai,global
 
@@ -272,6 +275,9 @@ HOST-SUFFIX,falrun.com,global
 
 # Fireworks AI / Core
 HOST-SUFFIX,fireworks.ai,global
+
+# Fish Audio / Core
+HOST-SUFFIX,fish.audio,global
 
 # Flova / Core
 HOST-SUFFIX,flova.ai,global
@@ -465,6 +471,9 @@ HOST-SUFFIX,midjourney.com,global
 # Mistral AI / Core
 HOST-SUFFIX,mistral.ai,global
 
+# Murf AI / Core
+HOST-SUFFIX,murf.ai,global
+
 # Novita AI / Core
 HOST-SUFFIX,novita.ai,global
 
@@ -577,6 +586,9 @@ HOST-SUFFIX,poecdn.net,global
 
 # Qoder / Core
 HOST-SUFFIX,qoder.com,global
+
+# Rask AI / Core
+HOST-SUFFIX,rask.ai,global
 
 # Recraft / Core
 HOST-SUFFIX,recraft.ai,global

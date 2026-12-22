@@ -1,0 +1,19 @@
+# AI Proxy Rules - iFLYTEK Voice
+# iFLYTEK voiceover studio, speech synthesis and voice cloning.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Studio
+HOST,avatarcdn.xfyousheng.com,iflytek-voice
+HOST,openstorage.xfyousheng.com,iflytek-voice
+HOST,peiyin.xunfei.cn,iflytek-voice
+HOST,static-openstorage.xfyousheng.com,iflytek-voice
+
+# Speech Synthesis
+HOST,api-dx.xf-yun.com,iflytek-voice
+HOST,cbm01.cn-huabei-1.xf-yun.com,iflytek-voice
+HOST,tts-api.xfyun.cn,iflytek-voice
+
+# Voice Cloning
+HOST,avatar-hci.xfyousheng.com,iflytek-voice
+HOST,cn-huabei-1.xf-yun.com,iflytek-voice
+HOST,opentrain.xfyousheng.com,iflytek-voice

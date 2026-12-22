@@ -1,0 +1,17 @@
+provider: moyin
+name: Moyin
+description: Moyin voiceovers for short videos and audiobooks.
+scope: cn
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - moyin.com
+  - name: Resources
+    rules:
+      domain:
+        - tc-nj-backend-ms-pub-cdn.mobvoi.com

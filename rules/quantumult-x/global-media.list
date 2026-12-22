@@ -49,6 +49,9 @@ HOST,sf16-web-login-neutral.capcutstatic.com,global-media
 HOST,sf16-web-tos-buz.capcutstatic.com,global-media
 HOST,v16-cc.capcut.com,global-media
 
+# DupDub / Core
+HOST-SUFFIX,dupdub.com,global-media
+
 # ElevenLabs / Core
 HOST-SUFFIX,elevenlabs.com,global-media
 HOST-SUFFIX,elevenlabs.io,global-media
@@ -59,6 +62,9 @@ HOST-SUFFIX,fal.ai,global-media
 HOST-SUFFIX,fal.media,global-media
 HOST-SUFFIX,fal.run,global-media
 HOST-SUFFIX,falrun.com,global-media
+
+# Fish Audio / Core
+HOST-SUFFIX,fish.audio,global-media
 
 # Flova / Core
 HOST-SUFFIX,flova.ai,global-media
@@ -116,6 +122,9 @@ HOST-SUFFIX,lumalabs.ai,global-media
 # Midjourney / Core
 HOST-SUFFIX,midjourney.com,global-media
 
+# Murf AI / Core
+HOST-SUFFIX,murf.ai,global-media
+
 # OiiOii / Core
 HOST,static-oiioii-sg.hogiai.cn,global-media
 HOST-SUFFIX,oiioii.ai,global-media
@@ -130,6 +139,9 @@ HOST-SUFFIX,pika.art,global-media
 
 # PixVerse / Core
 HOST-SUFFIX,pixverse.ai,global-media
+
+# Rask AI / Core
+HOST-SUFFIX,rask.ai,global-media
 
 # Recraft / Core
 HOST-SUFFIX,recraft.ai,global-media

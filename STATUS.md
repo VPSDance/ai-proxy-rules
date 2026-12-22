@@ -1,7 +1,7 @@
 # STATUS
 
 Last generated: 2026-12-22
-Providers: 152 · Provider rules: 653
+Providers: 158 · Provider rules: 672
 
 [Additional auto-discovered rules](data/providers/_discovery.json): 18 global · 70 cn
 
@@ -49,11 +49,13 @@ Providers: 152 · Provider rules: 653
 | DomoAI | `domoai` | global | media | - | 3 | _handwritten_ |
 | Dreamina | `dreamina` | global | media | - | 10 | _handwritten_ |
 | DuckDuckGo AI | `duck-ai` | global | - | - | 1 | _handwritten_ |
+| DupDub | `dupdub` | global | media | - | 1 | _handwritten_ |
 | Eigent | `eigent` | global | - | - | 1 | _handwritten_ |
 | ElevenLabs | `elevenlabs` | global | media | eleven-labs | 3 | v2fly, fetched 2026-12-22 |
 | Factory | `factory` | global | coding | - | 1 | _handwritten_ |
 | fal.ai | `fal` | global | model, media | - | 4 | _handwritten_ |
 | Fireworks AI | `fireworks-ai` | global | model | - | 1 | _handwritten_ |
+| Fish Audio | `fish-audio` | global | media | - | 1 | _handwritten_ |
 | Flova | `flova` | global | media | - | 1 | _handwritten_ |
 | Gamma | `gamma` | global | - | - | 1 | _handwritten_ |
 | Genspark | `genspark` | global | - | - | 1 | _handwritten_ |
@@ -69,6 +71,7 @@ Providers: 152 · Provider rules: 653
 | Huawei Cloud MaaS | `huawei-maas` | cn | model | modelarts-maas | 1 | _handwritten_ |
 | Hugging Face | `huggingface` | global | model | hugging-face | 3 | v2fly, fetched 2026-12-22 |
 | Ideogram | `ideogram` | global | media | - | 1 | _handwritten_ |
+| iFLYTEK Voice | `iflytek-voice` | cn | media | - | 10 | _handwritten_ |
 | iFLYTEK AI | `iflytek` | cn | coding, model | xinghuo, xingchen, astron | 13 | _handwritten_ |
 | Inflection / Pi | `inflection` | global | - | pi | 2 | _handwritten_ |
 | InVideo | `invideo` | global | media | - | 1 | _handwritten_ |
@@ -95,10 +98,12 @@ Providers: 152 · Provider rules: 653
 | Metaso | `metaso` | cn | - | - | 1 | _handwritten_ |
 | Baidu Miaoda | `miaoda` | cn | coding | baidu-miaoda | 1 | _handwritten_ |
 | Midjourney | `midjourney` | global | media | - | 1 | _handwritten_ |
-| MiniMax | `minimax` | cn | model, media | hailuo | 6 | _handwritten_ |
+| MiniMax | `minimax` | cn | model, media | hailuo | 7 | _handwritten_ |
 | Mistral AI | `mistral-ai` | global | model | le-chat | 1 | _handwritten_ |
 | ModelScope | `modelscope` | cn | model | - | 3 | _handwritten_ |
 | Moonshot AI | `moonshot-ai` | cn | coding, model | kimi, kimi-code, moonshot | 4 | _handwritten_ |
+| Moyin | `moyin` | cn | media | - | 2 | _handwritten_ |
+| Murf AI | `murf` | global | media | - | 1 | _handwritten_ |
 | Novita AI | `novita-ai` | global | model | novita | 1 | _handwritten_ |
 | NVIDIA NIM | `nvidia-nim` | global | model | nim | 2 | _handwritten_ |
 | OiiOii | `oiioii` | global | media | - | 4 | _handwritten_ |
@@ -117,6 +122,7 @@ Providers: 152 · Provider rules: 653
 | Poe | `poe` | global | - | - | 2 | v2fly, fetched 2026-12-22 |
 | PPIO | `ppio` | cn | model | - | 2 | _handwritten_ |
 | Qoder | `qoder` | global | coding | - | 1 | _handwritten_ |
+| Rask AI | `rask` | global | media | - | 1 | _handwritten_ |
 | Recraft | `recraft` | global | media | - | 1 | _handwritten_ |
 | Replicate | `replicate` | global | model, media | - | 3 | _handwritten_ |
 | Replit | `replit` | global | coding | - | 5 | _handwritten_ |
@@ -146,7 +152,7 @@ Providers: 152 · Provider rules: 653
 | Vidu (China) | `vidu-cn` | cn | media | - | 2 | _handwritten_ |
 | Vidu | `vidu` | global | media | - | 2 | _handwritten_ |
 | Viggle | `viggle` | global | media | - | 1 | _handwritten_ |
-| Volcengine AI | `volcengine-ai` | cn | model, media | ark, doubao | 5 | _handwritten_ |
+| Volcengine AI | `volcengine-ai` | cn | model, media | ark, doubao | 7 | _handwritten_ |
 | Voyage AI | `voyage-ai` | global | model | voyageai | 1 | _handwritten_ |
 | Wan (China) | `wan-cn` | cn | media | - | 26 | DashScope |
 | Wan | `wan` | global | media | - | 2 | _handwritten_ |

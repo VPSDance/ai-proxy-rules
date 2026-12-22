@@ -1,0 +1,12 @@
+provider: fish-audio
+name: Fish Audio
+description: Fish Audio text-to-speech and instant voice cloning.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - fish.audio

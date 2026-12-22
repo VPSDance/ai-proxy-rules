@@ -6,6 +6,10 @@
 HOST,ark.cn-beijing.volces.com,volcengine-ai
 HOST-SUFFIX,doubao.com,volcengine-ai
 
+# Doubao Voice
+HOST,openspeech.bytedance.com,volcengine-ai
+HOST,voice.cn-beijing.volces.com,volcengine-ai
+
 # Generated Media
 HOST,ark-acg-cn-beijing.tos-cn-beijing.volces.com,volcengine-ai
 HOST,ark-content-generation-cn-beijing.tos-cn-beijing.volces.com,volcengine-ai

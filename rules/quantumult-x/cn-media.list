@@ -2,6 +2,22 @@
 # Aggregated cn media AI provider rules.
 # https://github.com/VPSDance/ai-proxy-rules
 
+# iFLYTEK Voice / Studio
+HOST,avatarcdn.xfyousheng.com,cn-media
+HOST,openstorage.xfyousheng.com,cn-media
+HOST,peiyin.xunfei.cn,cn-media
+HOST,static-openstorage.xfyousheng.com,cn-media
+
+# iFLYTEK Voice / Speech Synthesis
+HOST,api-dx.xf-yun.com,cn-media
+HOST,cbm01.cn-huabei-1.xf-yun.com,cn-media
+HOST,tts-api.xfyun.cn,cn-media
+
+# iFLYTEK Voice / Voice Cloning
+HOST,avatar-hci.xfyousheng.com,cn-media
+HOST,cn-huabei-1.xf-yun.com,cn-media
+HOST,opentrain.xfyousheng.com,cn-media
+
 # Jimeng AI / Core
 HOST-SUFFIX,jimeng.jianying.com,cn-media
 
@@ -37,12 +53,19 @@ HOST,liblibai-online.liblib.cloud,cn-media
 HOST,liblibai-web-static.liblib.cloud,cn-media
 
 # MiniMax / Core
+HOST,cdn.hailuo.ai,cn-media
 HOST,filecdn.minimax.chat,cn-media
 HOST-SUFFIX,hailuoai.com,cn-media
 HOST-SUFFIX,minimax.cn,cn-media
 HOST-SUFFIX,minimax.io,cn-media
 HOST-SUFFIX,minimaxi.com,cn-media
 HOST-SUFFIX,xingyeai.com,cn-media
+
+# Moyin / Core
+HOST-SUFFIX,moyin.com,cn-media
+
+# Moyin / Resources
+HOST,tc-nj-backend-ms-pub-cdn.mobvoi.com,cn-media
 
 # Seko / Core
 HOST,seko-resource.sensetime.com,cn-media
@@ -67,6 +90,10 @@ HOST-SUFFIX,vidu.zone,cn-media
 # Volcengine AI / Core
 HOST,ark.cn-beijing.volces.com,cn-media
 HOST-SUFFIX,doubao.com,cn-media
+
+# Volcengine AI / Doubao Voice
+HOST,openspeech.bytedance.com,cn-media
+HOST,voice.cn-beijing.volces.com,cn-media
 
 # Volcengine AI / Generated Media
 HOST,ark-acg-cn-beijing.tos-cn-beijing.volces.com,cn-media

@@ -49,6 +49,9 @@ HOST,sf16-web-login-neutral.capcutstatic.com,media
 HOST,sf16-web-tos-buz.capcutstatic.com,media
 HOST,v16-cc.capcut.com,media
 
+# DupDub / Core
+HOST-SUFFIX,dupdub.com,media
+
 # ElevenLabs / Core
 HOST-SUFFIX,elevenlabs.com,media
 HOST-SUFFIX,elevenlabs.io,media
@@ -59,6 +62,9 @@ HOST-SUFFIX,fal.ai,media
 HOST-SUFFIX,fal.media,media
 HOST-SUFFIX,fal.run,media
 HOST-SUFFIX,falrun.com,media
+
+# Fish Audio / Core
+HOST-SUFFIX,fish.audio,media
 
 # Flova / Core
 HOST-SUFFIX,flova.ai,media
@@ -83,6 +89,22 @@ HOST-SUFFIX,higgsfield.ai,media
 
 # Ideogram / Core
 HOST-SUFFIX,ideogram.ai,media
+
+# iFLYTEK Voice / Studio
+HOST,avatarcdn.xfyousheng.com,media
+HOST,openstorage.xfyousheng.com,media
+HOST,peiyin.xunfei.cn,media
+HOST,static-openstorage.xfyousheng.com,media
+
+# iFLYTEK Voice / Speech Synthesis
+HOST,api-dx.xf-yun.com,media
+HOST,cbm01.cn-huabei-1.xf-yun.com,media
+HOST,tts-api.xfyun.cn,media
+
+# iFLYTEK Voice / Voice Cloning
+HOST,avatar-hci.xfyousheng.com,media
+HOST,cn-huabei-1.xf-yun.com,media
+HOST,opentrain.xfyousheng.com,media
 
 # InVideo / Core
 HOST-SUFFIX,invideo.io,media
@@ -151,12 +173,22 @@ HOST-SUFFIX,lumalabs.ai,media
 HOST-SUFFIX,midjourney.com,media
 
 # MiniMax / Core
+HOST,cdn.hailuo.ai,media
 HOST,filecdn.minimax.chat,media
 HOST-SUFFIX,hailuoai.com,media
 HOST-SUFFIX,minimax.cn,media
 HOST-SUFFIX,minimax.io,media
 HOST-SUFFIX,minimaxi.com,media
 HOST-SUFFIX,xingyeai.com,media
+
+# Moyin / Core
+HOST-SUFFIX,moyin.com,media
+
+# Moyin / Resources
+HOST,tc-nj-backend-ms-pub-cdn.mobvoi.com,media
+
+# Murf AI / Core
+HOST-SUFFIX,murf.ai,media
 
 # OiiOii / Core
 HOST,static-oiioii-sg.hogiai.cn,media
@@ -172,6 +204,9 @@ HOST-SUFFIX,pika.art,media
 
 # PixVerse / Core
 HOST-SUFFIX,pixverse.ai,media
+
+# Rask AI / Core
+HOST-SUFFIX,rask.ai,media
 
 # Recraft / Core
 HOST-SUFFIX,recraft.ai,media
@@ -251,6 +286,10 @@ HOST-SUFFIX,viggle.ai,media
 # Volcengine AI / Core
 HOST,ark.cn-beijing.volces.com,media
 HOST-SUFFIX,doubao.com,media
+
+# Volcengine AI / Doubao Voice
+HOST,openspeech.bytedance.com,media
+HOST,voice.cn-beijing.volces.com,media
 
 # Volcengine AI / Generated Media
 HOST,ark-acg-cn-beijing.tos-cn-beijing.volces.com,media

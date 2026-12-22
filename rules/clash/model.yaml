@@ -291,6 +291,7 @@ payload:
   - DOMAIN-SUFFIX,vibes.ai
 
   # MiniMax / Core
+  - DOMAIN,cdn.hailuo.ai
   - DOMAIN,filecdn.minimax.chat
   - DOMAIN-SUFFIX,hailuoai.com
   - DOMAIN-SUFFIX,minimax.cn
@@ -431,6 +432,10 @@ payload:
   # Volcengine AI / Core
   - DOMAIN,ark.cn-beijing.volces.com
   - DOMAIN-SUFFIX,doubao.com
+
+  # Volcengine AI / Doubao Voice
+  - DOMAIN,openspeech.bytedance.com
+  - DOMAIN,voice.cn-beijing.volces.com
 
   # Volcengine AI / Generated Media
   - DOMAIN,ark-acg-cn-beijing.tos-cn-beijing.volces.com

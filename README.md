@@ -180,6 +180,10 @@ rules:
 - DuckDuckGo AI (`duck-ai`)
 - Dia Browser (`dia-browser`)
 - ElevenLabs (`elevenlabs`) - `media`
+- Fish Audio (`fish-audio`) - `media`
+- Murf AI (`murf`) - `media`
+- DupDub (`dupdub`) - `media`
+- Rask AI (`rask`) - `media`
 - Otter.ai (`otter-ai`)
 - Grammarly (`grammarly`)
 - Jasper (`jasper`)
@@ -209,6 +213,8 @@ rules:
 - Seko (`seko`): 商汤 Seko - `media`
 - TapNow (China) (`tapnow-cn`): TapNow 中国版 - `media`
 - LiblibAI / LibTV (`liblib`): 哩布哩布 AI / LibTV - `media`
+- Moyin (`moyin`): 魔音工坊 - `media`
+- iFLYTEK Voice (`iflytek-voice`): 讯飞智作 / 讯飞语音 - `media`
 - RWKV (`rwkv`): RWKV 大模型 - `model`
 - Baidu Miaoda (`miaoda`): 百度秒哒 - `coding`
 - CodeBuddy / WorkBuddy (`codebuddy`): 腾讯代码助手 / WorkBuddy - `coding`

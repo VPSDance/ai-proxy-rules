@@ -12,6 +12,7 @@ groups:
   - name: Core
     rules:
       domain:
+        - cdn.hailuo.ai
         - filecdn.minimax.chat
       domainSuffix:
         - hailuoai.com

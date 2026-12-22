@@ -7,6 +7,8 @@ domain_set:
   - "ark-content-generation-cn-beijing.tos-cn-beijing.volces.com"
   - "ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com"
   - "ark.cn-beijing.volces.com"
+  - "openspeech.bytedance.com"
+  - "voice.cn-beijing.volces.com"
 domain_suffix_set:
   - "doubao-dev.com"
   - "doubao.com"

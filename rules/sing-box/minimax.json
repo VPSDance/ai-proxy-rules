@@ -3,6 +3,7 @@
   "rules": [
     {
       "domain": [
+        "cdn.hailuo.ai",
         "filecdn.minimax.chat"
       ]
     },

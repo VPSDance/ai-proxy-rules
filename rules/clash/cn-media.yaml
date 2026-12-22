@@ -3,6 +3,22 @@
 # https://github.com/VPSDance/ai-proxy-rules
 
 payload:
+  # iFLYTEK Voice / Studio
+  - DOMAIN,avatarcdn.xfyousheng.com
+  - DOMAIN,openstorage.xfyousheng.com
+  - DOMAIN,peiyin.xunfei.cn
+  - DOMAIN,static-openstorage.xfyousheng.com
+
+  # iFLYTEK Voice / Speech Synthesis
+  - DOMAIN,api-dx.xf-yun.com
+  - DOMAIN,cbm01.cn-huabei-1.xf-yun.com
+  - DOMAIN,tts-api.xfyun.cn
+
+  # iFLYTEK Voice / Voice Cloning
+  - DOMAIN,avatar-hci.xfyousheng.com
+  - DOMAIN,cn-huabei-1.xf-yun.com
+  - DOMAIN,opentrain.xfyousheng.com
+
   # Jimeng AI / Core
   - DOMAIN-SUFFIX,jimeng.jianying.com
 
@@ -38,12 +54,19 @@ payload:
   - DOMAIN,liblibai-web-static.liblib.cloud
 
   # MiniMax / Core
+  - DOMAIN,cdn.hailuo.ai
   - DOMAIN,filecdn.minimax.chat
   - DOMAIN-SUFFIX,hailuoai.com
   - DOMAIN-SUFFIX,minimax.cn
   - DOMAIN-SUFFIX,minimax.io
   - DOMAIN-SUFFIX,minimaxi.com
   - DOMAIN-SUFFIX,xingyeai.com
+
+  # Moyin / Core
+  - DOMAIN-SUFFIX,moyin.com
+
+  # Moyin / Resources
+  - DOMAIN,tc-nj-backend-ms-pub-cdn.mobvoi.com
 
   # Seko / Core
   - DOMAIN,seko-resource.sensetime.com
@@ -68,6 +91,10 @@ payload:
   # Volcengine AI / Core
   - DOMAIN,ark.cn-beijing.volces.com
   - DOMAIN-SUFFIX,doubao.com
+
+  # Volcengine AI / Doubao Voice
+  - DOMAIN,openspeech.bytedance.com
+  - DOMAIN,voice.cn-beijing.volces.com
 
   # Volcengine AI / Generated Media
   - DOMAIN,ark-acg-cn-beijing.tos-cn-beijing.volces.com

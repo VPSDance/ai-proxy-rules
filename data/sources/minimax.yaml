@@ -11,6 +11,8 @@ groups:
   - name: Core
     include:
       domain:
+        # www.minimax.io/audio loads the voice app from /hailuo-voice-web/.
+        - cdn.hailuo.ai
         - filecdn.minimax.chat
       domainSuffix:
         # v2fly/domain-list-community category-ai-cn: MiniMax.

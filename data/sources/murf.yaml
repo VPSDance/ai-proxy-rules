@@ -1,0 +1,10 @@
+provider: murf
+name: Murf AI
+description: Murf AI voiceovers, streaming speech synthesis and dubbing.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - murf.ai

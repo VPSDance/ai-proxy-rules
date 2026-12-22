@@ -1,0 +1,8 @@
+# AI Proxy Rules - Moyin
+# Moyin voiceovers for short videos and audiobooks.
+# https://github.com/VPSDance/ai-proxy-rules
+
+domain_set:
+  - "tc-nj-backend-ms-pub-cdn.mobvoi.com"
+domain_suffix_set:
+  - "moyin.com"

@@ -49,6 +49,9 @@ DOMAIN,sf16-web-login-neutral.capcutstatic.com
 DOMAIN,sf16-web-tos-buz.capcutstatic.com
 DOMAIN,v16-cc.capcut.com
 
+# DupDub / Core
+DOMAIN-SUFFIX,dupdub.com
+
 # ElevenLabs / Core
 DOMAIN-SUFFIX,elevenlabs.com
 DOMAIN-SUFFIX,elevenlabs.io
@@ -59,6 +62,9 @@ DOMAIN-SUFFIX,fal.ai
 DOMAIN-SUFFIX,fal.media
 DOMAIN-SUFFIX,fal.run
 DOMAIN-SUFFIX,falrun.com
+
+# Fish Audio / Core
+DOMAIN-SUFFIX,fish.audio
 
 # Flova / Core
 DOMAIN-SUFFIX,flova.ai
@@ -116,6 +122,9 @@ DOMAIN-SUFFIX,lumalabs.ai
 # Midjourney / Core
 DOMAIN-SUFFIX,midjourney.com
 
+# Murf AI / Core
+DOMAIN-SUFFIX,murf.ai
+
 # OiiOii / Core
 DOMAIN,static-oiioii-sg.hogiai.cn
 DOMAIN-SUFFIX,oiioii.ai
@@ -130,6 +139,9 @@ DOMAIN-SUFFIX,pika.art
 
 # PixVerse / Core
 DOMAIN-SUFFIX,pixverse.ai
+
+# Rask AI / Core
+DOMAIN-SUFFIX,rask.ai
 
 # Recraft / Core
 DOMAIN-SUFFIX,recraft.ai

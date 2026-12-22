@@ -3,6 +3,7 @@
 # https://github.com/VPSDance/ai-proxy-rules
 
 domain_set:
+  - "cdn.hailuo.ai"
   - "filecdn.minimax.chat"
 domain_suffix_set:
   - "hailuoai.com"

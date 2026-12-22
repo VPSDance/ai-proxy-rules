@@ -282,6 +282,7 @@ HOST-SUFFIX,muse.ai,model
 HOST-SUFFIX,vibes.ai,model
 
 # MiniMax / Core
+HOST,cdn.hailuo.ai,model
 HOST,filecdn.minimax.chat,model
 HOST-SUFFIX,hailuoai.com,model
 HOST-SUFFIX,minimax.cn,model
@@ -415,6 +416,10 @@ HOST,ai-gateway.vercel.sh,model
 # Volcengine AI / Core
 HOST,ark.cn-beijing.volces.com,model
 HOST-SUFFIX,doubao.com,model
+
+# Volcengine AI / Doubao Voice
+HOST,openspeech.bytedance.com,model
+HOST,voice.cn-beijing.volces.com,model
 
 # Volcengine AI / Generated Media
 HOST,ark-acg-cn-beijing.tos-cn-beijing.volces.com,model

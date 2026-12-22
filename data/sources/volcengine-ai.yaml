@@ -16,6 +16,12 @@ groups:
       domainSuffix:
         # v2fly/domain-list-community category-ai-cn includes the Doubao provider data.
         - doubao.com
+  - name: Doubao Voice
+    include:
+      # Voice cloning V3 and Seed TTS 3.0 use separate hosts (docs/research/voice.md).
+      domain:
+        - openspeech.bytedance.com
+        - voice.cn-beijing.volces.com
   - name: Generated Media
     include:
       # Volcengine IGA AI acceleration guide: shared, Seedance and Seedream buckets.
