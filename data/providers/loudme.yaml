@@ -1,0 +1,12 @@
+provider: loudme
+name: LoudMe
+description: LoudMe song and sound effects generation.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - loudme.ai

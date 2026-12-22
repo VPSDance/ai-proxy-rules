@@ -1,0 +1,10 @@
+provider: loudly
+name: Loudly
+description: Loudly music creation and soundtrack API.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - loudly.com

@@ -233,6 +233,17 @@ HOST-SUFFIX,musicbuddy.cn,cn
 # MusicBuddy / Resources
 HOST-SUFFIX,tencentmusic.com,cn
 
+# NetEase Tianyin / Core
+HOST-SUFFIX,music.163.com,cn
+HOST-SUFFIX,tianyin.163.com,cn
+
+# NetEase Tianyin / Resources
+HOST,nie.res.netease.com,cn
+HOST,nos.netease.com,cn
+HOST,tianyin.nos-jd.163yun.com,cn
+HOST,vodkgeyttp9c.vod.126.net,cn
+HOST-SUFFIX,music.126.net,cn
+
 # Peiyine / Core
 HOST-SUFFIX,peiyine.com,cn
 

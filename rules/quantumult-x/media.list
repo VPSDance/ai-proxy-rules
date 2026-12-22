@@ -6,6 +6,9 @@
 HOST-SUFFIX,firefly.adobe.com,media
 HOST-SUFFIX,firefly.adobe.io,media
 
+# AIVA / Core
+HOST-SUFFIX,aiva.ai,media
+
 # Alibaba Cloud Intelligent Speech Interaction / Speech Synthesis
 HOST,nls-gateway-cn-beijing.aliyuncs.com,media
 HOST,nls-gateway-cn-shanghai.aliyuncs.com,media
@@ -33,6 +36,12 @@ HOST-SUFFIX,tts.speech.azure.cn,media
 # Baidu Speech / Speech Synthesis
 HOST,aip.baidubce.com,media
 HOST,tsn.baidu.com,media
+
+# Beatoven.ai / Core
+HOST-SUFFIX,beatoven.ai,media
+
+# Beatoven.ai / Sound Effects
+HOST,prompt-to-audio.lovable.app,media
 
 # Black Forest Labs / Core
 HOST-SUFFIX,bfl.ai,media
@@ -220,6 +229,12 @@ HOST-SUFFIX,libtv.com,media
 HOST,liblibai-online.liblib.cloud,media
 HOST,liblibai-web-static.liblib.cloud,media
 
+# Loudly / Core
+HOST-SUFFIX,loudly.com,media
+
+# LoudMe / Core
+HOST-SUFFIX,loudme.ai,media
+
 # Lovart / Core
 HOST-SUFFIX,lovart.ai,media
 
@@ -266,6 +281,17 @@ HOST-SUFFIX,tencentmusic.com,media
 
 # MusicGPT / Core
 HOST-SUFFIX,musicgpt.com,media
+
+# NetEase Tianyin / Core
+HOST-SUFFIX,music.163.com,media
+HOST-SUFFIX,tianyin.163.com,media
+
+# NetEase Tianyin / Resources
+HOST,nie.res.netease.com,media
+HOST,nos.netease.com,media
+HOST,tianyin.nos-jd.163yun.com,media
+HOST,vodkgeyttp9c.vod.126.net,media
+HOST-SUFFIX,music.126.net,media
 
 # Noiz AI / Core
 HOST-SUFFIX,noiz.ai,media

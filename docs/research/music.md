@@ -31,10 +31,10 @@
 
 | 方向 | 服务与建议域名 | 依据与覆盖范围 |
 | --- | --- | --- |
-| 配乐 | Beatoven.ai：`beatoven.ai` | [配乐工作台](https://www.beatoven.ai/)和[官方曲目生成 API](https://github.com/Beatoven/public-api/blob/main/docs/api-spec.md) 的 `public-api.beatoven.ai`。 |
+| 配乐 | Beatoven.ai：`beatoven.ai` | [官网](https://www.beatoven.ai/)和[曲目生成 API](https://github.com/Beatoven/public-api/blob/main/docs/api-spec.md)（`public-api.beatoven.ai`）使用主域。[Maestro 音效页](https://www.beatoven.ai/maestro/sound-effects)内嵌独立应用，另精确匹配 `prompt-to-audio.lovable.app`。 |
 | 配乐 | Loudly：`loudly.com` | [创作站](https://www.loudly.com/)和[开发者平台](https://www.loudly.com/developers/api)的 [OpenAPI 定义](https://b2b-soundtracks-swagger-prd.loudly.com/swagger/b2b_swagger.yaml)指向 `soundtracks.loudly.com`。文档下载地址是示例占位符，不据此扩展 CDN。 |
-| 作曲 | AIVA：`aiva.ai`；LoudMe：`loudme.ai` | [AIVA](https://www.aiva.ai/)提供作曲工具；[LoudMe](https://loudme.ai/)还引用 `cdn.loudme.ai`。未核实登录后的导出链路。 |
-| 中国 | 网易天音 | [首页](https://tianyin.163.com/)和[编辑器](https://tianyin.music.163.com/editor/)分别使用 `tianyin.163.com`、`tianyin.music.163.com`。编辑器公开脚本配置了专用存储 `tianyin.nos-jd.163yun.com`，另链接到 [X Studio](https://xstudio.music.163.com/)。`s7.music.126.net` 加载应用脚本、`s6.music.126.net` 加载验证组件，均为共享主机。需要确认登录后创作仍可用，再决定是否将共享入口加入单项订阅。 |
+| 作曲 | AIVA：`aiva.ai`；LoudMe：`loudme.ai` | [AIVA 工作台](https://v2.aiva.ai/login)脚本使用 `api.aiva.creators.aiva.ai` 和 `socket.aiva.creators.aiva.ai`；[LoudMe](https://loudme.ai/)从 `cdn.loudme.ai` 加载应用。未核实登录后的导出链路。 |
+| 中国 | 网易天音 | [首页](https://tianyin.163.com/)和[旧编辑器](https://tianyin.music.163.com/editor/)均可跳转到[新版工作台](https://music.163.com/st/tianyin)。`music.163.com` 覆盖工作台、`interface` 接口和 [X Studio](https://xstudio.music.163.com/)，`music.126.net` 覆盖脚本、验证及媒体，也会匹配普通网易云音乐流量。新版脚本用 `nos.netease.com` 拼接音频地址，旧版另用 `tianyin.nos-jd.163yun.com`。首页还引用 `nie.res.netease.com` 的脚本和 `vodkgeyttp9c.vod.126.net` 的视频。 |
 
 ## 已覆盖和暂缓项
 

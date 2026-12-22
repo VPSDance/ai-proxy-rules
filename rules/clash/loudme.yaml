@@ -1,0 +1,7 @@
+# AI Proxy Rules - LoudMe
+# LoudMe song and sound effects generation.
+# https://github.com/VPSDance/ai-proxy-rules
+
+payload:
+  # Core
+  - DOMAIN-SUFFIX,loudme.ai

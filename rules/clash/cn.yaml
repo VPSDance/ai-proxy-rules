@@ -234,6 +234,17 @@ payload:
   # MusicBuddy / Resources
   - DOMAIN-SUFFIX,tencentmusic.com
 
+  # NetEase Tianyin / Core
+  - DOMAIN-SUFFIX,music.163.com
+  - DOMAIN-SUFFIX,tianyin.163.com
+
+  # NetEase Tianyin / Resources
+  - DOMAIN,nie.res.netease.com
+  - DOMAIN,nos.netease.com
+  - DOMAIN,tianyin.nos-jd.163yun.com
+  - DOMAIN,vodkgeyttp9c.vod.126.net
+  - DOMAIN-SUFFIX,music.126.net
+
   # Peiyine / Core
   - DOMAIN-SUFFIX,peiyine.com
 

@@ -1,0 +1,10 @@
+provider: aiva
+name: AIVA
+description: AIVA music composition and editing.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - aiva.ai

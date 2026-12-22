@@ -28,6 +28,7 @@
         "p16-dreamina-sign-sg.ibyteimg.com",
         "p16-seeyou-sg.ibyteimg.com",
         "p19-dreamina-sign-sg.ibyteimg.com",
+        "prompt-to-audio.lovable.app",
         "runway-static-assets.s3.amazonaws.com",
         "sf16-web-login-neutral.capcutstatic.com",
         "sf16-web-tos-buz.capcutstatic.com",
@@ -48,6 +49,8 @@
     {
       "domain_suffix": [
         "aisandbox-pa.googleapis.com",
+        "aiva.ai",
+        "beatoven.ai",
         "bfl.ai",
         "cartesia.ai",
         "cdn-luma.com",
@@ -87,6 +90,8 @@
         "kie.ai",
         "krea.ai",
         "leonardo.ai",
+        "loudly.com",
+        "loudme.ai",
         "lovart.ai",
         "ltx.io",
         "ltx.studio",

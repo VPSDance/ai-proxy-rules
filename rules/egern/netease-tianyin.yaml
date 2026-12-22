@@ -1,0 +1,13 @@
+# AI Proxy Rules - NetEase Tianyin
+# NetEase Tianyin song creation and X Studio vocal synthesis.
+# https://github.com/VPSDance/ai-proxy-rules
+
+domain_set:
+  - "nie.res.netease.com"
+  - "nos.netease.com"
+  - "tianyin.nos-jd.163yun.com"
+  - "vodkgeyttp9c.vod.126.net"
+domain_suffix_set:
+  - "music.126.net"
+  - "music.163.com"
+  - "tianyin.163.com"

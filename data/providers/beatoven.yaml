@@ -1,0 +1,16 @@
+provider: beatoven
+name: Beatoven.ai
+description: Beatoven.ai soundtrack generation, sound effects and composition API.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - beatoven.ai
+  - name: Sound Effects
+    rules:
+      domain:
+        - prompt-to-audio.lovable.app

@@ -6,6 +6,9 @@
 HOST-SUFFIX,firefly.adobe.com,global-media
 HOST-SUFFIX,firefly.adobe.io,global-media
 
+# AIVA / Core
+HOST-SUFFIX,aiva.ai,global-media
+
 # Azure Speech / Studio
 HOST,speech.azure.us,global-media
 HOST,speech.microsoft.com,global-media
@@ -15,6 +18,12 @@ HOST-SUFFIX,customvoice.api.speech.microsoft.com,global-media
 HOST-SUFFIX,tts.speech.azure.us,global-media
 HOST-SUFFIX,tts.speech.microsoft.com,global-media
 HOST-SUFFIX,voice.speech.microsoft.com,global-media
+
+# Beatoven.ai / Core
+HOST-SUFFIX,beatoven.ai,global-media
+
+# Beatoven.ai / Sound Effects
+HOST,prompt-to-audio.lovable.app,global-media
 
 # Black Forest Labs / Core
 HOST-SUFFIX,bfl.ai,global-media
@@ -147,6 +156,12 @@ HOST-SUFFIX,krea.ai,global-media
 
 # Leonardo AI / Core
 HOST-SUFFIX,leonardo.ai,global-media
+
+# Loudly / Core
+HOST-SUFFIX,loudly.com,global-media
+
+# LoudMe / Core
+HOST-SUFFIX,loudme.ai,global-media
 
 # Lovart / Core
 HOST-SUFFIX,lovart.ai,global-media

@@ -1,0 +1,12 @@
+provider: aiva
+name: AIVA
+description: AIVA music composition and editing.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - aiva.ai

@@ -1,0 +1,8 @@
+# AI Proxy Rules - Beatoven.ai
+# Beatoven.ai soundtrack generation, sound effects and composition API.
+# https://github.com/VPSDance/ai-proxy-rules
+
+domain_set:
+  - "prompt-to-audio.lovable.app"
+domain_suffix_set:
+  - "beatoven.ai"

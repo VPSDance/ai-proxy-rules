@@ -1,0 +1,6 @@
+# AI Proxy Rules - AIVA
+# AIVA music composition and editing.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+DOMAIN-SUFFIX,aiva.ai

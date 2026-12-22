@@ -6,6 +6,9 @@
 DOMAIN-SUFFIX,firefly.adobe.com
 DOMAIN-SUFFIX,firefly.adobe.io
 
+# AIVA / Core
+DOMAIN-SUFFIX,aiva.ai
+
 # Azure Speech / Studio
 DOMAIN,speech.azure.us
 DOMAIN,speech.microsoft.com
@@ -15,6 +18,12 @@ DOMAIN-SUFFIX,customvoice.api.speech.microsoft.com
 DOMAIN-SUFFIX,tts.speech.azure.us
 DOMAIN-SUFFIX,tts.speech.microsoft.com
 DOMAIN-SUFFIX,voice.speech.microsoft.com
+
+# Beatoven.ai / Core
+DOMAIN-SUFFIX,beatoven.ai
+
+# Beatoven.ai / Sound Effects
+DOMAIN,prompt-to-audio.lovable.app
 
 # Black Forest Labs / Core
 DOMAIN-SUFFIX,bfl.ai
@@ -147,6 +156,12 @@ DOMAIN-SUFFIX,krea.ai
 
 # Leonardo AI / Core
 DOMAIN-SUFFIX,leonardo.ai
+
+# Loudly / Core
+DOMAIN-SUFFIX,loudly.com
+
+# LoudMe / Core
+DOMAIN-SUFFIX,loudme.ai
 
 # Lovart / Core
 DOMAIN-SUFFIX,lovart.ai

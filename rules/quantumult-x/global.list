@@ -13,6 +13,9 @@ HOST-SUFFIX,firefly.adobe.io,global
 HOST,api.inferera.com,global
 HOST-SUFFIX,aihubmix.com,global
 
+# AIVA / Core
+HOST-SUFFIX,aiva.ai,global
+
 # Amazon Q Developer / Core
 HOST,aws-language-servers.us-east-1.amazonaws.com,global
 HOST,aws-toolkit-language-servers.amazonaws.com,global
@@ -99,6 +102,12 @@ HOST-SUFFIX,customvoice.api.speech.microsoft.com,global
 HOST-SUFFIX,tts.speech.azure.us,global
 HOST-SUFFIX,tts.speech.microsoft.com,global
 HOST-SUFFIX,voice.speech.microsoft.com,global
+
+# Beatoven.ai / Core
+HOST-SUFFIX,beatoven.ai,global
+
+# Beatoven.ai / Sound Effects
+HOST,prompt-to-audio.lovable.app,global
 
 # Black Forest Labs / Core
 HOST-SUFFIX,bfl.ai,global
@@ -471,6 +480,12 @@ HOST-SUFFIX,lmarena.ai,global
 
 # LM Studio / Core
 HOST-SUFFIX,lmstudio.ai,global
+
+# Loudly / Core
+HOST-SUFFIX,loudly.com,global
+
+# LoudMe / Core
+HOST-SUFFIX,loudme.ai,global
 
 # Lovable / Core
 HOST-SUFFIX,lovable.dev,global

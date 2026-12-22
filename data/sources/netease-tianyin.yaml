@@ -1,0 +1,22 @@
+provider: netease-tianyin
+name: NetEase Tianyin
+description: NetEase Tianyin song creation and X Studio vocal synthesis.
+scope: cn
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - tianyin.163.com
+        - music.163.com
+  - name: Resources
+    include:
+      # The new studio runs on NetEase Cloud Music and shares its media hosts.
+      domainSuffix:
+        - music.126.net
+      domain:
+        - tianyin.nos-jd.163yun.com
+        - nos.netease.com
+        - nie.res.netease.com
+        - vodkgeyttp9c.vod.126.net

@@ -1,0 +1,6 @@
+# AI Proxy Rules - Loudly
+# Loudly music creation and soundtrack API.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+DOMAIN-SUFFIX,loudly.com

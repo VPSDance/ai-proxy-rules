@@ -6,6 +6,9 @@
 DOMAIN-SUFFIX,firefly.adobe.com
 DOMAIN-SUFFIX,firefly.adobe.io
 
+# AIVA / Core
+DOMAIN-SUFFIX,aiva.ai
+
 # Alibaba Cloud Intelligent Speech Interaction / Speech Synthesis
 DOMAIN,nls-gateway-cn-beijing.aliyuncs.com
 DOMAIN,nls-gateway-cn-shanghai.aliyuncs.com
@@ -33,6 +36,12 @@ DOMAIN-SUFFIX,tts.speech.azure.cn
 # Baidu Speech / Speech Synthesis
 DOMAIN,aip.baidubce.com
 DOMAIN,tsn.baidu.com
+
+# Beatoven.ai / Core
+DOMAIN-SUFFIX,beatoven.ai
+
+# Beatoven.ai / Sound Effects
+DOMAIN,prompt-to-audio.lovable.app
 
 # Black Forest Labs / Core
 DOMAIN-SUFFIX,bfl.ai
@@ -220,6 +229,12 @@ DOMAIN-SUFFIX,libtv.com
 DOMAIN,liblibai-online.liblib.cloud
 DOMAIN,liblibai-web-static.liblib.cloud
 
+# Loudly / Core
+DOMAIN-SUFFIX,loudly.com
+
+# LoudMe / Core
+DOMAIN-SUFFIX,loudme.ai
+
 # Lovart / Core
 DOMAIN-SUFFIX,lovart.ai
 
@@ -266,6 +281,17 @@ DOMAIN-SUFFIX,tencentmusic.com
 
 # MusicGPT / Core
 DOMAIN-SUFFIX,musicgpt.com
+
+# NetEase Tianyin / Core
+DOMAIN-SUFFIX,music.163.com
+DOMAIN-SUFFIX,tianyin.163.com
+
+# NetEase Tianyin / Resources
+DOMAIN,nie.res.netease.com
+DOMAIN,nos.netease.com
+DOMAIN,tianyin.nos-jd.163yun.com
+DOMAIN,vodkgeyttp9c.vod.126.net
+DOMAIN-SUFFIX,music.126.net
 
 # Noiz AI / Core
 DOMAIN-SUFFIX,noiz.ai

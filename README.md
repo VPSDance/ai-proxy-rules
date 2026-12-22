@@ -150,6 +150,10 @@ rules:
 - MusicGPT (`musicgpt`) - `media`
 - Tunee (`tunee`) - `media`
 - SOUNDRAW (`soundraw`) - `media`
+- Beatoven.ai (`beatoven`) - `media`
+- Loudly (`loudly`) - `media`
+- AIVA (`aiva`) - `media`
+- LoudMe (`loudme`) - `media`
 - Runway (`runway`) - `media`
 - Google Flow (`google-flow`) - `media`
 - Pika (`pika`) - `media`
@@ -234,6 +238,7 @@ rules:
 - Mureka (China) (`mureka-cn`): Mureka 中国版 - `media`
 - Haimian Music (`haimian`): 字节跳动海绵音乐 - `media`
 - MusicBuddy (`musicbuddy`): 腾讯音乐智能创作平台 - `media`
+- NetEase Tianyin (`netease-tianyin`): 网易天音 / X Studio - `media`
 - Azure Speech (China) (`azure-speech-cn`): Azure 中国区语音 - `media`
 - Alibaba Cloud Speech (`alibaba-speech`): 阿里云智能语音交互 - `media`
 - Baidu Speech (`baidu-speech`): 百度智能云语音 - `media`

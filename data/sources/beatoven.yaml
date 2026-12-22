@@ -1,0 +1,15 @@
+provider: beatoven
+name: Beatoven.ai
+description: Beatoven.ai soundtrack generation, sound effects and composition API.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - beatoven.ai
+  - name: Sound Effects
+    include:
+      domain:
+        # The Maestro sound effects page embeds this app as its workspace.
+        - prompt-to-audio.lovable.app

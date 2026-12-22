@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "prompt-to-audio.lovable.app"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "beatoven.ai"
+      ]
+    }
+  ]
+}

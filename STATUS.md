@@ -1,7 +1,7 @@
 # STATUS
 
 Last generated: 2026-12-22
-Providers: 181 · Provider rules: 770
+Providers: 186 · Provider rules: 782
 
 [Additional auto-discovered rules](data/providers/_discovery.json): 18 global · 70 cn
 
@@ -10,6 +10,7 @@ Providers: 181 · Provider rules: 770
 | 302.AI | `302-ai` | global | model | 302ai | 1 | _handwritten_ |
 | Adobe Firefly | `adobe-firefly` | global | media | - | 2 | _handwritten_ |
 | AIHubMix | `aihubmix` | global | model | - | 2 | _handwritten_ |
+| AIVA | `aiva` | global | media | - | 1 | _handwritten_ |
 | Alibaba AI | `alibaba-ai` | cn | coding, model | bailian, dashscope, qoder-cn, qwen, tongyi | 37 | DashScope |
 | Alibaba Cloud Intelligent Speech Interaction | `alibaba-speech` | cn | media | - | 4 | _handwritten_ |
 | Amazon Q Developer | `amazon-q` | global | coding | q-developer | 15 | _handwritten_ |
@@ -22,6 +23,7 @@ Providers: 181 · Provider rules: 770
 | Baichuan AI | `baichuan-ai` | cn | model | baichuan | 1 | _handwritten_ |
 | Baidu AI | `baidu-ai` | cn | model | qianfan, ernie, wenxin | 4 | _handwritten_ |
 | Baidu Speech | `baidu-speech` | cn | media | - | 2 | _handwritten_ |
+| Beatoven.ai | `beatoven` | global | media | - | 2 | _handwritten_ |
 | Black Forest Labs | `black-forest-labs` | global | media | flux | 1 | _handwritten_ |
 | Bolt.new | `bolt` | global | coding | - | 1 | _handwritten_ |
 | ByteDance AI (China) | `bytedance-ai-cn` | cn | coding | trae-cn, coze-cn, marscode-cn | 21 | v2fly-trae, fetched 2026-12-22 |
@@ -99,6 +101,8 @@ Providers: 181 · Provider rules: 770
 | LMArena | `lmarena` | global | model | arena | 2 | _handwritten_ |
 | LM Studio | `lmstudio` | global | model | lm-studio | 1 | _handwritten_ |
 | LongCat | `longcat` | cn | coding, model | meituan-longcat | 3 | _handwritten_ |
+| Loudly | `loudly` | global | media | - | 1 | _handwritten_ |
+| LoudMe | `loudme` | global | media | - | 1 | _handwritten_ |
 | Lovable | `lovable` | global | coding | - | 1 | _handwritten_ |
 | Lovart | `lovart` | global | media | - | 1 | _handwritten_ |
 | LTX Studio | `ltx-studio` | global | media | - | 2 | _handwritten_ |
@@ -118,6 +122,7 @@ Providers: 181 · Provider rules: 770
 | Murf AI | `murf` | global | media | - | 1 | _handwritten_ |
 | MusicBuddy | `musicbuddy` | cn | media | - | 2 | _handwritten_ |
 | MusicGPT | `musicgpt` | global | media | - | 1 | _handwritten_ |
+| NetEase Tianyin | `netease-tianyin` | cn | media | - | 7 | _handwritten_ |
 | Noiz AI | `noiz` | global | media | - | 1 | _handwritten_ |
 | Novita AI | `novita-ai` | global | model | novita | 1 | _handwritten_ |
 | NVIDIA NIM | `nvidia-nim` | global | model | nim | 2 | _handwritten_ |
