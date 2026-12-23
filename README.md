@@ -36,29 +36,7 @@ AI 服务分流规则集，每日自动更新。整合多源规则，自动比�
 
 ## 分流顺序
 
-规则从上往下匹配。要让 OpenAI 单独走一个策略组，请把 `openai` 放在 `global` 前面，否则 OpenAI 会先匹配海外合集。
-
-以 Clash / Mihomo 为例，将下面的条目合并到现有配置中，把 `AI-US` 和 `AI-OVERSEAS` 换成自己的节点或策略组名称。两条分流规则都要放在兜底规则（`MATCH`）之前。
-
-```yaml
-rule-providers:
-  openai:
-    type: http
-    behavior: classical
-    url: https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/clash/openai.yaml
-    path: ./ruleset/openai.yaml
-    interval: 86400
-  global:
-    type: http
-    behavior: classical
-    url: https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/clash/global.yaml
-    path: ./ruleset/global.yaml
-    interval: 86400
-
-rules:
-  - RULE-SET,openai,AI-US        # OpenAI
-  - RULE-SET,global,AI-OVERSEAS  # 其余海外 AI 服务
-```
+规则从上往下匹配。单独设置某个服务时，把它的规则放在合集前面，并放在最终匹配规则之前。例如：`openai` → `global` → `MATCH`。
 
 ## 支持的服务
 
