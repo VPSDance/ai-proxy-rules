@@ -1,9 +1,9 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import { aggregateProviders, aggregateProvidersByCategory, aggregateProvidersByScope, loadAllProviders, mergeRuleSets, providerToTarget } from "../scripts/data.js";
-import { missingCoverage } from "../scripts/checks/coverage.js";
-import { render } from "../scripts/generators/index.js";
-import type { ProviderSource } from "../scripts/types.js";
+import { aggregateProviders, aggregateProvidersByCategory, aggregateProvidersByScope, loadAllProviders, mergeRuleSets, providerToTarget } from "../scripts/data.ts";
+import { missingCoverage } from "../scripts/checks/coverage.ts";
+import { render } from "../scripts/generators/index.ts";
+import type { ProviderSource } from "../scripts/types.ts";
 
 const anthropic: ProviderSource = {
   provider: "anthropic",

@@ -12,7 +12,7 @@ it("only updates selected provider files when generating multiple providers", { 
   const output = await mkdtemp(path.join(os.tmpdir(), "ai-rules-cli-"));
   const clash = path.join(output, "clash");
   const generate = (...args: string[]) => exec(process.execPath, [
-    "--import", "tsx", "scripts/cli.ts", "generate", "--output", output, "--format", "clash", ...args
+    "scripts/cli.ts", "generate", "--output", output, "--format", "clash", ...args
   ]);
   try {
     await generate();

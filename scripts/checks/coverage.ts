@@ -1,5 +1,5 @@
-import { isDomainCoveredBySuffix } from "../rules.js";
-import type { RuleSet } from "../types.js";
+import { isDomainCoveredBySuffix } from "../rules.ts";
+import type { RuleSet } from "../types.ts";
 
 export interface CoverageRequirement {
   hosts: string[];

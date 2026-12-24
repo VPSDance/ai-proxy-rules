@@ -1,6 +1,6 @@
-import { parseSourceRules } from "./parsers.js";
-import { fetchUpstream } from "./request.js";
-import type { ProviderScope } from "../types.js";
+import { parseSourceRules } from "./parsers.ts";
+import { fetchUpstream } from "./request.ts";
+import type { ProviderScope } from "../types.ts";
 
 const base = "https://raw.githubusercontent.com/";
 const community = base + "v2fly/domain-list-community/master/data/";

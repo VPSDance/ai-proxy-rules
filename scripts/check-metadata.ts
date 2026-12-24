@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 import { Command } from "commander";
-import { checkMetadata } from "./checks/metadata.js";
+import { checkMetadata } from "./checks/metadata.ts";
 
 interface CheckOptions {
   sources: string;

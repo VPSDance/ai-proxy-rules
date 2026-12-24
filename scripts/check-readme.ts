@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 import { Command } from "commander";
-import { checkReadme } from "./checks/readme.js";
+import { checkReadme } from "./checks/readme.ts";
 
 interface CheckOptions {
   sources: string;

@@ -11,11 +11,11 @@ import {
   ruleKeys,
   subtractRuleSet,
   type RuleKey
-} from "../rules.js";
-import { extractYamlPanel, yamlPanelSelector } from "./html.js";
-import { parseSourceRules, type SourceParser } from "./parsers.js";
-import { fetchUpstream } from "./request.js";
-import { providerCategories, providerScopes, type RuleGroup, type RuleSet } from "../types.js";
+} from "../rules.ts";
+import { extractYamlPanel, yamlPanelSelector } from "./html.ts";
+import { parseSourceRules, type SourceParser } from "./parsers.ts";
+import { fetchUpstream } from "./request.ts";
+import { providerCategories, providerScopes, type RuleGroup, type RuleSet } from "../types.ts";
 
 const partialRulesSchema = z
   .object({

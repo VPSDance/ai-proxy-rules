@@ -3,11 +3,11 @@ import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { promisify } from "node:util";
 import { parse } from "yaml";
-import { parseProvider } from "../data.js";
-import { applyDiscovery, readDiscovery } from "../sync/discovery.js";
-import type { ProviderSource } from "../types.js";
-import { dangerousDomainSuffixes, findDomainConflicts } from "./conflicts.js";
-import { missingCoverage, type CoverageRequirement } from "./coverage.js";
+import { parseProvider } from "../data.ts";
+import { applyDiscovery, readDiscovery } from "../sync/discovery.ts";
+import type { ProviderSource } from "../types.ts";
+import { dangerousDomainSuffixes, findDomainConflicts } from "./conflicts.ts";
+import { missingCoverage, type CoverageRequirement } from "./coverage.ts";
 
 const exec = promisify(execFile);
 

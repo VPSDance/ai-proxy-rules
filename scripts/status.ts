@@ -3,9 +3,9 @@ import { readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { Command } from "commander";
 import { parse } from "yaml";
-import { countRulesFromText } from "./checks/guard.js";
-import { cacheAgeDays, FetchCache, STALE_CACHE_DAYS } from "./sync/cache.js";
-import { readDiscovery, type Discovery } from "./sync/discovery.js";
+import { countRulesFromText } from "./checks/guard.ts";
+import { cacheAgeDays, FetchCache, STALE_CACHE_DAYS } from "./sync/cache.ts";
+import { readDiscovery, type Discovery } from "./sync/discovery.ts";
 
 interface StatusOptions {
   sources: string;

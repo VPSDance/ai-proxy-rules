@@ -2,11 +2,11 @@ import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { parse } from "tldts";
 import { z } from "zod";
-import { dangerousDomainSuffixes } from "../checks/conflicts.js";
-import { emptyRuleSet, isDomainCoveredBySuffix, mergeRuleSets } from "../rules.js";
-import { providerScopes, type ProviderScope, type ProviderSource, type RuleSet } from "../types.js";
-import { readCatalog, type Catalog } from "./catalog.js";
-import { reportSyncIssue } from "./report.js";
+import { dangerousDomainSuffixes } from "../checks/conflicts.ts";
+import { emptyRuleSet, isDomainCoveredBySuffix, mergeRuleSets } from "../rules.ts";
+import { providerScopes, type ProviderScope, type ProviderSource, type RuleSet } from "../types.ts";
+import { readCatalog, type Catalog } from "./catalog.ts";
+import { reportSyncIssue } from "./report.ts";
 
 export const discoveryFile = "_discovery.json";
 const region = z.object({

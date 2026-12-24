@@ -1,4 +1,4 @@
-import type { RuleSet } from "./types.js";
+import type { RuleSet } from "./types.ts";
 
 export const ruleKeys = [
   "domain",

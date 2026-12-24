@@ -4,9 +4,9 @@ import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { promisify } from "node:util";
 import { Command } from "commander";
-import { countRulesFromText } from "./checks/guard.js";
-import { discoveryFile, readDiscovery, type Discovery } from "./sync/discovery.js";
-import { providerScopes } from "./types.js";
+import { countRulesFromText } from "./checks/guard.ts";
+import { discoveryFile, readDiscovery, type Discovery } from "./sync/discovery.ts";
+import { providerScopes } from "./types.ts";
 
 const exec = promisify(execFile);
 

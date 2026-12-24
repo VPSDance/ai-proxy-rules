@@ -9,10 +9,10 @@ import {
   loadAllProviders,
   loadProvider,
   providerToTarget
-} from "./data.js";
-import { render } from "./generators/index.js";
-import { applyDiscovery, readDiscovery } from "./sync/discovery.js";
-import { formats, providerCategories, providerScopes, type Format, type ProviderSource, type RenderTarget } from "./types.js";
+} from "./data.ts";
+import { render } from "./generators/index.ts";
+import { applyDiscovery, readDiscovery } from "./sync/discovery.ts";
+import { formats, providerCategories, providerScopes, type Format, type ProviderSource, type RenderTarget } from "./types.ts";
 
 interface GenerateOptions {
   input: string;

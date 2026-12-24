@@ -1,4 +1,4 @@
-import type { Format, RenderedFile, RenderTarget, RuleSet } from "../types.js";
+import type { Format, RenderedFile, RenderTarget, RuleSet } from "../types.ts";
 
 const REPO_URL = "https://github.com/VPSDance/ai-proxy-rules";
 

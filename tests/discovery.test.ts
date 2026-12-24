@@ -3,9 +3,9 @@ import { mkdtemp, readFile, rm } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { describe, it } from "node:test";
-import { aggregateProvidersByCategory, parseProvider } from "../scripts/data.js";
-import { readCatalog } from "../scripts/sync/catalog.js";
-import { applyDiscovery, readDiscovery, reconcile, refreshDiscovery } from "../scripts/sync/discovery.js";
+import { aggregateProvidersByCategory, parseProvider } from "../scripts/data.ts";
+import { readCatalog } from "../scripts/sync/catalog.ts";
+import { applyDiscovery, readDiscovery, reconcile, refreshDiscovery } from "../scripts/sync/discovery.ts";
 
 const today = "2026-12-21";
 const catalog = (entries: string[], mirrorOnly: string[] = []) => ({

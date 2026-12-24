@@ -1,5 +1,5 @@
-import { isDomainCoveredBySuffix } from "../rules.js";
-import type { ProviderSource } from "../types.js";
+import { isDomainCoveredBySuffix } from "../rules.ts";
+import type { ProviderSource } from "../types.ts";
 
 export const dangerousDomainSuffixes = new Set([
   "adobe.com",

@@ -1,12 +1,12 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import { extractYamlPanel } from "../scripts/sync/html.js";
-import { buildProviderData } from "../scripts/sync/build.js";
+import { extractYamlPanel } from "../scripts/sync/html.ts";
+import { buildProviderData } from "../scripts/sync/build.ts";
 import {
   parseClassicalRules,
   parseDomainListCommunityRules,
   parseSourceRules
-} from "../scripts/sync/parsers.js";
+} from "../scripts/sync/parsers.ts";
 
 describe("Net Coffee HTML extraction", () => {
   it("reads only YAML panel blocks in order, preserving indentation and decoded text", () => {

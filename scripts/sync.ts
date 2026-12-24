@@ -9,10 +9,10 @@ import {
   sourceProviderSchema,
   type SourceProvider,
   type SourceProviderData
-} from "./sync/build.js";
-import { FetchCache } from "./sync/cache.js";
-import { refreshDiscovery } from "./sync/discovery.js";
-import { reportSyncIssue } from "./sync/report.js";
+} from "./sync/build.ts";
+import { FetchCache } from "./sync/cache.ts";
+import { refreshDiscovery } from "./sync/discovery.ts";
+import { reportSyncIssue } from "./sync/report.ts";
 
 interface SyncOptions {
   input: string;

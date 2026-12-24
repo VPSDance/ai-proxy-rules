@@ -1,7 +1,7 @@
 import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { parse } from "yaml";
-import { providerCategories, providerScopes } from "../types.js";
+import { providerCategories, providerScopes } from "../types.ts";
 
 const reservedIds = new Set(["all", "global", "cn", ...providerCategories]);
 const categorySet = new Set<string>(providerCategories);

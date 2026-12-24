@@ -1,7 +1,7 @@
 import { createHash } from "node:crypto";
 import { mkdir, readdir, readFile, unlink, writeFile } from "node:fs/promises";
 import path from "node:path";
-import { fetchUpstream, validateRuleText } from "./request.js";
+import { fetchUpstream, validateRuleText } from "./request.ts";
 
 export interface CacheWarning {
   url: string;
@@ -21,6 +21,7 @@ export function cacheAgeDays(fetchedAt: string): number {
 }
 
 export class FetchCache {
+  private readonly cacheDir: string;
   private warnings: CacheWarning[] = [];
   private staleWarnings: StaleCacheWarning[] = [];
   private indexCache?: Promise<Record<string, string>>;
@@ -28,7 +29,9 @@ export class FetchCache {
   private pendingWrite = Promise.resolve();
   private usedKeys = new Set<string>();
 
-  constructor(private cacheDir: string) {}
+  constructor(cacheDir: string) {
+    this.cacheDir = cacheDir;
+  }
 
   async fetch(url: string): Promise<string> {
     return this.cached(url, () => fetchUpstream(url));

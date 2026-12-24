@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 import { Command } from "commander";
-import { evaluateGuard } from "./checks/guard.js";
-import { criticalCoverage } from "./checks/coverage.js";
-import { reportSyncIssue } from "./sync/report.js";
+import { evaluateGuard } from "./checks/guard.ts";
+import { criticalCoverage } from "./checks/coverage.ts";
+import { reportSyncIssue } from "./sync/report.ts";
 
 interface GuardOptions {
   input: string;

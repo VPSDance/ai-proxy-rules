@@ -2,8 +2,8 @@ import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { parse } from "yaml";
 import { z } from "zod";
-import { emptyRuleSet, mergeRuleSets, normalizeRuleSet } from "./rules.js";
-import { providerCategories, providerScopes, type ProviderCategory, type ProviderScope, type ProviderSource, type RenderTarget, type RuleGroup, type RuleSet } from "./types.js";
+import { emptyRuleSet, mergeRuleSets, normalizeRuleSet } from "./rules.ts";
+import { providerCategories, providerScopes, type ProviderCategory, type ProviderScope, type ProviderSource, type RenderTarget, type RuleGroup, type RuleSet } from "./types.ts";
 
 const rulesSchema = z
   .object({

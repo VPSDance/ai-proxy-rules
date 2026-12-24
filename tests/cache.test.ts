@@ -4,7 +4,7 @@ import os from "node:os";
 import path from "node:path";
 import { afterEach, beforeEach, describe, it, type TestContext } from "node:test";
 import { setImmediate } from "node:timers/promises";
-import { FetchCache } from "../scripts/sync/cache.js";
+import { FetchCache } from "../scripts/sync/cache.ts";
 
 // Each failed request schedules its retry asynchronously, after the response is read.
 async function advance(t: TestContext, ...delays: number[]) {

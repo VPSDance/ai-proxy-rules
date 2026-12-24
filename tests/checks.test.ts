@@ -3,9 +3,9 @@ import { mkdir, mkdtemp, rm, writeFile } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { afterEach, beforeEach, describe, it } from "node:test";
-import { evaluateGuard, countRulesFromText } from "../scripts/checks/guard.js";
-import { checkMetadata } from "../scripts/checks/metadata.js";
-import { checkReadme, collectReadmeIds } from "../scripts/checks/readme.js";
+import { evaluateGuard, countRulesFromText } from "../scripts/checks/guard.ts";
+import { checkMetadata } from "../scripts/checks/metadata.ts";
+import { checkReadme, collectReadmeIds } from "../scripts/checks/readme.ts";
 
 describe("guard", () => {
   let dir: string;

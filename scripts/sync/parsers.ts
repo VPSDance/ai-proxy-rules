@@ -1,6 +1,6 @@
 import { parse } from "yaml";
-import { emptyRuleSet, normalizeRuleSet } from "../rules.js";
-import type { RuleSet } from "../types.js";
+import { emptyRuleSet, normalizeRuleSet } from "../rules.ts";
+import type { RuleSet } from "../types.ts";
 
 export type SourceParser = "classical" | "clash-yaml" | "domain-list-community";
 
