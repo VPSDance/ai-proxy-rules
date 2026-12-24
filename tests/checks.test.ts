@@ -1,7 +1,8 @@
-import { mkdtemp, rm, writeFile } from "node:fs/promises";
+import assert from "node:assert/strict";
+import { mkdir, mkdtemp, rm, writeFile } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
-import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { afterEach, beforeEach, describe, it } from "node:test";
 import { evaluateGuard, countRulesFromText } from "../scripts/checks/guard.js";
 import { checkMetadata } from "../scripts/checks/metadata.js";
 import { checkReadme, collectReadmeIds } from "../scripts/checks/readme.js";
@@ -28,16 +29,14 @@ describe("guard", () => {
     const shared = { domain: ["challenges.cloudflare.com"], domainSuffix: ["intercom.io"] };
     const openai = { rules: { ...shared, domain: [...shared.domain, "o33249.ingest.us.sentry.io", "browser-intake-datadoghq.com"] } };
     const clean = await checkRouting({ openai, anthropic: { rules: shared } });
-    expect(clean.ok).toBe(true);
-    expect(clean.domainOverlaps).toEqual([]);
+    assert.equal(clean.ok, true);
+    assert.deepEqual(clean.domainOverlaps, []);
     const wide = await checkRouting({ openai, anthropic: { rules: {
       ...shared, domainSuffix: ["ingest.us.sentry.io"], domainKeyword: ["DataDog"]
     } } });
-    expect(wide.ok).toBe(true);
-    expect(wide.domainOverlaps).toEqual(expect.arrayContaining([
-      expect.stringContaining("anthropic DOMAIN-SUFFIX,ingest.us.sentry.io also matches openai: o33249.ingest.us.sentry.io"),
-      expect.stringContaining("anthropic DOMAIN-KEYWORD,DataDog also matches openai: browser-intake-datadoghq.com")
-    ]));
+    assert.equal(wide.ok, true);
+    assert.ok(wide.domainOverlaps.some((line) => line.includes("anthropic DOMAIN-SUFFIX,ingest.us.sentry.io also matches openai: o33249.ingest.us.sentry.io")));
+    assert.ok(wide.domainOverlaps.some((line) => line.includes("anthropic DOMAIN-KEYWORD,DataDog also matches openai: browser-intake-datadoghq.com")));
   });
 
   it("rejects replacing a service's exact telemetry host with shared platform rules", async () => {
@@ -49,8 +48,8 @@ describe("guard", () => {
       input: dir, threshold: 30, ref: "HEAD", getFileAtRef: async () => null,
       requiredCoverage: { demo: { hosts: [], exactHosts: [host] } }
     });
-    expect(result.ok).toBe(false);
-    expect(result.coverageFailures).toEqual([{ provider: "demo", missing: ["DOMAIN," + host] }]);
+    assert.equal(result.ok, false);
+    assert.deepEqual(result.coverageFailures, [{ provider: "demo", missing: ["DOMAIN," + host] }]);
   });
 
   it("protects telemetry fallbacks even when all known hosts still match", async () => {
@@ -62,22 +61,22 @@ describe("guard", () => {
       input: dir, threshold: 30, ref: "HEAD", getFileAtRef: async () => null,
       requiredCoverage: { demo: { hosts: [host], domainKeyword: ["datadog"] } }
     });
-    expect(result.ok).toBe(false);
-    expect(result.coverageFailures).toEqual([{ provider: "demo", missing: ["DOMAIN-KEYWORD,datadog"] }]);
+    assert.equal(result.ok, false);
+    assert.deepEqual(result.coverageFailures, [{ provider: "demo", missing: ["DOMAIN-KEYWORD,datadog"] }]);
   });
 
   it("only permits the documented Trae suffix pair, not other hosts, owners or duplicate regional rules", async () => {
     const parent = { scope: "cn", rules: { domainSuffix: ["mchost.guru"] } };
     const sg = { rules: { domainSuffix: ["trae-api-sg.mchost.guru"] } };
     const pair = { "bytedance-ai-cn": parent, "bytedance-ai": sg };
-    expect((await checkRouting(pair)).ok).toBe(true);
+    assert.equal((await checkRouting(pair)).ok, true);
     const result = await checkRouting({ ...pair, another: { rules: {
       domain: ["api.mchost.guru", "notmchost.guru"], domainSuffix: ["mchost.guru", "trae-api-sg.mchost.guru"]
     } } });
-    expect(result.ok).toBe(false);
+    assert.equal(result.ok, false);
     const regional = result.domainConflicts.filter((message) => message.includes("cross-region"));
-    expect(regional).toHaveLength(3);
-    expect(regional.join(" ")).not.toContain("notmchost.guru");
+    assert.equal(regional.length, 3);
+    assert.ok(!regional.join(" ").includes("notmchost.guru"));
   });
 
   it("checks same-host regional collisions and keyword conflicts with discovered domains", async () => {
@@ -87,9 +86,9 @@ describe("guard", () => {
       alpha: { scope: "cn", rules: { domain: ["api.example.org"], domainKeyword: ["telemetry"] } },
       beta: { rules: { domain: ["api.example.org"] } }
     });
-    expect(result.ok).toBe(false);
-    expect(result.domainConflicts).toHaveLength(2);
-    expect(result.domainConflicts.join(" ")).toContain("global-discovered telemetry.example.com");
+    assert.equal(result.ok, false);
+    assert.equal(result.domainConflicts.length, 2);
+    assert.ok(result.domainConflicts.join(" ").includes("global-discovered telemetry.example.com"));
   });
 
   it("counts every rule type across all groups", () => {
@@ -110,7 +109,7 @@ groups:
     rules:
       domain: [d.com]
 `;
-    expect(countRulesFromText(text)).toBe(9);
+    assert.equal(countRulesFromText(text), 9);
   });
 
   it("returns ok=true when no provider crosses threshold", async () => {
@@ -126,8 +125,8 @@ groups:
       getFileAtRef: async () =>
         "provider: stable\nname: S\ngroups:\n  - name: Core\n    rules:\n      domainSuffix: [a.com, b.com, c.com]\n"
     });
-    expect(result.ok).toBe(true);
-    expect(result.failures).toEqual([]);
+    assert.equal(result.ok, true);
+    assert.deepEqual(result.failures, []);
   });
 
   it("flags provider losing more than threshold percent", async () => {
@@ -143,11 +142,11 @@ groups:
       getFileAtRef: async () =>
         "provider: shrunk\nname: S\ngroups:\n  - name: Core\n    rules:\n      domainSuffix: [a.com, b.com, c.com, d.com, e.com]\n"
     });
-    expect(result.ok).toBe(false);
-    expect(result.failures).toHaveLength(1);
-    expect(result.failures[0]?.oldCount).toBe(5);
-    expect(result.failures[0]?.newCount).toBe(1);
-    expect(result.failures[0]?.dropPct).toBeCloseTo(80, 0);
+    assert.equal(result.ok, false);
+    assert.equal(result.failures.length, 1);
+    assert.equal(result.failures[0]?.oldCount, 5);
+    assert.equal(result.failures[0]?.newCount, 1);
+    assert.ok(Math.abs(result.failures[0]!.dropPct - 80) < 0.5);
   });
 
   it("ignores provider yamls that did not exist in previous ref", async () => {
@@ -162,8 +161,8 @@ groups:
       ref: "HEAD",
       getFileAtRef: async () => null
     });
-    expect(result.ok).toBe(true);
-    expect(result.inspected).toEqual([]);
+    assert.equal(result.ok, true);
+    assert.deepEqual(result.inspected, []);
   });
 
   it("flags dangerous broad domain suffixes", async () => {
@@ -179,9 +178,9 @@ groups:
       getFileAtRef: async () => null
     });
 
-    expect(result.ok).toBe(false);
-    expect(result.dangerousSuffixFailures).toHaveLength(1);
-    expect(result.dangerousSuffixFailures[0]?.suffixes).toEqual(["google.com"]);
+    assert.equal(result.ok, false);
+    assert.equal(result.dangerousSuffixFailures.length, 1);
+    assert.deepEqual(result.dangerousSuffixFailures[0]?.suffixes, ["google.com"]);
   });
 
   it("allows explicitly approved dangerous broad domain suffixes", async () => {
@@ -197,8 +196,8 @@ groups:
       getFileAtRef: async () => null
     });
 
-    expect(result.ok).toBe(true);
-    expect(result.dangerousSuffixFailures).toEqual([]);
+    assert.equal(result.ok, true);
+    assert.deepEqual(result.dangerousSuffixFailures, []);
   });
 
   it("catches lost hosts and exact IPs even if the provider gains rules", async () => {
@@ -218,9 +217,9 @@ groups:
       requiredCoverage: { demo: { hosts: ["notexample.com"], ipCidr: ["192.0.2.1/32"] } },
       getFileAtRef: async () => "groups: [{name: Core, rules: {domain: [notexample.com], ipCidr: [192.0.2.1/32]}}]"
     });
-    expect(result.ok).toBe(false);
-    expect(result.failures).toEqual([]);
-    expect(result.coverageFailures).toEqual([{ provider: "demo", missing: ["notexample.com", "192.0.2.1/32"] }]);
+    assert.equal(result.ok, false);
+    assert.deepEqual(result.failures, []);
+    assert.deepEqual(result.coverageFailures, [{ provider: "demo", missing: ["notexample.com", "192.0.2.1/32"] }]);
   });
 
   it("accepts exact and parent suffix matches across groups without a Git baseline", async () => {
@@ -238,7 +237,7 @@ groups:
       requiredCoverage: { demo: { hosts: ["api.example.org", "cdn.example.com"], ipCidr: ["192.0.2.1/32"] } },
       getFileAtRef: async () => null
     });
-    expect(result.ok).toBe(true);
+    assert.equal(result.ok, true);
   });
 
   it("fails if a required provider file disappears", async () => {
@@ -247,25 +246,26 @@ groups:
       requiredCoverage: { demo: { hosts: ["example.com"] } },
       getFileAtRef: async () => null
     });
-    expect(result.ok).toBe(false);
-    expect(result.coverageFailures).toEqual([{ provider: "demo", missing: ["provider file"] }]);
+    assert.equal(result.ok, false);
+    assert.deepEqual(result.coverageFailures, [{ provider: "demo", missing: ["provider file"] }]);
   });
 
   it("rejects invalid threshold", async () => {
-    await expect(
-      evaluateGuard({ input: dir, threshold: -1, ref: "HEAD", getFileAtRef: async () => null })
-    ).rejects.toThrow(/Invalid threshold/);
+    await assert.rejects(evaluateGuard({ input: dir, threshold: -1, ref: "HEAD", getFileAtRef: async () => null }), /Invalid threshold/);
   });
 });
 
 describe("check-readme", () => {
+  let root: string;
   let sourcesDir: string;
   let readmeFile: string;
 
+  afterEach(() => rm(root, { recursive: true, force: true }));
+
   beforeEach(async () => {
-    const root = await mkdtemp(path.join(os.tmpdir(), "check-readme-"));
+    root = await mkdtemp(path.join(os.tmpdir(), "check-readme-"));
     sourcesDir = path.join(root, "sources");
-    await import("node:fs/promises").then(({ mkdir }) => mkdir(sourcesDir));
+    await mkdir(sourcesDir);
     readmeFile = path.join(root, "README.md");
   });
 
@@ -279,10 +279,10 @@ describe("check-readme", () => {
     );
 
     const result = await checkReadme(sourcesDir, readmeFile);
-    expect(result.ok).toBe(true);
-    expect(result.sourceCount).toBe(2);
-    expect(result.missingInReadme).toEqual([]);
-    expect(result.staleInReadme).toEqual([]);
+    assert.equal(result.ok, true);
+    assert.equal(result.sourceCount, 2);
+    assert.deepEqual(result.missingInReadme, []);
+    assert.deepEqual(result.staleInReadme, []);
   });
 
   it("reports providers present in sources but missing from README", async () => {
@@ -295,8 +295,8 @@ describe("check-readme", () => {
     );
 
     const result = await checkReadme(sourcesDir, readmeFile);
-    expect(result.ok).toBe(false);
-    expect(result.missingInReadme).toEqual(["ghost"]);
+    assert.equal(result.ok, false);
+    assert.deepEqual(result.missingInReadme, ["ghost"]);
   });
 
   it("reports stale README entries no longer in sources", async () => {
@@ -308,24 +308,27 @@ describe("check-readme", () => {
     );
 
     const result = await checkReadme(sourcesDir, readmeFile);
-    expect(result.ok).toBe(false);
-    expect(result.staleInReadme).toEqual(["removed"]);
+    assert.equal(result.ok, false);
+    assert.deepEqual(result.staleInReadme, ["removed"]);
   });
 
   it("collectReadmeIds extracts ids only from the provider section", () => {
     const text = `# Heading\n\nintro mentioning (\`fake\`)\n\n<!-- provider-list:start -->\n\n- A (\`alpha\`)\n- B (\`beta-test\`)\n\n<!-- provider-list:end -->\n\n- Surge (\`surge\`)\n`;
     const ids = collectReadmeIds(text);
-    expect([...ids].sort()).toEqual(["alpha", "beta-test"]);
+    assert.deepEqual([...ids].sort(), ["alpha", "beta-test"]);
   });
 });
 
 describe("check-metadata", () => {
+  let root: string;
   let sourcesDir: string;
 
+  afterEach(() => rm(root, { recursive: true, force: true }));
+
   beforeEach(async () => {
-    const root = await mkdtemp(path.join(os.tmpdir(), "check-metadata-"));
+    root = await mkdtemp(path.join(os.tmpdir(), "check-metadata-"));
     sourcesDir = path.join(root, "sources");
-    await import("node:fs/promises").then(({ mkdir }) => mkdir(sourcesDir));
+    await mkdir(sourcesDir);
   });
 
   it("accepts valid categories and aliases", async () => {
@@ -336,8 +339,8 @@ describe("check-metadata", () => {
     );
 
     const result = await checkMetadata(sourcesDir);
-    expect(result.ok).toBe(true);
-    expect(result.errors).toEqual([]);
+    assert.equal(result.ok, true);
+    assert.deepEqual(result.errors, []);
   });
 
   it("accepts known scopes and rejects unknown scopes", async () => {
@@ -353,9 +356,9 @@ describe("check-metadata", () => {
     );
 
     const result = await checkMetadata(sourcesDir);
-    expect(result.ok).toBe(false);
-    expect(result.errors.join("\n")).toContain('invalid scope "local"');
-    expect(result.errors.join("\n")).not.toContain('invalid scope "cn"');
+    assert.equal(result.ok, false);
+    assert.ok(result.errors.join("\n").includes('invalid scope "local"'));
+    assert.ok(!result.errors.join("\n").includes('invalid scope "cn"'));
   });
 
   it("treats categories as optional but rejects unknown values", async () => {
@@ -371,9 +374,9 @@ describe("check-metadata", () => {
     );
 
     const result = await checkMetadata(sourcesDir);
-    expect(result.ok).toBe(false);
-    expect(result.errors.join("\n")).not.toContain("categories must contain at least one");
-    expect(result.errors.join("\n")).toContain('invalid category "unknown"');
+    assert.equal(result.ok, false);
+    assert.ok(!result.errors.join("\n").includes("categories must contain at least one"));
+    assert.ok(result.errors.join("\n").includes('invalid category "unknown"'));
   });
 
   it("rejects duplicate aliases and alias collisions", async () => {
@@ -389,8 +392,8 @@ describe("check-metadata", () => {
     );
 
     const result = await checkMetadata(sourcesDir);
-    expect(result.ok).toBe(false);
-    expect(result.errors.join("\n")).toContain('duplicate alias "same"');
-    expect(result.errors.join("\n")).toContain('alias "same" is already used by provider "alpha"');
+    assert.equal(result.ok, false);
+    assert.ok(result.errors.join("\n").includes('duplicate alias "same"'));
+    assert.ok(result.errors.join("\n").includes('alias "same" is already used by provider "alpha"'));
   });
 });

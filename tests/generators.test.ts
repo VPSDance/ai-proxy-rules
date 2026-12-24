@@ -1,4 +1,5 @@
-import { describe, expect, it } from "vitest";
+import assert from "node:assert/strict";
+import { describe, it } from "node:test";
 import { aggregateProviders, aggregateProvidersByCategory, aggregateProvidersByScope, loadAllProviders, mergeRuleSets, providerToTarget } from "../scripts/data.js";
 import { missingCoverage } from "../scripts/checks/coverage.js";
 import { render } from "../scripts/generators/index.js";
@@ -121,37 +122,37 @@ describe("generators", () => {
   it("renders clash payload rules", () => {
     const rendered = render("clash", providerToTarget(anthropic));
 
-    expect(rendered.extension).toBe("yaml");
-    expect(rendered.content).toContain("DOMAIN,api.anthropic.com");
-    expect(rendered.content).toContain("DOMAIN-SUFFIX,anthropic.com");
-    expect(rendered.content).toContain("IP-CIDR,203.0.113.0/24,no-resolve");
-    expect(rendered.content).toContain("IP-ASN,399358,no-resolve");
+    assert.equal(rendered.extension, "yaml");
+    assert.ok(rendered.content.includes("DOMAIN,api.anthropic.com"));
+    assert.ok(rendered.content.includes("DOMAIN-SUFFIX,anthropic.com"));
+    assert.ok(rendered.content.includes("IP-CIDR,203.0.113.0/24,no-resolve"));
+    assert.ok(rendered.content.includes("IP-ASN,399358,no-resolve"));
   });
 
   it("renders sing-box source rule set json without unsupported ASN rules", () => {
     const rendered = render("sing-box", providerToTarget(anthropic));
     const parsed = JSON.parse(rendered.content);
 
-    expect(parsed.version).toBe(2);
-    expect(parsed.rules).toEqual([
+    assert.equal(parsed.version, 2);
+    assert.deepEqual(parsed.rules, [
       { domain: ["api.anthropic.com"] },
       { domain_suffix: ["anthropic.com"] },
       { domain_keyword: ["claude"] },
       { ip_cidr: ["203.0.113.0/24", "2001:db8::/32"] }
     ]);
-    expect(parsed.rules.every((rule: Record<string, string[]>) => !("asn" in rule))).toBe(true);
-    expect(parsed.rules.every((rule: Record<string, string[]>) => !("ip_asn" in rule))).toBe(true);
+    assert.equal(parsed.rules.every((rule: Record<string, string[]>) => !("asn" in rule)), true);
+    assert.equal(parsed.rules.every((rule: Record<string, string[]>) => !("ip_asn" in rule)), true);
   });
 
   it("renders quantumult x with the file ID as per-line policy", () => {
     const rendered = render("quantumult-x", providerToTarget(anthropic));
 
-    expect(rendered.content).toContain("HOST,api.anthropic.com,anthropic\n");
-    expect(rendered.content).toContain("HOST-SUFFIX,anthropic.com,anthropic\n");
-    expect(rendered.content).toContain("HOST-KEYWORD,claude,anthropic\n");
-    expect(rendered.content).toContain("IP-CIDR,203.0.113.0/24,anthropic,no-resolve\n");
-    expect(rendered.content).toContain("IP6-CIDR,2001:db8::/32,anthropic,no-resolve\n");
-    expect(rendered.content).toContain("IP-ASN,399358,anthropic,no-resolve\n");
+    assert.ok(rendered.content.includes("HOST,api.anthropic.com,anthropic\n"));
+    assert.ok(rendered.content.includes("HOST-SUFFIX,anthropic.com,anthropic\n"));
+    assert.ok(rendered.content.includes("HOST-KEYWORD,claude,anthropic\n"));
+    assert.ok(rendered.content.includes("IP-CIDR,203.0.113.0/24,anthropic,no-resolve\n"));
+    assert.ok(rendered.content.includes("IP6-CIDR,2001:db8::/32,anthropic,no-resolve\n"));
+    assert.ok(rendered.content.includes("IP-ASN,399358,anthropic,no-resolve\n"));
   });
 
   it("uses the aggregate file policy for every quantumult x provider group", () => {
@@ -168,8 +169,8 @@ describe("generators", () => {
         .split("\n")
         .filter((line) => line && !line.startsWith("#"));
 
-      expect(lines.length).toBeGreaterThan(0);
-      expect(lines.every((line) => line.split(",")[2] === target.id)).toBe(true);
+      assert.ok(lines.length > 0);
+      assert.equal(lines.every((line) => line.split(",")[2] === target.id), true);
     }
   });
 
@@ -177,8 +178,8 @@ describe("generators", () => {
     const rendered = render("surfboard", providerToTarget(anthropic));
     const rules = rendered.content.split("\n").filter((line) => line && !line.startsWith("#"));
 
-    expect(rendered.extension).toBe("list");
-    expect(rules).toEqual([
+    assert.equal(rendered.extension, "list");
+    assert.deepEqual(rules, [
       "DOMAIN,api.anthropic.com",
       "DOMAIN-SUFFIX,anthropic.com",
       "DOMAIN-KEYWORD,claude",
@@ -190,43 +191,43 @@ describe("generators", () => {
   it("renders shadowrocket without per-line policy", () => {
     const rendered = render("shadowrocket", providerToTarget(anthropic));
 
-    expect(rendered.extension).toBe("list");
-    expect(rendered.content).toContain("DOMAIN,api.anthropic.com\n");
-    expect(rendered.content).toContain("DOMAIN-SUFFIX,anthropic.com\n");
-    expect(rendered.content).toContain("IP-CIDR,203.0.113.0/24,no-resolve");
-    expect(rendered.content).toContain("IP-CIDR6,2001:db8::/32,no-resolve");
-    expect(rendered.content).toContain("IP-ASN,399358,no-resolve");
+    assert.equal(rendered.extension, "list");
+    assert.ok(rendered.content.includes("DOMAIN,api.anthropic.com\n"));
+    assert.ok(rendered.content.includes("DOMAIN-SUFFIX,anthropic.com\n"));
+    assert.ok(rendered.content.includes("IP-CIDR,203.0.113.0/24,no-resolve"));
+    assert.ok(rendered.content.includes("IP-CIDR6,2001:db8::/32,no-resolve"));
+    assert.ok(rendered.content.includes("IP-ASN,399358,no-resolve"));
   });
 
   it("renders loon without per-line policy", () => {
     const rendered = render("loon", providerToTarget(anthropic));
 
-    expect(rendered.content).toContain("DOMAIN,api.anthropic.com\n");
-    expect(rendered.content).toContain("DOMAIN-SUFFIX,anthropic.com\n");
-    expect(rendered.content).toContain("IP-CIDR,203.0.113.0/24,no-resolve");
+    assert.ok(rendered.content.includes("DOMAIN,api.anthropic.com\n"));
+    assert.ok(rendered.content.includes("DOMAIN-SUFFIX,anthropic.com\n"));
+    assert.ok(rendered.content.includes("IP-CIDR,203.0.113.0/24,no-resolve"));
   });
 
   it("renders stash like surge (without per-line policy)", () => {
     const rendered = render("stash", providerToTarget(anthropic));
 
-    expect(rendered.extension).toBe("list");
-    expect(rendered.content).toContain("DOMAIN,api.anthropic.com\n");
-    expect(rendered.content).toContain("DOMAIN-SUFFIX,anthropic.com\n");
-    expect(rendered.content).toContain("IP-CIDR,203.0.113.0/24,no-resolve");
-    expect(rendered.content).toContain("IP-ASN,399358,no-resolve");
+    assert.equal(rendered.extension, "list");
+    assert.ok(rendered.content.includes("DOMAIN,api.anthropic.com\n"));
+    assert.ok(rendered.content.includes("DOMAIN-SUFFIX,anthropic.com\n"));
+    assert.ok(rendered.content.includes("IP-CIDR,203.0.113.0/24,no-resolve"));
+    assert.ok(rendered.content.includes("IP-ASN,399358,no-resolve"));
   });
 
   it("renders Egern YAML rule set", () => {
     const rendered = render("egern", providerToTarget(anthropic));
 
-    expect(rendered.extension).toBe("yaml");
-    expect(rendered.content).toContain("no_resolve: true");
-    expect(rendered.content).toContain("domain_set:\n  - \"api.anthropic.com\"");
-    expect(rendered.content).toContain("domain_suffix_set:\n  - \"anthropic.com\"");
-    expect(rendered.content).toContain("domain_keyword_set:\n  - \"claude\"");
-    expect(rendered.content).toContain("ip_cidr_set:\n  - \"203.0.113.0/24\"");
-    expect(rendered.content).toContain("ip_cidr6_set:\n  - \"2001:db8::/32\"");
-    expect(rendered.content).toContain("asn_set:\n  - \"AS399358\"");
+    assert.equal(rendered.extension, "yaml");
+    assert.ok(rendered.content.includes("no_resolve: true"));
+    assert.ok(rendered.content.includes("domain_set:\n  - \"api.anthropic.com\""));
+    assert.ok(rendered.content.includes("domain_suffix_set:\n  - \"anthropic.com\""));
+    assert.ok(rendered.content.includes("domain_keyword_set:\n  - \"claude\""));
+    assert.ok(rendered.content.includes("ip_cidr_set:\n  - \"203.0.113.0/24\""));
+    assert.ok(rendered.content.includes("ip_cidr6_set:\n  - \"2001:db8::/32\""));
+    assert.ok(rendered.content.includes("asn_set:\n  - \"AS399358\""));
   });
 
   it("emits domain-regex only in formats with first-class regex support", () => {
@@ -261,15 +262,15 @@ describe("generators", () => {
     };
     const target = providerToTarget(provider);
 
-    expect(render("clash", target).content).toContain("DOMAIN-REGEX,^example-\\d+\\.foo\\.com$");
+    assert.ok(render("clash", target).content.includes("DOMAIN-REGEX,^example-\\d+\\.foo\\.com$"));
     const singBox = JSON.parse(render("sing-box", target).content);
-    expect(singBox.rules[0].domain_regex).toEqual(["^example-\\d+\\.foo\\.com$"]);
+    assert.deepEqual(singBox.rules[0].domain_regex, ["^example-\\d+\\.foo\\.com$"]);
 
     const egern = render("egern", target).content;
-    expect(egern).toContain("domain_regex_set:\n  - \"^example-\\\\d+\\\\.foo\\\\.com$\"");
+    assert.ok(egern.includes("domain_regex_set:\n  - \"^example-\\\\d+\\\\.foo\\\\.com$\""));
 
     for (const format of ["surge", "surfboard", "loon", "shadowrocket", "stash", "quantumult-x"] as const) {
-      expect(render(format, target).content).not.toContain("REGEX");
+      assert.ok(!render(format, target).content.includes("REGEX"));
     }
   });
 
@@ -306,30 +307,30 @@ describe("generators", () => {
     const target = providerToTarget(provider);
 
     for (const format of ["surge", "clash", "loon", "shadowrocket", "stash"] as const) {
-      expect(render(format, target).content).toContain("PROCESS-NAME,Claude.exe");
+      assert.ok(render(format, target).content.includes("PROCESS-NAME,Claude.exe"));
     }
 
-    expect(JSON.parse(render("sing-box", target).content).rules).toEqual([
+    assert.deepEqual(JSON.parse(render("sing-box", target).content).rules, [
       { domain_suffix: ["claude.ai"] },
       { process_name: ["Claude.exe", "Claude", "claude"] }
     ]);
     // Surfboard matches Android packages rather than desktop processes.
-    expect(render("surfboard", target).content).not.toContain("PROCESS-NAME");
+    assert.ok(!render("surfboard", target).content.includes("PROCESS-NAME"));
     // These clients currently have no process-name rule-set syntax.
-    expect(render("egern", target).content).not.toContain("process_name");
-    expect(render("quantumult-x", target).content).not.toContain("PROCESS-NAME");
+    assert.ok(!render("egern", target).content.includes("process_name"));
+    assert.ok(!render("quantumult-x", target).content.includes("PROCESS-NAME"));
   });
 
   it("aggregates providers into all", () => {
     const target = aggregateProviders([anthropic, fixtureIde, minimax]);
     const rendered = render("surge", target);
 
-    expect(target.id).toBe("all");
-    expect(rendered.content).toContain("# Anthropic / Core");
-    expect(rendered.content).toContain("# Fixture IDE / Core");
-    expect(rendered.content).toContain("DOMAIN,api.anthropic.com");
-    expect(rendered.content).toContain("DOMAIN,api.fixture-ide.test");
-    expect(rendered.content).toContain("DOMAIN,api.minimax.io");
+    assert.equal(target.id, "all");
+    assert.ok(rendered.content.includes("# Anthropic / Core"));
+    assert.ok(rendered.content.includes("# Fixture IDE / Core"));
+    assert.ok(rendered.content.includes("DOMAIN,api.anthropic.com"));
+    assert.ok(rendered.content.includes("DOMAIN,api.fixture-ide.test"));
+    assert.ok(rendered.content.includes("DOMAIN,api.minimax.io"));
   });
 
   it("aggregates global and cn providers into separate scope targets", () => {
@@ -349,23 +350,23 @@ describe("generators", () => {
       "Aggregated China AI provider rules."
     );
 
-    expect(global.rules.domain).toContain("api.anthropic.com");
-    expect(global.rules.domain).not.toContain("api.minimax.io");
-    expect(cn.rules.domain).toEqual(["api.minimax.io", "api.minimaxi.com"]);
-    expect(providerToTarget(minimax).rules.domain).toEqual(["api.minimax.io", "api.minimaxi.com"]);
+    assert.ok(global.rules.domain.includes("api.anthropic.com"));
+    assert.ok(!global.rules.domain.includes("api.minimax.io"));
+    assert.deepEqual(cn.rules.domain, ["api.minimax.io", "api.minimaxi.com"]);
+    assert.deepEqual(providerToTarget(minimax).rules.domain, ["api.minimax.io", "api.minimaxi.com"]);
   });
 
   it("aggregates providers by category across global and cn scopes", () => {
     const targets = aggregateProvidersByCategory([anthropic, fixtureIde, minimax]);
 
-    expect(targets.map((target) => target.id)).toEqual(["coding", "model", "media"]);
-    expect(render("surge", targets[0]!).content).toContain("DOMAIN,api.fixture-ide.test");
-    expect(render("surge", targets[1]!).content).toContain("DOMAIN,api.anthropic.com");
-    expect(render("surge", targets[1]!).content).toContain("DOMAIN,api.minimax.io");
-    expect(render("surge", targets[2]!).content).toContain("DOMAIN,api.minimax.io");
-    expect(targets[0]!.rules.domain).not.toContain("api.minimax.io");
-    expect(targets[1]!.rules.domain).not.toContain("api.fixture-ide.test");
-    expect(targets[2]!.rules.domain).not.toContain("api.anthropic.com");
+    assert.deepEqual(targets.map((target) => target.id), ["coding", "model", "media"]);
+    assert.ok(render("surge", targets[0]!).content.includes("DOMAIN,api.fixture-ide.test"));
+    assert.ok(render("surge", targets[1]!).content.includes("DOMAIN,api.anthropic.com"));
+    assert.ok(render("surge", targets[1]!).content.includes("DOMAIN,api.minimax.io"));
+    assert.ok(render("surge", targets[2]!).content.includes("DOMAIN,api.minimax.io"));
+    assert.ok(!targets[0]!.rules.domain.includes("api.minimax.io"));
+    assert.ok(!targets[1]!.rules.domain.includes("api.fixture-ide.test"));
+    assert.ok(!targets[2]!.rules.domain.includes("api.anthropic.com"));
   });
 
   it("intersects category with scope and uses the combined Quantumult X policy", () => {
@@ -373,15 +374,15 @@ describe("generators", () => {
     const overseas = aggregateProvidersByCategory(providers, "global");
     const china = aggregateProvidersByCategory(providers, "cn");
 
-    expect(overseas.map((target) => target.id)).toEqual(["global-coding", "global-model"]);
-    expect(china.map((target) => target.id)).toEqual(["cn-model", "cn-media"]);
-    expect(overseas[0]!.rules.domain).toContain("api.fixture-ide.test");
-    expect(overseas[1]!.rules.domain).toEqual(["api.anthropic.com"]);
+    assert.deepEqual(overseas.map((target) => target.id), ["global-coding", "global-model"]);
+    assert.deepEqual(china.map((target) => target.id), ["cn-model", "cn-media"]);
+    assert.ok(overseas[0]!.rules.domain.includes("api.fixture-ide.test"));
+    assert.deepEqual(overseas[1]!.rules.domain, ["api.anthropic.com"]);
     for (const target of china) {
-      expect(target.rules.domain).toEqual(["api.minimax.io", "api.minimaxi.com"]);
-      expect(render("quantumult-x", target).content).toContain(`HOST,api.minimax.io,${target.id}\n`);
+      assert.deepEqual(target.rules.domain, ["api.minimax.io", "api.minimaxi.com"]);
+      assert.ok(render("quantumult-x", target).content.includes(`HOST,api.minimax.io,${target.id}\n`));
     }
-    expect(aggregateProvidersByCategory([], "cn")).toEqual([]);
+    assert.deepEqual(aggregateProvidersByCategory([], "cn"), []);
   });
 
   it("deduplicates rendered all rules across provider groups", () => {
@@ -417,7 +418,7 @@ describe("generators", () => {
     const target = aggregateProviders([anthropic, duplicated]);
     const rendered = render("surge", target);
 
-    expect(rendered.content.match(/DOMAIN,api\.anthropic\.com/g)).toHaveLength(1);
+    assert.equal(rendered.content.match(/DOMAIN,api\.anthropic\.com/g)?.length, 1);
   });
 
   it("deduplicates and sorts merged rules", () => {
@@ -435,7 +436,7 @@ describe("generators", () => {
       }
     ]);
 
-    expect(merged.domain).toEqual(["api.anthropic.com", "api.fixture-ide.test"]);
+    assert.deepEqual(merged.domain, ["api.anthropic.com", "api.fixture-ide.test"]);
   });
 });
 
@@ -449,11 +450,11 @@ it("routes model APIs through both the combined and the correct regional subscri
   const overseas = ["api.grok.com", "api.x.ai", "api.perplexity.ai", "api.poe.com", "api.typesafe.ai", "api.you.com"];
   const china = ["api.deepseek.com"];
   const missing = (id: string, hosts: string[]) => missingCoverage({ hosts }, targets.find((t) => t.id === id)!.rules);
-  expect(missing("model", [...overseas, ...china])).toEqual([]);
-  expect(missing("global-model", overseas)).toEqual([]);
-  expect(missing("cn-model", china)).toEqual([]);
-  expect(missing("global-model", china)).toEqual(china);
-  expect(missing("cn-model", overseas)).toEqual(overseas);
+  assert.deepEqual(missing("model", [...overseas, ...china]), []);
+  assert.deepEqual(missing("global-model", overseas), []);
+  assert.deepEqual(missing("cn-model", china), []);
+  assert.deepEqual(missing("global-model", china), china);
+  assert.deepEqual(missing("cn-model", overseas), overseas);
 });
 
 it("keeps the ClawHub China redirect and its destination out of overseas subscriptions", async () => {
@@ -462,8 +463,8 @@ it("keeps the ClawHub China redirect and its destination out of overseas subscri
   const cn = aggregateProvidersByScope(providers, "cn", "cn", "China", "");
   const registry = ["clawhub.ai", "clawhub.com", "www.clawhub.com"];
   const mirror = ["mirror-cn.clawhub.com", "cn.clawhub-mirror.com"];
-  expect(missingCoverage({ hosts: registry }, global.rules)).toEqual([]);
-  expect(missingCoverage({ hosts: mirror }, cn.rules)).toEqual([]);
-  expect(missingCoverage({ hosts: registry }, cn.rules)).toEqual(registry);
-  expect(missingCoverage({ hosts: mirror }, global.rules)).toEqual(mirror);
+  assert.deepEqual(missingCoverage({ hosts: registry }, global.rules), []);
+  assert.deepEqual(missingCoverage({ hosts: mirror }, cn.rules), []);
+  assert.deepEqual(missingCoverage({ hosts: registry }, cn.rules), registry);
+  assert.deepEqual(missingCoverage({ hosts: mirror }, global.rules), mirror);
 });
