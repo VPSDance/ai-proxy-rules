@@ -1,6 +1,5 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
-import { load } from "cheerio";
 import { z } from "zod";
 import {
   compactRuleSet,
@@ -13,6 +12,7 @@ import {
   subtractRuleSet,
   type RuleKey
 } from "../rules.js";
+import { extractYamlPanel, yamlPanelSelector } from "./html.js";
 import { parseSourceRules, type SourceParser } from "./parsers.js";
 import { fetchUpstream } from "./request.js";
 import { providerCategories, providerScopes, type RuleGroup, type RuleSet } from "../types.js";
@@ -55,7 +55,7 @@ const sourceSchema = z.discriminatedUnion("type", [
   z.object({
     type: z.literal("remote-html"),
     url: z.string().url(),
-    selector: z.string().min(1),
+    selector: z.literal(yamlPanelSelector),
     ...commonSourceFields
   }),
   z.object({
@@ -243,22 +243,10 @@ async function loadSourceText(
 
   const cacheKey = `html-extract:${source.url}#${source.selector}`;
   const fresh = () => fetchUpstream(source.url, {
-    extract: (html) => extractHtml(html, source.url, source.selector)
+    extract: extractYamlPanel
   });
 
   return cache ? cache.cached(cacheKey, fresh) : fresh();
-}
-
-function extractHtml(html: string, url: string, selector: string): string {
-  const $ = load(html);
-  const nodes = $(selector);
-  if (nodes.length === 0) {
-    throw new Error(`Selector "${selector}" matched no nodes in ${url}`);
-  }
-  return nodes
-    .map((_, element) => $(element).text())
-    .get()
-    .join("\n");
 }
 
 function compactGroups(rulesByIndex: RuleSet[], groups: RuleGroup[]): OutputGroup[] {

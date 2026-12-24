@@ -1,10 +1,30 @@
 import { describe, expect, it } from "vitest";
+import { extractYamlPanel } from "../scripts/sync/html.js";
 import { buildProviderData } from "../scripts/sync/build.js";
 import {
   parseClassicalRules,
   parseDomainListCommunityRules,
   parseSourceRules
 } from "../scripts/sync/parsers.js";
+
+describe("Net Coffee HTML extraction", () => {
+  it("reads only YAML panel blocks in order, preserving indentation and decoded text", () => {
+    const html = `
+      <pre>unrelated</pre>
+      <div class="tab-panel" data-panel="list"><pre>wrong format</pre></div>
+      <div class="other-tab-panel" data-panel="yaml"><pre>wrong panel</pre></div>
+      <section data-panel="yaml" class="active tab-panel">
+        <div><pre><code>payload:</code></pre></div>
+        <pre>  - <span>DOMAIN</span>,example.org <!-- ignored --># A &amp; B</pre>
+      </section>`;
+    expect(extractYamlPanel(html)).toBe("payload:\n  - DOMAIN,example.org # A & B");
+  });
+
+  it("rejects a missing YAML block so the sync can retry and use its cache", () => {
+    expect(() => extractYamlPanel('<div class="tab-panel" data-panel="yaml"></div><pre>other</pre>'))
+      .toThrow(/matched no nodes/);
+  });
+});
 
 describe("source sync parsers", () => {
   it("parses classical rules and ignores policy options", () => {
