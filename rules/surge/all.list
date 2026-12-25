@@ -1330,6 +1330,9 @@ DOMAIN-SUFFIX,zhipuai.cn
 DOMAIN-SUFFIX,zhipucn.com
 
 # Discovered (global) / AI services
+DOMAIN,alkalimakersuiteapplets.pa.clients.google.com
+DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
+DOMAIN-SUFFIX,ai.dev
 DOMAIN-SUFFIX,dreamgen.com
 DOMAIN-SUFFIX,mozilla.ai
 DOMAIN-SUFFIX,spicywriter.com

@@ -1307,6 +1307,9 @@ HOST-SUFFIX,zhipuai.cn,all
 HOST-SUFFIX,zhipucn.com,all
 
 # Discovered (global) / AI services
+HOST,alkalimakersuiteapplets.pa.clients.google.com,all
+HOST,alkalimakersuiteapplets.pa.clients6.google.com,all
+HOST-SUFFIX,ai.dev,all
 HOST-SUFFIX,dreamgen.com,all
 HOST-SUFFIX,mozilla.ai,all
 HOST-SUFFIX,spicywriter.com,all

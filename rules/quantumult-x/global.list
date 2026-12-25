@@ -832,6 +832,9 @@ HOST-SUFFIX,youmind.site,global
 HOST-SUFFIX,zed.dev,global
 
 # Discovered (global) / AI services
+HOST,alkalimakersuiteapplets.pa.clients.google.com,global
+HOST,alkalimakersuiteapplets.pa.clients6.google.com,global
+HOST-SUFFIX,ai.dev,global
 HOST-SUFFIX,dreamgen.com,global
 HOST-SUFFIX,mozilla.ai,global
 HOST-SUFFIX,spicywriter.com,global
