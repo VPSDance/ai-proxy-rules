@@ -192,10 +192,15 @@ HOST-SUFFIX,notebooklm.google.com,global-coding
 # Google AI / Third-Party
 HOST,aicode.clients.google.com,global-coding
 HOST,aicode.clients6.google.com,global-coding
+HOST,aicode.googleapis.com,global-coding
+HOST,aida.googleapis.com,global-coding
+HOST,aisandbox-pa.googleapis.com,global-coding
 HOST,alkalicore-pa.clients.google.com,global-coding
 HOST,alkalicore-pa.clients6.google.com,global-coding
 HOST,alkalimakersuite-pa.clients.google.com,global-coding
 HOST,alkalimakersuite-pa.clients6.google.com,global-coding
+HOST,alkalimakersuiteapplets.pa.clients.google.com,global-coding
+HOST,alkalimakersuiteapplets.pa.clients6.google.com,global-coding
 HOST,antigravity-pa.googleapis.com,global-coding
 HOST,antigravity.googleapis.com,global-coding
 HOST,antigravity.static.usercontent.goog,global-coding
@@ -205,34 +210,32 @@ HOST,appsgenaiserver-pa.googleapis.com,global-coding
 HOST,cloudaicompanion.googleapis.com,global-coding
 HOST,cloudcode-pa.googleapis.com,global-coding
 HOST,daily-cloudcode-pa.googleapis.com,global-coding
+HOST,geller-pa.googleapis.com,global-coding
 HOST,geminiweb-pa.clients.google.com,global-coding
 HOST,geminiweb-pa.clients6.google.com,global-coding
+HOST,labstailwind.pa.googleapis.com,global-coding
 HOST,notebooklm-pa.googleapis.com,global-coding
 HOST,notebooklm.googleapis.com,global-coding
+HOST,proactivebackend-pa.googleapis.com,global-coding
+HOST,robinfrontend-pa.googleapis.com,global-coding
 HOST,webchannel-alkalimakersuite-pa.clients.google.com,global-coding
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,global-coding
-HOST-SUFFIX,aicode.googleapis.com,global-coding
-HOST-SUFFIX,aida.googleapis.com,global-coding
-HOST-SUFFIX,aisandbox-pa.googleapis.com,global-coding
+HOST-SUFFIX,ai.dev,global-coding
 HOST-SUFFIX,antigravity-unleash.goog,global-coding
 HOST-SUFFIX,flow.google,global-coding
 HOST-SUFFIX,flow.google.com,global-coding
 HOST-SUFFIX,g.ai,global-coding
-HOST-SUFFIX,geller-pa.googleapis.com,global-coding
 HOST-SUFFIX,gemini.gstatic.com,global-coding
 HOST-SUFFIX,gemma.ai,global-coding
 HOST-SUFFIX,jules.google,global-coding
 HOST-SUFFIX,jules.google.com,global-coding
 HOST-SUFFIX,labs.google,global-coding
 HOST-SUFFIX,labs.google.com,global-coding
-HOST-SUFFIX,labstailwind.pa.googleapis.com,global-coding
 HOST-SUFFIX,makersuite.google.com,global-coding
 HOST-SUFFIX,notebook.google,global-coding
 HOST-SUFFIX,notebook.google.com,global-coding
 HOST-SUFFIX,opal.google,global-coding
 HOST-SUFFIX,opal.google.com,global-coding
-HOST-SUFFIX,proactivebackend-pa.googleapis.com,global-coding
-HOST-SUFFIX,robinfrontend-pa.googleapis.com,global-coding
 HOST-SUFFIX,stitch.withgoogle.com,global-coding
 
 # JetBrains AI / Core

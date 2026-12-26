@@ -273,10 +273,15 @@ HOST-SUFFIX,notebooklm.google.com,coding
 # Google AI / Third-Party
 HOST,aicode.clients.google.com,coding
 HOST,aicode.clients6.google.com,coding
+HOST,aicode.googleapis.com,coding
+HOST,aida.googleapis.com,coding
+HOST,aisandbox-pa.googleapis.com,coding
 HOST,alkalicore-pa.clients.google.com,coding
 HOST,alkalicore-pa.clients6.google.com,coding
 HOST,alkalimakersuite-pa.clients.google.com,coding
 HOST,alkalimakersuite-pa.clients6.google.com,coding
+HOST,alkalimakersuiteapplets.pa.clients.google.com,coding
+HOST,alkalimakersuiteapplets.pa.clients6.google.com,coding
 HOST,antigravity-pa.googleapis.com,coding
 HOST,antigravity.googleapis.com,coding
 HOST,antigravity.static.usercontent.goog,coding
@@ -286,34 +291,32 @@ HOST,appsgenaiserver-pa.googleapis.com,coding
 HOST,cloudaicompanion.googleapis.com,coding
 HOST,cloudcode-pa.googleapis.com,coding
 HOST,daily-cloudcode-pa.googleapis.com,coding
+HOST,geller-pa.googleapis.com,coding
 HOST,geminiweb-pa.clients.google.com,coding
 HOST,geminiweb-pa.clients6.google.com,coding
+HOST,labstailwind.pa.googleapis.com,coding
 HOST,notebooklm-pa.googleapis.com,coding
 HOST,notebooklm.googleapis.com,coding
+HOST,proactivebackend-pa.googleapis.com,coding
+HOST,robinfrontend-pa.googleapis.com,coding
 HOST,webchannel-alkalimakersuite-pa.clients.google.com,coding
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,coding
-HOST-SUFFIX,aicode.googleapis.com,coding
-HOST-SUFFIX,aida.googleapis.com,coding
-HOST-SUFFIX,aisandbox-pa.googleapis.com,coding
+HOST-SUFFIX,ai.dev,coding
 HOST-SUFFIX,antigravity-unleash.goog,coding
 HOST-SUFFIX,flow.google,coding
 HOST-SUFFIX,flow.google.com,coding
 HOST-SUFFIX,g.ai,coding
-HOST-SUFFIX,geller-pa.googleapis.com,coding
 HOST-SUFFIX,gemini.gstatic.com,coding
 HOST-SUFFIX,gemma.ai,coding
 HOST-SUFFIX,jules.google,coding
 HOST-SUFFIX,jules.google.com,coding
 HOST-SUFFIX,labs.google,coding
 HOST-SUFFIX,labs.google.com,coding
-HOST-SUFFIX,labstailwind.pa.googleapis.com,coding
 HOST-SUFFIX,makersuite.google.com,coding
 HOST-SUFFIX,notebook.google,coding
 HOST-SUFFIX,notebook.google.com,coding
 HOST-SUFFIX,opal.google,coding
 HOST-SUFFIX,opal.google.com,coding
-HOST-SUFFIX,proactivebackend-pa.googleapis.com,coding
-HOST-SUFFIX,robinfrontend-pa.googleapis.com,coding
 HOST-SUFFIX,stitch.withgoogle.com,coding
 
 # iFLYTEK AI / Core

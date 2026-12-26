@@ -117,10 +117,15 @@ HOST-SUFFIX,notebooklm.google.com,global-model
 # Google AI / Third-Party
 HOST,aicode.clients.google.com,global-model
 HOST,aicode.clients6.google.com,global-model
+HOST,aicode.googleapis.com,global-model
+HOST,aida.googleapis.com,global-model
+HOST,aisandbox-pa.googleapis.com,global-model
 HOST,alkalicore-pa.clients.google.com,global-model
 HOST,alkalicore-pa.clients6.google.com,global-model
 HOST,alkalimakersuite-pa.clients.google.com,global-model
 HOST,alkalimakersuite-pa.clients6.google.com,global-model
+HOST,alkalimakersuiteapplets.pa.clients.google.com,global-model
+HOST,alkalimakersuiteapplets.pa.clients6.google.com,global-model
 HOST,antigravity-pa.googleapis.com,global-model
 HOST,antigravity.googleapis.com,global-model
 HOST,antigravity.static.usercontent.goog,global-model
@@ -130,34 +135,32 @@ HOST,appsgenaiserver-pa.googleapis.com,global-model
 HOST,cloudaicompanion.googleapis.com,global-model
 HOST,cloudcode-pa.googleapis.com,global-model
 HOST,daily-cloudcode-pa.googleapis.com,global-model
+HOST,geller-pa.googleapis.com,global-model
 HOST,geminiweb-pa.clients.google.com,global-model
 HOST,geminiweb-pa.clients6.google.com,global-model
+HOST,labstailwind.pa.googleapis.com,global-model
 HOST,notebooklm-pa.googleapis.com,global-model
 HOST,notebooklm.googleapis.com,global-model
+HOST,proactivebackend-pa.googleapis.com,global-model
+HOST,robinfrontend-pa.googleapis.com,global-model
 HOST,webchannel-alkalimakersuite-pa.clients.google.com,global-model
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,global-model
-HOST-SUFFIX,aicode.googleapis.com,global-model
-HOST-SUFFIX,aida.googleapis.com,global-model
-HOST-SUFFIX,aisandbox-pa.googleapis.com,global-model
+HOST-SUFFIX,ai.dev,global-model
 HOST-SUFFIX,antigravity-unleash.goog,global-model
 HOST-SUFFIX,flow.google,global-model
 HOST-SUFFIX,flow.google.com,global-model
 HOST-SUFFIX,g.ai,global-model
-HOST-SUFFIX,geller-pa.googleapis.com,global-model
 HOST-SUFFIX,gemini.gstatic.com,global-model
 HOST-SUFFIX,gemma.ai,global-model
 HOST-SUFFIX,jules.google,global-model
 HOST-SUFFIX,jules.google.com,global-model
 HOST-SUFFIX,labs.google,global-model
 HOST-SUFFIX,labs.google.com,global-model
-HOST-SUFFIX,labstailwind.pa.googleapis.com,global-model
 HOST-SUFFIX,makersuite.google.com,global-model
 HOST-SUFFIX,notebook.google,global-model
 HOST-SUFFIX,notebook.google.com,global-model
 HOST-SUFFIX,opal.google,global-model
 HOST-SUFFIX,opal.google.com,global-model
-HOST-SUFFIX,proactivebackend-pa.googleapis.com,global-model
-HOST-SUFFIX,robinfrontend-pa.googleapis.com,global-model
 HOST-SUFFIX,stitch.withgoogle.com,global-model
 
 # Groq / Core

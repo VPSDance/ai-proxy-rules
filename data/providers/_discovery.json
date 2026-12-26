@@ -2,16 +2,13 @@
   "global": {
     "catalogSize": 243,
     "entries": [
-      "+.ai.dev",
       "+.copilot-stg.com",
       "+.deepwiki.org",
       "+.dreamgen.com",
       "+.mozilla.ai",
       "+.spicywriter.com",
       "+.talkai.info",
-      "+.undetectable.ai",
-      "alkalimakersuiteapplets.pa.clients.google.com",
-      "alkalimakersuiteapplets.pa.clients6.google.com"
+      "+.undetectable.ai"
     ],
     "missingSince": {}
   },

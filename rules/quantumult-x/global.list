@@ -344,10 +344,15 @@ HOST-SUFFIX,notebooklm.google.com,global
 # Google AI / Third-Party
 HOST,aicode.clients.google.com,global
 HOST,aicode.clients6.google.com,global
+HOST,aicode.googleapis.com,global
+HOST,aida.googleapis.com,global
+HOST,aisandbox-pa.googleapis.com,global
 HOST,alkalicore-pa.clients.google.com,global
 HOST,alkalicore-pa.clients6.google.com,global
 HOST,alkalimakersuite-pa.clients.google.com,global
 HOST,alkalimakersuite-pa.clients6.google.com,global
+HOST,alkalimakersuiteapplets.pa.clients.google.com,global
+HOST,alkalimakersuiteapplets.pa.clients6.google.com,global
 HOST,antigravity-pa.googleapis.com,global
 HOST,antigravity.googleapis.com,global
 HOST,antigravity.static.usercontent.goog,global
@@ -357,38 +362,37 @@ HOST,appsgenaiserver-pa.googleapis.com,global
 HOST,cloudaicompanion.googleapis.com,global
 HOST,cloudcode-pa.googleapis.com,global
 HOST,daily-cloudcode-pa.googleapis.com,global
+HOST,geller-pa.googleapis.com,global
 HOST,geminiweb-pa.clients.google.com,global
 HOST,geminiweb-pa.clients6.google.com,global
+HOST,labstailwind.pa.googleapis.com,global
 HOST,notebooklm-pa.googleapis.com,global
 HOST,notebooklm.googleapis.com,global
+HOST,proactivebackend-pa.googleapis.com,global
+HOST,robinfrontend-pa.googleapis.com,global
 HOST,webchannel-alkalimakersuite-pa.clients.google.com,global
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,global
-HOST-SUFFIX,aicode.googleapis.com,global
-HOST-SUFFIX,aida.googleapis.com,global
-HOST-SUFFIX,aisandbox-pa.googleapis.com,global
+HOST-SUFFIX,ai.dev,global
 HOST-SUFFIX,antigravity-unleash.goog,global
 HOST-SUFFIX,flow.google,global
 HOST-SUFFIX,flow.google.com,global
 HOST-SUFFIX,g.ai,global
-HOST-SUFFIX,geller-pa.googleapis.com,global
 HOST-SUFFIX,gemini.gstatic.com,global
 HOST-SUFFIX,gemma.ai,global
 HOST-SUFFIX,jules.google,global
 HOST-SUFFIX,jules.google.com,global
 HOST-SUFFIX,labs.google,global
 HOST-SUFFIX,labs.google.com,global
-HOST-SUFFIX,labstailwind.pa.googleapis.com,global
 HOST-SUFFIX,makersuite.google.com,global
 HOST-SUFFIX,notebook.google,global
 HOST-SUFFIX,notebook.google.com,global
 HOST-SUFFIX,opal.google,global
 HOST-SUFFIX,opal.google.com,global
-HOST-SUFFIX,proactivebackend-pa.googleapis.com,global
-HOST-SUFFIX,robinfrontend-pa.googleapis.com,global
 HOST-SUFFIX,stitch.withgoogle.com,global
 
 # Google Flow / Core
 HOST,labs.google,global
+HOST-SUFFIX,aisandbox-pa.googleapis.com,global
 
 # Google Flow Music / Core
 HOST-SUFFIX,flowmusic.app,global
@@ -832,9 +836,6 @@ HOST-SUFFIX,youmind.site,global
 HOST-SUFFIX,zed.dev,global
 
 # Discovered (global) / AI services
-HOST,alkalimakersuiteapplets.pa.clients.google.com,global
-HOST,alkalimakersuiteapplets.pa.clients6.google.com,global
-HOST-SUFFIX,ai.dev,global
 HOST-SUFFIX,dreamgen.com,global
 HOST-SUFFIX,mozilla.ai,global
 HOST-SUFFIX,spicywriter.com,global
