@@ -1,0 +1,20 @@
+# AI Proxy Rules - IP Check
+# IP lookup, routing, connection and leak diagnostics.
+# https://github.com/VPSDance/ai-proxy-rules
+
+domain_suffix_set:
+  - "bgp.tools"
+  - "browserleaks.com"
+  - "dnsleaktest.com"
+  - "ip.sb"
+  - "ip.skk.moe"
+  - "ip2location.io"
+  - "ipapi.is"
+  - "ipcheck.ing"
+  - "ipinfo.io"
+  - "ippure.com"
+  - "measurement-lab.org"
+  - "myip.ipip.net"
+  - "ping0.cc"
+  - "scamalytics.com"
+  - "whoer.net"

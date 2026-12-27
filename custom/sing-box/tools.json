@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "cluster-fluster.com",
+        "exp.host",
+        "expo.dev",
+        "happy.engineering",
+        "onorca.dev",
+        "orca.dev",
+        "paseo.sh"
+      ]
+    }
+  ]
+}

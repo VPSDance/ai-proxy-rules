@@ -1,0 +1,25 @@
+provider: tools
+name: Tools
+description: Optional routing for Happy, Paseo and Orca, including shared Expo hosts.
+groups:
+  - name: Happy
+    rules:
+      domainSuffix:
+        - happy.engineering
+        - cluster-fluster.com
+  # Preserve the mobile Happy profile's Expo routing. Other Expo apps can match too.
+  - name: Expo (shared)
+    rules:
+      domainSuffix:
+        - expo.dev
+        - exp.host
+  - name: Paseo
+    rules:
+      domainSuffix:
+        - paseo.sh
+  # Covers connector.orca.dev and login, push, relay and share under onorca.dev.
+  - name: Orca
+    rules:
+      domainSuffix:
+        - orca.dev
+        - onorca.dev

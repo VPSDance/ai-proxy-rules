@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - "data/**"
+      - "custom/**"
       - "scripts/**"
       - "tests/**"
       - "package.json"
@@ -16,6 +17,7 @@ on:
   pull_request:
     paths:
       - "data/**"
+      - "custom/**"
       - "scripts/**"
       - "tests/**"
       - "package.json"

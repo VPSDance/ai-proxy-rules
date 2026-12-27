@@ -12,6 +12,7 @@
     "check:readme": "node scripts/check-readme.ts",
     "diff-summary": "node scripts/diff-summary.ts",
     "generate": "node scripts/cli.ts generate",
+    "generate:custom": "node scripts/cli.ts generate --input custom/sources --output custom --provider tools,ip-check --format surge,egern,sing-box",
     "guard": "node scripts/guard.ts",
     "status": "node scripts/status.ts",
     "sync": "node scripts/sync.ts",

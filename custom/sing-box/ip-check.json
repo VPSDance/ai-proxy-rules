@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "bgp.tools",
+        "browserleaks.com",
+        "dnsleaktest.com",
+        "ip.sb",
+        "ip.skk.moe",
+        "ip2location.io",
+        "ipapi.is",
+        "ipcheck.ing",
+        "ipinfo.io",
+        "ippure.com",
+        "measurement-lab.org",
+        "myip.ipip.net",
+        "ping0.cc",
+        "scamalytics.com",
+        "whoer.net"
+      ]
+    }
+  ]
+}

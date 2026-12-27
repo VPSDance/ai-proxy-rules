@@ -1,0 +1,18 @@
+# AI Proxy Rules - Tools
+# Optional routing for Happy, Paseo and Orca, including shared Expo hosts.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Happy
+DOMAIN-SUFFIX,cluster-fluster.com
+DOMAIN-SUFFIX,happy.engineering
+
+# Expo (shared)
+DOMAIN-SUFFIX,exp.host
+DOMAIN-SUFFIX,expo.dev
+
+# Paseo
+DOMAIN-SUFFIX,paseo.sh
+
+# Orca
+DOMAIN-SUFFIX,onorca.dev
+DOMAIN-SUFFIX,orca.dev

@@ -1,0 +1,25 @@
+provider: ip-check
+name: IP Check
+description: IP lookup, routing, connection and leak diagnostics.
+groups:
+  - name: IP and routing
+    rules:
+      domainSuffix:
+        - whoer.net
+        - ipinfo.io
+        - ip.sb
+        - ping0.cc
+        - myip.ipip.net
+        - bgp.tools
+        - ipcheck.ing
+        - ip.skk.moe
+        - ippure.com
+        - ipapi.is
+        - ip2location.io
+        - scamalytics.com
+  - name: Connection and leak tests
+    rules:
+      domainSuffix:
+        - measurement-lab.org
+        - browserleaks.com
+        - dnsleaktest.com

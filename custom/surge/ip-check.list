@@ -1,0 +1,22 @@
+# AI Proxy Rules - IP Check
+# IP lookup, routing, connection and leak diagnostics.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# IP and routing
+DOMAIN-SUFFIX,bgp.tools
+DOMAIN-SUFFIX,ip.sb
+DOMAIN-SUFFIX,ip.skk.moe
+DOMAIN-SUFFIX,ip2location.io
+DOMAIN-SUFFIX,ipapi.is
+DOMAIN-SUFFIX,ipcheck.ing
+DOMAIN-SUFFIX,ipinfo.io
+DOMAIN-SUFFIX,ippure.com
+DOMAIN-SUFFIX,myip.ipip.net
+DOMAIN-SUFFIX,ping0.cc
+DOMAIN-SUFFIX,scamalytics.com
+DOMAIN-SUFFIX,whoer.net
+
+# Connection and leak tests
+DOMAIN-SUFFIX,browserleaks.com
+DOMAIN-SUFFIX,dnsleaktest.com
+DOMAIN-SUFFIX,measurement-lab.org
