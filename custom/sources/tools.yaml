@@ -1,6 +1,6 @@
 provider: tools
 name: Tools
-description: Optional routing for Happy, Paseo and Orca, including shared Expo hosts.
+description: Optional routing for Happy, Paseo, Orca and CheckCC, including shared Expo hosts.
 groups:
   - name: Happy
     rules:
@@ -23,3 +23,7 @@ groups:
       domainSuffix:
         - orca.dev
         - onorca.dev
+  - name: CheckCC
+    rules:
+      domainSuffix:
+        - checkcc.org

@@ -36,7 +36,7 @@ AI 服务分流规则集，每日自动更新。整合多源规则，自动比�
 
 ### 独立规则集
 
-`tools` 用于 Happy、Paseo 和 Orca 的连接，可与模型 API 分开选择出口。它也匹配共享的 `expo.dev` 和 `exp.host`，其他使用 Expo 的应用可能受影响。`ip-check` 用于查询出口 IP、测试连接及检查 DNS 泄漏，应选择要检测的出口。
+`tools` 用于 Happy、Paseo、Orca 和 CheckCC 的连接，可与模型 API 分开选择出口。它也匹配共享的 `expo.dev` 和 `exp.host`，其他使用 Expo 的应用可能受影响。`ip-check` 用于查询出口 IP、测试连接及检查 DNS 泄漏，应选择要检测的出口。
 
 两个规则集均需单独订阅，所有地区和用途合集（包括 `global` 和 `all`）均不包含它们。
 

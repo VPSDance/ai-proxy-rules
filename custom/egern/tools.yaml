@@ -1,8 +1,9 @@
 # AI Proxy Rules - Tools
-# Optional routing for Happy, Paseo and Orca, including shared Expo hosts.
+# Optional routing for Happy, Paseo, Orca and CheckCC, including shared Expo hosts.
 # https://github.com/VPSDance/ai-proxy-rules
 
 domain_suffix_set:
+  - "checkcc.org"
   - "cluster-fluster.com"
   - "exp.host"
   - "expo.dev"

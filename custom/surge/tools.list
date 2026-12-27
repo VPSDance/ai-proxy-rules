@@ -1,5 +1,5 @@
 # AI Proxy Rules - Tools
-# Optional routing for Happy, Paseo and Orca, including shared Expo hosts.
+# Optional routing for Happy, Paseo, Orca and CheckCC, including shared Expo hosts.
 # https://github.com/VPSDance/ai-proxy-rules
 
 # Happy
@@ -16,3 +16,6 @@ DOMAIN-SUFFIX,paseo.sh
 # Orca
 DOMAIN-SUFFIX,onorca.dev
 DOMAIN-SUFFIX,orca.dev
+
+# CheckCC
+DOMAIN-SUFFIX,checkcc.org

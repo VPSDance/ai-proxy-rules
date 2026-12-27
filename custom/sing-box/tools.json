@@ -3,6 +3,7 @@
   "rules": [
     {
       "domain_suffix": [
+        "checkcc.org",
         "cluster-fluster.com",
         "exp.host",
         "expo.dev",
