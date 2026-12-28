@@ -218,6 +218,7 @@ HOST,notebooklm-pa.googleapis.com,global-coding
 HOST,notebooklm.googleapis.com,global-coding
 HOST,proactivebackend-pa.googleapis.com,global-coding
 HOST,robinfrontend-pa.googleapis.com,global-coding
+HOST,stitch.googleapis.com,global-coding
 HOST,webchannel-alkalimakersuite-pa.clients.google.com,global-coding
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,global-coding
 HOST-SUFFIX,ai.dev,global-coding
@@ -236,6 +237,7 @@ HOST-SUFFIX,notebook.google,global-coding
 HOST-SUFFIX,notebook.google.com,global-coding
 HOST-SUFFIX,opal.google,global-coding
 HOST-SUFFIX,opal.google.com,global-coding
+HOST-SUFFIX,stitch.google.com,global-coding
 HOST-SUFFIX,stitch.withgoogle.com,global-coding
 
 # JetBrains AI / Core

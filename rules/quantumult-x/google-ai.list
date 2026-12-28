@@ -48,6 +48,7 @@ HOST,notebooklm-pa.googleapis.com,google-ai
 HOST,notebooklm.googleapis.com,google-ai
 HOST,proactivebackend-pa.googleapis.com,google-ai
 HOST,robinfrontend-pa.googleapis.com,google-ai
+HOST,stitch.googleapis.com,google-ai
 HOST,webchannel-alkalimakersuite-pa.clients.google.com,google-ai
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,google-ai
 HOST-SUFFIX,ai.dev,google-ai
@@ -66,4 +67,5 @@ HOST-SUFFIX,notebook.google,google-ai
 HOST-SUFFIX,notebook.google.com,google-ai
 HOST-SUFFIX,opal.google,google-ai
 HOST-SUFFIX,opal.google.com,google-ai
+HOST-SUFFIX,stitch.google.com,google-ai
 HOST-SUFFIX,stitch.withgoogle.com,google-ai

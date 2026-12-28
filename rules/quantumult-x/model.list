@@ -197,6 +197,7 @@ HOST,notebooklm-pa.googleapis.com,model
 HOST,notebooklm.googleapis.com,model
 HOST,proactivebackend-pa.googleapis.com,model
 HOST,robinfrontend-pa.googleapis.com,model
+HOST,stitch.googleapis.com,model
 HOST,webchannel-alkalimakersuite-pa.clients.google.com,model
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,model
 HOST-SUFFIX,ai.dev,model
@@ -215,6 +216,7 @@ HOST-SUFFIX,notebook.google,model
 HOST-SUFFIX,notebook.google.com,model
 HOST-SUFFIX,opal.google,model
 HOST-SUFFIX,opal.google.com,model
+HOST-SUFFIX,stitch.google.com,model
 HOST-SUFFIX,stitch.withgoogle.com,model
 
 # Groq / Core

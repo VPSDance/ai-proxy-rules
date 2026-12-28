@@ -32,6 +32,7 @@ domain_set:
   - "notebooklm.googleapis.com"
   - "proactivebackend-pa.googleapis.com"
   - "robinfrontend-pa.googleapis.com"
+  - "stitch.googleapis.com"
   - "webchannel-alkalimakersuite-pa.clients.google.com"
   - "webchannel-alkalimakersuite-pa.clients6.google.com"
 domain_suffix_set:
@@ -65,4 +66,5 @@ domain_suffix_set:
   - "notebooklm.google.com"
   - "opal.google"
   - "opal.google.com"
+  - "stitch.google.com"
   - "stitch.withgoogle.com"

@@ -516,6 +516,7 @@ HOST,notebooklm-pa.googleapis.com,all
 HOST,notebooklm.googleapis.com,all
 HOST,proactivebackend-pa.googleapis.com,all
 HOST,robinfrontend-pa.googleapis.com,all
+HOST,stitch.googleapis.com,all
 HOST,webchannel-alkalimakersuite-pa.clients.google.com,all
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,all
 HOST-SUFFIX,ai.dev,all
@@ -534,6 +535,7 @@ HOST-SUFFIX,notebook.google,all
 HOST-SUFFIX,notebook.google.com,all
 HOST-SUFFIX,opal.google,all
 HOST-SUFFIX,opal.google.com,all
+HOST-SUFFIX,stitch.google.com,all
 HOST-SUFFIX,stitch.withgoogle.com,all
 
 # Google Flow / Core

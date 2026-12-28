@@ -370,6 +370,7 @@ HOST,notebooklm-pa.googleapis.com,global
 HOST,notebooklm.googleapis.com,global
 HOST,proactivebackend-pa.googleapis.com,global
 HOST,robinfrontend-pa.googleapis.com,global
+HOST,stitch.googleapis.com,global
 HOST,webchannel-alkalimakersuite-pa.clients.google.com,global
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,global
 HOST-SUFFIX,ai.dev,global
@@ -388,6 +389,7 @@ HOST-SUFFIX,notebook.google,global
 HOST-SUFFIX,notebook.google.com,global
 HOST-SUFFIX,opal.google,global
 HOST-SUFFIX,opal.google.com,global
+HOST-SUFFIX,stitch.google.com,global
 HOST-SUFFIX,stitch.withgoogle.com,global
 
 # Google Flow / Core
