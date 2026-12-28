@@ -34,19 +34,21 @@ AI 服务分流规则集，每日自动更新。整合多源规则，自动比�
 
 > 如果访问 jsDelivr 不稳定，可将地址中的 `cdn.jsdelivr.net` 替换为 `testingcf.jsdelivr.net`、`fastly.jsdelivr.net` 或 `cdn.jsdmirror.com`。
 
-### 独立规则集
+<details>
+<summary>可选订阅：辅助工具与网络检测</summary>
 
-`tools` 用于 Happy、Paseo、Orca 和 CheckCC 的连接，可与模型 API 分开选择出口。它也匹配共享的 `expo.dev` 和 `exp.host`，其他使用 Expo 的应用可能受影响。`ip-check` 用于查询出口 IP、测试连接及检查 DNS 泄漏，应选择要检测的出口。
+以下规则需单独订阅，不包含在 `global`、`all` 等合集中。
 
-两个规则集均需单独订阅，所有地区和用途合集（包括 `global` 和 `all`）均不包含它们。
+- `tools`：Happy、Paseo、Orca 等 AI Agent 工具及第三方环境检测网站。
+- `ip-check`：常用的 IP 查询和网络检测网站。
 
-| 客户端 | Tools | IP Check |
+| 客户端 | 辅助工具 | 网络检测 |
 | --- | --- | --- |
 | Surge | [tools.list](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/custom/surge/tools.list) | [ip-check.list](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/custom/surge/ip-check.list) |
 | Egern | [tools.yaml](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/custom/egern/tools.yaml) | [ip-check.yaml](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/custom/egern/ip-check.yaml) |
 | sing-box | [tools.json](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/custom/sing-box/tools.json) | [ip-check.json](https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/custom/sing-box/ip-check.json) |
 
-维护时编辑 `custom/sources/` 下的 YAML，再运行 `pnpm generate:custom` 同步生成三个客户端的文件。
+</details>
 
 ## 分流顺序
 
