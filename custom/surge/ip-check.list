@@ -4,11 +4,13 @@
 
 # IP and routing
 DOMAIN-SUFFIX,bgp.tools
+DOMAIN-SUFFIX,icanhazip.com
 DOMAIN-SUFFIX,ip.sb
 DOMAIN-SUFFIX,ip.skk.moe
 DOMAIN-SUFFIX,ip2location.io
 DOMAIN-SUFFIX,ipapi.is
 DOMAIN-SUFFIX,ipcheck.ing
+DOMAIN-SUFFIX,ipify.org
 DOMAIN-SUFFIX,ipinfo.io
 DOMAIN-SUFFIX,ippure.com
 DOMAIN-SUFFIX,myip.ipip.net
