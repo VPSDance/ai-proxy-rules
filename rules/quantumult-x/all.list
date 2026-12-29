@@ -1241,6 +1241,7 @@ HOST,ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com,all
 
 # Volcengine AI / Discovered
 HOST-SUFFIX,doubao-dev.com,all
+HOST-SUFFIX,doubao.link,all
 HOST-SUFFIX,doubaoapps.com,all
 HOST-SUFFIX,doubaocdn.com,all
 

@@ -1,6 +1,6 @@
 {
   "global": {
-    "catalogSize": 243,
+    "catalogSize": 245,
     "entries": [
       "+.copilot-stg.com",
       "+.deepwiki.org",
@@ -28,6 +28,7 @@
       "+.cueme.cn",
       "+.dbbuilding.fun",
       "+.doubao-dev.com",
+      "+.doubao.link",
       "+.doubaoapps.com",
       "+.doubaocdn.com",
       "+.faxingbao.com",
