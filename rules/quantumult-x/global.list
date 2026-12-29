@@ -840,6 +840,7 @@ HOST-SUFFIX,zed.dev,global
 
 # Discovered (global) / AI services
 HOST-SUFFIX,dreamgen.com,global
+HOST-SUFFIX,google.ai,global
 HOST-SUFFIX,mozilla.ai,global
 HOST-SUFFIX,spicywriter.com,global
 HOST-SUFFIX,talkai.info,global

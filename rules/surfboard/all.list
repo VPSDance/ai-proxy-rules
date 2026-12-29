@@ -1314,6 +1314,7 @@ DOMAIN-SUFFIX,zhipucn.com
 
 # Discovered (global) / AI services
 DOMAIN-SUFFIX,dreamgen.com
+DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,mozilla.ai
 DOMAIN-SUFFIX,spicywriter.com
 DOMAIN-SUFFIX,talkai.info

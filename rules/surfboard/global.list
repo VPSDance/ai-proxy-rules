@@ -838,6 +838,7 @@ DOMAIN-SUFFIX,zed.dev
 
 # Discovered (global) / AI services
 DOMAIN-SUFFIX,dreamgen.com
+DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,mozilla.ai
 DOMAIN-SUFFIX,spicywriter.com
 DOMAIN-SUFFIX,talkai.info

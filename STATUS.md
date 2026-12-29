@@ -3,7 +3,7 @@
 Last generated: 2026-12-29
 Providers: 213 · Provider rules: 852
 
-[Additional auto-discovered rules](data/providers/_discovery.json): 7 global · 41 cn
+[Additional auto-discovered rules](data/providers/_discovery.json): 8 global · 41 cn
 
 | Provider | ID | Scope | Categories | Aliases | Rules | Sources |
 |---|---|---|---|---|---:|---|

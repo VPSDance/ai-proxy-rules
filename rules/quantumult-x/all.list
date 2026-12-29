@@ -1316,6 +1316,7 @@ HOST-SUFFIX,zhipucn.com,all
 
 # Discovered (global) / AI services
 HOST-SUFFIX,dreamgen.com,all
+HOST-SUFFIX,google.ai,all
 HOST-SUFFIX,mozilla.ai,all
 HOST-SUFFIX,spicywriter.com,all
 HOST-SUFFIX,talkai.info,all
