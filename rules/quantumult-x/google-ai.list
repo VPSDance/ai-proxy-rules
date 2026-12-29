@@ -4,6 +4,8 @@
 
 # Core
 HOST,aisandbox-pa-webchannel.clients6.google.com,google-ai
+HOST,antigravity-cli-auto-updater-974169037036.us-central1.run.app,google-ai
+HOST,jetski-webchannel.googleapis.com,google-ai
 HOST,lh3.googleusercontent.com,google-ai
 HOST-SUFFIX,ai.google.dev,google-ai
 HOST-SUFFIX,ai.studio,google-ai

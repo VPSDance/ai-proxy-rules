@@ -472,6 +472,8 @@ HOST-SUFFIX,genspark.ai,all
 
 # Google AI / Core
 HOST,aisandbox-pa-webchannel.clients6.google.com,all
+HOST,antigravity-cli-auto-updater-974169037036.us-central1.run.app,all
+HOST,jetski-webchannel.googleapis.com,all
 HOST,lh3.googleusercontent.com,all
 HOST-SUFFIX,ai.google.dev,all
 HOST-SUFFIX,ai.studio,all

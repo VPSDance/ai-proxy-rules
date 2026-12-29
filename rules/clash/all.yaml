@@ -484,6 +484,8 @@ payload:
 
   # Google AI / Core
   - DOMAIN,aisandbox-pa-webchannel.clients6.google.com
+  - DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
+  - DOMAIN,jetski-webchannel.googleapis.com
   - DOMAIN,lh3.googleusercontent.com
   - DOMAIN-SUFFIX,ai.google.dev
   - DOMAIN-SUFFIX,ai.studio

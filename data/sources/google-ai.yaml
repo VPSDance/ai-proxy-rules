@@ -20,6 +20,10 @@ groups:
     include:
       domain:
         - aisandbox-pa-webchannel.clients6.google.com
+        # Antigravity CLI update checks; match only this Cloud Run service.
+        - antigravity-cli-auto-updater-974169037036.us-central1.run.app
+        # Antigravity CLI Remote Control (remote-control-proxy-server-url).
+        - jetski-webchannel.googleapis.com
         # Antigravity uses this shared Google image host (issue #14).
         - lh3.googleusercontent.com
       domainSuffix:

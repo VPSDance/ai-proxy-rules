@@ -255,6 +255,8 @@ HOST-SUFFIX,factory.ai,coding
 
 # Google AI / Core
 HOST,aisandbox-pa-webchannel.clients6.google.com,coding
+HOST,antigravity-cli-auto-updater-974169037036.us-central1.run.app,coding
+HOST,jetski-webchannel.googleapis.com,coding
 HOST,lh3.googleusercontent.com,coding
 HOST-SUFFIX,ai.google.dev,coding
 HOST-SUFFIX,ai.studio,coding
