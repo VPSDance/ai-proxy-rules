@@ -4,9 +4,7 @@
     {
       "domain": [
         "api-inference.modelscope.ai"
-      ]
-    },
-    {
+      ],
       "domain_suffix": [
         "modelscope.cn",
         "modelscope.com"

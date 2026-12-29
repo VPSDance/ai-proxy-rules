@@ -44,9 +44,7 @@
         "us-central1-texttospeech.googleapis.com",
         "us-texttospeech.googleapis.com",
         "v16-cc.capcut.com"
-      ]
-    },
-    {
+      ],
       "domain_suffix": [
         "aisandbox-pa.googleapis.com",
         "aiva.ai",

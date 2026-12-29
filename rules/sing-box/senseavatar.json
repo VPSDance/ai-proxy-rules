@@ -5,9 +5,7 @@
       "domain": [
         "dwg-aigc-paas.oss-cn-hangzhou.aliyuncs.com",
         "senseavatar.sensetime.com"
-      ]
-    },
-    {
+      ],
       "domain_suffix": [
         "senseavatar.ai",
         "senseavatar.com"

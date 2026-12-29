@@ -129,16 +129,18 @@ describe("generators", () => {
     assert.ok(rendered.content.includes("IP-ASN,399358,no-resolve"));
   });
 
-  it("renders sing-box source rule set json without unsupported ASN rules", () => {
+  it("renders sing-box source rule set json with merged destination address rules and without unsupported ASN rules", () => {
     const rendered = render("sing-box", providerToTarget(anthropic));
     const parsed = JSON.parse(rendered.content);
 
     assert.equal(parsed.version, 2);
     assert.deepEqual(parsed.rules, [
-      { domain: ["api.anthropic.com"] },
-      { domain_suffix: ["anthropic.com"] },
-      { domain_keyword: ["claude"] },
-      { ip_cidr: ["203.0.113.0/24", "2001:db8::/32"] }
+      {
+        domain: ["api.anthropic.com"],
+        domain_suffix: ["anthropic.com"],
+        domain_keyword: ["claude"],
+        ip_cidr: ["203.0.113.0/24", "2001:db8::/32"]
+      }
     ]);
     assert.equal(parsed.rules.every((rule: Record<string, string[]>) => !("asn" in rule)), true);
     assert.equal(parsed.rules.every((rule: Record<string, string[]>) => !("ip_asn" in rule)), true);
@@ -312,6 +314,25 @@ describe("generators", () => {
 
     assert.deepEqual(JSON.parse(render("sing-box", target).content).rules, [
       { domain_suffix: ["claude.ai"] },
+      { process_name: ["Claude.exe", "Claude", "claude"] }
+    ]);
+
+    const combinedSingBox = JSON.parse(
+      render("sing-box", {
+        ...target,
+        rules: {
+          ...anthropic.rules,
+          processName: ["Claude.exe", "Claude", "claude"]
+        }
+      }).content
+    );
+    assert.deepEqual(combinedSingBox.rules, [
+      {
+        domain: ["api.anthropic.com"],
+        domain_suffix: ["anthropic.com"],
+        domain_keyword: ["claude"],
+        ip_cidr: ["203.0.113.0/24", "2001:db8::/32"]
+      },
       { process_name: ["Claude.exe", "Claude", "claude"] }
     ]);
     // Surfboard matches Android packages rather than desktop processes.

@@ -309,9 +309,7 @@
         "xingchen-api.xf-yun.com",
         "xinghuo.xfyun.cn",
         "yiyan.baidu.com"
-      ]
-    },
-    {
+      ],
       "domain_suffix": [
         "302.ai",
         "abtestvm-sg.bytedance.com",
@@ -839,20 +837,24 @@
         "zhiexa.com",
         "zhipuai.cn",
         "zhipucn.com"
-      ]
-    },
-    {
+      ],
       "domain_keyword": [
         "chatgpt-async-webps-prod",
         "datadog",
         "openai",
         "sentry",
         "sift"
-      ]
-    },
-    {
+      ],
       "domain_regex": [
         "^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$"
+      ],
+      "ip_cidr": [
+        "160.79.104.0/21",
+        "199.47.142.0/23",
+        "24.199.123.28/32",
+        "64.23.132.171/32",
+        "2604:f20::/32",
+        "2607:6bc0::/32"
       ]
     },
     {
@@ -882,16 +884,6 @@
         "cowork-svc.exe",
         "cursor",
         "windsurf"
-      ]
-    },
-    {
-      "ip_cidr": [
-        "160.79.104.0/21",
-        "199.47.142.0/23",
-        "24.199.123.28/32",
-        "64.23.132.171/32",
-        "2604:f20::/32",
-        "2607:6bc0::/32"
       ]
     }
   ]

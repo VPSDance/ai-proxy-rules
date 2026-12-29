@@ -4,9 +4,7 @@
     {
       "domain": [
         "api.cloudflare.com"
-      ]
-    },
-    {
+      ],
       "domain_suffix": [
         "ai.cloudflare.com"
       ]

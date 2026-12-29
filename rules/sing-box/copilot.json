@@ -28,9 +28,7 @@
         "production-copilot-host-westus3.webpubsub.azure.com",
         "production-copilot-host.webpubsub.azure.com",
         "sydney.bing.com"
-      ]
-    },
-    {
+      ],
       "domain_suffix": [
         "copilot-stg.com",
         "copilot.cloud.microsoft",

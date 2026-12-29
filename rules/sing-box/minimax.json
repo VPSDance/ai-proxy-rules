@@ -5,9 +5,7 @@
       "domain": [
         "cdn.hailuo.ai",
         "filecdn.minimax.chat"
-      ]
-    },
-    {
+      ],
       "domain_suffix": [
         "hailuoai.com",
         "minimax.cn",

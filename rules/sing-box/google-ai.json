@@ -38,9 +38,7 @@
         "stitch.googleapis.com",
         "webchannel-alkalimakersuite-pa.clients.google.com",
         "webchannel-alkalimakersuite-pa.clients6.google.com"
-      ]
-    },
-    {
+      ],
       "domain_suffix": [
         "ai.dev",
         "ai.google.dev",

@@ -5,9 +5,7 @@
       "domain": [
         "aisandbox-pa-webchannel.clients6.google.com",
         "labs.google"
-      ]
-    },
-    {
+      ],
       "domain_suffix": [
         "aisandbox-pa.googleapis.com",
         "flow.google",

@@ -9,9 +9,7 @@
         "ark.cn-beijing.volces.com",
         "openspeech.bytedance.com",
         "voice.cn-beijing.volces.com"
-      ]
-    },
-    {
+      ],
       "domain_suffix": [
         "doubao-dev.com",
         "doubao.com",

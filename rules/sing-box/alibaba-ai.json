@@ -24,9 +24,7 @@
         "qodercn-jb.oss-cn-hangzhou.aliyuncs.com",
         "token-plan.maas.qianwenaiapi.com",
         "token-plan.maas.qwencloudapi.com"
-      ]
-    },
-    {
+      ],
       "domain_suffix": [
         "ap-northeast-1.maas.aliyuncs.com",
         "ap-southeast-1.maas.aliyuncs.com",

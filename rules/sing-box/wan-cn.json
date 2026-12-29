@@ -23,9 +23,7 @@
         "dashscope.aliyuncs.com",
         "wanx.biz.aliyun.com",
         "wanxiang.aliyun.com"
-      ]
-    },
-    {
+      ],
       "domain_suffix": [
         "ap-northeast-1.maas.aliyuncs.com",
         "ap-southeast-1.maas.aliyuncs.com",

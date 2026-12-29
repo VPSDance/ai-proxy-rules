@@ -78,24 +78,26 @@ function renderClash(target: RenderTarget): string {
 function renderSingBox(target: RenderTarget): string {
   const rules: Array<Record<string, string[]>> = [];
 
-  appendSingBoxRule(rules, "domain", target.rules.domain);
-  appendSingBoxRule(rules, "domain_suffix", target.rules.domainSuffix);
-  appendSingBoxRule(rules, "domain_keyword", target.rules.domainKeyword);
-  appendSingBoxRule(rules, "domain_regex", target.rules.domainRegex);
-  appendSingBoxRule(rules, "process_name", target.rules.processName);
-  appendSingBoxRule(rules, "ip_cidr", [...target.rules.ipCidr, ...target.rules.ipCidr6]);
+  // Destination address fields share a single OR group in sing-box headless rules.
+  // Keeping them in one rule lets domain and domain_suffix share a single matcher
+  // and keeps rule sets without process_name mergeable into outer rules.
+  const addressRule: Record<string, string[]> = {};
+  assignIfAny(addressRule, "domain", target.rules.domain);
+  assignIfAny(addressRule, "domain_suffix", target.rules.domainSuffix);
+  assignIfAny(addressRule, "domain_keyword", target.rules.domainKeyword);
+  assignIfAny(addressRule, "domain_regex", target.rules.domainRegex);
+  assignIfAny(addressRule, "ip_cidr", [...target.rules.ipCidr, ...target.rules.ipCidr6]);
+  if (Object.keys(addressRule).length > 0) {
+    rules.push(addressRule);
+  }
+
+  // process_name is outside the destination-address OR group; keep it in its own
+  // headless rule so it remains ORed with domain/IP matches instead of ANDed.
+  if (target.rules.processName.length > 0) {
+    rules.push({ process_name: target.rules.processName });
+  }
 
   return `${JSON.stringify({ version: 2, rules }, null, 2)}\n`;
-}
-
-function appendSingBoxRule(
-  rules: Array<Record<string, string[]>>,
-  key: string,
-  values: string[]
-): void {
-  if (values.length > 0) {
-    rules.push({ [key]: values });
-  }
 }
 
 function renderQuantumultX(target: RenderTarget): string {

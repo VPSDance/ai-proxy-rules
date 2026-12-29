@@ -38,9 +38,7 @@
         "token-plan.maas.qwencloudapi.com",
         "xingchen-api.xf-yun.com",
         "xinghuo.xfyun.cn"
-      ]
-    },
-    {
+      ],
       "domain_suffix": [
         "ap-northeast-1.maas.aliyuncs.com",
         "ap-southeast-1.maas.aliyuncs.com",
