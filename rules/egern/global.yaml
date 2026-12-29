@@ -91,6 +91,7 @@ domain_set:
   - "kieai.redpandaai.co"
   - "labs.google"
   - "labstailwind.pa.googleapis.com"
+  - "lh3.googleusercontent.com"
   - "llama.developer.meta.com"
   - "location.microsoft.com"
   - "northamerica-northeast1-texttospeech.googleapis.com"

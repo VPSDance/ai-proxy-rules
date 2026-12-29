@@ -4,6 +4,7 @@
 
 # Core
 DOMAIN,aisandbox-pa-webchannel.clients6.google.com
+DOMAIN,lh3.googleusercontent.com
 DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,aistudio.google.com

@@ -20,6 +20,8 @@ groups:
     include:
       domain:
         - aisandbox-pa-webchannel.clients6.google.com
+        # Antigravity uses this shared Google image host (issue #14).
+        - lh3.googleusercontent.com
       domainSuffix:
         - ai.google.dev
         - ai.studio
@@ -39,6 +41,8 @@ groups:
         - Antigravity.exe
         - Antigravity
         - antigravity
+        - agy.exe
+        - agy
 
   - name: Third-Party
     fromSource: true

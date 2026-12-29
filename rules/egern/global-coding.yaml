@@ -65,6 +65,7 @@ domain_set:
   - "images.workoscdn.com"
   - "js.stripe.com"
   - "labstailwind.pa.googleapis.com"
+  - "lh3.googleusercontent.com"
   - "llama.developer.meta.com"
   - "location.microsoft.com"
   - "notebooklm-pa.googleapis.com"

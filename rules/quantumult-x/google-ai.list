@@ -4,6 +4,7 @@
 
 # Core
 HOST,aisandbox-pa-webchannel.clients6.google.com,google-ai
+HOST,lh3.googleusercontent.com,google-ai
 HOST-SUFFIX,ai.google.dev,google-ai
 HOST-SUFFIX,ai.studio,google-ai
 HOST-SUFFIX,aistudio.google.com,google-ai

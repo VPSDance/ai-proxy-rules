@@ -55,6 +55,7 @@ domain_set:
   - "js.stripe.com"
   - "kieai.redpandaai.co"
   - "labstailwind.pa.googleapis.com"
+  - "lh3.googleusercontent.com"
   - "llama.developer.meta.com"
   - "notebooklm-pa.googleapis.com"
   - "notebooklm.googleapis.com"

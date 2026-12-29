@@ -99,6 +99,7 @@ HOST-SUFFIX,fireworks.ai,global-model
 
 # Google AI / Core
 HOST,aisandbox-pa-webchannel.clients6.google.com,global-model
+HOST,lh3.googleusercontent.com,global-model
 HOST-SUFFIX,ai.google.dev,global-model
 HOST-SUFFIX,ai.studio,global-model
 HOST-SUFFIX,aistudio.google.com,global-model

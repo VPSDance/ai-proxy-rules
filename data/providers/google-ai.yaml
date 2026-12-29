@@ -15,6 +15,7 @@ groups:
     rules:
       domain:
         - aisandbox-pa-webchannel.clients6.google.com
+        - lh3.googleusercontent.com
       domainSuffix:
         - ai.google.dev
         - ai.studio
@@ -33,6 +34,8 @@ groups:
       processName:
         - Antigravity
         - Antigravity.exe
+        - agy
+        - agy.exe
         - antigravity
   - name: Third-Party
     rules:

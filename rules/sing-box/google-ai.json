@@ -28,6 +28,7 @@
         "geminiweb-pa.clients.google.com",
         "geminiweb-pa.clients6.google.com",
         "labstailwind.pa.googleapis.com",
+        "lh3.googleusercontent.com",
         "notebooklm-pa.googleapis.com",
         "notebooklm.googleapis.com",
         "proactivebackend-pa.googleapis.com",
@@ -77,6 +78,8 @@
       "process_name": [
         "Antigravity",
         "Antigravity.exe",
+        "agy",
+        "agy.exe",
         "antigravity"
       ]
     }

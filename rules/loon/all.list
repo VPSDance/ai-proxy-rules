@@ -483,6 +483,7 @@ DOMAIN-SUFFIX,genspark.ai
 
 # Google AI / Core
 DOMAIN,aisandbox-pa-webchannel.clients6.google.com
+DOMAIN,lh3.googleusercontent.com
 DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,aistudio.google.com
@@ -499,6 +500,8 @@ DOMAIN-SUFFIX,notebooklm.google
 DOMAIN-SUFFIX,notebooklm.google.com
 PROCESS-NAME,Antigravity
 PROCESS-NAME,Antigravity.exe
+PROCESS-NAME,agy
+PROCESS-NAME,agy.exe
 PROCESS-NAME,antigravity
 
 # Google AI / Third-Party

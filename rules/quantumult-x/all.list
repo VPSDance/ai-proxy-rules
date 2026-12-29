@@ -472,6 +472,7 @@ HOST-SUFFIX,genspark.ai,all
 
 # Google AI / Core
 HOST,aisandbox-pa-webchannel.clients6.google.com,all
+HOST,lh3.googleusercontent.com,all
 HOST-SUFFIX,ai.google.dev,all
 HOST-SUFFIX,ai.studio,all
 HOST-SUFFIX,aistudio.google.com,all
