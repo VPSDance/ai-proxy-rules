@@ -312,6 +312,7 @@ HOST-SUFFIX,flow.google.com,coding
 HOST-SUFFIX,g.ai,coding
 HOST-SUFFIX,gemini.gstatic.com,coding
 HOST-SUFFIX,gemma.ai,coding
+HOST-SUFFIX,google.ai,coding
 HOST-SUFFIX,jules.google,coding
 HOST-SUFFIX,jules.google.com,coding
 HOST-SUFFIX,labs.google,coding

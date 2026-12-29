@@ -81,6 +81,7 @@ groups:
         - g.ai
         - gemini.gstatic.com
         - gemma.ai
+        - google.ai
         - jules.google
         - jules.google.com
         - labs.google

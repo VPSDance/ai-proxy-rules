@@ -210,6 +210,7 @@ HOST-SUFFIX,flow.google.com,model
 HOST-SUFFIX,g.ai,model
 HOST-SUFFIX,gemini.gstatic.com,model
 HOST-SUFFIX,gemma.ai,model
+HOST-SUFFIX,google.ai,model
 HOST-SUFFIX,jules.google,model
 HOST-SUFFIX,jules.google.com,model
 HOST-SUFFIX,labs.google,model

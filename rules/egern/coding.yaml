@@ -250,6 +250,7 @@ domain_suffix_set:
   - "generativeai.google"
   - "generativelanguage.googleapis.com"
   - "githubcopilot.com"
+  - "google.ai"
   - "grazie.ai"
   - "grazie.aws.intellij.net"
   - "grok.com"

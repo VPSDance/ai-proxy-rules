@@ -1,9 +1,9 @@
 # STATUS
 
 Last generated: 2026-12-29
-Providers: 213 · Provider rules: 854
+Providers: 213 · Provider rules: 855
 
-[Additional auto-discovered rules](data/providers/_discovery.json): 8 global · 41 cn
+[Additional auto-discovered rules](data/providers/_discovery.json): 7 global · 41 cn
 
 | Provider | ID | Scope | Categories | Aliases | Rules | Sources |
 |---|---|---|---|---|---:|---|
@@ -77,7 +77,7 @@ Providers: 213 · Provider rules: 854
 | Flova | `flova` | global | media | - | 1 | _handwritten_ |
 | Gamma | `gamma` | global | - | - | 1 | _handwritten_ |
 | Genspark | `genspark` | global | - | - | 1 | _handwritten_ |
-| Google AI | `google-ai` | global | coding, model | gemini, ai-studio, notebooklm, antigravity | 72 | v2fly, fetched 2026-12-29 |
+| Google AI | `google-ai` | global | coding, model | gemini, ai-studio, notebooklm, antigravity | 73 | v2fly, fetched 2026-12-29 |
 | Google Flow Music | `google-flow-music` | global | media | - | 3 | _handwritten_ |
 | Google Flow | `google-flow` | global | media | - | 5 | _handwritten_ |
 | Google Cloud Text-to-Speech | `google-tts` | global | media | - | 11 | _handwritten_ |
