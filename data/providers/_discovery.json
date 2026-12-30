@@ -1,6 +1,6 @@
 {
   "global": {
-    "catalogSize": 245,
+    "catalogSize": 246,
     "entries": [
       "+.copilot-stg.com",
       "+.deepwiki.org",
@@ -13,7 +13,7 @@
     "missingSince": {}
   },
   "cn": {
-    "catalogSize": 140,
+    "catalogSize": 147,
     "entries": [
       "+.api-building.fun",
       "+.appmiaoda.com",
