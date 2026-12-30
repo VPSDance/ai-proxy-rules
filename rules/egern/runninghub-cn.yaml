@@ -1,0 +1,10 @@
+# AI Proxy Rules - RunningHub (China)
+# RunningHub China ComfyUI workflows, AI media creation and model APIs.
+# https://github.com/VPSDance/ai-proxy-rules
+
+domain_set:
+  - "rh-canvas-files.xiaoyaoyou.com"
+  - "rh-canvas-static.xiaoyaoyou.com"
+  - "rh-images.xiaoyaoyou.com"
+domain_suffix_set:
+  - "runninghub.cn"

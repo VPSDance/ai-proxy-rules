@@ -421,6 +421,17 @@ DOMAIN-SUFFIX,replicate.com
 DOMAIN-SUFFIX,replicate.delivery
 DOMAIN-SUFFIX,replicateassets.com
 
+# RunningHub / Core
+DOMAIN,rh-hk-canvas-files.xiaoyaoyou.com
+DOMAIN,rh-hk-images.xiaoyaoyou.com
+DOMAIN-SUFFIX,runninghub.ai
+
+# RunningHub (China) / Core
+DOMAIN,rh-canvas-files.xiaoyaoyou.com
+DOMAIN,rh-canvas-static.xiaoyaoyou.com
+DOMAIN,rh-images.xiaoyaoyou.com
+DOMAIN-SUFFIX,runninghub.cn
+
 # RWKV / Core
 DOMAIN-SUFFIX,rwkv.cn
 DOMAIN-SUFFIX,rwkv.com

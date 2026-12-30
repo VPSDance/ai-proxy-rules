@@ -704,6 +704,11 @@ HOST-SUFFIX,replit.app,global
 HOST-SUFFIX,replit.com,global
 HOST-SUFFIX,replit.dev,global
 
+# RunningHub / Core
+HOST,rh-hk-canvas-files.xiaoyaoyou.com,global
+HOST,rh-hk-images.xiaoyaoyou.com,global
+HOST-SUFFIX,runninghub.ai,global
+
 # Runway / Core
 HOST-SUFFIX,runway.com,global
 HOST-SUFFIX,runwayml.com,global

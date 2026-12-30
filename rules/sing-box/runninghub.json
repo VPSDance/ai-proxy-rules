@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "rh-hk-canvas-files.xiaoyaoyou.com",
+        "rh-hk-images.xiaoyaoyou.com"
+      ],
+      "domain_suffix": [
+        "runninghub.ai"
+      ]
+    }
+  ]
+}

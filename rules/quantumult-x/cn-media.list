@@ -136,6 +136,12 @@ HOST-SUFFIX,peiyinshenqi.com,cn-media
 # Peiyin Shenqi / Resources
 HOST,peiyinshenqi-1254161078.file.myqcloud.com,cn-media
 
+# RunningHub (China) / Core
+HOST,rh-canvas-files.xiaoyaoyou.com,cn-media
+HOST,rh-canvas-static.xiaoyaoyou.com,cn-media
+HOST,rh-images.xiaoyaoyou.com,cn-media
+HOST-SUFFIX,runninghub.cn,cn-media
+
 # Seko / Core
 HOST,seko-resource.sensetime.com,cn-media
 HOST-SUFFIX,seko.sensetime.com,cn-media
@@ -205,6 +211,10 @@ HOST,vrs.na-ashburn.tencentcloudapi.com,cn-media
 HOST,vrs.na-siliconvalley.tencentcloudapi.com,cn-media
 HOST,vrs.sa-saopaulo.tencentcloudapi.com,cn-media
 HOST,vrs.tencentcloudapi.com,cn-media
+
+# Updream / Core
+HOST,updream.bilibili.com,cn-media
+HOST-SUFFIX,updream.cn,cn-media
 
 # Vidu (China) / Core
 HOST-SUFFIX,vidu.cn,cn-media

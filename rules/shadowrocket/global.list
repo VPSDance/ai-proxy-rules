@@ -726,6 +726,11 @@ DOMAIN-SUFFIX,replit.app
 DOMAIN-SUFFIX,replit.com
 DOMAIN-SUFFIX,replit.dev
 
+# RunningHub / Core
+DOMAIN,rh-hk-canvas-files.xiaoyaoyou.com
+DOMAIN,rh-hk-images.xiaoyaoyou.com
+DOMAIN-SUFFIX,runninghub.ai
+
 # Runway / Core
 DOMAIN-SUFFIX,runway.com
 DOMAIN-SUFFIX,runwayml.com

@@ -366,6 +366,17 @@ HOST-SUFFIX,replicate.com,media
 HOST-SUFFIX,replicate.delivery,media
 HOST-SUFFIX,replicateassets.com,media
 
+# RunningHub / Core
+HOST,rh-hk-canvas-files.xiaoyaoyou.com,media
+HOST,rh-hk-images.xiaoyaoyou.com,media
+HOST-SUFFIX,runninghub.ai,media
+
+# RunningHub (China) / Core
+HOST,rh-canvas-files.xiaoyaoyou.com,media
+HOST,rh-canvas-static.xiaoyaoyou.com,media
+HOST,rh-images.xiaoyaoyou.com,media
+HOST-SUFFIX,runninghub.cn,media
+
 # Runway / Core
 HOST-SUFFIX,runway.com,media
 HOST-SUFFIX,runwayml.com,media
@@ -500,6 +511,10 @@ HOST-SUFFIX,typecast.ai,media
 
 # Udio / Core
 HOST-SUFFIX,udio.com,media
+
+# Updream / Core
+HOST,updream.bilibili.com,media
+HOST-SUFFIX,updream.cn,media
 
 # Vidnoz / Core
 HOST-SUFFIX,vidnoz.com,media

@@ -300,6 +300,11 @@ DOMAIN-SUFFIX,replicate.com
 DOMAIN-SUFFIX,replicate.delivery
 DOMAIN-SUFFIX,replicateassets.com
 
+# RunningHub / Core
+DOMAIN,rh-hk-canvas-files.xiaoyaoyou.com
+DOMAIN,rh-hk-images.xiaoyaoyou.com
+DOMAIN-SUFFIX,runninghub.ai
+
 # Together AI / Core
 DOMAIN-SUFFIX,together.ai
 DOMAIN-SUFFIX,together.xyz

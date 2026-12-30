@@ -1,0 +1,8 @@
+# AI Proxy Rules - Updream
+# Bilibili Updream AI video creation workbench.
+# https://github.com/VPSDance/ai-proxy-rules
+
+domain_set:
+  - "updream.bilibili.com"
+domain_suffix_set:
+  - "updream.cn"

@@ -1,7 +1,7 @@
 # STATUS
 
 Last generated: 2026-12-30
-Providers: 213 · Provider rules: 855
+Providers: 216 · Provider rules: 864
 
 [Additional auto-discovered rules](data/providers/_discovery.json): 7 global · 41 cn
 
@@ -165,6 +165,8 @@ Providers: 213 · Provider rules: 855
 | Recraft | `recraft` | global | media | - | 1 | _handwritten_ |
 | Replicate | `replicate` | global | model, media | - | 3 | _handwritten_ |
 | Replit | `replit` | global | coding | - | 5 | _handwritten_ |
+| RunningHub (China) | `runninghub-cn` | cn | model, media | - | 4 | _handwritten_ |
+| RunningHub | `runninghub` | global | model, media | - | 3 | _handwritten_ |
 | Runway | `runway` | global | media | - | 4 | _handwritten_ |
 | RWKV | `rwkv` | cn | model | - | 2 | _handwritten_ |
 | SeaArt AI | `seaart` | global | media | - | 2 | _handwritten_ |
@@ -200,6 +202,7 @@ Providers: 213 · Provider rules: 855
 | TypeSafe | `typesafe` | global | model | - | 1 | _handwritten_ |
 | Udio | `udio` | global | media | - | 1 | _handwritten_ |
 | Unisound | `unisound` | cn | - | - | 3 | _handwritten_ |
+| Updream | `updream` | cn | media | - | 2 | _handwritten_ |
 | v0 | `v0` | global | coding | vercel-v0 | 2 | _handwritten_ |
 | Vercel AI Gateway | `vercel-ai-gateway` | global | model | - | 1 | _handwritten_ |
 | Vidnoz | `vidnoz` | global | media | - | 1 | _handwritten_ |

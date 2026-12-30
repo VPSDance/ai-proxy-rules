@@ -405,6 +405,17 @@ HOST-SUFFIX,replicate.com,model
 HOST-SUFFIX,replicate.delivery,model
 HOST-SUFFIX,replicateassets.com,model
 
+# RunningHub / Core
+HOST,rh-hk-canvas-files.xiaoyaoyou.com,model
+HOST,rh-hk-images.xiaoyaoyou.com,model
+HOST-SUFFIX,runninghub.ai,model
+
+# RunningHub (China) / Core
+HOST,rh-canvas-files.xiaoyaoyou.com,model
+HOST,rh-canvas-static.xiaoyaoyou.com,model
+HOST,rh-images.xiaoyaoyou.com,model
+HOST-SUFFIX,runninghub.cn,model
+
 # RWKV / Core
 HOST-SUFFIX,rwkv.cn,model
 HOST-SUFFIX,rwkv.com,model

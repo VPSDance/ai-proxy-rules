@@ -1,0 +1,15 @@
+provider: runninghub
+name: RunningHub
+description: RunningHub international ComfyUI workflows, AI media creation and model APIs.
+categories:
+  - model
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - runninghub.ai
+      # International media and canvas asset CDNs referenced by www.runninghub.ai.
+      domain:
+        - rh-hk-canvas-files.xiaoyaoyou.com
+        - rh-hk-images.xiaoyaoyou.com

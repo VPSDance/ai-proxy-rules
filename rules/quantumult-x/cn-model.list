@@ -105,6 +105,12 @@ HOST-SUFFIX,moonshot.cn,cn-model
 HOST-SUFFIX,ppio.cn,cn-model
 HOST-SUFFIX,ppio.com,cn-model
 
+# RunningHub (China) / Core
+HOST,rh-canvas-files.xiaoyaoyou.com,cn-model
+HOST,rh-canvas-static.xiaoyaoyou.com,cn-model
+HOST,rh-images.xiaoyaoyou.com,cn-model
+HOST-SUFFIX,runninghub.cn,cn-model
+
 # RWKV / Core
 HOST-SUFFIX,rwkv.cn,cn-model
 HOST-SUFFIX,rwkv.com,cn-model

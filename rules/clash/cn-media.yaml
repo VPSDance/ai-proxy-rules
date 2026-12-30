@@ -137,6 +137,12 @@ payload:
   # Peiyin Shenqi / Resources
   - DOMAIN,peiyinshenqi-1254161078.file.myqcloud.com
 
+  # RunningHub (China) / Core
+  - DOMAIN,rh-canvas-files.xiaoyaoyou.com
+  - DOMAIN,rh-canvas-static.xiaoyaoyou.com
+  - DOMAIN,rh-images.xiaoyaoyou.com
+  - DOMAIN-SUFFIX,runninghub.cn
+
   # Seko / Core
   - DOMAIN,seko-resource.sensetime.com
   - DOMAIN-SUFFIX,seko.sensetime.com
@@ -206,6 +212,10 @@ payload:
   - DOMAIN,vrs.na-siliconvalley.tencentcloudapi.com
   - DOMAIN,vrs.sa-saopaulo.tencentcloudapi.com
   - DOMAIN,vrs.tencentcloudapi.com
+
+  # Updream / Core
+  - DOMAIN,updream.bilibili.com
+  - DOMAIN-SUFFIX,updream.cn
 
   # Vidu (China) / Core
   - DOMAIN-SUFFIX,vidu.cn

@@ -1,0 +1,14 @@
+provider: updream
+name: Updream
+description: Bilibili Updream AI video creation workbench.
+scope: cn
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - updream.cn
+      # Official Bilibili entry host redirecting to www.updream.cn.
+      domain:
+        - updream.bilibili.com

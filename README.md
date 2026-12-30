@@ -181,6 +181,7 @@ AI 服务分流规则集，每日自动更新。整合多源规则，自动比�
 - Recraft (`recraft`) - `media`
 - Replicate (`replicate`) - `model` `media`
 - Replit (`replit`) - `coding`
+- RunningHub (`runninghub`) - `model` `media`
 - Runway (`runway`) - `media`
 - SeaArt AI (`seaart`) - `media`
 - Sider (`sider`)
@@ -262,6 +263,7 @@ AI 服务分流规则集，每日自动更新。整合多源规则，自动比�
 - Peiyin Shenqi (`peiyinshenqi`): 配音神器 - `media`
 - Peiyine (`peiyine`): 配音鹅 - `media`
 - PPIO (`ppio`): 派欧云 - `model`
+- RunningHub (China) (`runninghub-cn`): RunningHub 中国版 - `model` `media`
 - RWKV (`rwkv`): RWKV 大模型 - `model`
 - Seko (`seko`): 商汤 Seko - `media`
 - SenseAvatar (`senseavatar`): 商汤如影 - `media`
@@ -275,6 +277,7 @@ AI 服务分流规则集，每日自动更新。整合多源规则，自动比�
 - Tencent SkillHub (`skillhub`): 腾讯 SkillHub
 - Tiangong AI (`tiangong`): 天工 AI
 - Unisound (`unisound`): 云知声
+- Updream (`updream`): 哔哩哔哩 Updream - `media`
 - Vidu (China) (`vidu-cn`): 生数科技 Vidu - `media`
 - Wan (China) (`wan-cn`): 阿里通义万相 - `media`
 - Xiaomi AI / MiMo (`xiaomi-ai`): 小米 AI / MiMo - `model`

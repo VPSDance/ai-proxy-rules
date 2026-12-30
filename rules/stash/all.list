@@ -1044,6 +1044,17 @@ DOMAIN-SUFFIX,replit.app
 DOMAIN-SUFFIX,replit.com
 DOMAIN-SUFFIX,replit.dev
 
+# RunningHub / Core
+DOMAIN,rh-hk-canvas-files.xiaoyaoyou.com
+DOMAIN,rh-hk-images.xiaoyaoyou.com
+DOMAIN-SUFFIX,runninghub.ai
+
+# RunningHub (China) / Core
+DOMAIN,rh-canvas-files.xiaoyaoyou.com
+DOMAIN,rh-canvas-static.xiaoyaoyou.com
+DOMAIN,rh-images.xiaoyaoyou.com
+DOMAIN-SUFFIX,runninghub.cn
+
 # Runway / Core
 DOMAIN-SUFFIX,runway.com
 DOMAIN-SUFFIX,runwayml.com
@@ -1230,6 +1241,10 @@ DOMAIN-SUFFIX,udio.com
 DOMAIN-SUFFIX,hivoice.cn
 DOMAIN-SUFFIX,unisound.com
 DOMAIN-SUFFIX,yunzhisheng.cn
+
+# Updream / Core
+DOMAIN,updream.bilibili.com
+DOMAIN-SUFFIX,updream.cn
 
 # v0 / Core
 DOMAIN-SUFFIX,v0.app

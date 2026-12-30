@@ -302,6 +302,11 @@ HOST-SUFFIX,replicate.com,global-model
 HOST-SUFFIX,replicate.delivery,global-model
 HOST-SUFFIX,replicateassets.com,global-model
 
+# RunningHub / Core
+HOST,rh-hk-canvas-files.xiaoyaoyou.com,global-model
+HOST,rh-hk-images.xiaoyaoyou.com,global-model
+HOST-SUFFIX,runninghub.ai,global-model
+
 # Together AI / Core
 HOST-SUFFIX,together.ai,global-model
 HOST-SUFFIX,together.xyz,global-model

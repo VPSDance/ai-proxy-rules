@@ -1,0 +1,16 @@
+provider: runninghub
+name: RunningHub
+description: RunningHub international ComfyUI workflows, AI media creation and model APIs.
+categories:
+  - model
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domain:
+        - rh-hk-canvas-files.xiaoyaoyou.com
+        - rh-hk-images.xiaoyaoyou.com
+      domainSuffix:
+        - runninghub.ai

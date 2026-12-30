@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "rh-canvas-files.xiaoyaoyou.com",
+        "rh-canvas-static.xiaoyaoyou.com",
+        "rh-images.xiaoyaoyou.com"
+      ],
+      "domain_suffix": [
+        "runninghub.cn"
+      ]
+    }
+  ]
+}

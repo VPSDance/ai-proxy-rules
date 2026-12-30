@@ -1022,6 +1022,17 @@ HOST-SUFFIX,replit.app,all
 HOST-SUFFIX,replit.com,all
 HOST-SUFFIX,replit.dev,all
 
+# RunningHub / Core
+HOST,rh-hk-canvas-files.xiaoyaoyou.com,all
+HOST,rh-hk-images.xiaoyaoyou.com,all
+HOST-SUFFIX,runninghub.ai,all
+
+# RunningHub (China) / Core
+HOST,rh-canvas-files.xiaoyaoyou.com,all
+HOST,rh-canvas-static.xiaoyaoyou.com,all
+HOST,rh-images.xiaoyaoyou.com,all
+HOST-SUFFIX,runninghub.cn,all
+
 # Runway / Core
 HOST-SUFFIX,runway.com,all
 HOST-SUFFIX,runwayml.com,all
@@ -1208,6 +1219,10 @@ HOST-SUFFIX,udio.com,all
 HOST-SUFFIX,hivoice.cn,all
 HOST-SUFFIX,unisound.com,all
 HOST-SUFFIX,yunzhisheng.cn,all
+
+# Updream / Core
+HOST,updream.bilibili.com,all
+HOST-SUFFIX,updream.cn,all
 
 # v0 / Core
 HOST-SUFFIX,v0.app,all

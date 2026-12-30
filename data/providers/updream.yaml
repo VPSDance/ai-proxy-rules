@@ -1,0 +1,15 @@
+provider: updream
+name: Updream
+description: Bilibili Updream AI video creation workbench.
+scope: cn
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domain:
+        - updream.bilibili.com
+      domainSuffix:
+        - updream.cn

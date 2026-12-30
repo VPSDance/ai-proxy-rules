@@ -232,6 +232,11 @@ HOST-SUFFIX,replicate.com,global-media
 HOST-SUFFIX,replicate.delivery,global-media
 HOST-SUFFIX,replicateassets.com,global-media
 
+# RunningHub / Core
+HOST,rh-hk-canvas-files.xiaoyaoyou.com,global-media
+HOST,rh-hk-images.xiaoyaoyou.com,global-media
+HOST-SUFFIX,runninghub.ai,global-media
+
 # Runway / Core
 HOST-SUFFIX,runway.com,global-media
 HOST-SUFFIX,runwayml.com,global-media

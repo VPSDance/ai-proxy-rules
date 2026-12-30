@@ -1,0 +1,18 @@
+provider: runninghub-cn
+name: RunningHub (China)
+description: RunningHub China ComfyUI workflows, AI media creation and model APIs.
+scope: cn
+categories:
+  - model
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domain:
+        - rh-canvas-files.xiaoyaoyou.com
+        - rh-canvas-static.xiaoyaoyou.com
+        - rh-images.xiaoyaoyou.com
+      domainSuffix:
+        - runninghub.cn

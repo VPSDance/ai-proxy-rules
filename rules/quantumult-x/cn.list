@@ -320,6 +320,12 @@ HOST,peiyinshenqi-1254161078.file.myqcloud.com,cn
 HOST-SUFFIX,ppio.cn,cn
 HOST-SUFFIX,ppio.com,cn
 
+# RunningHub (China) / Core
+HOST,rh-canvas-files.xiaoyaoyou.com,cn
+HOST,rh-canvas-static.xiaoyaoyou.com,cn
+HOST,rh-images.xiaoyaoyou.com,cn
+HOST-SUFFIX,runninghub.cn,cn
+
 # RWKV / Core
 HOST-SUFFIX,rwkv.cn,cn
 HOST-SUFFIX,rwkv.com,cn
@@ -422,6 +428,10 @@ HOST-SUFFIX,tiangong.cn,cn
 HOST-SUFFIX,hivoice.cn,cn
 HOST-SUFFIX,unisound.com,cn
 HOST-SUFFIX,yunzhisheng.cn,cn
+
+# Updream / Core
+HOST,updream.bilibili.com,cn
+HOST-SUFFIX,updream.cn,cn
 
 # Vidu (China) / Core
 HOST-SUFFIX,vidu.cn,cn
