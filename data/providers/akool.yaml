@@ -1,0 +1,12 @@
+provider: akool
+name: Akool
+description: Akool AI avatars, face swap and video localization.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - akool.com

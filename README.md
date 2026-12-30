@@ -74,12 +74,15 @@ AI 服务分流规则集，每日自动更新。整合多源规则，自动比�
 - Midjourney (`midjourney`) - `media`
 - Suno (`suno`) - `media`
 - 302.AI (`302-ai`) - `model`
+- ACE Studio (`ace-studio`) - `media`
 - Adobe Firefly (`adobe-firefly`) - `media`
 - Agent Client Protocol / ACP (`acp`) - `coding`
 - AIHubMix (`aihubmix`) - `model`
 - AIVA (`aiva`) - `media`
+- Akool (`akool`) - `media`
 - Amazon Q Developer (`amazon-q`) - `coding`
 - AnythingLLM (`anythingllm`) - `model`
+- Arcads (`arcads`) - `media`
 - Arena / LMArena (`lmarena`) - `model`
 - Artificial Analysis (`artificial-analysis`)
 - Augment Code (`augment-code`) - `coding`
@@ -87,6 +90,7 @@ AI 服务分流规则集，每日自动更新。整合多源规则，自动比�
 - Beatoven.ai (`beatoven`) - `media`
 - Black Forest Labs / FLUX (`black-forest-labs`) - `media`
 - Bolt.new (`bolt`) - `coding`
+- Boomy (`boomy`) - `media`
 - ByteDance AI / Trae / Coze / MarsCode / Dola / Cici (`bytedance-ai`) - `coding`
 - BytePlus ModelArk (`byteplus-ai`) - `model` `media`
 - Cartesia (`cartesia`) - `media`
@@ -103,7 +107,9 @@ AI 服务分流规则集，每日自动更新。整合多源规则，自动比�
 - Command Code (`command-code`) - `coding`
 - Context7 (`context7`) - `coding`
 - Continue (`continue`) - `coding`
+- Creatify (`creatify`) - `media`
 - CrewAI (`crewai`) - `coding`
+- D-ID (`d-id`) - `media`
 - Deepgram (`deepgram`) - `media`
 - DeepInfra (`deepinfra`) - `model`
 - Descript (`descript`) - `media`
@@ -119,8 +125,10 @@ AI 服务分流规则集，每日自动更新。整合多源规则，自动比�
 - ElevenLabs (`elevenlabs`) - `media`
 - Factory (`factory`) - `coding`
 - fal.ai (`fal`) - `model` `media`
+- Figma Weave / Weavy (`figma-weave`) - `media`
 - Fireworks AI (`fireworks-ai`) - `model`
 - Fish Audio (`fish-audio`) - `media`
+- Flora (`flora`) - `media`
 - Flova (`flova`) - `media`
 - Gamma (`gamma`)
 - Genspark (`genspark`)
@@ -132,6 +140,7 @@ AI 服务分流规则集，每日自动更新。整合多源规则，自动比�
 - H2O.ai (`h2o-ai`) - `model`
 - Hailuo AI (`hailuo-ai`) - `media`
 - HappyHorse / HappyWan (`happyhorse`) - `media`
+- Hedra (`hedra`) - `media`
 - Hermes Agent (`hermes-agent`)
 - HeyGen (`heygen`) - `media`
 - Higgsfield (`higgsfield`) - `media`
@@ -143,6 +152,7 @@ AI 服务分流规则集，每日自动更新。整合多源规则，自动比�
 - Kie.ai (`kie-ai`) - `model` `media`
 - Kilo (`kilo`) - `coding`
 - Kiro (`kiro`) - `coding`
+- Kits AI (`kits-ai`) - `media`
 - Krea (`krea`) - `media`
 - LangChain (`langchain`) - `coding`
 - Leonardo AI (`leonardo-ai`) - `media`
@@ -155,7 +165,9 @@ AI 服务分流规则集，每日自动更新。整合多源规则，自动比�
 - Luma AI (`luma-ai`) - `media`
 - Magnific (`magnific`) - `media`
 - Manus (`manus`) - `coding`
+- Mirage / Captions (`mirage`) - `media`
 - Mistral AI / Le Chat (`mistral-ai`) - `model`
+- Mubert (`mubert`) - `media`
 - Mureka (`mureka`) - `media`
 - Murf AI (`murf`) - `media`
 - MusicGPT (`musicgpt`) - `media`
@@ -170,12 +182,14 @@ AI 服务分流规则集，每日自动更新。整合多源规则，自动比�
 - OpenClaw / ClawHub (`openclaw`)
 - OpenCode (`opencode`) - `coding`
 - OpenSpec (`openspec`) - `coding`
+- OpusClip (`opusclip`) - `media`
 - Otter.ai (`otter-ai`)
 - Phind (`phind`)
 - Pika (`pika`) - `media`
 - PixVerse (`pixverse`) - `media`
 - Plannotator (`plannotator`) - `coding`
 - Poe (`poe`) - `model`
+- Pollo AI (`pollo-ai`) - `media`
 - Qoder (`qoder`) - `coding`
 - Rask AI (`rask`) - `media`
 - Recraft (`recraft`) - `media`
@@ -190,6 +204,7 @@ AI 服务分流规则集，每日自动更新。整合多源规则，自动比�
 - Sourcegraph / Amp / Cody (`sourcegraph`) - `coding`
 - Speechify (`speechify`) - `media`
 - Stability AI (`stability-ai`) - `media`
+- Submagic (`submagic`) - `media`
 - Synthesia (`synthesia`) - `media`
 - SYNTX (`syntx`) - `media`
 - Tabnine (`tabnine`) - `coding`

@@ -2,6 +2,10 @@
 # Aggregated media AI provider rules.
 # https://github.com/VPSDance/ai-proxy-rules
 
+# ACE Studio / Core
+DOMAIN-SUFFIX,acestudio.ai
+DOMAIN-SUFFIX,tdacestudio.com
+
 # Adobe Firefly / Core
 DOMAIN-SUFFIX,firefly.adobe.com
 DOMAIN-SUFFIX,firefly.adobe.io
@@ -13,6 +17,9 @@ DOMAIN-SUFFIX,duiopen.com
 # AIVA / Core
 DOMAIN-SUFFIX,aiva.ai
 
+# Akool / Core
+DOMAIN-SUFFIX,akool.com
+
 # Alibaba Cloud Intelligent Speech Interaction / Speech Synthesis
 DOMAIN,nls-gateway-cn-beijing.aliyuncs.com
 DOMAIN,nls-gateway-cn-shanghai.aliyuncs.com
@@ -20,6 +27,9 @@ DOMAIN,nls-gateway-cn-shenzhen.aliyuncs.com
 
 # Alibaba Cloud Intelligent Speech Interaction / Authentication
 DOMAIN,nls-meta.cn-shanghai.aliyuncs.com
+
+# Arcads / Core
+DOMAIN-SUFFIX,arcads.ai
 
 # Azure Speech / Studio
 DOMAIN,speech.azure.us
@@ -50,6 +60,9 @@ DOMAIN,prompt-to-audio.lovable.app
 # Black Forest Labs / Core
 DOMAIN-SUFFIX,bfl.ai
 
+# Boomy / Core
+DOMAIN-SUFFIX,boomy.com
+
 # BytePlus ModelArk / Core
 DOMAIN,ark.ap-southeast.bytepluses.com
 
@@ -72,6 +85,16 @@ DOMAIN-SUFFIX,comfy.org
 DOMAIN-SUFFIX,comfyci.org
 DOMAIN-SUFFIX,comfyregistry.org
 DOMAIN-SUFFIX,oystermercury.top
+
+# Creatify / Core
+DOMAIN-SUFFIX,creatify.ai
+
+# D-ID / Core
+DOMAIN,d-id-animations-prod.s3.us-west-2.amazonaws.com
+DOMAIN,d-id-clips-prod.s3.us-west-2.amazonaws.com
+DOMAIN,d-id-public-bucket.s3.us-west-2.amazonaws.com
+DOMAIN,d-id-talks-prod.s3.us-west-2.amazonaws.com
+DOMAIN-SUFFIX,d-id.com
 
 # Deepgram / Core
 DOMAIN-SUFFIX,deepgram.com
@@ -118,8 +141,16 @@ DOMAIN-SUFFIX,fal.media
 DOMAIN-SUFFIX,fal.run
 DOMAIN-SUFFIX,falrun.com
 
+# Figma Weave / Core
+DOMAIN,weave.figma.com
+DOMAIN-SUFFIX,weavy.ai
+
 # Fish Audio / Core
 DOMAIN-SUFFIX,fish.audio
+
+# Flora / Core
+DOMAIN-SUFFIX,flora.ai
+DOMAIN-SUFFIX,florafauna.ai
 
 # Flova / Core
 DOMAIN-SUFFIX,flova.ai
@@ -166,6 +197,9 @@ DOMAIN-SUFFIX,happyhorse.cn
 DOMAIN-SUFFIX,happyshrimp.cn
 DOMAIN-SUFFIX,happywan.cn
 DOMAIN-SUFFIX,sleeplesshorizon.cn
+
+# Hedra / Core
+DOMAIN-SUFFIX,hedra.com
 
 # HeyGen / Core
 DOMAIN-SUFFIX,heygen.ai
@@ -225,6 +259,12 @@ DOMAIN,static.aiquickdraw.com
 DOMAIN,tempfile.aiquickdraw.com
 DOMAIN,tempfile.redpandaai.co
 
+# Kits AI / Core
+DOMAIN,arpeggi-prod-public.s3.us-west-2.amazonaws.com
+DOMAIN-SUFFIX,arpeggi.io
+DOMAIN-SUFFIX,kits.ai
+DOMAIN-SUFFIX,kitsstorage.com
+
 # Kling AI / Core
 DOMAIN-SUFFIX,kechuangai.com
 DOMAIN-SUFFIX,kling-ai.com
@@ -279,11 +319,19 @@ DOMAIN-SUFFIX,minimax.io
 DOMAIN-SUFFIX,minimaxi.com
 DOMAIN-SUFFIX,xingyeai.com
 
+# Mirage / Captions / Core
+DOMAIN-SUFFIX,captions-cdn.xyz
+DOMAIN-SUFFIX,captions.ai
+DOMAIN-SUFFIX,mirage.app
+
 # Moyin / Core
 DOMAIN-SUFFIX,moyin.com
 
 # Moyin / Resources
 DOMAIN,tc-nj-backend-ms-pub-cdn.mobvoi.com
+
+# Mubert / Core
+DOMAIN-SUFFIX,mubert.com
 
 # Mureka / Core
 DOMAIN-SUFFIX,mureka.ai
@@ -333,6 +381,9 @@ DOMAIN-SUFFIX,oiioii.tv
 # OpenArt / Core
 DOMAIN-SUFFIX,openart.ai
 
+# OpusClip / Core
+DOMAIN-SUFFIX,opus.pro
+
 # Peiyine / Core
 DOMAIN-SUFFIX,peiyine.com
 
@@ -354,6 +405,9 @@ DOMAIN-SUFFIX,pika.art
 
 # PixVerse / Core
 DOMAIN-SUFFIX,pixverse.ai
+
+# Pollo AI / Core
+DOMAIN-SUFFIX,pollo.ai
 
 # Rask AI / Core
 DOMAIN-SUFFIX,rask.ai
@@ -419,6 +473,10 @@ DOMAIN,us-central1-speechifymobile.cloudfunctions.net
 # Stability AI / Core
 DOMAIN-SUFFIX,stability.ai
 DOMAIN-SUFFIX,stableaudio.com
+
+# Submagic / Core
+DOMAIN-SUFFIX,submagic.co
+DOMAIN-SUFFIX,submagic.pro
 
 # Suno / Core
 DOMAIN-SUFFIX,suno.ai

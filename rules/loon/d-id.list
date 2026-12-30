@@ -1,0 +1,10 @@
+# AI Proxy Rules - D-ID
+# D-ID AI talking avatars, agents and video creation.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+DOMAIN,d-id-animations-prod.s3.us-west-2.amazonaws.com
+DOMAIN,d-id-clips-prod.s3.us-west-2.amazonaws.com
+DOMAIN,d-id-public-bucket.s3.us-west-2.amazonaws.com
+DOMAIN,d-id-talks-prod.s3.us-west-2.amazonaws.com
+DOMAIN-SUFFIX,d-id.com

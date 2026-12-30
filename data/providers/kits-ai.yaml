@@ -1,0 +1,16 @@
+provider: kits-ai
+name: Kits AI
+description: Kits AI vocal synthesis, voice cloning and music production tools.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domain:
+        - arpeggi-prod-public.s3.us-west-2.amazonaws.com
+      domainSuffix:
+        - arpeggi.io
+        - kits.ai
+        - kitsstorage.com

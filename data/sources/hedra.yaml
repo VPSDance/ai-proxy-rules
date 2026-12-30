@@ -1,0 +1,10 @@
+provider: hedra
+name: Hedra
+description: Hedra expressive AI character and short-form video creation.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - hedra.com

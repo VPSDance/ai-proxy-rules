@@ -1,0 +1,6 @@
+# AI Proxy Rules - Boomy
+# Boomy AI song generation and music creation.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+DOMAIN-SUFFIX,boomy.com

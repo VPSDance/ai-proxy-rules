@@ -1,0 +1,6 @@
+# AI Proxy Rules - Pollo AI
+# Pollo AI multi-model video, image and avatar creation.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST-SUFFIX,pollo.ai,pollo-ai

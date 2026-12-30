@@ -1,0 +1,13 @@
+provider: submagic
+name: Submagic
+description: Submagic AI short-form video captions and automated editing.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - submagic.co
+        - submagic.pro

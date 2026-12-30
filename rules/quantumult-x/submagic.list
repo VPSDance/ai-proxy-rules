@@ -1,0 +1,7 @@
+# AI Proxy Rules - Submagic
+# Submagic AI short-form video captions and automated editing.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST-SUFFIX,submagic.co,submagic
+HOST-SUFFIX,submagic.pro,submagic

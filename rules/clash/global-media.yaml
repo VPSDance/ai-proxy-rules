@@ -3,12 +3,22 @@
 # https://github.com/VPSDance/ai-proxy-rules
 
 payload:
+  # ACE Studio / Core
+  - DOMAIN-SUFFIX,acestudio.ai
+  - DOMAIN-SUFFIX,tdacestudio.com
+
   # Adobe Firefly / Core
   - DOMAIN-SUFFIX,firefly.adobe.com
   - DOMAIN-SUFFIX,firefly.adobe.io
 
   # AIVA / Core
   - DOMAIN-SUFFIX,aiva.ai
+
+  # Akool / Core
+  - DOMAIN-SUFFIX,akool.com
+
+  # Arcads / Core
+  - DOMAIN-SUFFIX,arcads.ai
 
   # Azure Speech / Studio
   - DOMAIN,speech.azure.us
@@ -28,6 +38,9 @@ payload:
 
   # Black Forest Labs / Core
   - DOMAIN-SUFFIX,bfl.ai
+
+  # Boomy / Core
+  - DOMAIN-SUFFIX,boomy.com
 
   # BytePlus ModelArk / Core
   - DOMAIN,ark.ap-southeast.bytepluses.com
@@ -51,6 +64,16 @@ payload:
   - DOMAIN-SUFFIX,comfyci.org
   - DOMAIN-SUFFIX,comfyregistry.org
   - DOMAIN-SUFFIX,oystermercury.top
+
+  # Creatify / Core
+  - DOMAIN-SUFFIX,creatify.ai
+
+  # D-ID / Core
+  - DOMAIN,d-id-animations-prod.s3.us-west-2.amazonaws.com
+  - DOMAIN,d-id-clips-prod.s3.us-west-2.amazonaws.com
+  - DOMAIN,d-id-public-bucket.s3.us-west-2.amazonaws.com
+  - DOMAIN,d-id-talks-prod.s3.us-west-2.amazonaws.com
+  - DOMAIN-SUFFIX,d-id.com
 
   # Deepgram / Core
   - DOMAIN-SUFFIX,deepgram.com
@@ -97,8 +120,16 @@ payload:
   - DOMAIN-SUFFIX,fal.run
   - DOMAIN-SUFFIX,falrun.com
 
+  # Figma Weave / Core
+  - DOMAIN,weave.figma.com
+  - DOMAIN-SUFFIX,weavy.ai
+
   # Fish Audio / Core
   - DOMAIN-SUFFIX,fish.audio
+
+  # Flora / Core
+  - DOMAIN-SUFFIX,flora.ai
+  - DOMAIN-SUFFIX,florafauna.ai
 
   # Flova / Core
   - DOMAIN-SUFFIX,flova.ai
@@ -135,6 +166,9 @@ payload:
   - DOMAIN-SUFFIX,happyhorse.com
   - DOMAIN-SUFFIX,happywan.com
 
+  # Hedra / Core
+  - DOMAIN-SUFFIX,hedra.com
+
   # HeyGen / Core
   - DOMAIN-SUFFIX,heygen.ai
   - DOMAIN-SUFFIX,heygen.com
@@ -157,6 +191,12 @@ payload:
   - DOMAIN,static.aiquickdraw.com
   - DOMAIN,tempfile.aiquickdraw.com
   - DOMAIN,tempfile.redpandaai.co
+
+  # Kits AI / Core
+  - DOMAIN,arpeggi-prod-public.s3.us-west-2.amazonaws.com
+  - DOMAIN-SUFFIX,arpeggi.io
+  - DOMAIN-SUFFIX,kits.ai
+  - DOMAIN-SUFFIX,kitsstorage.com
 
   # Krea / Core
   - DOMAIN-SUFFIX,krea.ai
@@ -188,6 +228,14 @@ payload:
   # Midjourney / Core
   - DOMAIN-SUFFIX,midjourney.com
 
+  # Mirage / Captions / Core
+  - DOMAIN-SUFFIX,captions-cdn.xyz
+  - DOMAIN-SUFFIX,captions.ai
+  - DOMAIN-SUFFIX,mirage.app
+
+  # Mubert / Core
+  - DOMAIN-SUFFIX,mubert.com
+
   # Mureka / Core
   - DOMAIN-SUFFIX,mureka.ai
 
@@ -216,11 +264,17 @@ payload:
   # OpenArt / Core
   - DOMAIN-SUFFIX,openart.ai
 
+  # OpusClip / Core
+  - DOMAIN-SUFFIX,opus.pro
+
   # Pika / Core
   - DOMAIN-SUFFIX,pika.art
 
   # PixVerse / Core
   - DOMAIN-SUFFIX,pixverse.ai
+
+  # Pollo AI / Core
+  - DOMAIN-SUFFIX,pollo.ai
 
   # Rask AI / Core
   - DOMAIN-SUFFIX,rask.ai
@@ -266,6 +320,10 @@ payload:
   # Stability AI / Core
   - DOMAIN-SUFFIX,stability.ai
   - DOMAIN-SUFFIX,stableaudio.com
+
+  # Submagic / Core
+  - DOMAIN-SUFFIX,submagic.co
+  - DOMAIN-SUFFIX,submagic.pro
 
   # Suno / Core
   - DOMAIN-SUFFIX,suno.ai

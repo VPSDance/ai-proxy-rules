@@ -1,0 +1,6 @@
+# AI Proxy Rules - Mubert
+# Mubert AI generative music, soundtracks and audio API.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST-SUFFIX,mubert.com,mubert

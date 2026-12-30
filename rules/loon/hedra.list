@@ -1,0 +1,6 @@
+# AI Proxy Rules - Hedra
+# Hedra expressive AI character and short-form video creation.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+DOMAIN-SUFFIX,hedra.com

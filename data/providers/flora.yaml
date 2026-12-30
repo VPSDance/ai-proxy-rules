@@ -1,0 +1,14 @@
+provider: flora
+name: Flora
+description: Flora (formerly FloraFauna) node-based multi-model AI creative canvas.
+categories:
+  - media
+aliases:
+  - florafauna
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - flora.ai
+        - florafauna.ai

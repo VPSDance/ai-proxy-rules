@@ -2,6 +2,10 @@
 # Aggregated media AI provider rules.
 # https://github.com/VPSDance/ai-proxy-rules
 
+# ACE Studio / Core
+HOST-SUFFIX,acestudio.ai,media
+HOST-SUFFIX,tdacestudio.com,media
+
 # Adobe Firefly / Core
 HOST-SUFFIX,firefly.adobe.com,media
 HOST-SUFFIX,firefly.adobe.io,media
@@ -13,6 +17,9 @@ HOST-SUFFIX,duiopen.com,media
 # AIVA / Core
 HOST-SUFFIX,aiva.ai,media
 
+# Akool / Core
+HOST-SUFFIX,akool.com,media
+
 # Alibaba Cloud Intelligent Speech Interaction / Speech Synthesis
 HOST,nls-gateway-cn-beijing.aliyuncs.com,media
 HOST,nls-gateway-cn-shanghai.aliyuncs.com,media
@@ -20,6 +27,9 @@ HOST,nls-gateway-cn-shenzhen.aliyuncs.com,media
 
 # Alibaba Cloud Intelligent Speech Interaction / Authentication
 HOST,nls-meta.cn-shanghai.aliyuncs.com,media
+
+# Arcads / Core
+HOST-SUFFIX,arcads.ai,media
 
 # Azure Speech / Studio
 HOST,speech.azure.us,media
@@ -50,6 +60,9 @@ HOST,prompt-to-audio.lovable.app,media
 # Black Forest Labs / Core
 HOST-SUFFIX,bfl.ai,media
 
+# Boomy / Core
+HOST-SUFFIX,boomy.com,media
+
 # BytePlus ModelArk / Core
 HOST,ark.ap-southeast.bytepluses.com,media
 
@@ -72,6 +85,16 @@ HOST-SUFFIX,comfy.org,media
 HOST-SUFFIX,comfyci.org,media
 HOST-SUFFIX,comfyregistry.org,media
 HOST-SUFFIX,oystermercury.top,media
+
+# Creatify / Core
+HOST-SUFFIX,creatify.ai,media
+
+# D-ID / Core
+HOST,d-id-animations-prod.s3.us-west-2.amazonaws.com,media
+HOST,d-id-clips-prod.s3.us-west-2.amazonaws.com,media
+HOST,d-id-public-bucket.s3.us-west-2.amazonaws.com,media
+HOST,d-id-talks-prod.s3.us-west-2.amazonaws.com,media
+HOST-SUFFIX,d-id.com,media
 
 # Deepgram / Core
 HOST-SUFFIX,deepgram.com,media
@@ -118,8 +141,16 @@ HOST-SUFFIX,fal.media,media
 HOST-SUFFIX,fal.run,media
 HOST-SUFFIX,falrun.com,media
 
+# Figma Weave / Core
+HOST,weave.figma.com,media
+HOST-SUFFIX,weavy.ai,media
+
 # Fish Audio / Core
 HOST-SUFFIX,fish.audio,media
+
+# Flora / Core
+HOST-SUFFIX,flora.ai,media
+HOST-SUFFIX,florafauna.ai,media
 
 # Flova / Core
 HOST-SUFFIX,flova.ai,media
@@ -166,6 +197,9 @@ HOST-SUFFIX,happyhorse.cn,media
 HOST-SUFFIX,happyshrimp.cn,media
 HOST-SUFFIX,happywan.cn,media
 HOST-SUFFIX,sleeplesshorizon.cn,media
+
+# Hedra / Core
+HOST-SUFFIX,hedra.com,media
 
 # HeyGen / Core
 HOST-SUFFIX,heygen.ai,media
@@ -225,6 +259,12 @@ HOST,static.aiquickdraw.com,media
 HOST,tempfile.aiquickdraw.com,media
 HOST,tempfile.redpandaai.co,media
 
+# Kits AI / Core
+HOST,arpeggi-prod-public.s3.us-west-2.amazonaws.com,media
+HOST-SUFFIX,arpeggi.io,media
+HOST-SUFFIX,kits.ai,media
+HOST-SUFFIX,kitsstorage.com,media
+
 # Kling AI / Core
 HOST-SUFFIX,kechuangai.com,media
 HOST-SUFFIX,kling-ai.com,media
@@ -279,11 +319,19 @@ HOST-SUFFIX,minimax.io,media
 HOST-SUFFIX,minimaxi.com,media
 HOST-SUFFIX,xingyeai.com,media
 
+# Mirage / Captions / Core
+HOST-SUFFIX,captions-cdn.xyz,media
+HOST-SUFFIX,captions.ai,media
+HOST-SUFFIX,mirage.app,media
+
 # Moyin / Core
 HOST-SUFFIX,moyin.com,media
 
 # Moyin / Resources
 HOST,tc-nj-backend-ms-pub-cdn.mobvoi.com,media
+
+# Mubert / Core
+HOST-SUFFIX,mubert.com,media
 
 # Mureka / Core
 HOST-SUFFIX,mureka.ai,media
@@ -333,6 +381,9 @@ HOST-SUFFIX,oiioii.tv,media
 # OpenArt / Core
 HOST-SUFFIX,openart.ai,media
 
+# OpusClip / Core
+HOST-SUFFIX,opus.pro,media
+
 # Peiyine / Core
 HOST-SUFFIX,peiyine.com,media
 
@@ -354,6 +405,9 @@ HOST-SUFFIX,pika.art,media
 
 # PixVerse / Core
 HOST-SUFFIX,pixverse.ai,media
+
+# Pollo AI / Core
+HOST-SUFFIX,pollo.ai,media
 
 # Rask AI / Core
 HOST-SUFFIX,rask.ai,media
@@ -419,6 +473,10 @@ HOST,us-central1-speechifymobile.cloudfunctions.net,media
 # Stability AI / Core
 HOST-SUFFIX,stability.ai,media
 HOST-SUFFIX,stableaudio.com,media
+
+# Submagic / Core
+HOST-SUFFIX,submagic.co,media
+HOST-SUFFIX,submagic.pro,media
 
 # Suno / Core
 HOST-SUFFIX,suno.ai,media

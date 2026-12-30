@@ -1,0 +1,6 @@
+# AI Proxy Rules - Creatify
+# Creatify AI short-form ad video and avatar creation.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST-SUFFIX,creatify.ai,creatify

@@ -1,0 +1,17 @@
+provider: d-id
+name: D-ID
+description: D-ID AI talking avatars, agents and video creation.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domain:
+        - d-id-animations-prod.s3.us-west-2.amazonaws.com
+        - d-id-clips-prod.s3.us-west-2.amazonaws.com
+        - d-id-public-bucket.s3.us-west-2.amazonaws.com
+        - d-id-talks-prod.s3.us-west-2.amazonaws.com
+      domainSuffix:
+        - d-id.com

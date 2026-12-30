@@ -5,6 +5,10 @@
 # 302.AI / Core
 DOMAIN-SUFFIX,302.ai
 
+# ACE Studio / Core
+DOMAIN-SUFFIX,acestudio.ai
+DOMAIN-SUFFIX,tdacestudio.com
+
 # Agent Client Protocol / Core
 DOMAIN-SUFFIX,agentclientprotocol.com
 
@@ -26,6 +30,9 @@ DOMAIN-SUFFIX,duiopen.com
 
 # AIVA / Core
 DOMAIN-SUFFIX,aiva.ai
+
+# Akool / Core
+DOMAIN-SUFFIX,akool.com
 
 # Alibaba AI / Core
 DOMAIN,bailian.console.aliyun.com
@@ -156,6 +163,9 @@ DOMAIN-KEYWORD,sift
 # AnythingLLM / Core
 DOMAIN-SUFFIX,anythingllm.com
 
+# Arcads / Core
+DOMAIN-SUFFIX,arcads.ai
+
 # Artificial Analysis / Core
 DOMAIN-SUFFIX,artificialanalysis.ai
 
@@ -209,6 +219,9 @@ DOMAIN-SUFFIX,bfl.ai
 
 # Bolt.new / Core
 DOMAIN-SUFFIX,bolt.new
+
+# Boomy / Core
+DOMAIN-SUFFIX,boomy.com
 
 # ByteDance AI / Core
 DOMAIN-SUFFIX,abtestvm-sg.bytedance.com
@@ -370,6 +383,9 @@ DOMAIN,origin-tracker.githubusercontent.com
 # Copilot / Discovered
 DOMAIN-SUFFIX,copilot-stg.com
 
+# Creatify / Core
+DOMAIN-SUFFIX,creatify.ai
+
 # CrewAI / Core
 DOMAIN-SUFFIX,crewai.com
 
@@ -382,6 +398,13 @@ DOMAIN-SUFFIX,cursorvm.com
 PROCESS-NAME,Cursor
 PROCESS-NAME,Cursor.exe
 PROCESS-NAME,cursor
+
+# D-ID / Core
+DOMAIN,d-id-animations-prod.s3.us-west-2.amazonaws.com
+DOMAIN,d-id-clips-prod.s3.us-west-2.amazonaws.com
+DOMAIN,d-id-public-bucket.s3.us-west-2.amazonaws.com
+DOMAIN,d-id-talks-prod.s3.us-west-2.amazonaws.com
+DOMAIN-SUFFIX,d-id.com
 
 # Deepgram / Core
 DOMAIN-SUFFIX,deepgram.com
@@ -466,11 +489,19 @@ DOMAIN-SUFFIX,favonis.cloud
 DOMAIN-SUFFIX,favonis.com
 DOMAIN-SUFFIX,favonis.space
 
+# Figma Weave / Core
+DOMAIN,weave.figma.com
+DOMAIN-SUFFIX,weavy.ai
+
 # Fireworks AI / Core
 DOMAIN-SUFFIX,fireworks.ai
 
 # Fish Audio / Core
 DOMAIN-SUFFIX,fish.audio
+
+# Flora / Core
+DOMAIN-SUFFIX,flora.ai
+DOMAIN-SUFFIX,florafauna.ai
 
 # Flova / Core
 DOMAIN-SUFFIX,flova.ai
@@ -607,6 +638,9 @@ DOMAIN-SUFFIX,happyshrimp.cn
 DOMAIN-SUFFIX,happywan.cn
 DOMAIN-SUFFIX,sleeplesshorizon.cn
 
+# Hedra / Core
+DOMAIN-SUFFIX,hedra.com
+
 # Hermes Agent / Core
 DOMAIN-SUFFIX,hermes-agent.nousresearch.com
 
@@ -712,6 +746,12 @@ DOMAIN-SUFFIX,kilo.codes
 # Kiro / Core
 DOMAIN-SUFFIX,kiro.dev
 
+# Kits AI / Core
+DOMAIN,arpeggi-prod-public.s3.us-west-2.amazonaws.com
+DOMAIN-SUFFIX,arpeggi.io
+DOMAIN-SUFFIX,kits.ai
+DOMAIN-SUFFIX,kitsstorage.com
+
 # Kling AI / Core
 DOMAIN-SUFFIX,kechuangai.com
 DOMAIN-SUFFIX,kling-ai.com
@@ -816,6 +856,11 @@ DOMAIN-SUFFIX,minimax.io
 DOMAIN-SUFFIX,minimaxi.com
 DOMAIN-SUFFIX,xingyeai.com
 
+# Mirage / Captions / Core
+DOMAIN-SUFFIX,captions-cdn.xyz
+DOMAIN-SUFFIX,captions.ai
+DOMAIN-SUFFIX,mirage.app
+
 # Mistral AI / Core
 DOMAIN-SUFFIX,mistral.ai
 
@@ -835,6 +880,9 @@ DOMAIN-SUFFIX,moyin.com
 
 # Moyin / Resources
 DOMAIN,tc-nj-backend-ms-pub-cdn.mobvoi.com
+
+# Mubert / Core
+DOMAIN-SUFFIX,mubert.com
 
 # Mureka / Core
 DOMAIN-SUFFIX,mureka.ai
@@ -977,6 +1025,9 @@ DOMAIN-SUFFIX,openrouter.ai
 # OpenSpec / Core
 DOMAIN-SUFFIX,openspec.dev
 
+# OpusClip / Core
+DOMAIN-SUFFIX,opus.pro
+
 # Otter.ai / Core
 DOMAIN-SUFFIX,otter.ai
 
@@ -1018,6 +1069,9 @@ DOMAIN-SUFFIX,plannotator.ai
 # Poe / Core
 DOMAIN-SUFFIX,poe.com
 DOMAIN-SUFFIX,poecdn.net
+
+# Pollo AI / Core
+DOMAIN-SUFFIX,pollo.ai
 
 # PPIO / Core
 DOMAIN-SUFFIX,ppio.cn
@@ -1127,6 +1181,10 @@ DOMAIN-SUFFIX,stableaudio.com
 # StepFun / Core
 DOMAIN-SUFFIX,stepfun.ai
 DOMAIN-SUFFIX,stepfun.com
+
+# Submagic / Core
+DOMAIN-SUFFIX,submagic.co
+DOMAIN-SUFFIX,submagic.pro
 
 # Suno / Core
 DOMAIN-SUFFIX,suno.ai

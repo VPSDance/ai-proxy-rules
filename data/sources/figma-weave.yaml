@@ -1,0 +1,15 @@
+provider: figma-weave
+name: Figma Weave
+description: Figma Weave (formerly Weavy) node-based AI video and image canvas.
+categories:
+  - media
+aliases:
+  - weavy
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - weavy.ai
+      # Keep exact Figma Weave subdomain without matching unrelated figma.com traffic.
+      domain:
+        - weave.figma.com

@@ -1,0 +1,17 @@
+provider: kits-ai
+name: Kits AI
+description: Kits AI vocal synthesis, voice cloning and music production tools.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - kits.ai
+        # Official Kits AI REST API base domain (https://arpeggi.io/api/kits/v1).
+        - arpeggi.io
+        # Dedicated Kits AI audio asset storage domain (arpeggi-prod-public.kitsstorage.com).
+        - kitsstorage.com
+      # Exact S3 bucket host referenced by kits.ai for public audio assets.
+      domain:
+        - arpeggi-prod-public.s3.us-west-2.amazonaws.com

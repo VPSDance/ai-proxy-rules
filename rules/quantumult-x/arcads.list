@@ -1,0 +1,6 @@
+# AI Proxy Rules - Arcads
+# Arcads AI UGC actor and short-form ad video creation.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST-SUFFIX,arcads.ai,arcads

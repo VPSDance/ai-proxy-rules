@@ -1,0 +1,12 @@
+provider: boomy
+name: Boomy
+description: Boomy AI song generation and music creation.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - boomy.com

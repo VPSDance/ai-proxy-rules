@@ -1,25 +1,28 @@
 # STATUS
 
 Last generated: 2026-12-30
-Providers: 216 · Provider rules: 864
+Providers: 231 · Provider rules: 892
 
 [Additional auto-discovered rules](data/providers/_discovery.json): 7 global · 41 cn
 
 | Provider | ID | Scope | Categories | Aliases | Rules | Sources |
 |---|---|---|---|---|---:|---|
 | 302.AI | `302-ai` | global | model | 302ai | 1 | _handwritten_ |
+| ACE Studio | `ace-studio` | global | media | - | 2 | _handwritten_ |
 | Agent Client Protocol | `acp` | global | coding | - | 1 | _handwritten_ |
 | Adobe Firefly | `adobe-firefly` | global | media | - | 2 | _handwritten_ |
 | AI Indeed | `ai-indeed` | cn | - | - | 2 | _handwritten_ |
 | AIHubMix | `aihubmix` | global | model | - | 2 | _handwritten_ |
 | AISpeech DUI | `aispeech` | cn | media | - | 2 | _handwritten_ |
 | AIVA | `aiva` | global | media | - | 1 | _handwritten_ |
+| Akool | `akool` | global | media | - | 1 | _handwritten_ |
 | Alibaba AI | `alibaba-ai` | cn | coding, model | bailian, dashscope, qoder-cn, qwen, tongyi | 37 | DashScope |
 | Alibaba Cloud Intelligent Speech Interaction | `alibaba-speech` | cn | media | - | 4 | _handwritten_ |
 | Amazon Q Developer | `amazon-q` | global | coding | q-developer | 15 | _handwritten_ |
 | Ant Afu | `antafu` | cn | - | - | 2 | _handwritten_ |
 | Anthropic | `anthropic` | global | coding, model | claude, claude-code | 50 | net-coffee, fetched 2026-12-30; xiaolai, fetched 2026-12-30; v2fly, fetched 2026-12-30 |
 | AnythingLLM | `anythingllm` | global | model | - | 1 | _handwritten_ |
+| Arcads | `arcads` | global | media | - | 1 | _handwritten_ |
 | Artificial Analysis | `artificial-analysis` | global | - | artificialanalysis | 1 | _handwritten_ |
 | Ask Diandian | `askdiandian` | cn | - | - | 2 | v2fly, fetched 2026-12-30 |
 | Augment Code | `augment-code` | global | coding | augment, auggie | 4 | _handwritten_ |
@@ -31,6 +34,7 @@ Providers: 216 · Provider rules: 864
 | Beatoven.ai | `beatoven` | global | media | - | 2 | _handwritten_ |
 | Black Forest Labs | `black-forest-labs` | global | media | flux | 1 | _handwritten_ |
 | Bolt.new | `bolt` | global | coding | - | 1 | _handwritten_ |
+| Boomy | `boomy` | global | media | - | 1 | _handwritten_ |
 | ByteDance AI (China) | `bytedance-ai-cn` | cn | coding | trae-cn, coze-cn, marscode-cn | 21 | v2fly-trae, fetched 2026-12-30 |
 | ByteDance AI | `bytedance-ai` | global | coding | trae, coze, marscode, cici, dola | 15 | v2fly-dola, fetched 2026-12-30; skywalkerji, fetched 2026-12-30 |
 | BytePlus ModelArk | `byteplus-ai` | global | model, media | modelark | 4 | _handwritten_ |
@@ -52,8 +56,10 @@ Providers: 216 · Provider rules: 864
 | Context7 | `context7` | global | coding | - | 1 | _handwritten_ |
 | Continue | `continue` | global | coding | - | 1 | _handwritten_ |
 | Copilot | `copilot` | global | coding | github-copilot, microsoft-copilot | 29 | v2fly, fetched 2026-12-30 |
+| Creatify | `creatify` | global | media | - | 1 | _handwritten_ |
 | CrewAI | `crewai` | global | coding | - | 1 | _handwritten_ |
 | Cursor | `cursor` | global | coding | - | 8 | v2fly, fetched 2026-12-30 |
+| D-ID | `d-id` | global | media | - | 5 | _handwritten_ |
 | Deepgram | `deepgram` | global | media | - | 1 | _handwritten_ |
 | DeepInfra | `deepinfra` | global | model | - | 1 | _handwritten_ |
 | DeepSeek | `deepseek` | cn | model | - | 2 | v2fly, fetched 2026-12-30 |
@@ -72,8 +78,10 @@ Providers: 216 · Provider rules: 864
 | Factory | `factory` | global | coding | - | 1 | _handwritten_ |
 | fal.ai | `fal` | global | model, media | - | 4 | _handwritten_ |
 | Favonis | `favonis` | cn | - | - | 3 | _handwritten_ |
+| Figma Weave | `figma-weave` | global | media | weavy | 2 | _handwritten_ |
 | Fireworks AI | `fireworks-ai` | global | model | - | 1 | _handwritten_ |
 | Fish Audio | `fish-audio` | global | media | - | 1 | _handwritten_ |
+| Flora | `flora` | global | media | florafauna | 2 | _handwritten_ |
 | Flova | `flova` | global | media | - | 1 | _handwritten_ |
 | Gamma | `gamma` | global | - | - | 1 | _handwritten_ |
 | Genspark | `genspark` | global | - | - | 1 | _handwritten_ |
@@ -88,6 +96,7 @@ Providers: 216 · Provider rules: 864
 | Haimian Music | `haimian` | cn | media | - | 2 | _handwritten_ |
 | HappyHorse (China) | `happyhorse-cn` | cn | media | - | 5 | _handwritten_ |
 | HappyHorse | `happyhorse` | global | media | - | 2 | _handwritten_ |
+| Hedra | `hedra` | global | media | - | 1 | _handwritten_ |
 | Hermes Agent | `hermes-agent` | global | - | - | 1 | _handwritten_ |
 | HeyGen | `heygen` | global | media | - | 2 | _handwritten_ |
 | Higgsfield | `higgsfield` | global | media | - | 2 | _handwritten_ |
@@ -104,6 +113,7 @@ Providers: 216 · Provider rules: 864
 | Kie.ai | `kie-ai` | global | model, media | - | 5 | _handwritten_ |
 | Kilo | `kilo` | global | coding | kilo-code | 2 | _handwritten_ |
 | Kiro | `kiro` | global | coding | - | 3 | _handwritten_ |
+| Kits AI | `kits-ai` | global | media | - | 4 | _handwritten_ |
 | Kling AI | `kling-ai` | cn | media | kling, klingai | 4 | _handwritten_ |
 | Krea | `krea` | global | media | - | 1 | _handwritten_ |
 | LangChain | `langchain` | global | coding | - | 1 | _handwritten_ |
@@ -126,10 +136,12 @@ Providers: 216 · Provider rules: 864
 | Baidu Miaoda | `miaoda` | cn | coding | baidu-miaoda | 1 | _handwritten_ |
 | Midjourney | `midjourney` | global | media | - | 1 | _handwritten_ |
 | MiniMax | `minimax` | cn | model, media | hailuo | 7 | _handwritten_ |
+| Mirage / Captions | `mirage` | global | media | captions | 3 | _handwritten_ |
 | Mistral AI | `mistral-ai` | global | model | le-chat | 1 | _handwritten_ |
 | ModelScope | `modelscope` | cn | model | - | 3 | _handwritten_ |
 | Moonshot AI | `moonshot-ai` | cn | coding, model | kimi, kimi-code, moonshot | 4 | _handwritten_ |
 | Moyin | `moyin` | cn | media | - | 2 | _handwritten_ |
+| Mubert | `mubert` | global | media | - | 1 | _handwritten_ |
 | Mureka (China) | `mureka-cn` | cn | media | - | 1 | _handwritten_ |
 | Mureka | `mureka` | global | media | - | 1 | _handwritten_ |
 | Murf AI | `murf` | global | media | - | 1 | _handwritten_ |
@@ -150,6 +162,7 @@ Providers: 216 · Provider rules: 864
 | OpenCode | `opencode` | global | coding | - | 1 | _handwritten_ |
 | OpenRouter | `openrouter` | global | model | - | 1 | _handwritten_ |
 | OpenSpec | `openspec` | global | coding | - | 1 | _handwritten_ |
+| OpusClip | `opusclip` | global | media | - | 1 | _handwritten_ |
 | Otter.ai | `otter-ai` | global | - | otter | 1 | _handwritten_ |
 | Peiyine | `peiyine` | cn | media | - | 5 | _handwritten_ |
 | Peiyin Shenqi | `peiyinshenqi` | cn | media | - | 3 | _handwritten_ |
@@ -159,6 +172,7 @@ Providers: 216 · Provider rules: 864
 | PixVerse | `pixverse` | global | media | - | 1 | _handwritten_ |
 | Plannotator | `plannotator` | global | coding | - | 1 | _handwritten_ |
 | Poe | `poe` | global | model | - | 2 | v2fly, fetched 2026-12-30 |
+| Pollo AI | `pollo-ai` | global | media | - | 1 | _handwritten_ |
 | PPIO | `ppio` | cn | model | - | 2 | _handwritten_ |
 | Qoder | `qoder` | global | coding | - | 1 | _handwritten_ |
 | Rask AI | `rask` | global | media | - | 1 | _handwritten_ |
@@ -183,6 +197,7 @@ Providers: 216 · Provider rules: 864
 | Speechify | `speechify` | global | media | - | 3 | _handwritten_ |
 | Stability AI | `stability-ai` | global | media | stable-diffusion | 2 | _handwritten_ |
 | StepFun | `stepfun` | cn | model | - | 2 | _handwritten_ |
+| Submagic | `submagic` | global | media | - | 2 | _handwritten_ |
 | Suno | `suno` | global | media | - | 2 | _handwritten_ |
 | Synthesia | `synthesia` | global | media | - | 1 | _handwritten_ |
 | SYNTX | `syntx` | global | media | - | 1 | _handwritten_ |

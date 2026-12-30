@@ -1,0 +1,12 @@
+provider: creatify
+name: Creatify
+description: Creatify AI short-form ad video and avatar creation.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - creatify.ai

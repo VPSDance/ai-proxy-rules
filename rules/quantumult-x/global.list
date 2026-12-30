@@ -5,6 +5,10 @@
 # 302.AI / Core
 HOST-SUFFIX,302.ai,global
 
+# ACE Studio / Core
+HOST-SUFFIX,acestudio.ai,global
+HOST-SUFFIX,tdacestudio.com,global
+
 # Agent Client Protocol / Core
 HOST-SUFFIX,agentclientprotocol.com,global
 
@@ -18,6 +22,9 @@ HOST-SUFFIX,aihubmix.com,global
 
 # AIVA / Core
 HOST-SUFFIX,aiva.ai,global
+
+# Akool / Core
+HOST-SUFFIX,akool.com,global
 
 # Amazon Q Developer / Core
 HOST,aws-language-servers.us-east-1.amazonaws.com,global
@@ -90,6 +97,9 @@ HOST-KEYWORD,sift,global
 # AnythingLLM / Core
 HOST-SUFFIX,anythingllm.com,global
 
+# Arcads / Core
+HOST-SUFFIX,arcads.ai,global
+
 # Artificial Analysis / Core
 HOST-SUFFIX,artificialanalysis.ai,global
 
@@ -117,6 +127,9 @@ HOST-SUFFIX,bfl.ai,global
 
 # Bolt.new / Core
 HOST-SUFFIX,bolt.new,global
+
+# Boomy / Core
+HOST-SUFFIX,boomy.com,global
 
 # ByteDance AI / Core
 HOST-SUFFIX,abtestvm-sg.bytedance.com,global
@@ -228,6 +241,9 @@ HOST,origin-tracker.githubusercontent.com,global
 # Copilot / Discovered
 HOST-SUFFIX,copilot-stg.com,global
 
+# Creatify / Core
+HOST-SUFFIX,creatify.ai,global
+
 # CrewAI / Core
 HOST-SUFFIX,crewai.com,global
 
@@ -237,6 +253,13 @@ HOST-SUFFIX,cursor.com,global
 HOST-SUFFIX,cursor.sh,global
 HOST-SUFFIX,cursorapi.com,global
 HOST-SUFFIX,cursorvm.com,global
+
+# D-ID / Core
+HOST,d-id-animations-prod.s3.us-west-2.amazonaws.com,global
+HOST,d-id-clips-prod.s3.us-west-2.amazonaws.com,global
+HOST,d-id-public-bucket.s3.us-west-2.amazonaws.com,global
+HOST,d-id-talks-prod.s3.us-west-2.amazonaws.com,global
+HOST-SUFFIX,d-id.com,global
 
 # Deepgram / Core
 HOST-SUFFIX,deepgram.com,global
@@ -309,11 +332,19 @@ HOST-SUFFIX,fal.media,global
 HOST-SUFFIX,fal.run,global
 HOST-SUFFIX,falrun.com,global
 
+# Figma Weave / Core
+HOST,weave.figma.com,global
+HOST-SUFFIX,weavy.ai,global
+
 # Fireworks AI / Core
 HOST-SUFFIX,fireworks.ai,global
 
 # Fish Audio / Core
 HOST-SUFFIX,fish.audio,global
+
+# Flora / Core
+HOST-SUFFIX,flora.ai,global
+HOST-SUFFIX,florafauna.ai,global
 
 # Flova / Core
 HOST-SUFFIX,flova.ai,global
@@ -434,6 +465,9 @@ HOST-SUFFIX,hailuoai.video,global
 HOST-SUFFIX,happyhorse.com,global
 HOST-SUFFIX,happywan.com,global
 
+# Hedra / Core
+HOST-SUFFIX,hedra.com,global
+
 # Hermes Agent / Core
 HOST-SUFFIX,hermes-agent.nousresearch.com,global
 
@@ -483,6 +517,12 @@ HOST-SUFFIX,kilo.codes,global
 
 # Kiro / Core
 HOST-SUFFIX,kiro.dev,global
+
+# Kits AI / Core
+HOST,arpeggi-prod-public.s3.us-west-2.amazonaws.com,global
+HOST-SUFFIX,arpeggi.io,global
+HOST-SUFFIX,kits.ai,global
+HOST-SUFFIX,kitsstorage.com,global
 
 # Krea / Core
 HOST-SUFFIX,krea.ai,global
@@ -546,8 +586,16 @@ HOST-SUFFIX,vibes.ai,global
 # Midjourney / Core
 HOST-SUFFIX,midjourney.com,global
 
+# Mirage / Captions / Core
+HOST-SUFFIX,captions-cdn.xyz,global
+HOST-SUFFIX,captions.ai,global
+HOST-SUFFIX,mirage.app,global
+
 # Mistral AI / Core
 HOST-SUFFIX,mistral.ai,global
+
+# Mubert / Core
+HOST-SUFFIX,mubert.com,global
 
 # Mureka / Core
 HOST-SUFFIX,mureka.ai,global
@@ -657,6 +705,9 @@ HOST-SUFFIX,openrouter.ai,global
 # OpenSpec / Core
 HOST-SUFFIX,openspec.dev,global
 
+# OpusClip / Core
+HOST-SUFFIX,opus.pro,global
+
 # Otter.ai / Core
 HOST-SUFFIX,otter.ai,global
 
@@ -682,6 +733,9 @@ HOST-SUFFIX,plannotator.ai,global
 # Poe / Core
 HOST-SUFFIX,poe.com,global
 HOST-SUFFIX,poecdn.net,global
+
+# Pollo AI / Core
+HOST-SUFFIX,pollo.ai,global
 
 # Qoder / Core
 HOST-SUFFIX,qoder.com,global
@@ -746,6 +800,10 @@ HOST,us-central1-speechifymobile.cloudfunctions.net,global
 # Stability AI / Core
 HOST-SUFFIX,stability.ai,global
 HOST-SUFFIX,stableaudio.com,global
+
+# Submagic / Core
+HOST-SUFFIX,submagic.co,global
+HOST-SUFFIX,submagic.pro,global
 
 # Suno / Core
 HOST-SUFFIX,suno.ai,global

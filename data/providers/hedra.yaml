@@ -1,0 +1,12 @@
+provider: hedra
+name: Hedra
+description: Hedra expressive AI character and short-form video creation.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - hedra.com

@@ -1,0 +1,8 @@
+# AI Proxy Rules - Mirage / Captions
+# Mirage Studio and Captions AI short-form video and avatar creation.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST-SUFFIX,captions-cdn.xyz,mirage
+HOST-SUFFIX,captions.ai,mirage
+HOST-SUFFIX,mirage.app,mirage

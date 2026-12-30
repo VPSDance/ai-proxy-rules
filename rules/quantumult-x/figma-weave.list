@@ -1,0 +1,7 @@
+# AI Proxy Rules - Figma Weave
+# Figma Weave (formerly Weavy) node-based AI video and image canvas.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST,weave.figma.com,figma-weave
+HOST-SUFFIX,weavy.ai,figma-weave

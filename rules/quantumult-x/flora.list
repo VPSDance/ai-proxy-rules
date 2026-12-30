@@ -1,0 +1,7 @@
+# AI Proxy Rules - Flora
+# Flora (formerly FloraFauna) node-based multi-model AI creative canvas.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST-SUFFIX,flora.ai,flora
+HOST-SUFFIX,florafauna.ai,flora

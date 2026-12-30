@@ -1,0 +1,6 @@
+# AI Proxy Rules - OpusClip
+# OpusClip AI long-to-short video clipping and repurposing.
+# https://github.com/VPSDance/ai-proxy-rules
+
+domain_suffix_set:
+  - "opus.pro"

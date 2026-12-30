@@ -1,0 +1,13 @@
+provider: ace-studio
+name: ACE Studio
+description: ACE Studio AI singing voice synthesis and music production.
+categories:
+  - media
+aliases: []
+allowDangerousDomainSuffix: []
+groups:
+  - name: Core
+    rules:
+      domainSuffix:
+        - acestudio.ai
+        - tdacestudio.com

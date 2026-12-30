@@ -1,0 +1,9 @@
+# AI Proxy Rules - Kits AI
+# Kits AI vocal synthesis, voice cloning and music production tools.
+# https://github.com/VPSDance/ai-proxy-rules
+
+# Core
+HOST,arpeggi-prod-public.s3.us-west-2.amazonaws.com,kits-ai
+HOST-SUFFIX,arpeggi.io,kits-ai
+HOST-SUFFIX,kits.ai,kits-ai
+HOST-SUFFIX,kitsstorage.com,kits-ai

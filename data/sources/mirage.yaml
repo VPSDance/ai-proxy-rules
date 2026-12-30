@@ -1,0 +1,15 @@
+provider: mirage
+name: Mirage / Captions
+description: Mirage Studio and Captions AI short-form video and avatar creation.
+categories:
+  - media
+aliases:
+  - captions
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - mirage.app
+        - captions.ai
+        # Media CDN domain referenced by captions.ai and mirage.app.
+        - captions-cdn.xyz

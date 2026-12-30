@@ -1,0 +1,10 @@
+provider: pollo-ai
+name: Pollo AI
+description: Pollo AI multi-model video, image and avatar creation.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - pollo.ai

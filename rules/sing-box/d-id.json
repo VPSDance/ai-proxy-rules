@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "d-id-animations-prod.s3.us-west-2.amazonaws.com",
+        "d-id-clips-prod.s3.us-west-2.amazonaws.com",
+        "d-id-public-bucket.s3.us-west-2.amazonaws.com",
+        "d-id-talks-prod.s3.us-west-2.amazonaws.com"
+      ],
+      "domain_suffix": [
+        "d-id.com"
+      ]
+    }
+  ]
+}

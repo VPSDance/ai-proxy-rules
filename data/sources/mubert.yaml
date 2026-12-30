@@ -1,0 +1,10 @@
+provider: mubert
+name: Mubert
+description: Mubert AI generative music, soundtracks and audio API.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - mubert.com

@@ -1,0 +1,10 @@
+provider: arcads
+name: Arcads
+description: Arcads AI UGC actor and short-form ad video creation.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - arcads.ai

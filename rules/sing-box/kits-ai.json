@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "arpeggi-prod-public.s3.us-west-2.amazonaws.com"
+      ],
+      "domain_suffix": [
+        "arpeggi.io",
+        "kits.ai",
+        "kitsstorage.com"
+      ]
+    }
+  ]
+}

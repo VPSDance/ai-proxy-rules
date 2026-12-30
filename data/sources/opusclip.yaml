@@ -1,0 +1,10 @@
+provider: opusclip
+name: OpusClip
+description: OpusClip AI long-to-short video clipping and repurposing.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - opus.pro

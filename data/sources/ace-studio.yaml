@@ -1,0 +1,12 @@
+provider: ace-studio
+name: ACE Studio
+description: ACE Studio AI singing voice synthesis and music production.
+categories:
+  - media
+groups:
+  - name: Core
+    include:
+      domainSuffix:
+        - acestudio.ai
+        # Dedicated API, WebSocket and CDN host domain referenced by acestudio.ai (as-api-ws-cdn-1.tdacestudio.com).
+        - tdacestudio.com
