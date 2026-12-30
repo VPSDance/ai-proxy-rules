@@ -51,6 +51,7 @@ pnpm check:metadata
 pnpm check:readme
 pnpm test
 pnpm generate
+pnpm check:formats
 pnpm status
 ```
 

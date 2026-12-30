@@ -8,6 +8,7 @@
   },
   "scripts": {
     "check": "tsc --noEmit",
+    "check:formats": "node scripts/check-formats.ts",
     "check:metadata": "node scripts/check-metadata.ts",
     "check:readme": "node scripts/check-readme.ts",
     "diff-summary": "node scripts/diff-summary.ts",
@@ -16,7 +17,8 @@
     "guard": "node scripts/guard.ts",
     "status": "node scripts/status.ts",
     "sync": "node scripts/sync.ts",
-    "test": "node --test --test-timeout=5000 \"tests/**/*.test.ts\""
+    "test": "node --test --test-timeout=5000 \"tests/**/*.test.ts\"",
+    "verify:clients": "node scripts/verify-clients.ts"
   },
   "dependencies": {
     "commander": "^14.0.3",

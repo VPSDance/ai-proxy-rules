@@ -50,6 +50,39 @@ jobs:
       - run: pnpm check:readme
       - run: pnpm test
       - run: pnpm generate
+      - run: pnpm check:formats
+      - name: Cache client verification binaries
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ai-proxy-rules-clients
+          key: verify-clients-${{ runner.os }}-sing-box-1.14.12-mihomo-1.19.36
+      - name: Install sing-box and mihomo for verification
+        shell: bash
+        run: |
+          CACHE_DIR="$HOME/.cache/ai-proxy-rules-clients"
+          BIN_DIR="$CACHE_DIR/bin"
+          mkdir -p "$BIN_DIR" "$CACHE_DIR/mihomo-home"
+
+          if [ ! -x "$BIN_DIR/sing-box" ]; then
+            TMP_SB=$(mktemp -d)
+            curl -fsSL --retry 3 "https://github.com/SagerNet/sing-box/releases/download/v1.14.12/sing-box-1.14.12-linux-amd64.tar.gz" \
+              | tar -xz -C "$TMP_SB"
+            mv "$TMP_SB/sing-box-1.14.12-linux-amd64/sing-box" "$BIN_DIR/sing-box"
+            chmod +x "$BIN_DIR/sing-box"
+            rm -rf "$TMP_SB"
+          fi
+
+          if [ ! -x "$BIN_DIR/mihomo" ]; then
+            curl -fsSL --retry 3 "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.36/mihomo-linux-amd64-compatible-v1.19.36.gz" \
+              | gzip -dc > "$BIN_DIR/mihomo"
+            chmod +x "$BIN_DIR/mihomo"
+          fi
+      - name: Verify generated rules with sing-box and mihomo
+        run: |
+          pnpm verify:clients \
+            --sing-box "$HOME/.cache/ai-proxy-rules-clients/bin/sing-box" \
+            --mihomo "$HOME/.cache/ai-proxy-rules-clients/bin/mihomo" \
+            --cache-dir "$HOME/.cache/ai-proxy-rules-clients/mihomo-home"
       - run: pnpm status
       - name: Commit generated data and rules
         if: github.event_name != 'pull_request'

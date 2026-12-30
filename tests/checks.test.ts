@@ -3,6 +3,8 @@ import { mkdir, mkdtemp, rm, writeFile } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { afterEach, beforeEach, describe, it } from "node:test";
+import { clashPayloadToInlineRules, extractSingBoxSamples } from "../scripts/checks/clients.ts";
+import { validateFormatFile } from "../scripts/checks/formats.ts";
 import { evaluateGuard, countRulesFromText } from "../scripts/checks/guard.ts";
 import { checkMetadata } from "../scripts/checks/metadata.ts";
 import { checkReadme, collectReadmeIds } from "../scripts/checks/readme.ts";
@@ -395,5 +397,93 @@ describe("check-metadata", () => {
     assert.equal(result.ok, false);
     assert.ok(result.errors.join("\n").includes('duplicate alias "same"'));
     assert.ok(result.errors.join("\n").includes('alias "same" is already used by provider "alpha"'));
+  });
+});
+
+describe("check-formats", () => {
+  it("accepts merged sing-box address rules with separate process_name and rejects mixed AND rules", () => {
+    const valid = JSON.stringify({
+      version: 2,
+      rules: [
+        { domain: ["api.openai.com"], domain_suffix: ["openai.com"], ip_cidr: ["160.79.104.0/21"] },
+        { process_name: ["ChatGPT.exe"] }
+      ]
+    });
+    assert.deepEqual(validateFormatFile("sing-box", "openai", valid), []);
+
+    const mixedAnd = JSON.stringify({
+      version: 2,
+      rules: [{ domain_suffix: ["openai.com"], process_name: ["ChatGPT.exe"] }]
+    });
+    const mixedErrors = validateFormatFile("sing-box", "openai", mixedAnd);
+    assert.ok(mixedErrors.some((error) => error.includes("AND semantics")));
+
+    const splitAddress = JSON.stringify({
+      version: 2,
+      rules: [{ domain: ["api.openai.com"] }, { domain_suffix: ["openai.com"] }]
+    });
+    const splitErrors = validateFormatFile("sing-box", "openai", splitAddress);
+    assert.ok(splitErrors.some((error) => error.includes("merged into a single rule object")));
+  });
+
+  it("enforces format-specific constraints for Surfboard, Quantumult X, and Egern", () => {
+    const badSurfboard = "DOMAIN,api.openai.com\nPROCESS-NAME,ChatGPT.exe\nIP-CIDR,1.2.3.0/24,no-resolve\n";
+    const surfboardErrors = validateFormatFile("surfboard", "openai", badSurfboard);
+    assert.equal(surfboardErrors.length, 2);
+
+    const badQx = "HOST,api.openai.com,wrong-policy\nIP-CIDR,1.2.3.0/24,openai\n";
+    const qxErrors = validateFormatFile("quantumult-x", "openai", badQx);
+    assert.equal(qxErrors.length, 2);
+
+    const badEgern = 'domain_suffix_set:\n  - "openai.com"\nip_cidr_set:\n  - "1.2.3.0/24"\n';
+    const egernErrors = validateFormatFile("egern", "openai", badEgern);
+    assert.ok(egernErrors.some((error) => error.includes("no_resolve: true")));
+  });
+});
+
+describe("verify-clients helpers", () => {
+  it("extracts OR match probes across all sing-box destination address types", () => {
+    const probes = extractSingBoxSamples({
+      version: 2,
+      rules: [
+        {
+          domain: ["api.openai.com"],
+          domain_suffix: ["openai.com"],
+          domain_keyword: ["openai"],
+          domain_regex: ["^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$"],
+          ip_cidr: ["160.79.104.0/21", "2607:6bc0::/32"]
+        },
+        { process_name: ["ChatGPT.exe"] }
+      ]
+    });
+
+    assert.deepEqual(
+      probes.map((probe) => [probe.kind, probe.query, probe.expectMatch]),
+      [
+        ["domain", "api.openai.com", true],
+        ["domain_suffix", "probe.openai.com", true],
+        ["domain_keyword", "probe-openai-probe.invalid", true],
+        ["domain_regex", "chatgpt-async-webps-prod-eastus-1.webpubsub.azure.com", true],
+        ["ip_cidr(v4)", "160.79.104.0", true],
+        ["ip_cidr(v6)", "2607:6bc0::", true],
+        ["negative-domain", "not-an-ai-domain.invalid", false],
+        ["negative-ip", "198.51.100.1", false]
+      ]
+    );
+  });
+
+  it("converts Clash payload entries to inline Mihomo rules preserving no-resolve", () => {
+    assert.deepEqual(
+      clashPayloadToInlineRules([
+        "DOMAIN,api.openai.com",
+        "IP-CIDR,160.79.104.0/21,no-resolve",
+        "IP-ASN,399358,no-resolve"
+      ]),
+      [
+        "DOMAIN,api.openai.com,DIRECT",
+        "IP-CIDR,160.79.104.0/21,DIRECT,no-resolve",
+        "IP-ASN,399358,DIRECT,no-resolve"
+      ]
+    );
   });
 });
