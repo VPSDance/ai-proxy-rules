@@ -1,7 +1,7 @@
 # STATUS
 
-Last generated: 2026-12-30
-Providers: 231 · Provider rules: 892
+Last generated: 2026-12-31
+Providers: 231 · Provider rules: 891
 
 [Additional auto-discovered rules](data/providers/_discovery.json): 7 global · 41 cn
 
@@ -36,7 +36,7 @@ Providers: 231 · Provider rules: 892
 | Bolt.new | `bolt` | global | coding | - | 1 | _handwritten_ |
 | Boomy | `boomy` | global | media | - | 1 | _handwritten_ |
 | ByteDance AI (China) | `bytedance-ai-cn` | cn | coding | trae-cn, coze-cn, marscode-cn | 21 | v2fly-trae, fetched 2026-12-30 |
-| ByteDance AI | `bytedance-ai` | global | coding | trae, coze, marscode, cici, dola | 15 | v2fly-dola, fetched 2026-12-30; skywalkerji, fetched 2026-12-30 |
+| ByteDance AI | `bytedance-ai` | global | coding | trae, coze, marscode, cici, dola | 14 | v2fly-dola, fetched 2026-12-31; skywalkerji, fetched 2026-12-31 |
 | BytePlus ModelArk | `byteplus-ai` | global | model, media | modelark | 4 | _handwritten_ |
 | Cartesia | `cartesia` | global | media | - | 1 | _handwritten_ |
 | Cerebras | `cerebras` | global | model | - | 1 | v2fly, fetched 2026-12-30 |
